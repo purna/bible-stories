@@ -7,13 +7,13 @@
   "lines": [
     {
       "id": "david_anointed_0",
-      "cite": "1 Samuel 1–16; 25",
+      "cite": "1 Samuel 16:1–5",
       "items": [
         {
           "id": "david_anointed_0_text",
           "type": "text",
           "sfx": false,
-          "text": "Look past height and choose the shepherd son.",
+          "text": "God sent Samuel to Bethlehem, to the family of Jesse, to anoint a new king.",
           "position": "middle-left",
           "margin": "M",
           "delay": 800,
@@ -31,7 +31,14 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_10_david_anointed/page_01/background.svg",
+        "middleGround": "assets/svg/act_10_david_anointed/page_01/middleGround.svg",
+        "foreground": "assets/svg/act_10_david_anointed/page_01/foreground.svg"
+      },
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "readAloud": true
     },
     {
       "id": "david_anointed_1",
@@ -40,8 +47,8 @@
           "id": "david_anointed_1_text",
           "type": "text",
           "sfx": false,
-          "text": "Will a listener speak truth when people demand the wrong kind of power? — David Anointed is the next step in that question.",
-          "position": "center",
+          "text": "Samuel thought Jesse's eldest son was God's choice. God told him not to judge by appearance, because God sees the heart.",
+          "position": "middle-left",
           "margin": "M",
           "delay": 800,
           "visibleDuration": 0,
@@ -54,11 +61,19 @@
           "font": "default",
           "fontSize": 0,
           "speaker": "narrator",
-          "align": "center",
+          "align": "left",
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_10_david_anointed/page_02/background.svg",
+        "middleGround": "assets/svg/act_10_david_anointed/page_02/middleGround.svg",
+        "foreground": "assets/svg/act_10_david_anointed/page_02/foreground.svg"
+      },
+      "cite": "1 Samuel 16:6–7",
+      "audioSfx": "../shared/audio/daniel/sfx/babylon_crowd.mp3",
+      "readAloud": true
     },
     {
       "id": "david_anointed_2",
@@ -67,67 +82,8 @@
           "id": "david_anointed_2_text",
           "type": "text",
           "sfx": false,
-          "text": "The story does not turn on a hero's strength. It turns on the choice made in the ordinary moment.",
-          "position": "center",
-          "margin": "M",
-          "delay": 800,
-          "visibleDuration": 0,
-          "entryFx": "bounce",
-          "exitFx": "fade",
-          "style": "comic",
-          "bold": false,
-          "italic": false,
-          "rotation": 0,
-          "font": "default",
-          "fontSize": 0,
-          "speaker": "god",
-          "align": "center",
-          "width": "1/2",
-          "zIndex": 1
-        },
-        {
-          "id": "david_anointed_2_sfx",
-          "type": "sfx",
-          "sfx": true,
-          "text": "THE WORD STANDS",
-          "position": "top-middle",
-          "margin": "M",
-          "delay": 800,
-          "visibleDuration": 0,
-          "entryFx": "bounce",
-          "exitFx": "fade",
-          "style": "sfx-impact",
-          "bold": false,
-          "italic": false,
-          "rotation": 0,
-          "font": "default",
-          "fontSize": 0,
-          "speaker": "god",
-          "align": "center",
-          "width": "1/2",
-          "zIndex": 2
-        }
-      ]
-    },
-    {
-      "id": "david_anointed_3",
-      "choices": [
-        {
-          "label": "Walk on with the lesson",
-          "note": "The story keeps its shape and the player carries the reflection forward."
-        },
-        {
-          "label": "Rest here a moment",
-          "note": "A pause does not change the outcome. It only lets the player breathe."
-        }
-      ],
-      "items": [
-        {
-          "id": "david_anointed_3_text",
-          "type": "text",
-          "sfx": false,
-          "text": "The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite.",
-          "position": "center",
+          "text": "Jesse's other sons passed before Samuel, but God had not chosen them. The youngest, David, was called from tending the sheep.",
+          "position": "middle-left",
           "margin": "M",
           "delay": 800,
           "visibleDuration": 0,
@@ -140,11 +96,54 @@
           "font": "default",
           "fontSize": 0,
           "speaker": "narrator",
-          "align": "center",
+          "align": "left",
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_10_david_anointed/page_03/background.svg",
+        "middleGround": "assets/svg/act_10_david_anointed/page_03/middleGround.svg",
+        "foreground": "assets/svg/act_10_david_anointed/page_03/foreground.svg"
+      },
+      "cite": "1 Samuel 16:8–12",
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "readAloud": true
+    },
+    {
+      "id": "david_anointed_3",
+      "items": [
+        {
+          "id": "david_anointed_3_text",
+          "type": "text",
+          "sfx": false,
+          "text": "Samuel anointed David with oil in front of his brothers. God's Spirit came upon David, and Samuel returned home.",
+          "position": "middle-left",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "fade",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "narrator",
+          "align": "left",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_10_david_anointed/page_04/background.svg",
+        "middleGround": "assets/svg/act_10_david_anointed/page_04/middleGround.svg",
+        "foreground": "assets/svg/act_10_david_anointed/page_04/foreground.svg"
+      },
+      "cite": "1 Samuel 16:13",
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "readAloud": true
     }
   ],
   "scene": "david_anointed",
@@ -181,27 +180,27 @@
     "scenes": [
       {
         "art": [
-          "assets/svg/act_10_david_anointed/a_establish/samuel_act10_a_background.svg",
-          "assets/svg/act_10_david_anointed/a_establish/samuel_act10_a_middle_ground.svg",
-          "assets/svg/act_10_david_anointed/a_establish/samuel_act10_a_foreground.svg"
+          "assets/svg/act_10_david_anointed/page_01/background.svg",
+          "assets/svg/act_10_david_anointed/page_01/middleGround.svg",
+          "assets/svg/act_10_david_anointed/page_01/foreground.svg"
         ],
-        "caption": "Look past height and choose the shepherd son."
+        "caption": "God sent Samuel to Bethlehem, to the family of Jesse, to anoint a new king."
       },
       {
         "art": [
-          "assets/svg/act_10_david_anointed/b_core_action/samuel_act10_b_background.svg",
-          "assets/svg/act_10_david_anointed/b_core_action/samuel_act10_b_middle_ground.svg",
-          "assets/svg/act_10_david_anointed/b_core_action/samuel_act10_b_foreground.svg"
+          "assets/svg/act_10_david_anointed/page_02/background.svg",
+          "assets/svg/act_10_david_anointed/page_02/middleGround.svg",
+          "assets/svg/act_10_david_anointed/page_02/foreground.svg"
         ],
-        "caption": "Will a listener speak truth when people demand the wrong kind of power? — David Anointed is the next step in that question."
+        "caption": "Samuel thought Jesse's eldest son was God's choice. God told him not to judge by appearance, because God sees the heart."
       },
       {
         "art": [
-          "assets/svg/act_10_david_anointed/c_resolve/samuel_act10_c_background.svg",
-          "assets/svg/act_10_david_anointed/c_resolve/samuel_act10_c_middle_ground.svg",
-          "assets/svg/act_10_david_anointed/c_resolve/samuel_act10_c_foreground.svg"
+          "assets/svg/act_10_david_anointed/page_04/background.svg",
+          "assets/svg/act_10_david_anointed/page_04/middleGround.svg",
+          "assets/svg/act_10_david_anointed/page_04/foreground.svg"
         ],
-        "caption": "The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite."
+        "caption": "Samuel anointed David with oil in front of his brothers. God's Spirit came upon David, and Samuel returned home."
       }
     ]
   }

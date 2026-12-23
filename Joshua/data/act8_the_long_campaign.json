@@ -7,13 +7,13 @@
   "lines": [
     {
       "id": "the_long_campaign_0",
-      "cite": "Joshua 1–24",
+      "cite": "Joshua 10:1–6",
       "items": [
         {
           "id": "the_long_campaign_0_text",
           "type": "text",
           "sfx": false,
-          "text": "Resolve territory challenges without spectacle.",
+          "text": "Five kings attacked Gibeon because it had made peace with Israel. Gibeon sent a message asking Joshua for help.",
           "position": "middle-left",
           "margin": "M",
           "delay": 800,
@@ -31,7 +31,14 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_08_the_long_campaign/page_01/background.svg",
+        "middleGround": "assets/svg/act_08_the_long_campaign/page_01/middleGround.svg",
+        "foreground": "assets/svg/act_08_the_long_campaign/page_01/foreground.svg"
+      },
+      "audioSfx": "../shared/audio/daniel/sfx/babylon_crowd.mp3",
+      "readAloud": true
     },
     {
       "id": "the_long_campaign_1",
@@ -40,8 +47,8 @@
           "id": "the_long_campaign_1_text",
           "type": "text",
           "sfx": false,
-          "text": "Will courage remain rooted in instruction rather than conquest for its own sake? — The Long Campaign is the next step in that question.",
-          "position": "center",
+          "text": "Joshua went to Gibeon's aid. The account describes hailstones and the sun standing still as Israel won the battle.",
+          "position": "middle-left",
           "margin": "M",
           "delay": 800,
           "visibleDuration": 0,
@@ -54,11 +61,19 @@
           "font": "default",
           "fontSize": 0,
           "speaker": "narrator",
-          "align": "center",
+          "align": "left",
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_08_the_long_campaign/page_02/background.svg",
+        "middleGround": "assets/svg/act_08_the_long_campaign/page_02/middleGround.svg",
+        "foreground": "assets/svg/act_08_the_long_campaign/page_02/foreground.svg"
+      },
+      "cite": "Joshua 10:7–14",
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "readAloud": true
     },
     {
       "id": "the_long_campaign_2",
@@ -67,67 +82,8 @@
           "id": "the_long_campaign_2_text",
           "type": "text",
           "sfx": false,
-          "text": "The story does not turn on a hero's strength. It turns on the choice made in the ordinary moment.",
-          "position": "center",
-          "margin": "M",
-          "delay": 800,
-          "visibleDuration": 0,
-          "entryFx": "bounce",
-          "exitFx": "fade",
-          "style": "comic",
-          "bold": false,
-          "italic": false,
-          "rotation": 0,
-          "font": "default",
-          "fontSize": 0,
-          "speaker": "god",
-          "align": "center",
-          "width": "1/2",
-          "zIndex": 1
-        },
-        {
-          "id": "the_long_campaign_2_sfx",
-          "type": "sfx",
-          "sfx": true,
-          "text": "THE WORD STANDS",
-          "position": "top-middle",
-          "margin": "M",
-          "delay": 800,
-          "visibleDuration": 0,
-          "entryFx": "bounce",
-          "exitFx": "fade",
-          "style": "sfx-impact",
-          "bold": false,
-          "italic": false,
-          "rotation": 0,
-          "font": "default",
-          "fontSize": 0,
-          "speaker": "god",
-          "align": "center",
-          "width": "1/2",
-          "zIndex": 2
-        }
-      ]
-    },
-    {
-      "id": "the_long_campaign_3",
-      "choices": [
-        {
-          "label": "Walk on with the lesson",
-          "note": "The story keeps its shape and the player carries the reflection forward."
-        },
-        {
-          "label": "Rest here a moment",
-          "note": "A pause does not change the outcome. It only lets the player breathe."
-        }
-      ],
-      "items": [
-        {
-          "id": "the_long_campaign_3_text",
-          "type": "text",
-          "sfx": false,
-          "text": "The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite.",
-          "position": "center",
+          "text": "Joshua led further battles in the south. The book records many towns falling during the campaign.",
+          "position": "middle-left",
           "margin": "M",
           "delay": 800,
           "visibleDuration": 0,
@@ -140,11 +96,54 @@
           "font": "default",
           "fontSize": 0,
           "speaker": "narrator",
-          "align": "center",
+          "align": "left",
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_08_the_long_campaign/page_03/background.svg",
+        "middleGround": "assets/svg/act_08_the_long_campaign/page_03/middleGround.svg",
+        "foreground": "assets/svg/act_08_the_long_campaign/page_03/foreground.svg"
+      },
+      "cite": "Joshua 10:15–43",
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "readAloud": true
+    },
+    {
+      "id": "the_long_campaign_3",
+      "items": [
+        {
+          "id": "the_long_campaign_3_text",
+          "type": "text",
+          "sfx": false,
+          "text": "More battles followed in northern Canaan. Eventually the land had rest from war.",
+          "position": "middle-left",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "fade",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "narrator",
+          "align": "left",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_08_the_long_campaign/page_04/background.svg",
+        "middleGround": "assets/svg/act_08_the_long_campaign/page_04/middleGround.svg",
+        "foreground": "assets/svg/act_08_the_long_campaign/page_04/foreground.svg"
+      },
+      "cite": "Joshua 11:1–23",
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "readAloud": true
     }
   ],
   "scene": "the_long_campaign",
@@ -182,27 +181,27 @@
     "scenes": [
       {
         "art": [
-          "assets/svg/act_08_the_long_campaign/a_establish/joshua_act8_a_background.svg",
-          "assets/svg/act_08_the_long_campaign/a_establish/joshua_act8_a_middle_ground.svg",
-          "assets/svg/act_08_the_long_campaign/a_establish/joshua_act8_a_foreground.svg"
+          "assets/svg/act_08_the_long_campaign/page_01/background.svg",
+          "assets/svg/act_08_the_long_campaign/page_01/middleGround.svg",
+          "assets/svg/act_08_the_long_campaign/page_01/foreground.svg"
         ],
-        "caption": "Resolve territory challenges without spectacle."
+        "caption": "Five kings attacked Gibeon because it had made peace with Israel. Gibeon sent a message asking Joshua for help."
       },
       {
         "art": [
-          "assets/svg/act_08_the_long_campaign/b_core_action/joshua_act8_b_background.svg",
-          "assets/svg/act_08_the_long_campaign/b_core_action/joshua_act8_b_middle_ground.svg",
-          "assets/svg/act_08_the_long_campaign/b_core_action/joshua_act8_b_foreground.svg"
+          "assets/svg/act_08_the_long_campaign/page_02/background.svg",
+          "assets/svg/act_08_the_long_campaign/page_02/middleGround.svg",
+          "assets/svg/act_08_the_long_campaign/page_02/foreground.svg"
         ],
-        "caption": "Will courage remain rooted in instruction rather than conquest for its own sake? — The Long Campaign is the next step in that question."
+        "caption": "Joshua went to Gibeon's aid. The account describes hailstones and the sun standing still as Israel won the battle."
       },
       {
         "art": [
-          "assets/svg/act_08_the_long_campaign/c_resolve/joshua_act8_c_background.svg",
-          "assets/svg/act_08_the_long_campaign/c_resolve/joshua_act8_c_middle_ground.svg",
-          "assets/svg/act_08_the_long_campaign/c_resolve/joshua_act8_c_foreground.svg"
+          "assets/svg/act_08_the_long_campaign/page_04/background.svg",
+          "assets/svg/act_08_the_long_campaign/page_04/middleGround.svg",
+          "assets/svg/act_08_the_long_campaign/page_04/foreground.svg"
         ],
-        "caption": "The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite."
+        "caption": "More battles followed in northern Canaan. Eventually the land had rest from war."
       }
     ]
   }

@@ -7,13 +7,13 @@
   "lines": [
     {
       "id": "job_speaks_0",
-      "cite": "Job 1–42",
+      "cite": "Job 3:1–10",
       "items": [
         {
           "id": "job_speaks_0_text",
           "type": "text",
           "sfx": false,
-          "text": "Build an honest lament from grief and protest.",
+          "text": "After the silence, Job spoke from his grief. He wished he had never been born.",
           "position": "middle-left",
           "margin": "M",
           "delay": 800,
@@ -31,7 +31,14 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_05_job_speaks/page_01/background.svg",
+        "middleGround": "assets/svg/act_05_job_speaks/page_01/middleGround.svg",
+        "foreground": "assets/svg/act_05_job_speaks/page_01/foreground.svg"
+      },
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "readAloud": true
     },
     {
       "id": "job_speaks_1",
@@ -40,8 +47,8 @@
           "id": "job_speaks_1_text",
           "type": "text",
           "sfx": false,
-          "text": "Can faith remain honest when suffering refuses a simple explanation? — Job Speaks is the next step in that question.",
-          "position": "center",
+          "text": "Job wondered why his life had continued when he was in such pain. He did not pretend that everything was fine.",
+          "position": "middle-left",
           "margin": "M",
           "delay": 800,
           "visibleDuration": 0,
@@ -54,11 +61,19 @@
           "font": "default",
           "fontSize": 0,
           "speaker": "narrator",
-          "align": "center",
+          "align": "left",
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_05_job_speaks/page_02/background.svg",
+        "middleGround": "assets/svg/act_05_job_speaks/page_02/middleGround.svg",
+        "foreground": "assets/svg/act_05_job_speaks/page_02/foreground.svg"
+      },
+      "cite": "Job 3:11–19",
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "readAloud": true
     },
     {
       "id": "job_speaks_2",
@@ -67,67 +82,8 @@
           "id": "job_speaks_2_text",
           "type": "text",
           "sfx": false,
-          "text": "The story does not turn on a hero's strength. It turns on the choice made in the ordinary moment.",
-          "position": "center",
-          "margin": "M",
-          "delay": 800,
-          "visibleDuration": 0,
-          "entryFx": "bounce",
-          "exitFx": "fade",
-          "style": "comic",
-          "bold": false,
-          "italic": false,
-          "rotation": 0,
-          "font": "default",
-          "fontSize": 0,
-          "speaker": "god",
-          "align": "center",
-          "width": "1/2",
-          "zIndex": 1
-        },
-        {
-          "id": "job_speaks_2_sfx",
-          "type": "sfx",
-          "sfx": true,
-          "text": "THE WORD STANDS",
-          "position": "top-middle",
-          "margin": "M",
-          "delay": 800,
-          "visibleDuration": 0,
-          "entryFx": "bounce",
-          "exitFx": "fade",
-          "style": "sfx-impact",
-          "bold": false,
-          "italic": false,
-          "rotation": 0,
-          "font": "default",
-          "fontSize": 0,
-          "speaker": "god",
-          "align": "center",
-          "width": "1/2",
-          "zIndex": 2
-        }
-      ]
-    },
-    {
-      "id": "job_speaks_3",
-      "choices": [
-        {
-          "label": "Walk on with the lesson",
-          "note": "The story keeps its shape and the player carries the reflection forward."
-        },
-        {
-          "label": "Rest here a moment",
-          "note": "A pause does not change the outcome. It only lets the player breathe."
-        }
-      ],
-      "items": [
-        {
-          "id": "job_speaks_3_text",
-          "type": "text",
-          "sfx": false,
-          "text": "The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite.",
-          "position": "center",
+          "text": "He asked why people who suffer deeply are given life when they long for relief.",
+          "position": "middle-left",
           "margin": "M",
           "delay": 800,
           "visibleDuration": 0,
@@ -140,11 +96,54 @@
           "font": "default",
           "fontSize": 0,
           "speaker": "narrator",
-          "align": "center",
+          "align": "left",
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_05_job_speaks/page_03/background.svg",
+        "middleGround": "assets/svg/act_05_job_speaks/page_03/middleGround.svg",
+        "foreground": "assets/svg/act_05_job_speaks/page_03/foreground.svg"
+      },
+      "cite": "Job 3:20–23",
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "readAloud": true
+    },
+    {
+      "id": "job_speaks_3",
+      "items": [
+        {
+          "id": "job_speaks_3_text",
+          "type": "text",
+          "sfx": false,
+          "text": "Job described how fear and distress had replaced the peace he once knew. His friends began to answer him.",
+          "position": "middle-left",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "fade",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "narrator",
+          "align": "left",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_05_job_speaks/page_04/background.svg",
+        "middleGround": "assets/svg/act_05_job_speaks/page_04/middleGround.svg",
+        "foreground": "assets/svg/act_05_job_speaks/page_04/foreground.svg"
+      },
+      "cite": "Job 3:24–26",
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "readAloud": true
     }
   ],
   "scene": "job_speaks",
@@ -181,27 +180,27 @@
     "scenes": [
       {
         "art": [
-          "assets/svg/act_05_job_speaks/a_establish/job_act5_a_background.svg",
-          "assets/svg/act_05_job_speaks/a_establish/job_act5_a_middle_ground.svg",
-          "assets/svg/act_05_job_speaks/a_establish/job_act5_a_foreground.svg"
+          "assets/svg/act_05_job_speaks/page_01/background.svg",
+          "assets/svg/act_05_job_speaks/page_01/middleGround.svg",
+          "assets/svg/act_05_job_speaks/page_01/foreground.svg"
         ],
-        "caption": "Build an honest lament from grief and protest."
+        "caption": "After the silence, Job spoke from his grief. He wished he had never been born."
       },
       {
         "art": [
-          "assets/svg/act_05_job_speaks/b_core_action/job_act5_b_background.svg",
-          "assets/svg/act_05_job_speaks/b_core_action/job_act5_b_middle_ground.svg",
-          "assets/svg/act_05_job_speaks/b_core_action/job_act5_b_foreground.svg"
+          "assets/svg/act_05_job_speaks/page_02/background.svg",
+          "assets/svg/act_05_job_speaks/page_02/middleGround.svg",
+          "assets/svg/act_05_job_speaks/page_02/foreground.svg"
         ],
-        "caption": "Can faith remain honest when suffering refuses a simple explanation? — Job Speaks is the next step in that question."
+        "caption": "Job wondered why his life had continued when he was in such pain. He did not pretend that everything was fine."
       },
       {
         "art": [
-          "assets/svg/act_05_job_speaks/c_resolve/job_act5_c_background.svg",
-          "assets/svg/act_05_job_speaks/c_resolve/job_act5_c_middle_ground.svg",
-          "assets/svg/act_05_job_speaks/c_resolve/job_act5_c_foreground.svg"
+          "assets/svg/act_05_job_speaks/page_04/background.svg",
+          "assets/svg/act_05_job_speaks/page_04/middleGround.svg",
+          "assets/svg/act_05_job_speaks/page_04/foreground.svg"
         ],
-        "caption": "The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite."
+        "caption": "Job described how fear and distress had replaced the peace he once knew. His friends began to answer him."
       }
     ]
   }

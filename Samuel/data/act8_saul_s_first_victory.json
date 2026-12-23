@@ -7,13 +7,13 @@
   "lines": [
     {
       "id": "saul_s_first_victory_0",
-      "cite": "1 Samuel 1–16; 25",
+      "cite": "1 Samuel 11:1–4",
       "items": [
         {
           "id": "saul_s_first_victory_0_text",
           "type": "text",
           "sfx": false,
-          "text": "Rally the people and refuse revenge.",
+          "text": "Nahash and his army threatened the people of Jabesh Gilead. They sent messengers seeking help from Israel.",
           "position": "middle-left",
           "margin": "M",
           "delay": 800,
@@ -31,7 +31,14 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_08_saul_s_first_victory/page_01/background.svg",
+        "middleGround": "assets/svg/act_08_saul_s_first_victory/page_01/middleGround.svg",
+        "foreground": "assets/svg/act_08_saul_s_first_victory/page_01/foreground.svg"
+      },
+      "audioSfx": "../shared/audio/daniel/sfx/babylon_crowd.mp3",
+      "readAloud": true
     },
     {
       "id": "saul_s_first_victory_1",
@@ -40,8 +47,8 @@
           "id": "saul_s_first_victory_1_text",
           "type": "text",
           "sfx": false,
-          "text": "Will a listener speak truth when people demand the wrong kind of power? — Saul’s First Victory is the next step in that question.",
-          "position": "center",
+          "text": "Saul heard the news and was moved to anger. He summoned Israel's people to help the threatened city.",
+          "position": "middle-left",
           "margin": "M",
           "delay": 800,
           "visibleDuration": 0,
@@ -54,11 +61,19 @@
           "font": "default",
           "fontSize": 0,
           "speaker": "narrator",
-          "align": "center",
+          "align": "left",
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_08_saul_s_first_victory/page_02/background.svg",
+        "middleGround": "assets/svg/act_08_saul_s_first_victory/page_02/middleGround.svg",
+        "foreground": "assets/svg/act_08_saul_s_first_victory/page_02/foreground.svg"
+      },
+      "cite": "1 Samuel 11:5–8",
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "readAloud": true
     },
     {
       "id": "saul_s_first_victory_2",
@@ -67,67 +82,8 @@
           "id": "saul_s_first_victory_2_text",
           "type": "text",
           "sfx": false,
-          "text": "The story does not turn on a hero's strength. It turns on the choice made in the ordinary moment.",
-          "position": "center",
-          "margin": "M",
-          "delay": 800,
-          "visibleDuration": 0,
-          "entryFx": "bounce",
-          "exitFx": "fade",
-          "style": "comic",
-          "bold": false,
-          "italic": false,
-          "rotation": 0,
-          "font": "default",
-          "fontSize": 0,
-          "speaker": "god",
-          "align": "center",
-          "width": "1/2",
-          "zIndex": 1
-        },
-        {
-          "id": "saul_s_first_victory_2_sfx",
-          "type": "sfx",
-          "sfx": true,
-          "text": "THE WORD STANDS",
-          "position": "top-middle",
-          "margin": "M",
-          "delay": 800,
-          "visibleDuration": 0,
-          "entryFx": "bounce",
-          "exitFx": "fade",
-          "style": "sfx-impact",
-          "bold": false,
-          "italic": false,
-          "rotation": 0,
-          "font": "default",
-          "fontSize": 0,
-          "speaker": "god",
-          "align": "center",
-          "width": "1/2",
-          "zIndex": 2
-        }
-      ]
-    },
-    {
-      "id": "saul_s_first_victory_3",
-      "choices": [
-        {
-          "label": "Walk on with the lesson",
-          "note": "The story keeps its shape and the player carries the reflection forward."
-        },
-        {
-          "label": "Rest here a moment",
-          "note": "A pause does not change the outcome. It only lets the player breathe."
-        }
-      ],
-      "items": [
-        {
-          "id": "saul_s_first_victory_3_text",
-          "type": "text",
-          "sfx": false,
-          "text": "The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite.",
-          "position": "center",
+          "text": "Saul led Israel's forces against their enemies and rescued Jabesh Gilead.",
+          "position": "middle-left",
           "margin": "M",
           "delay": 800,
           "visibleDuration": 0,
@@ -140,11 +96,54 @@
           "font": "default",
           "fontSize": 0,
           "speaker": "narrator",
-          "align": "center",
+          "align": "left",
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_08_saul_s_first_victory/page_03/background.svg",
+        "middleGround": "assets/svg/act_08_saul_s_first_victory/page_03/middleGround.svg",
+        "foreground": "assets/svg/act_08_saul_s_first_victory/page_03/foreground.svg"
+      },
+      "cite": "1 Samuel 11:9–11",
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "readAloud": true
+    },
+    {
+      "id": "saul_s_first_victory_3",
+      "items": [
+        {
+          "id": "saul_s_first_victory_3_text",
+          "type": "text",
+          "sfx": false,
+          "text": "Saul refused to punish people who had doubted him. Samuel gathered the people at Gilgal, where they confirmed Saul as king.",
+          "position": "middle-left",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "fade",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "narrator",
+          "align": "left",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_08_saul_s_first_victory/page_04/background.svg",
+        "middleGround": "assets/svg/act_08_saul_s_first_victory/page_04/middleGround.svg",
+        "foreground": "assets/svg/act_08_saul_s_first_victory/page_04/foreground.svg"
+      },
+      "cite": "1 Samuel 11:12–15",
+      "audioSfx": "../shared/audio/daniel/sfx/babylon_crowd.mp3",
+      "readAloud": true
     }
   ],
   "scene": "saul_s_first_victory",
@@ -181,27 +180,27 @@
     "scenes": [
       {
         "art": [
-          "assets/svg/act_08_saul_s_first_victory/a_establish/samuel_act8_a_background.svg",
-          "assets/svg/act_08_saul_s_first_victory/a_establish/samuel_act8_a_middle_ground.svg",
-          "assets/svg/act_08_saul_s_first_victory/a_establish/samuel_act8_a_foreground.svg"
+          "assets/svg/act_08_saul_s_first_victory/page_01/background.svg",
+          "assets/svg/act_08_saul_s_first_victory/page_01/middleGround.svg",
+          "assets/svg/act_08_saul_s_first_victory/page_01/foreground.svg"
         ],
-        "caption": "Rally the people and refuse revenge."
+        "caption": "Nahash and his army threatened the people of Jabesh Gilead. They sent messengers seeking help from Israel."
       },
       {
         "art": [
-          "assets/svg/act_08_saul_s_first_victory/b_core_action/samuel_act8_b_background.svg",
-          "assets/svg/act_08_saul_s_first_victory/b_core_action/samuel_act8_b_middle_ground.svg",
-          "assets/svg/act_08_saul_s_first_victory/b_core_action/samuel_act8_b_foreground.svg"
+          "assets/svg/act_08_saul_s_first_victory/page_02/background.svg",
+          "assets/svg/act_08_saul_s_first_victory/page_02/middleGround.svg",
+          "assets/svg/act_08_saul_s_first_victory/page_02/foreground.svg"
         ],
-        "caption": "Will a listener speak truth when people demand the wrong kind of power? — Saul’s First Victory is the next step in that question."
+        "caption": "Saul heard the news and was moved to anger. He summoned Israel's people to help the threatened city."
       },
       {
         "art": [
-          "assets/svg/act_08_saul_s_first_victory/c_resolve/samuel_act8_c_background.svg",
-          "assets/svg/act_08_saul_s_first_victory/c_resolve/samuel_act8_c_middle_ground.svg",
-          "assets/svg/act_08_saul_s_first_victory/c_resolve/samuel_act8_c_foreground.svg"
+          "assets/svg/act_08_saul_s_first_victory/page_04/background.svg",
+          "assets/svg/act_08_saul_s_first_victory/page_04/middleGround.svg",
+          "assets/svg/act_08_saul_s_first_victory/page_04/foreground.svg"
         ],
-        "caption": "The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite."
+        "caption": "Saul refused to punish people who had doubted him. Samuel gathered the people at Gilgal, where they confirmed Saul as king."
       }
     ]
   }

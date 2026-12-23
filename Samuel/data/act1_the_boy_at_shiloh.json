@@ -7,13 +7,13 @@
   "lines": [
     {
       "id": "the_boy_at_shiloh_0",
-      "cite": "1 Samuel 1–16; 25",
+      "cite": "1 Samuel 2:11,18–19",
       "items": [
         {
           "id": "the_boy_at_shiloh_0_text",
           "type": "text",
           "sfx": false,
-          "text": "Complete temple tasks beside Eli.",
+          "text": "Samuel was still a boy when his mother Hannah brought him to serve God at Shiloh. Eli supervised his work.",
           "position": "middle-left",
           "margin": "M",
           "delay": 800,
@@ -31,7 +31,14 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_01_the_boy_at_shiloh/page_01/background.svg",
+        "middleGround": "assets/svg/act_01_the_boy_at_shiloh/page_01/middleGround.svg",
+        "foreground": "assets/svg/act_01_the_boy_at_shiloh/page_01/foreground.svg"
+      },
+      "audioSfx": "../shared/audio/daniel/sfx/babylon_crowd.mp3",
+      "readAloud": true
     },
     {
       "id": "the_boy_at_shiloh_1",
@@ -40,8 +47,8 @@
           "id": "the_boy_at_shiloh_1_text",
           "type": "text",
           "sfx": false,
-          "text": "Will a listener speak truth when people demand the wrong kind of power? — The Boy at Shiloh is the next step in that question.",
-          "position": "center",
+          "text": "Eli's sons treated the offerings brought by worshippers with disrespect. Their behaviour was wrong.",
+          "position": "middle-left",
           "margin": "M",
           "delay": 800,
           "visibleDuration": 0,
@@ -54,11 +61,19 @@
           "font": "default",
           "fontSize": 0,
           "speaker": "narrator",
-          "align": "center",
+          "align": "left",
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_01_the_boy_at_shiloh/page_02/background.svg",
+        "middleGround": "assets/svg/act_01_the_boy_at_shiloh/page_02/middleGround.svg",
+        "foreground": "assets/svg/act_01_the_boy_at_shiloh/page_02/foreground.svg"
+      },
+      "cite": "1 Samuel 2:12–17",
+      "audioSfx": "../shared/audio/daniel/sfx/babylon_crowd.mp3",
+      "readAloud": true
     },
     {
       "id": "the_boy_at_shiloh_2",
@@ -67,67 +82,8 @@
           "id": "the_boy_at_shiloh_2_text",
           "type": "text",
           "sfx": false,
-          "text": "The story does not turn on a hero's strength. It turns on the choice made in the ordinary moment.",
-          "position": "center",
-          "margin": "M",
-          "delay": 800,
-          "visibleDuration": 0,
-          "entryFx": "bounce",
-          "exitFx": "fade",
-          "style": "comic",
-          "bold": false,
-          "italic": false,
-          "rotation": 0,
-          "font": "default",
-          "fontSize": 0,
-          "speaker": "god",
-          "align": "center",
-          "width": "1/2",
-          "zIndex": 1
-        },
-        {
-          "id": "the_boy_at_shiloh_2_sfx",
-          "type": "sfx",
-          "sfx": true,
-          "text": "THE WORD STANDS",
-          "position": "top-middle",
-          "margin": "M",
-          "delay": 800,
-          "visibleDuration": 0,
-          "entryFx": "bounce",
-          "exitFx": "fade",
-          "style": "sfx-impact",
-          "bold": false,
-          "italic": false,
-          "rotation": 0,
-          "font": "default",
-          "fontSize": 0,
-          "speaker": "god",
-          "align": "center",
-          "width": "1/2",
-          "zIndex": 2
-        }
-      ]
-    },
-    {
-      "id": "the_boy_at_shiloh_3",
-      "choices": [
-        {
-          "label": "Walk on with the lesson",
-          "note": "The story keeps its shape and the player carries the reflection forward."
-        },
-        {
-          "label": "Rest here a moment",
-          "note": "A pause does not change the outcome. It only lets the player breathe."
-        }
-      ],
-      "items": [
-        {
-          "id": "the_boy_at_shiloh_3_text",
-          "type": "text",
-          "sfx": false,
-          "text": "The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite.",
-          "position": "center",
+          "text": "Eli heard about his sons' behaviour and warned them, but they did not listen.",
+          "position": "middle-left",
           "margin": "M",
           "delay": 800,
           "visibleDuration": 0,
@@ -140,11 +96,54 @@
           "font": "default",
           "fontSize": 0,
           "speaker": "narrator",
-          "align": "center",
+          "align": "left",
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_01_the_boy_at_shiloh/page_03/background.svg",
+        "middleGround": "assets/svg/act_01_the_boy_at_shiloh/page_03/middleGround.svg",
+        "foreground": "assets/svg/act_01_the_boy_at_shiloh/page_03/foreground.svg"
+      },
+      "cite": "1 Samuel 2:22–25",
+      "audioSfx": "../shared/audio/daniel/sfx/babylon_crowd.mp3",
+      "readAloud": true
+    },
+    {
+      "id": "the_boy_at_shiloh_3",
+      "items": [
+        {
+          "id": "the_boy_at_shiloh_3_text",
+          "type": "text",
+          "sfx": false,
+          "text": "Samuel continued to grow and gained favour with God and with the people around him.",
+          "position": "middle-left",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "fade",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "narrator",
+          "align": "left",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_01_the_boy_at_shiloh/page_04/background.svg",
+        "middleGround": "assets/svg/act_01_the_boy_at_shiloh/page_04/middleGround.svg",
+        "foreground": "assets/svg/act_01_the_boy_at_shiloh/page_04/foreground.svg"
+      },
+      "cite": "1 Samuel 2:26",
+      "audioSfx": "../shared/audio/daniel/sfx/babylon_crowd.mp3",
+      "readAloud": true
     }
   ],
   "scene": "the_boy_at_shiloh",
@@ -184,27 +183,27 @@
     "scenes": [
       {
         "art": [
-          "assets/svg/act_01_the_boy_at_shiloh/a_establish/samuel_act1_a_background.svg",
-          "assets/svg/act_01_the_boy_at_shiloh/a_establish/samuel_act1_a_middle_ground.svg",
-          "assets/svg/act_01_the_boy_at_shiloh/a_establish/samuel_act1_a_foreground.svg"
+          "assets/svg/act_01_the_boy_at_shiloh/page_01/background.svg",
+          "assets/svg/act_01_the_boy_at_shiloh/page_01/middleGround.svg",
+          "assets/svg/act_01_the_boy_at_shiloh/page_01/foreground.svg"
         ],
-        "caption": "Complete temple tasks beside Eli."
+        "caption": "Samuel was still a boy when his mother Hannah brought him to serve God at Shiloh. Eli supervised his work."
       },
       {
         "art": [
-          "assets/svg/act_01_the_boy_at_shiloh/b_core_action/samuel_act1_b_background.svg",
-          "assets/svg/act_01_the_boy_at_shiloh/b_core_action/samuel_act1_b_middle_ground.svg",
-          "assets/svg/act_01_the_boy_at_shiloh/b_core_action/samuel_act1_b_foreground.svg"
+          "assets/svg/act_01_the_boy_at_shiloh/page_02/background.svg",
+          "assets/svg/act_01_the_boy_at_shiloh/page_02/middleGround.svg",
+          "assets/svg/act_01_the_boy_at_shiloh/page_02/foreground.svg"
         ],
-        "caption": "Will a listener speak truth when people demand the wrong kind of power? — The Boy at Shiloh is the next step in that question."
+        "caption": "Eli's sons treated the offerings brought by worshippers with disrespect. Their behaviour was wrong."
       },
       {
         "art": [
-          "assets/svg/act_01_the_boy_at_shiloh/c_resolve/samuel_act1_c_background.svg",
-          "assets/svg/act_01_the_boy_at_shiloh/c_resolve/samuel_act1_c_middle_ground.svg",
-          "assets/svg/act_01_the_boy_at_shiloh/c_resolve/samuel_act1_c_foreground.svg"
+          "assets/svg/act_01_the_boy_at_shiloh/page_04/background.svg",
+          "assets/svg/act_01_the_boy_at_shiloh/page_04/middleGround.svg",
+          "assets/svg/act_01_the_boy_at_shiloh/page_04/foreground.svg"
         ],
-        "caption": "The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite."
+        "caption": "Samuel continued to grow and gained favour with God and with the people around him."
       }
     ]
   }

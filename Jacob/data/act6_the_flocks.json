@@ -7,13 +7,13 @@
   "lines": [
     {
       "id": "the_flocks_0",
-      "cite": "Genesis 25–50",
+      "cite": "Genesis 30:1–24",
       "items": [
         {
           "id": "the_flocks_0_text",
           "type": "text",
           "sfx": false,
-          "text": "Sort speckled and spotted animals fairly.",
+          "text": "Jacob's household grew over many years. Rachel finally had a son, Joseph, after longing for a child.",
           "position": "middle-left",
           "margin": "M",
           "delay": 800,
@@ -31,7 +31,14 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_06_the_flocks/page_01/background.svg",
+        "middleGround": "assets/svg/act_06_the_flocks/page_01/middleGround.svg",
+        "foreground": "assets/svg/act_06_the_flocks/page_01/foreground.svg"
+      },
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "readAloud": true
     },
     {
       "id": "the_flocks_1",
@@ -40,8 +47,8 @@
           "id": "the_flocks_1_text",
           "type": "text",
           "sfx": false,
-          "text": "Can a grasping deceiver become someone who receives blessing without stealing it? — The Flocks is the next step in that question.",
-          "position": "center",
+          "text": "Jacob asked Laban to let him return home. Laban wanted him to stay, because his flocks had prospered.",
+          "position": "middle-left",
           "margin": "M",
           "delay": 800,
           "visibleDuration": 0,
@@ -54,11 +61,19 @@
           "font": "default",
           "fontSize": 0,
           "speaker": "narrator",
-          "align": "center",
+          "align": "left",
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_06_the_flocks/page_02/background.svg",
+        "middleGround": "assets/svg/act_06_the_flocks/page_02/middleGround.svg",
+        "foreground": "assets/svg/act_06_the_flocks/page_02/foreground.svg"
+      },
+      "cite": "Genesis 30:25–30",
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "readAloud": true
     },
     {
       "id": "the_flocks_2",
@@ -67,67 +82,8 @@
           "id": "the_flocks_2_text",
           "type": "text",
           "sfx": false,
-          "text": "The story does not turn on a hero's strength. It turns on the choice made in the ordinary moment.",
-          "position": "center",
-          "margin": "M",
-          "delay": 800,
-          "visibleDuration": 0,
-          "entryFx": "bounce",
-          "exitFx": "fade",
-          "style": "comic",
-          "bold": false,
-          "italic": false,
-          "rotation": 0,
-          "font": "default",
-          "fontSize": 0,
-          "speaker": "god",
-          "align": "center",
-          "width": "1/2",
-          "zIndex": 1
-        },
-        {
-          "id": "the_flocks_2_sfx",
-          "type": "sfx",
-          "sfx": true,
-          "text": "THE WORD STANDS",
-          "position": "top-middle",
-          "margin": "M",
-          "delay": 800,
-          "visibleDuration": 0,
-          "entryFx": "bounce",
-          "exitFx": "fade",
-          "style": "sfx-impact",
-          "bold": false,
-          "italic": false,
-          "rotation": 0,
-          "font": "default",
-          "fontSize": 0,
-          "speaker": "god",
-          "align": "center",
-          "width": "1/2",
-          "zIndex": 2
-        }
-      ]
-    },
-    {
-      "id": "the_flocks_3",
-      "choices": [
-        {
-          "label": "Walk on with the lesson",
-          "note": "The story keeps its shape and the player carries the reflection forward."
-        },
-        {
-          "label": "Rest here a moment",
-          "note": "A pause does not change the outcome. It only lets the player breathe."
-        }
-      ],
-      "items": [
-        {
-          "id": "the_flocks_3_text",
-          "type": "text",
-          "sfx": false,
-          "text": "The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite.",
-          "position": "center",
+          "text": "They agreed that certain marked animals would be Jacob's wages. Laban separated the marked animals from the flock.",
+          "position": "middle-left",
           "margin": "M",
           "delay": 800,
           "visibleDuration": 0,
@@ -140,11 +96,54 @@
           "font": "default",
           "fontSize": 0,
           "speaker": "narrator",
-          "align": "center",
+          "align": "left",
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_06_the_flocks/page_03/background.svg",
+        "middleGround": "assets/svg/act_06_the_flocks/page_03/middleGround.svg",
+        "foreground": "assets/svg/act_06_the_flocks/page_03/foreground.svg"
+      },
+      "cite": "Genesis 30:31–36",
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "readAloud": true
+    },
+    {
+      "id": "the_flocks_3",
+      "items": [
+        {
+          "id": "the_flocks_3_text",
+          "type": "text",
+          "sfx": false,
+          "text": "Jacob's flocks increased greatly. Later he explained that God had seen Laban's unfair dealings and helped him.",
+          "position": "middle-left",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "fade",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "narrator",
+          "align": "left",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_06_the_flocks/page_04/background.svg",
+        "middleGround": "assets/svg/act_06_the_flocks/page_04/middleGround.svg",
+        "foreground": "assets/svg/act_06_the_flocks/page_04/foreground.svg"
+      },
+      "cite": "Genesis 30:37–43; 31:9–12",
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "readAloud": true
     }
   ],
   "scene": "the_flocks",
@@ -183,27 +182,27 @@
     "scenes": [
       {
         "art": [
-          "assets/svg/act_06_the_flocks/a_establish/jacob_act6_a_background.svg",
-          "assets/svg/act_06_the_flocks/a_establish/jacob_act6_a_middle_ground.svg",
-          "assets/svg/act_06_the_flocks/a_establish/jacob_act6_a_foreground.svg"
+          "assets/svg/act_06_the_flocks/page_01/background.svg",
+          "assets/svg/act_06_the_flocks/page_01/middleGround.svg",
+          "assets/svg/act_06_the_flocks/page_01/foreground.svg"
         ],
-        "caption": "Sort speckled and spotted animals fairly."
+        "caption": "Jacob's household grew over many years. Rachel finally had a son, Joseph, after longing for a child."
       },
       {
         "art": [
-          "assets/svg/act_06_the_flocks/b_core_action/jacob_act6_b_background.svg",
-          "assets/svg/act_06_the_flocks/b_core_action/jacob_act6_b_middle_ground.svg",
-          "assets/svg/act_06_the_flocks/b_core_action/jacob_act6_b_foreground.svg"
+          "assets/svg/act_06_the_flocks/page_02/background.svg",
+          "assets/svg/act_06_the_flocks/page_02/middleGround.svg",
+          "assets/svg/act_06_the_flocks/page_02/foreground.svg"
         ],
-        "caption": "Can a grasping deceiver become someone who receives blessing without stealing it? — The Flocks is the next step in that question."
+        "caption": "Jacob asked Laban to let him return home. Laban wanted him to stay, because his flocks had prospered."
       },
       {
         "art": [
-          "assets/svg/act_06_the_flocks/c_resolve/jacob_act6_c_background.svg",
-          "assets/svg/act_06_the_flocks/c_resolve/jacob_act6_c_middle_ground.svg",
-          "assets/svg/act_06_the_flocks/c_resolve/jacob_act6_c_foreground.svg"
+          "assets/svg/act_06_the_flocks/page_04/background.svg",
+          "assets/svg/act_06_the_flocks/page_04/middleGround.svg",
+          "assets/svg/act_06_the_flocks/page_04/foreground.svg"
         ],
-        "caption": "The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite."
+        "caption": "Jacob's flocks increased greatly. Later he explained that God had seen Laban's unfair dealings and helped him."
       }
     ]
   }

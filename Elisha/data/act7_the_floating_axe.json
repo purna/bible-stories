@@ -7,13 +7,13 @@
   "lines": [
     {
       "id": "the_floating_axe_0",
-      "cite": "1 Kings 19; 2 Kings 2–13",
+      "cite": "2 Kings 6:1–3",
       "items": [
         {
           "id": "the_floating_axe_0_text",
           "type": "text",
           "sfx": false,
-          "text": "Mark where the borrowed iron fell.",
+          "text": "The prophets needed a larger place to live. They asked Elisha to join them by the Jordan as they gathered wood.",
           "position": "middle-left",
           "margin": "M",
           "delay": 800,
@@ -31,7 +31,14 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_07_the_floating_axe/page_01/background.svg",
+        "middleGround": "assets/svg/act_07_the_floating_axe/page_01/middleGround.svg",
+        "foreground": "assets/svg/act_07_the_floating_axe/page_01/foreground.svg"
+      },
+      "audioSfx": "../shared/audio/jonah/sfx/sea_waves.mp3",
+      "readAloud": true
     },
     {
       "id": "the_floating_axe_1",
@@ -40,8 +47,8 @@
           "id": "the_floating_axe_1_text",
           "type": "text",
           "sfx": false,
-          "text": "How can everyday acts of mercy reveal faithful power? — The Floating Axe is the next step in that question.",
-          "position": "center",
+          "text": "While cutting a tree, one man's iron axe head fell into the water. He was upset because it was borrowed.",
+          "position": "middle-left",
           "margin": "M",
           "delay": 800,
           "visibleDuration": 0,
@@ -54,11 +61,19 @@
           "font": "default",
           "fontSize": 0,
           "speaker": "narrator",
-          "align": "center",
+          "align": "left",
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_07_the_floating_axe/page_02/background.svg",
+        "middleGround": "assets/svg/act_07_the_floating_axe/page_02/middleGround.svg",
+        "foreground": "assets/svg/act_07_the_floating_axe/page_02/foreground.svg"
+      },
+      "cite": "2 Kings 6:4–5",
+      "audioSfx": "../shared/audio/jonah/sfx/sea_waves.mp3",
+      "readAloud": true
     },
     {
       "id": "the_floating_axe_2",
@@ -67,67 +82,8 @@
           "id": "the_floating_axe_2_text",
           "type": "text",
           "sfx": false,
-          "text": "The story does not turn on a hero's strength. It turns on the choice made in the ordinary moment.",
-          "position": "center",
-          "margin": "M",
-          "delay": 800,
-          "visibleDuration": 0,
-          "entryFx": "bounce",
-          "exitFx": "fade",
-          "style": "comic",
-          "bold": false,
-          "italic": false,
-          "rotation": 0,
-          "font": "default",
-          "fontSize": 0,
-          "speaker": "god",
-          "align": "center",
-          "width": "1/2",
-          "zIndex": 1
-        },
-        {
-          "id": "the_floating_axe_2_sfx",
-          "type": "sfx",
-          "sfx": true,
-          "text": "THE WORD STANDS",
-          "position": "top-middle",
-          "margin": "M",
-          "delay": 800,
-          "visibleDuration": 0,
-          "entryFx": "bounce",
-          "exitFx": "fade",
-          "style": "sfx-impact",
-          "bold": false,
-          "italic": false,
-          "rotation": 0,
-          "font": "default",
-          "fontSize": 0,
-          "speaker": "god",
-          "align": "center",
-          "width": "1/2",
-          "zIndex": 2
-        }
-      ]
-    },
-    {
-      "id": "the_floating_axe_3",
-      "choices": [
-        {
-          "label": "Walk on with the lesson",
-          "note": "The story keeps its shape and the player carries the reflection forward."
-        },
-        {
-          "label": "Rest here a moment",
-          "note": "A pause does not change the outcome. It only lets the player breathe."
-        }
-      ],
-      "items": [
-        {
-          "id": "the_floating_axe_3_text",
-          "type": "text",
-          "sfx": false,
-          "text": "The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite.",
-          "position": "center",
+          "text": "Elisha asked where it had fallen. He threw a stick into the water, and the iron axe head floated to the surface.",
+          "position": "middle-left",
           "margin": "M",
           "delay": 800,
           "visibleDuration": 0,
@@ -140,11 +96,54 @@
           "font": "default",
           "fontSize": 0,
           "speaker": "narrator",
-          "align": "center",
+          "align": "left",
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_07_the_floating_axe/page_03/background.svg",
+        "middleGround": "assets/svg/act_07_the_floating_axe/page_03/middleGround.svg",
+        "foreground": "assets/svg/act_07_the_floating_axe/page_03/foreground.svg"
+      },
+      "cite": "2 Kings 6:6",
+      "audioSfx": "../shared/audio/jonah/sfx/sea_waves.mp3",
+      "readAloud": true
+    },
+    {
+      "id": "the_floating_axe_3",
+      "items": [
+        {
+          "id": "the_floating_axe_3_text",
+          "type": "text",
+          "sfx": false,
+          "text": "Elisha told the man to pick up the axe head. He reached out and recovered it.",
+          "position": "middle-left",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "fade",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "narrator",
+          "align": "left",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_07_the_floating_axe/page_04/background.svg",
+        "middleGround": "assets/svg/act_07_the_floating_axe/page_04/middleGround.svg",
+        "foreground": "assets/svg/act_07_the_floating_axe/page_04/foreground.svg"
+      },
+      "cite": "2 Kings 6:7",
+      "audioSfx": "../shared/audio/jonah/sfx/sea_waves.mp3",
+      "readAloud": true
     }
   ],
   "scene": "the_floating_axe",
@@ -183,27 +182,27 @@
     "scenes": [
       {
         "art": [
-          "assets/svg/act_07_the_floating_axe/a_establish/elisha_act7_a_background.svg",
-          "assets/svg/act_07_the_floating_axe/a_establish/elisha_act7_a_middle_ground.svg",
-          "assets/svg/act_07_the_floating_axe/a_establish/elisha_act7_a_foreground.svg"
+          "assets/svg/act_07_the_floating_axe/page_01/background.svg",
+          "assets/svg/act_07_the_floating_axe/page_01/middleGround.svg",
+          "assets/svg/act_07_the_floating_axe/page_01/foreground.svg"
         ],
-        "caption": "Mark where the borrowed iron fell."
+        "caption": "The prophets needed a larger place to live. They asked Elisha to join them by the Jordan as they gathered wood."
       },
       {
         "art": [
-          "assets/svg/act_07_the_floating_axe/b_core_action/elisha_act7_b_background.svg",
-          "assets/svg/act_07_the_floating_axe/b_core_action/elisha_act7_b_middle_ground.svg",
-          "assets/svg/act_07_the_floating_axe/b_core_action/elisha_act7_b_foreground.svg"
+          "assets/svg/act_07_the_floating_axe/page_02/background.svg",
+          "assets/svg/act_07_the_floating_axe/page_02/middleGround.svg",
+          "assets/svg/act_07_the_floating_axe/page_02/foreground.svg"
         ],
-        "caption": "How can everyday acts of mercy reveal faithful power? — The Floating Axe is the next step in that question."
+        "caption": "While cutting a tree, one man's iron axe head fell into the water. He was upset because it was borrowed."
       },
       {
         "art": [
-          "assets/svg/act_07_the_floating_axe/c_resolve/elisha_act7_c_background.svg",
-          "assets/svg/act_07_the_floating_axe/c_resolve/elisha_act7_c_middle_ground.svg",
-          "assets/svg/act_07_the_floating_axe/c_resolve/elisha_act7_c_foreground.svg"
+          "assets/svg/act_07_the_floating_axe/page_04/background.svg",
+          "assets/svg/act_07_the_floating_axe/page_04/middleGround.svg",
+          "assets/svg/act_07_the_floating_axe/page_04/foreground.svg"
         ],
-        "caption": "The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite."
+        "caption": "Elisha told the man to pick up the axe head. He reached out and recovered it."
       }
     ]
   }

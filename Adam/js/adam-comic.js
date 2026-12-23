@@ -70,7 +70,7 @@ function sceneBeat(act) {
 }
 function sceneAssetPath(act, layer) {
     const beat=sceneBeat(act), key=layer==='middle_ground'?'middleGround':layer;
-    const linked=act.sceneLayers && act.sceneLayers[beat.folder] && act.sceneLayers[beat.folder][key];
+    const linked=act.lines[lineIdx]?.sceneLayers?.[key] || act.sceneLayers && act.sceneLayers[beat.folder] && act.sceneLayers[beat.folder][key];
     return linked || `assets/svg/${act.assetFolder}/${beat.folder}/${act.assetStem}_${beat.id}_${layer}.svg`;
 }
 window.__comic = { currentAct };
@@ -399,7 +399,7 @@ async function renderLine() {
     }
 
     // Try 3D scene on top of SVG background
-    if (use3D && threeCanvas && window.SCENE_FACTORIES && SCENE_FACTORIES[targetSvgKey]) {
+    if (!data.sceneLayers && use3D && threeCanvas && window.SCENE_FACTORIES && SCENE_FACTORIES[targetSvgKey]) {
         graphicContainer.classList.add('canvas-mode');
         if (threeCanvas.parentNode) {
             threeCanvas.parentNode.removeChild(threeCanvas);

@@ -4,7 +4,7 @@ import path from 'node:path';
 import crypto from 'node:crypto';
 const read=p=>JSON.parse(fs.readFileSync(p,'utf8'));
 let total=0;
-for(const [story,expected] of [['Abraham',40],['Abraham/Babel',20],['Enoch',28],['Moses',60]]){
+for(const [story,expected] of [['Abraham',40],['Abraham/Babel',20],['Enoch',28],['Moses',60],['Jacob',40],['Joseph',40],['Joshua',40],['Hannah',32],['Samuel',40],['Elisha',36],['Job',40]]){
  const owner=story==='Abraham/Babel'?'Abraham':story, cache=new Set(read(owner+'/precache-manifest.json').urls),unique=new Set(),hashes=new Set();
  const manifest=read(story+'/data/manifest.json');
  let count=0;

@@ -7,13 +7,13 @@
   "lines": [
     {
       "id": "the_night_wrestling_0",
-      "cite": "Genesis 25–50",
+      "cite": "Genesis 32:3–8",
       "items": [
         {
           "id": "the_night_wrestling_0_text",
           "type": "text",
           "sfx": false,
-          "text": "Hold on through the night and receive a new name.",
+          "text": "Jacob heard that Esau was coming with four hundred men. Afraid of what might happen, he divided his family and animals into groups.",
           "position": "middle-left",
           "margin": "M",
           "delay": 800,
@@ -31,7 +31,14 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_08_the_night_wrestling/page_01/background.svg",
+        "middleGround": "assets/svg/act_08_the_night_wrestling/page_01/middleGround.svg",
+        "foreground": "assets/svg/act_08_the_night_wrestling/page_01/foreground.svg"
+      },
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "readAloud": true
     },
     {
       "id": "the_night_wrestling_1",
@@ -40,8 +47,8 @@
           "id": "the_night_wrestling_1_text",
           "type": "text",
           "sfx": false,
-          "text": "Can a grasping deceiver become someone who receives blessing without stealing it? — The Night Wrestling is the next step in that question.",
-          "position": "center",
+          "text": "Jacob prayed for protection and sent herds as gifts ahead to Esau, hoping to make peace.",
+          "position": "middle-left",
           "margin": "M",
           "delay": 800,
           "visibleDuration": 0,
@@ -54,11 +61,19 @@
           "font": "default",
           "fontSize": 0,
           "speaker": "narrator",
-          "align": "center",
+          "align": "left",
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_08_the_night_wrestling/page_02/background.svg",
+        "middleGround": "assets/svg/act_08_the_night_wrestling/page_02/middleGround.svg",
+        "foreground": "assets/svg/act_08_the_night_wrestling/page_02/foreground.svg"
+      },
+      "cite": "Genesis 32:9–21",
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "readAloud": true
     },
     {
       "id": "the_night_wrestling_2",
@@ -67,67 +82,8 @@
           "id": "the_night_wrestling_2_text",
           "type": "text",
           "sfx": false,
-          "text": "The story does not turn on a hero's strength. It turns on the choice made in the ordinary moment.",
-          "position": "center",
-          "margin": "M",
-          "delay": 800,
-          "visibleDuration": 0,
-          "entryFx": "bounce",
-          "exitFx": "fade",
-          "style": "comic",
-          "bold": false,
-          "italic": false,
-          "rotation": 0,
-          "font": "default",
-          "fontSize": 0,
-          "speaker": "god",
-          "align": "center",
-          "width": "1/2",
-          "zIndex": 1
-        },
-        {
-          "id": "the_night_wrestling_2_sfx",
-          "type": "sfx",
-          "sfx": true,
-          "text": "THE WORD STANDS",
-          "position": "top-middle",
-          "margin": "M",
-          "delay": 800,
-          "visibleDuration": 0,
-          "entryFx": "bounce",
-          "exitFx": "fade",
-          "style": "sfx-impact",
-          "bold": false,
-          "italic": false,
-          "rotation": 0,
-          "font": "default",
-          "fontSize": 0,
-          "speaker": "god",
-          "align": "center",
-          "width": "1/2",
-          "zIndex": 2
-        }
-      ]
-    },
-    {
-      "id": "the_night_wrestling_3",
-      "choices": [
-        {
-          "label": "Walk on with the lesson",
-          "note": "The story keeps its shape and the player carries the reflection forward."
-        },
-        {
-          "label": "Rest here a moment",
-          "note": "A pause does not change the outcome. It only lets the player breathe."
-        }
-      ],
-      "items": [
-        {
-          "id": "the_night_wrestling_3_text",
-          "type": "text",
-          "sfx": false,
-          "text": "The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite.",
-          "position": "center",
+          "text": "After sending his family across the river, Jacob stayed alone. A mysterious man wrestled with him until daybreak and injured his hip.",
+          "position": "middle-left",
           "margin": "M",
           "delay": 800,
           "visibleDuration": 0,
@@ -140,11 +96,54 @@
           "font": "default",
           "fontSize": 0,
           "speaker": "narrator",
-          "align": "center",
+          "align": "left",
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_08_the_night_wrestling/page_03/background.svg",
+        "middleGround": "assets/svg/act_08_the_night_wrestling/page_03/middleGround.svg",
+        "foreground": "assets/svg/act_08_the_night_wrestling/page_03/foreground.svg"
+      },
+      "cite": "Genesis 32:22–25",
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "readAloud": true
+    },
+    {
+      "id": "the_night_wrestling_3",
+      "items": [
+        {
+          "id": "the_night_wrestling_3_text",
+          "type": "text",
+          "sfx": false,
+          "text": "The man blessed him and gave him the name Israel. Jacob went on his way limping, amazed that he had encountered God and survived.",
+          "position": "middle-left",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "fade",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "narrator",
+          "align": "left",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_08_the_night_wrestling/page_04/background.svg",
+        "middleGround": "assets/svg/act_08_the_night_wrestling/page_04/middleGround.svg",
+        "foreground": "assets/svg/act_08_the_night_wrestling/page_04/foreground.svg"
+      },
+      "cite": "Genesis 32:26–32",
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "readAloud": true
     }
   ],
   "scene": "the_night_wrestling",
@@ -182,27 +181,27 @@
     "scenes": [
       {
         "art": [
-          "assets/svg/act_08_the_night_wrestling/a_establish/jacob_act8_a_background.svg",
-          "assets/svg/act_08_the_night_wrestling/a_establish/jacob_act8_a_middle_ground.svg",
-          "assets/svg/act_08_the_night_wrestling/a_establish/jacob_act8_a_foreground.svg"
+          "assets/svg/act_08_the_night_wrestling/page_01/background.svg",
+          "assets/svg/act_08_the_night_wrestling/page_01/middleGround.svg",
+          "assets/svg/act_08_the_night_wrestling/page_01/foreground.svg"
         ],
-        "caption": "Hold on through the night and receive a new name."
+        "caption": "Jacob heard that Esau was coming with four hundred men. Afraid of what might happen, he divided his family and animals into groups."
       },
       {
         "art": [
-          "assets/svg/act_08_the_night_wrestling/b_core_action/jacob_act8_b_background.svg",
-          "assets/svg/act_08_the_night_wrestling/b_core_action/jacob_act8_b_middle_ground.svg",
-          "assets/svg/act_08_the_night_wrestling/b_core_action/jacob_act8_b_foreground.svg"
+          "assets/svg/act_08_the_night_wrestling/page_02/background.svg",
+          "assets/svg/act_08_the_night_wrestling/page_02/middleGround.svg",
+          "assets/svg/act_08_the_night_wrestling/page_02/foreground.svg"
         ],
-        "caption": "Can a grasping deceiver become someone who receives blessing without stealing it? — The Night Wrestling is the next step in that question."
+        "caption": "Jacob prayed for protection and sent herds as gifts ahead to Esau, hoping to make peace."
       },
       {
         "art": [
-          "assets/svg/act_08_the_night_wrestling/c_resolve/jacob_act8_c_background.svg",
-          "assets/svg/act_08_the_night_wrestling/c_resolve/jacob_act8_c_middle_ground.svg",
-          "assets/svg/act_08_the_night_wrestling/c_resolve/jacob_act8_c_foreground.svg"
+          "assets/svg/act_08_the_night_wrestling/page_04/background.svg",
+          "assets/svg/act_08_the_night_wrestling/page_04/middleGround.svg",
+          "assets/svg/act_08_the_night_wrestling/page_04/foreground.svg"
         ],
-        "caption": "The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite."
+        "caption": "The man blessed him and gave him the name Israel. Jacob went on his way limping, amazed that he had encountered God and survived."
       }
     ]
   }

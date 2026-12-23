@@ -7,13 +7,13 @@
   "lines": [
     {
       "id": "silent_prayer_0",
-      "cite": "1 Samuel 1–2",
+      "cite": "1 Samuel 1:10",
       "items": [
         {
           "id": "silent_prayer_0_text",
           "type": "text",
           "sfx": false,
-          "text": "Form Hannah’s prayer from honest fragments.",
+          "text": "Hannah brought her sadness to God. She cried as she prayed.",
           "position": "middle-left",
           "margin": "M",
           "delay": 800,
@@ -31,7 +31,14 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_03_silent_prayer/page_01/background.svg",
+        "middleGround": "assets/svg/act_03_silent_prayer/page_01/middleGround.svg",
+        "foreground": "assets/svg/act_03_silent_prayer/page_01/foreground.svg"
+      },
+      "audioSfx": "../shared/audio/daniel/sfx/babylon_crowd.mp3",
+      "readAloud": true
     },
     {
       "id": "silent_prayer_1",
@@ -40,8 +47,8 @@
           "id": "silent_prayer_1_text",
           "type": "text",
           "sfx": false,
-          "text": "Can longing be voiced honestly and a cherished gift released faithfully? — Silent Prayer is the next step in that question.",
-          "position": "center",
+          "text": "She asked God to remember her and give her a son. If he did, she promised that the child would serve God throughout his life.",
+          "position": "middle-left",
           "margin": "M",
           "delay": 800,
           "visibleDuration": 0,
@@ -54,11 +61,19 @@
           "font": "default",
           "fontSize": 0,
           "speaker": "narrator",
-          "align": "center",
+          "align": "left",
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_03_silent_prayer/page_02/background.svg",
+        "middleGround": "assets/svg/act_03_silent_prayer/page_02/middleGround.svg",
+        "foreground": "assets/svg/act_03_silent_prayer/page_02/foreground.svg"
+      },
+      "cite": "1 Samuel 1:11",
+      "audioSfx": "../shared/audio/daniel/sfx/babylon_crowd.mp3",
+      "readAloud": true
     },
     {
       "id": "silent_prayer_2",
@@ -67,67 +82,8 @@
           "id": "silent_prayer_2_text",
           "type": "text",
           "sfx": false,
-          "text": "The story does not turn on a hero's strength. It turns on the choice made in the ordinary moment.",
-          "position": "center",
-          "margin": "M",
-          "delay": 800,
-          "visibleDuration": 0,
-          "entryFx": "bounce",
-          "exitFx": "fade",
-          "style": "comic",
-          "bold": false,
-          "italic": false,
-          "rotation": 0,
-          "font": "default",
-          "fontSize": 0,
-          "speaker": "god",
-          "align": "center",
-          "width": "1/2",
-          "zIndex": 1
-        },
-        {
-          "id": "silent_prayer_2_sfx",
-          "type": "sfx",
-          "sfx": true,
-          "text": "THE WORD STANDS",
-          "position": "top-middle",
-          "margin": "M",
-          "delay": 800,
-          "visibleDuration": 0,
-          "entryFx": "bounce",
-          "exitFx": "fade",
-          "style": "sfx-impact",
-          "bold": false,
-          "italic": false,
-          "rotation": 0,
-          "font": "default",
-          "fontSize": 0,
-          "speaker": "god",
-          "align": "center",
-          "width": "1/2",
-          "zIndex": 2
-        }
-      ]
-    },
-    {
-      "id": "silent_prayer_3",
-      "choices": [
-        {
-          "label": "Walk on with the lesson",
-          "note": "The story keeps its shape and the player carries the reflection forward."
-        },
-        {
-          "label": "Rest here a moment",
-          "note": "A pause does not change the outcome. It only lets the player breathe."
-        }
-      ],
-      "items": [
-        {
-          "id": "silent_prayer_3_text",
-          "type": "text",
-          "sfx": false,
-          "text": "The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite.",
-          "position": "center",
+          "text": "Eli the priest watched Hannah praying. Her lips moved, but he could not hear her voice.",
+          "position": "middle-left",
           "margin": "M",
           "delay": 800,
           "visibleDuration": 0,
@@ -140,11 +96,54 @@
           "font": "default",
           "fontSize": 0,
           "speaker": "narrator",
-          "align": "center",
+          "align": "left",
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_03_silent_prayer/page_03/background.svg",
+        "middleGround": "assets/svg/act_03_silent_prayer/page_03/middleGround.svg",
+        "foreground": "assets/svg/act_03_silent_prayer/page_03/foreground.svg"
+      },
+      "cite": "1 Samuel 1:12–13",
+      "audioSfx": "../shared/audio/daniel/sfx/babylon_crowd.mp3",
+      "readAloud": true
+    },
+    {
+      "id": "silent_prayer_3",
+      "items": [
+        {
+          "id": "silent_prayer_3_text",
+          "type": "text",
+          "sfx": false,
+          "text": "Hannah prayed in her heart. She did not need to speak loudly for God to hear her.",
+          "position": "middle-left",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "fade",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "narrator",
+          "align": "left",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_03_silent_prayer/page_04/background.svg",
+        "middleGround": "assets/svg/act_03_silent_prayer/page_04/middleGround.svg",
+        "foreground": "assets/svg/act_03_silent_prayer/page_04/foreground.svg"
+      },
+      "cite": "1 Samuel 1:13",
+      "audioSfx": "../shared/audio/daniel/sfx/babylon_crowd.mp3",
+      "readAloud": true
     }
   ],
   "scene": "silent_prayer",
@@ -182,27 +181,27 @@
     "scenes": [
       {
         "art": [
-          "assets/svg/act_03_silent_prayer/a_establish/hannah_act3_a_background.svg",
-          "assets/svg/act_03_silent_prayer/a_establish/hannah_act3_a_middle_ground.svg",
-          "assets/svg/act_03_silent_prayer/a_establish/hannah_act3_a_foreground.svg"
+          "assets/svg/act_03_silent_prayer/page_01/background.svg",
+          "assets/svg/act_03_silent_prayer/page_01/middleGround.svg",
+          "assets/svg/act_03_silent_prayer/page_01/foreground.svg"
         ],
-        "caption": "Form Hannah’s prayer from honest fragments."
+        "caption": "Hannah brought her sadness to God. She cried as she prayed."
       },
       {
         "art": [
-          "assets/svg/act_03_silent_prayer/b_core_action/hannah_act3_b_background.svg",
-          "assets/svg/act_03_silent_prayer/b_core_action/hannah_act3_b_middle_ground.svg",
-          "assets/svg/act_03_silent_prayer/b_core_action/hannah_act3_b_foreground.svg"
+          "assets/svg/act_03_silent_prayer/page_02/background.svg",
+          "assets/svg/act_03_silent_prayer/page_02/middleGround.svg",
+          "assets/svg/act_03_silent_prayer/page_02/foreground.svg"
         ],
-        "caption": "Can longing be voiced honestly and a cherished gift released faithfully? — Silent Prayer is the next step in that question."
+        "caption": "She asked God to remember her and give her a son. If he did, she promised that the child would serve God throughout his life."
       },
       {
         "art": [
-          "assets/svg/act_03_silent_prayer/c_resolve/hannah_act3_c_background.svg",
-          "assets/svg/act_03_silent_prayer/c_resolve/hannah_act3_c_middle_ground.svg",
-          "assets/svg/act_03_silent_prayer/c_resolve/hannah_act3_c_foreground.svg"
+          "assets/svg/act_03_silent_prayer/page_04/background.svg",
+          "assets/svg/act_03_silent_prayer/page_04/middleGround.svg",
+          "assets/svg/act_03_silent_prayer/page_04/foreground.svg"
         ],
-        "caption": "The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite."
+        "caption": "Hannah prayed in her heart. She did not need to speak loudly for God to hear her."
       }
     ]
   }

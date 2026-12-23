@@ -7,13 +7,13 @@
   "lines": [
     {
       "id": "elihu_0",
-      "cite": "Job 1–42",
+      "cite": "Job 32:1–5",
       "items": [
         {
           "id": "elihu_0_text",
           "type": "text",
           "sfx": false,
-          "text": "Listen, test claims, and resist easy scoring.",
+          "text": "A younger man named Elihu had listened patiently. He was angry with the arguments on both sides and decided to speak.",
           "position": "middle-left",
           "margin": "M",
           "delay": 800,
@@ -31,7 +31,14 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_07_elihu/page_01/background.svg",
+        "middleGround": "assets/svg/act_07_elihu/page_01/middleGround.svg",
+        "foreground": "assets/svg/act_07_elihu/page_01/foreground.svg"
+      },
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "readAloud": true
     },
     {
       "id": "elihu_1",
@@ -40,8 +47,8 @@
           "id": "elihu_1_text",
           "type": "text",
           "sfx": false,
-          "text": "Can faith remain honest when suffering refuses a simple explanation? — Elihu is the next step in that question.",
-          "position": "center",
+          "text": "Elihu said wisdom did not come merely from age. He believed he had something worthwhile to add.",
+          "position": "middle-left",
           "margin": "M",
           "delay": 800,
           "visibleDuration": 0,
@@ -54,11 +61,19 @@
           "font": "default",
           "fontSize": 0,
           "speaker": "narrator",
-          "align": "center",
+          "align": "left",
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_07_elihu/page_02/background.svg",
+        "middleGround": "assets/svg/act_07_elihu/page_02/middleGround.svg",
+        "foreground": "assets/svg/act_07_elihu/page_02/foreground.svg"
+      },
+      "cite": "Job 32:6–10",
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "readAloud": true
     },
     {
       "id": "elihu_2",
@@ -67,67 +82,8 @@
           "id": "elihu_2_text",
           "type": "text",
           "sfx": false,
-          "text": "The story does not turn on a hero's strength. It turns on the choice made in the ordinary moment.",
-          "position": "center",
-          "margin": "M",
-          "delay": 800,
-          "visibleDuration": 0,
-          "entryFx": "bounce",
-          "exitFx": "fade",
-          "style": "comic",
-          "bold": false,
-          "italic": false,
-          "rotation": 0,
-          "font": "default",
-          "fontSize": 0,
-          "speaker": "god",
-          "align": "center",
-          "width": "1/2",
-          "zIndex": 1
-        },
-        {
-          "id": "elihu_2_sfx",
-          "type": "sfx",
-          "sfx": true,
-          "text": "THE WORD STANDS",
-          "position": "top-middle",
-          "margin": "M",
-          "delay": 800,
-          "visibleDuration": 0,
-          "entryFx": "bounce",
-          "exitFx": "fade",
-          "style": "sfx-impact",
-          "bold": false,
-          "italic": false,
-          "rotation": 0,
-          "font": "default",
-          "fontSize": 0,
-          "speaker": "god",
-          "align": "center",
-          "width": "1/2",
-          "zIndex": 2
-        }
-      ]
-    },
-    {
-      "id": "elihu_3",
-      "choices": [
-        {
-          "label": "Walk on with the lesson",
-          "note": "The story keeps its shape and the player carries the reflection forward."
-        },
-        {
-          "label": "Rest here a moment",
-          "note": "A pause does not change the outcome. It only lets the player breathe."
-        }
-      ],
-      "items": [
-        {
-          "id": "elihu_3_text",
-          "type": "text",
-          "sfx": false,
-          "text": "The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite.",
-          "position": "center",
+          "text": "Elihu suggested that God may speak in different ways, including through difficult experiences.",
+          "position": "middle-left",
           "margin": "M",
           "delay": 800,
           "visibleDuration": 0,
@@ -140,11 +96,54 @@
           "font": "default",
           "fontSize": 0,
           "speaker": "narrator",
-          "align": "center",
+          "align": "left",
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_07_elihu/page_03/background.svg",
+        "middleGround": "assets/svg/act_07_elihu/page_03/middleGround.svg",
+        "foreground": "assets/svg/act_07_elihu/page_03/foreground.svg"
+      },
+      "cite": "Job 33:14–30",
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "readAloud": true
+    },
+    {
+      "id": "elihu_3",
+      "items": [
+        {
+          "id": "elihu_3_text",
+          "type": "text",
+          "sfx": false,
+          "text": "Elihu asked Job to consider the wonders of creation and God's power. His speech prepared the scene for what came next.",
+          "position": "middle-left",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "fade",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "narrator",
+          "align": "left",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_07_elihu/page_04/background.svg",
+        "middleGround": "assets/svg/act_07_elihu/page_04/middleGround.svg",
+        "foreground": "assets/svg/act_07_elihu/page_04/foreground.svg"
+      },
+      "cite": "Job 37:14–24",
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "readAloud": true
     }
   ],
   "scene": "elihu",
@@ -181,27 +180,27 @@
     "scenes": [
       {
         "art": [
-          "assets/svg/act_07_elihu/a_establish/job_act7_a_background.svg",
-          "assets/svg/act_07_elihu/a_establish/job_act7_a_middle_ground.svg",
-          "assets/svg/act_07_elihu/a_establish/job_act7_a_foreground.svg"
+          "assets/svg/act_07_elihu/page_01/background.svg",
+          "assets/svg/act_07_elihu/page_01/middleGround.svg",
+          "assets/svg/act_07_elihu/page_01/foreground.svg"
         ],
-        "caption": "Listen, test claims, and resist easy scoring."
+        "caption": "A younger man named Elihu had listened patiently. He was angry with the arguments on both sides and decided to speak."
       },
       {
         "art": [
-          "assets/svg/act_07_elihu/b_core_action/job_act7_b_background.svg",
-          "assets/svg/act_07_elihu/b_core_action/job_act7_b_middle_ground.svg",
-          "assets/svg/act_07_elihu/b_core_action/job_act7_b_foreground.svg"
+          "assets/svg/act_07_elihu/page_02/background.svg",
+          "assets/svg/act_07_elihu/page_02/middleGround.svg",
+          "assets/svg/act_07_elihu/page_02/foreground.svg"
         ],
-        "caption": "Can faith remain honest when suffering refuses a simple explanation? — Elihu is the next step in that question."
+        "caption": "Elihu said wisdom did not come merely from age. He believed he had something worthwhile to add."
       },
       {
         "art": [
-          "assets/svg/act_07_elihu/c_resolve/job_act7_c_background.svg",
-          "assets/svg/act_07_elihu/c_resolve/job_act7_c_middle_ground.svg",
-          "assets/svg/act_07_elihu/c_resolve/job_act7_c_foreground.svg"
+          "assets/svg/act_07_elihu/page_04/background.svg",
+          "assets/svg/act_07_elihu/page_04/middleGround.svg",
+          "assets/svg/act_07_elihu/page_04/foreground.svg"
         ],
-        "caption": "The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite."
+        "caption": "Elihu asked Job to consider the wonders of creation and God's power. His speech prepared the scene for what came next."
       }
     ]
   }

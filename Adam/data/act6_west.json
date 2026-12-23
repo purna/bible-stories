@@ -1,6 +1,6 @@
 {
   "id": "west",
-  "name": "West of the Divide",
+  "name": "Life East of Eden",
   "bg": "radial-gradient(circle at 50% 50%, #0d1b2a, #061224 65%, #030b18)",
   "particle": "stars",
   "svg": "exile_dawn",
@@ -16,8 +16,8 @@
           "id": "west_0_text",
           "type": "text",
           "sfx": false,
-          "text": "The story continues west of the divide — where the seed of the woman journeys through promise and peril, toward the dawn of redemption.",
-          "position": "center",
+          "text": "Cain worked the land and Abel kept sheep. Both brought offerings to God. God accepted Abel’s offering but not Cain’s, and Cain grew angry.",
+          "position": "middle-left",
           "margin": "M",
           "delay": 800,
           "visibleDuration": 0,
@@ -30,12 +30,124 @@
           "font": "default",
           "fontSize": 0,
           "speaker": "narrator",
-          "align": "center",
+          "align": "left",
           "width": "1/2",
           "zIndex": 1
         }
       ],
-      "svg": "exile_dawn"
+      "svg": "exile_dawn",
+      "sceneLayers": {
+        "background": "assets/svg/act_06_west/page_01/background.svg",
+        "middleGround": "assets/svg/act_06_west/page_01/middleGround.svg",
+        "foreground": "assets/svg/act_06_west/page_01/foreground.svg"
+      },
+      "cite": "Genesis 4:1–5",
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3"
+    },
+    {
+      "id": "west_1",
+      "items": [
+        {
+          "id": "west_1_text",
+          "type": "text",
+          "sfx": false,
+          "text": "God warned Cain about his anger. Cain chose to harm his brother, and Abel died. God held Cain responsible and told him he would wander.",
+          "position": "middle-left",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "fade",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "narrator",
+          "align": "left",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ],
+      "svg": "exile_dawn",
+      "sceneLayers": {
+        "background": "assets/svg/act_06_west/page_02/background.svg",
+        "middleGround": "assets/svg/act_06_west/page_02/middleGround.svg",
+        "foreground": "assets/svg/act_06_west/page_02/foreground.svg"
+      },
+      "cite": "Genesis 4:6–12",
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3"
+    },
+    {
+      "id": "west_2",
+      "items": [
+        {
+          "id": "west_2_text",
+          "type": "text",
+          "sfx": false,
+          "text": "Cain feared that others would kill him. God placed a sign of protection on him, and Cain settled in the land of Nod, east of Eden.",
+          "position": "middle-left",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "fade",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "narrator",
+          "align": "left",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ],
+      "svg": "exile_dawn",
+      "sceneLayers": {
+        "background": "assets/svg/act_06_west/page_03/background.svg",
+        "middleGround": "assets/svg/act_06_west/page_03/middleGround.svg",
+        "foreground": "assets/svg/act_06_west/page_03/foreground.svg"
+      },
+      "cite": "Genesis 4:13–16",
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3"
+    },
+    {
+      "id": "west_3",
+      "items": [
+        {
+          "id": "west_3_text",
+          "type": "text",
+          "sfx": false,
+          "text": "Adam and Eve had another son named Seth. Seth also had a son, Enosh. People began calling on the name of the Lord. A new generation carried the story forward.",
+          "position": "middle-left",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "fade",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "narrator",
+          "align": "left",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ],
+      "svg": "exile_dawn",
+      "sceneLayers": {
+        "background": "assets/svg/act_06_west/page_04/background.svg",
+        "middleGround": "assets/svg/act_06_west/page_04/middleGround.svg",
+        "foreground": "assets/svg/act_06_west/page_04/foreground.svg"
+      },
+      "cite": "Genesis 4:25–26; 5:1–5",
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3"
     }
   ],
   "assetFolder": "act_06_west",
@@ -67,16 +179,32 @@
   "completionGame": {
     "version": 1,
     "mode": "picture",
-    "chapterTitle": "West of the Divide",
+    "chapterTitle": "Life East of Eden",
     "plannedMechanic": "stack",
     "scenes": [
       {
         "art": [
-          "assets/svg/act_06_west/a_establish/adam_act6_a_background.svg",
-          "assets/svg/act_06_west/a_establish/adam_act6_a_middle_ground.svg",
-          "assets/svg/act_06_west/a_establish/adam_act6_a_foreground.svg"
+          "assets/svg/act_06_west/page_01/background.svg",
+          "assets/svg/act_06_west/page_01/middleGround.svg",
+          "assets/svg/act_06_west/page_01/foreground.svg"
         ],
-        "caption": "The story continues west of the divide — where the seed of the woman journeys through promise and peril, toward the dawn of redemption."
+        "caption": "Cain worked the land and Abel kept sheep. Both brought offerings to God. God accepted Abel’s offering but not Cain’s, and Cain grew angry."
+      },
+      {
+        "art": [
+          "assets/svg/act_06_west/page_02/background.svg",
+          "assets/svg/act_06_west/page_02/middleGround.svg",
+          "assets/svg/act_06_west/page_02/foreground.svg"
+        ],
+        "caption": "God warned Cain about his anger. Cain chose to harm his brother, and Abel died. God held Cain responsible and told him he would wander."
+      },
+      {
+        "art": [
+          "assets/svg/act_06_west/page_04/background.svg",
+          "assets/svg/act_06_west/page_04/middleGround.svg",
+          "assets/svg/act_06_west/page_04/foreground.svg"
+        ],
+        "caption": "Adam and Eve had another son named Seth. Seth also had a son, Enosh. People began calling on the name of the Lord. A new generation carried the story forward."
       }
     ]
   }
