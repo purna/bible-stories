@@ -152,7 +152,7 @@ function sceneBeat(act) {
 function sceneAssetPath(act, layer) {
   const beat = sceneBeat(act);
   const layerKey = layer === 'middle_ground' ? 'middleGround' : layer;
-  const linked = act.sceneLayers && act.sceneLayers[beat.folder] && act.sceneLayers[beat.folder][layerKey];
+  const linked = act.lines[lineIdx]?.sceneLayers?.[layerKey] || act.sceneLayers?.[beat.folder]?.[layerKey];
   return linked || `assets/svg/${act.assetFolder}/${beat.folder}/${act.assetStem}_${beat.id}_${layer}.svg`;
 }
 
@@ -246,6 +246,33 @@ function applyAtmosphere(act) {
   el('#ambientLayer')?.classList.toggle('land', id === 'your_people');
 }
 
+/* Optional on-device reading: never require a network voice or block navigation. */
+let readingSpeech = null;
+function stopReading() {
+  if (readingSpeech) window.speechSynthesis?.cancel();
+  readingSpeech = null;
+}
+function readPage(line) {
+  stopReading();
+  if (!line?.readAloud || !audio.enabled || !window.speechSynthesis || !window.SpeechSynthesisUtterance) return;
+  const voices = speechSynthesis.getVoices().filter(v => v.localService && /^en[-_]/i.test(v.lang));
+  const voice = voices.find(v => /^en[-_]GB$/i.test(v.lang)) || voices[0];
+  if (!voice) return; // No local voice: the visible story is always available.
+  const text = (line.items || [line]).filter(i => !i.sfx && i.type !== 'sfx').map(i => i.text).filter(Boolean).join(' ');
+  if (!text) return;
+  const speech = new SpeechSynthesisUtterance(text);
+  speech.voice = voice;
+  speech.rate = 0.88;
+  readingSpeech = speech;
+  speech.onend = speech.onerror = () => { if (readingSpeech === speech) readingSpeech = null; };
+  speechSynthesis.speak(speech);
+}
+el('#audioToggle')?.addEventListener('click', () => {
+  if (!audio.enabled) stopReading();
+  else if (!el('#startScreen') && !window.StoryRuntime?.isLocked()) readPage(currentAct()?.lines[lineIdx]);
+});
+window.addEventListener('pagehide', stopReading);
+
 /* ── Main render (layered: SVG bg → 3D → SVG fg → overlay) ──── */
 async function renderLine() {
   if (delayNote.parentNode) delayNote.parentNode.removeChild(delayNote);
@@ -268,7 +295,11 @@ async function renderLine() {
         data.align = primary.align || 'center'; data.width = primary.width || '1/2'
     }
 
-  audio.playLineSfx({ ...data, sfx: data.sceneAudioSfx ?? data.sfx });
+  stopReading();
+  if (!data.readAloud || !el('#startScreen')) {
+    audio.playLineSfx({ ...data, sfx: data.sceneAudioSfx ?? data.sfx });
+    readPage(data);
+  }
   audio.playAct(act);
 
   bgGradient.style.background = act.bg;
@@ -398,6 +429,8 @@ async function goLine(delta) {
   const nl = lineIdx + delta;
   if (nl < 0 || nl >= currentAct().lines.length) return;
   transitioning = true;
+  stopReading();
+  audio.stopSfx();
   const currentFrame = stage.querySelector('.comic-frame');
   if (currentFrame) {
     currentFrame.classList.replace('popIn', 'popOut');
@@ -425,11 +458,15 @@ function advanceChapterInStory() {
 }
 function goNextChapter() {
   if (transitioning || choicePending || window.StoryRuntime?.isLocked()) return;
+  stopReading();
+  audio.stopSfx();
   if (config.onChapterEnd?.({act:currentAct(),actIndex:actIdx,continueStory:advanceChapterInStory})) return;
   advanceChapterInStory();
 }
 function jumpToChapter(newIdx) {
   if (newIdx === actIdx || transitioning) return;
+  stopReading();
+  audio.stopSfx();
   fallTransition(() => { actIdx = newIdx; lineIdx = 0; choicePending = false; renderLine(); });
 }
 
@@ -507,6 +544,11 @@ el('#startBtn').addEventListener('click', async () => {
   await ready;
   const screen = el('#startScreen');
   screen.classList.add('hide');
+  const line = currentAct()?.lines[lineIdx];
+  if (line?.readAloud) {
+    audio.playLineSfx({ ...line, sfx: line.sceneAudioSfx ?? line.sfx });
+    readPage(line);
+  }
   setTimeout(() => screen.remove(), 500);
 });
 

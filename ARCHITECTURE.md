@@ -18,3 +18,10 @@ Per-story layered comic pages, chapter games (`__shared/chapter-games`), shared 
 
 ## Change policy
 Inspect relevant story files before editing; reuse shared assets and chapter-game engine; keep cache-busting query versions consistent.
+
+## Completion-pass additions
+
+- The shared JSON player accepts optional `lines[].sceneLayers` with `background`, `middleGround` and `foreground` paths, overriding the corresponding chapter-beat layer. Existing chapter layouts remain the fallback.
+- An optional `lines[].readAloud: true` requests an English on-device browser voice. It respects the existing audio control, stops on navigation, and silently falls back to visible text when no local voice is available. It is not a recorded narration track.
+- Page sound effects continue to use the existing `audioSfx` / `sfx` contract. Precache generation includes referenced shared audio outside the current story's sound directory.
+- `scripts/story-completion-audit.mjs` generates the QA index and per-story `__docs/qa.html` pages from live manifests and current game exports. QA notes stay local unless the reviewer exports them.

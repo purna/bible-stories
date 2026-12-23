@@ -1,0 +1,2009 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Nehemiah QA</title><style>*{box-sizing:border-box}body{font:16px/1.55 system-ui,sans-serif;color:#28313c;background:#f3f1eb;margin:0}main{max-width:1320px;margin:auto;padding:24px}a{color:#155d86}h1,h2,h3{line-height:1.2}h1{font-size:2rem}h2{border-bottom:2px solid #c8b99b;padding-bottom:.5rem;margin-top:2rem}article{background:white;border:1px solid #dbd6c9;border-radius:12px;padding:18px;margin:16px 0;break-inside:avoid}header{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}header h3{margin:0}.stats{display:flex;flex-wrap:wrap;gap:10px}.stat{background:#e5e9e3;border-radius:8px;padding:8px 12px}.warn{color:#8a4016;font-weight:650}.ok{color:#286540}figure{margin:0;min-width:0}figcaption{font-size:.8rem;overflow-wrap:anywhere;margin-top:5px}img{width:100%;display:block;aspect-ratio:16/9;object-fit:contain;background:transparent}.layers{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.layer,.composite{background:repeating-conic-gradient(#deddd6 0% 25%,#f5f4ee 0% 50%) 50%/20px 20px;border:1px solid #ddd;border-radius:6px;overflow:hidden}.composite{position:relative;aspect-ratio:16/9;max-width:800px;margin:12px auto}.composite img{position:absolute;inset:0;height:100%;object-fit:contain}.missing{display:grid;place-items:center;aspect-ratio:16/9;color:#8a4016}.panel{display:grid;grid-template-columns:1fr 1fr;gap:20px}.text{font-size:1.08rem}.speaker{font-weight:bold;color:#595044}details{margin:10px 0}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px;background:#f3f4f4;padding:10px}textarea{width:100%;min-height:70px;padding:8px;font:inherit}select,button{padding:8px;font:inherit}table{border-collapse:collapse;width:100%}td,th{padding:8px;text-align:left;border-bottom:1px solid #d9d5ca}audio{width:100%;max-width:350px}nav{display:flex;flex-wrap:wrap;gap:12px}.chapter{font-size:.9rem;color:#545b60}@media(max-width:780px){main{padding:12px}.panel{grid-template-columns:1fr}.layers{grid-template-columns:1fr 1fr 1fr}.table-wrap{overflow:auto}}@media print{textarea,select,button,nav{display:none}body{background:white}article{border:1px solid #bbb}}</style><main><nav><a href="../../__docs/story-qa/index.html">All stories</a><a href="../index.html">Play story</a></nav><h1>Nehemiah — story QA</h1><p>Live comic data, not the design plan. Review text for ages 6–12 (audience 6–16), Scripture faithfulness, animation and visual composition. A present asset is not necessarily finished artwork. Notes and review status are stored locally in this browser.</p><p><button type="button" id="exportNotes">Export review notes</button></p><p>Story reference: Nehemiah 1–13</p><nav><a href="#ch1">Ch. 1</a><a href="#ch2">Ch. 2</a><a href="#ch3">Ch. 3</a><a href="#ch4">Ch. 4</a><a href="#ch5">Ch. 5</a><a href="#ch6">Ch. 6</a><a href="#ch7">Ch. 7</a><a href="#ch8">Ch. 8</a><a href="#ch9">Ch. 9</a><a href="#ch10">Ch. 10</a></nav><h2 id="ch1">1. Ch.1 · Bad News</h2><p class="chapter">Chapter game: Map Jerusalem’s broken gates while Nehemiah prays. · Manifest has no explicit game mapping; check runtime. Export audit: <strong>not-connected</strong> .</p><details><summary>Chapter extras / game plan</summary><pre>{
+  &quot;chapter&quot;: {
+    &quot;number&quot;: 1,
+    &quot;title&quot;: &quot;Bad News&quot;,
+    &quot;game&quot;: &quot;Map Jerusalem’s broken gates while Nehemiah prays.&quot;,
+    &quot;engine&quot;: &quot;listen-respond&quot;
+  },
+  &quot;planned&quot;: {
+    &quot;chapter&quot;: 1,
+    &quot;id&quot;: &quot;bad_news&quot;,
+    &quot;chapterTitle&quot;: &quot;Bad News&quot;,
+    &quot;storyAction&quot;: &quot;Map Jerusalem’s broken gates while Nehemiah prays.&quot;,
+    &quot;mechanic&quot;: &quot;memory&quot;,
+    &quot;title&quot;: &quot;Bad News — Memory cards adaptation&quot;,
+    &quot;rules&quot;: &quot;Reveal pairs of illustrated story objects; matched pairs stay visible.&quot;,
+    &quot;source&quot;: &quot;https://github.com/he-is-talha/html-css-javascript-games/tree/main/22-Memory-Card-Game&quot;,
+    &quot;status&quot;: &quot;planned&quot;,
+    &quot;success&quot;: &quot;Show Well done! and Chapter complete! with comic SFX; show “You can continue the story.” then Continue →.&quot;,
+    &quot;skip&quot;: &quot;Skip → continues the adventure without recording a game win.&quot;
+  },
+  &quot;exported&quot;: {
+    &quot;chapter&quot;: 1,
+    &quot;id&quot;: &quot;bad_news&quot;,
+    &quot;title&quot;: &quot;Ch.1 · Bad News&quot;,
+    &quot;status&quot;: &quot;not-connected&quot;,
+    &quot;kind&quot;: null,
+    &quot;source&quot;: &quot;Nehemiah/data/act1_bad_news.json&quot;
+  },
+  &quot;act&quot;: {
+    &quot;id&quot;: &quot;bad_news&quot;,
+    &quot;name&quot;: &quot;Ch.1 · Bad News&quot;,
+    &quot;file&quot;: &quot;act1_bad_news.json&quot;,
+    &quot;scene&quot;: &quot;bad_news&quot;,
+    &quot;foreground&quot;: &quot;fg_bad_news&quot;,
+    &quot;assetFolder&quot;: &quot;act_01_bad_news&quot;,
+    &quot;assetStem&quot;: &quot;nehemiah_act1&quot;,
+    &quot;particle&quot;: &quot;dawn&quot;,
+    &quot;bg&quot;: &quot;radial-gradient(circle at 50% 30%, #1a2a1a, #060402 65%)&quot;,
+    &quot;sceneLayers&quot;: {
+      &quot;a_establish&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_01_bad_news/a_establish/nehemiah_act1_a_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_01_bad_news/a_establish/nehemiah_act1_a_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_01_bad_news/a_establish/nehemiah_act1_a_foreground.svg&quot;
+      },
+      &quot;b_core_action&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_01_bad_news/b_core_action/nehemiah_act1_b_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_01_bad_news/b_core_action/nehemiah_act1_b_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_01_bad_news/b_core_action/nehemiah_act1_b_foreground.svg&quot;
+      },
+      &quot;c_resolve&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_01_bad_news/c_resolve/nehemiah_act1_c_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_01_bad_news/c_resolve/nehemiah_act1_c_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_01_bad_news/c_resolve/nehemiah_act1_c_foreground.svg&quot;
+      }
+    },
+    &quot;materials&quot;: [
+      &quot;assets/materials/wall_brick-herringbone.svg&quot;,
+      &quot;assets/materials/stone-flagstone.svg&quot;
+    ],
+    &quot;svg&quot;: &quot;placeholder&quot;,
+    &quot;index&quot;: 0,
+    &quot;artFolder&quot;: &quot;assets/svg/act_01_bad_news&quot;
+  }
+}</pre></details><article data-review="Nehemiah:bad_news:bad_news_0"><header><h3>Page 1 · bad_news_0</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_01_bad_news/a_establish/nehemiah_act1_a_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_01_bad_news/a_establish/nehemiah_act1_a_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_01_bad_news/a_establish/nehemiah_act1_a_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_01_bad_news/a_establish/nehemiah_act1_a_background.svg"></div><figcaption>background<br>assets/svg/act_01_bad_news/a_establish/nehemiah_act1_a_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_01_bad_news/a_establish/nehemiah_act1_a_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_01_bad_news/a_establish/nehemiah_act1_a_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_01_bad_news/a_establish/nehemiah_act1_a_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_01_bad_news/a_establish/nehemiah_act1_a_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Map Jerusalem’s broken gates while Nehemiah prays. <small>(fade)</small></p><p>Reference: Nehemiah 1–13</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;bad_news_0&quot;,
+  &quot;cite&quot;: &quot;Nehemiah 1–13&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;bad_news_0_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Map Jerusalem’s broken gates while Nehemiah prays.&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Nehemiah:bad_news:bad_news_1"><header><h3>Page 2 · bad_news_1</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_01_bad_news/b_core_action/nehemiah_act1_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_01_bad_news/b_core_action/nehemiah_act1_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_01_bad_news/b_core_action/nehemiah_act1_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_01_bad_news/b_core_action/nehemiah_act1_b_background.svg"></div><figcaption>background<br>assets/svg/act_01_bad_news/b_core_action/nehemiah_act1_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_01_bad_news/b_core_action/nehemiah_act1_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_01_bad_news/b_core_action/nehemiah_act1_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_01_bad_news/b_core_action/nehemiah_act1_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_01_bad_news/b_core_action/nehemiah_act1_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Can prayerful planning rebuild both walls and communal justice? — Bad News is the next step in that question. <small>(fade)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;bad_news_1&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;bad_news_1_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Can prayerful planning rebuild both walls and communal justice? — Bad News is the next step in that question.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Nehemiah:bad_news:bad_news_2"><header><h3>Page 3 · bad_news_2</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Reuses an earlier layer set in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_01_bad_news/b_core_action/nehemiah_act1_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_01_bad_news/b_core_action/nehemiah_act1_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_01_bad_news/b_core_action/nehemiah_act1_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_01_bad_news/b_core_action/nehemiah_act1_b_background.svg"></div><figcaption>background<br>assets/svg/act_01_bad_news/b_core_action/nehemiah_act1_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_01_bad_news/b_core_action/nehemiah_act1_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_01_bad_news/b_core_action/nehemiah_act1_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_01_bad_news/b_core_action/nehemiah_act1_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_01_bad_news/b_core_action/nehemiah_act1_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">god:</span> The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment. <small>(bounce)</small></p><p class="text"><span class="speaker">god:</span> THE WORD STANDS <small>(bounce)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;bad_news_2&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;bad_news_2_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    },
+    {
+      &quot;id&quot;: &quot;bad_news_2_sfx&quot;,
+      &quot;type&quot;: &quot;sfx&quot;,
+      &quot;sfx&quot;: true,
+      &quot;text&quot;: &quot;THE WORD STANDS&quot;,
+      &quot;position&quot;: &quot;top-middle&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;sfx-impact&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 2
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Nehemiah:bad_news:bad_news_3"><header><h3>Page 4 · bad_news_3</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_01_bad_news/c_resolve/nehemiah_act1_c_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_01_bad_news/c_resolve/nehemiah_act1_c_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_01_bad_news/c_resolve/nehemiah_act1_c_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_01_bad_news/c_resolve/nehemiah_act1_c_background.svg"></div><figcaption>background<br>assets/svg/act_01_bad_news/c_resolve/nehemiah_act1_c_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_01_bad_news/c_resolve/nehemiah_act1_c_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_01_bad_news/c_resolve/nehemiah_act1_c_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_01_bad_news/c_resolve/nehemiah_act1_c_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_01_bad_news/c_resolve/nehemiah_act1_c_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite. <small>(fade)</small></p><p>Choice: Walk on with the lesson → The story keeps its shape and the player carries the reflection forward.</p><p>Choice: Rest here a moment → A pause does not change the outcome. It only lets the player breathe.</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;bad_news_3&quot;,
+  &quot;choices&quot;: [
+    {
+      &quot;label&quot;: &quot;Walk on with the lesson&quot;,
+      &quot;note&quot;: &quot;The story keeps its shape and the player carries the reflection forward.&quot;
+    },
+    {
+      &quot;label&quot;: &quot;Rest here a moment&quot;,
+      &quot;note&quot;: &quot;A pause does not change the outcome. It only lets the player breathe.&quot;
+    }
+  ],
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;bad_news_3_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><h2 id="ch2">2. Ch.2 · Before the King</h2><p class="chapter">Chapter game: Choose a clear request and realistic resources. · Manifest has no explicit game mapping; check runtime. Export audit: <strong>not-connected</strong> .</p><details><summary>Chapter extras / game plan</summary><pre>{
+  &quot;chapter&quot;: {
+    &quot;number&quot;: 2,
+    &quot;title&quot;: &quot;Before the King&quot;,
+    &quot;game&quot;: &quot;Choose a clear request and realistic resources.&quot;,
+    &quot;engine&quot;: &quot;look-closely&quot;
+  },
+  &quot;planned&quot;: {
+    &quot;chapter&quot;: 2,
+    &quot;id&quot;: &quot;before_the_king&quot;,
+    &quot;chapterTitle&quot;: &quot;Before the King&quot;,
+    &quot;storyAction&quot;: &quot;Choose a clear request and realistic resources.&quot;,
+    &quot;mechanic&quot;: &quot;sequence&quot;,
+    &quot;title&quot;: &quot;Before the King — Simon Says adaptation&quot;,
+    &quot;rules&quot;: &quot;Repeat a short visual signal sequence; add one signal after each round.&quot;,
+    &quot;source&quot;: &quot;https://github.com/he-is-talha/html-css-javascript-games/tree/main/36-Simon-Says-Game&quot;,
+    &quot;status&quot;: &quot;planned&quot;,
+    &quot;success&quot;: &quot;Show Well done! and Chapter complete! with comic SFX; show “You can continue the story.” then Continue →.&quot;,
+    &quot;skip&quot;: &quot;Skip → continues the adventure without recording a game win.&quot;
+  },
+  &quot;exported&quot;: {
+    &quot;chapter&quot;: 2,
+    &quot;id&quot;: &quot;before_the_king&quot;,
+    &quot;title&quot;: &quot;Ch.2 · Before the King&quot;,
+    &quot;status&quot;: &quot;not-connected&quot;,
+    &quot;kind&quot;: null,
+    &quot;source&quot;: &quot;Nehemiah/data/act2_before_the_king.json&quot;
+  },
+  &quot;act&quot;: {
+    &quot;id&quot;: &quot;before_the_king&quot;,
+    &quot;name&quot;: &quot;Ch.2 · Before the King&quot;,
+    &quot;file&quot;: &quot;act2_before_the_king.json&quot;,
+    &quot;scene&quot;: &quot;before_the_king&quot;,
+    &quot;foreground&quot;: &quot;fg_before_the_king&quot;,
+    &quot;assetFolder&quot;: &quot;act_02_before_the_king&quot;,
+    &quot;assetStem&quot;: &quot;nehemiah_act2&quot;,
+    &quot;particle&quot;: &quot;dusk&quot;,
+    &quot;bg&quot;: &quot;radial-gradient(circle at 50% 30%, #2d1a0e, #060402 65%)&quot;,
+    &quot;sceneLayers&quot;: {
+      &quot;a_establish&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_02_before_the_king/a_establish/nehemiah_act2_a_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_02_before_the_king/a_establish/nehemiah_act2_a_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_02_before_the_king/a_establish/nehemiah_act2_a_foreground.svg&quot;
+      },
+      &quot;b_core_action&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_02_before_the_king/b_core_action/nehemiah_act2_b_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_02_before_the_king/b_core_action/nehemiah_act2_b_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_02_before_the_king/b_core_action/nehemiah_act2_b_foreground.svg&quot;
+      },
+      &quot;c_resolve&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_02_before_the_king/c_resolve/nehemiah_act2_c_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_02_before_the_king/c_resolve/nehemiah_act2_c_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_02_before_the_king/c_resolve/nehemiah_act2_c_foreground.svg&quot;
+      }
+    },
+    &quot;materials&quot;: [
+      &quot;assets/materials/wood_oak-planks3.svg&quot;,
+      &quot;assets/materials/hammered_gold-hammered.svg&quot;,
+      &quot;assets/materials/desert_sand-dunes.svg&quot;
+    ],
+    &quot;svg&quot;: &quot;placeholder&quot;,
+    &quot;index&quot;: 1,
+    &quot;artFolder&quot;: &quot;assets/svg/act_02_before_the_king&quot;
+  }
+}</pre></details><article data-review="Nehemiah:before_the_king:before_the_king_0"><header><h3>Page 1 · before_the_king_0</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_02_before_the_king/a_establish/nehemiah_act2_a_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_02_before_the_king/a_establish/nehemiah_act2_a_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_02_before_the_king/a_establish/nehemiah_act2_a_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_02_before_the_king/a_establish/nehemiah_act2_a_background.svg"></div><figcaption>background<br>assets/svg/act_02_before_the_king/a_establish/nehemiah_act2_a_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_02_before_the_king/a_establish/nehemiah_act2_a_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_02_before_the_king/a_establish/nehemiah_act2_a_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_02_before_the_king/a_establish/nehemiah_act2_a_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_02_before_the_king/a_establish/nehemiah_act2_a_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Choose a clear request and realistic resources. <small>(fade)</small></p><p>Reference: Nehemiah 1–13</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;before_the_king_0&quot;,
+  &quot;cite&quot;: &quot;Nehemiah 1–13&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;before_the_king_0_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Choose a clear request and realistic resources.&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Nehemiah:before_the_king:before_the_king_1"><header><h3>Page 2 · before_the_king_1</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_02_before_the_king/b_core_action/nehemiah_act2_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_02_before_the_king/b_core_action/nehemiah_act2_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_02_before_the_king/b_core_action/nehemiah_act2_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_02_before_the_king/b_core_action/nehemiah_act2_b_background.svg"></div><figcaption>background<br>assets/svg/act_02_before_the_king/b_core_action/nehemiah_act2_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_02_before_the_king/b_core_action/nehemiah_act2_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_02_before_the_king/b_core_action/nehemiah_act2_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_02_before_the_king/b_core_action/nehemiah_act2_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_02_before_the_king/b_core_action/nehemiah_act2_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Can prayerful planning rebuild both walls and communal justice? — Before the King is the next step in that question. <small>(fade)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;before_the_king_1&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;before_the_king_1_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Can prayerful planning rebuild both walls and communal justice? — Before the King is the next step in that question.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Nehemiah:before_the_king:before_the_king_2"><header><h3>Page 3 · before_the_king_2</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Reuses an earlier layer set in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_02_before_the_king/b_core_action/nehemiah_act2_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_02_before_the_king/b_core_action/nehemiah_act2_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_02_before_the_king/b_core_action/nehemiah_act2_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_02_before_the_king/b_core_action/nehemiah_act2_b_background.svg"></div><figcaption>background<br>assets/svg/act_02_before_the_king/b_core_action/nehemiah_act2_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_02_before_the_king/b_core_action/nehemiah_act2_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_02_before_the_king/b_core_action/nehemiah_act2_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_02_before_the_king/b_core_action/nehemiah_act2_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_02_before_the_king/b_core_action/nehemiah_act2_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">god:</span> The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment. <small>(bounce)</small></p><p class="text"><span class="speaker">god:</span> THE WORD STANDS <small>(bounce)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;before_the_king_2&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;before_the_king_2_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    },
+    {
+      &quot;id&quot;: &quot;before_the_king_2_sfx&quot;,
+      &quot;type&quot;: &quot;sfx&quot;,
+      &quot;sfx&quot;: true,
+      &quot;text&quot;: &quot;THE WORD STANDS&quot;,
+      &quot;position&quot;: &quot;top-middle&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;sfx-impact&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 2
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Nehemiah:before_the_king:before_the_king_3"><header><h3>Page 4 · before_the_king_3</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_02_before_the_king/c_resolve/nehemiah_act2_c_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_02_before_the_king/c_resolve/nehemiah_act2_c_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_02_before_the_king/c_resolve/nehemiah_act2_c_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_02_before_the_king/c_resolve/nehemiah_act2_c_background.svg"></div><figcaption>background<br>assets/svg/act_02_before_the_king/c_resolve/nehemiah_act2_c_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_02_before_the_king/c_resolve/nehemiah_act2_c_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_02_before_the_king/c_resolve/nehemiah_act2_c_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_02_before_the_king/c_resolve/nehemiah_act2_c_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_02_before_the_king/c_resolve/nehemiah_act2_c_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite. <small>(fade)</small></p><p>Choice: Walk on with the lesson → The story keeps its shape and the player carries the reflection forward.</p><p>Choice: Rest here a moment → A pause does not change the outcome. It only lets the player breathe.</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;before_the_king_3&quot;,
+  &quot;choices&quot;: [
+    {
+      &quot;label&quot;: &quot;Walk on with the lesson&quot;,
+      &quot;note&quot;: &quot;The story keeps its shape and the player carries the reflection forward.&quot;
+    },
+    {
+      &quot;label&quot;: &quot;Rest here a moment&quot;,
+      &quot;note&quot;: &quot;A pause does not change the outcome. It only lets the player breathe.&quot;
+    }
+  ],
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;before_the_king_3_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><h2 id="ch3">3. Ch.3 · Night Inspection</h2><p class="chapter">Chapter game: Survey ruined walls without alerting opponents. · Manifest has no explicit game mapping; check runtime. Export audit: <strong>not-connected</strong> .</p><details><summary>Chapter extras / game plan</summary><pre>{
+  &quot;chapter&quot;: {
+    &quot;number&quot;: 3,
+    &quot;title&quot;: &quot;Night Inspection&quot;,
+    &quot;game&quot;: &quot;Survey ruined walls without alerting opponents.&quot;,
+    &quot;engine&quot;: &quot;watch-and-move&quot;
+  },
+  &quot;planned&quot;: {
+    &quot;chapter&quot;: 3,
+    &quot;id&quot;: &quot;night_inspection&quot;,
+    &quot;chapterTitle&quot;: &quot;Night Inspection&quot;,
+    &quot;storyAction&quot;: &quot;Survey ruined walls without alerting opponents.&quot;,
+    &quot;mechanic&quot;: &quot;stack&quot;,
+    &quot;title&quot;: &quot;Night Inspection — Tower Blocks adaptation&quot;,
+    &quot;rules&quot;: &quot;Place a moving building piece over a marked foundation; use a wide timing window.&quot;,
+    &quot;source&quot;: &quot;https://github.com/he-is-talha/html-css-javascript-games/tree/main/13-Tower-Blocks&quot;,
+    &quot;status&quot;: &quot;planned&quot;,
+    &quot;success&quot;: &quot;Show Well done! and Chapter complete! with comic SFX; show “You can continue the story.” then Continue →.&quot;,
+    &quot;skip&quot;: &quot;Skip → continues the adventure without recording a game win.&quot;
+  },
+  &quot;exported&quot;: {
+    &quot;chapter&quot;: 3,
+    &quot;id&quot;: &quot;night_inspection&quot;,
+    &quot;title&quot;: &quot;Ch.3 · Night Inspection&quot;,
+    &quot;status&quot;: &quot;not-connected&quot;,
+    &quot;kind&quot;: null,
+    &quot;source&quot;: &quot;Nehemiah/data/act3_night_inspection.json&quot;
+  },
+  &quot;act&quot;: {
+    &quot;id&quot;: &quot;night_inspection&quot;,
+    &quot;name&quot;: &quot;Ch.3 · Night Inspection&quot;,
+    &quot;file&quot;: &quot;act3_night_inspection.json&quot;,
+    &quot;scene&quot;: &quot;night_inspection&quot;,
+    &quot;foreground&quot;: &quot;fg_night_inspection&quot;,
+    &quot;assetFolder&quot;: &quot;act_03_night_inspection&quot;,
+    &quot;assetStem&quot;: &quot;nehemiah_act3&quot;,
+    &quot;particle&quot;: &quot;ember&quot;,
+    &quot;bg&quot;: &quot;radial-gradient(circle at 50% 30%, #2a1a10, #060402 65%)&quot;,
+    &quot;sceneLayers&quot;: {
+      &quot;a_establish&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_03_night_inspection/a_establish/nehemiah_act3_a_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_03_night_inspection/a_establish/nehemiah_act3_a_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_03_night_inspection/a_establish/nehemiah_act3_a_foreground.svg&quot;
+      },
+      &quot;b_core_action&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_03_night_inspection/b_core_action/nehemiah_act3_b_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_03_night_inspection/b_core_action/nehemiah_act3_b_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_03_night_inspection/b_core_action/nehemiah_act3_b_foreground.svg&quot;
+      },
+      &quot;c_resolve&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_03_night_inspection/c_resolve/nehemiah_act3_c_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_03_night_inspection/c_resolve/nehemiah_act3_c_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_03_night_inspection/c_resolve/nehemiah_act3_c_foreground.svg&quot;
+      }
+    },
+    &quot;materials&quot;: [
+      &quot;assets/materials/wall_brick-herringbone.svg&quot;,
+      &quot;assets/materials/stone-flagstone.svg&quot;,
+      &quot;assets/materials/wood_oak-planks3.svg&quot;
+    ],
+    &quot;svg&quot;: &quot;placeholder&quot;,
+    &quot;index&quot;: 2,
+    &quot;artFolder&quot;: &quot;assets/svg/act_03_night_inspection&quot;
+  }
+}</pre></details><article data-review="Nehemiah:night_inspection:night_inspection_0"><header><h3>Page 1 · night_inspection_0</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_03_night_inspection/a_establish/nehemiah_act3_a_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_03_night_inspection/a_establish/nehemiah_act3_a_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_03_night_inspection/a_establish/nehemiah_act3_a_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_03_night_inspection/a_establish/nehemiah_act3_a_background.svg"></div><figcaption>background<br>assets/svg/act_03_night_inspection/a_establish/nehemiah_act3_a_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_03_night_inspection/a_establish/nehemiah_act3_a_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_03_night_inspection/a_establish/nehemiah_act3_a_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_03_night_inspection/a_establish/nehemiah_act3_a_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_03_night_inspection/a_establish/nehemiah_act3_a_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Survey ruined walls without alerting opponents. <small>(fade)</small></p><p>Reference: Nehemiah 1–13</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;night_inspection_0&quot;,
+  &quot;cite&quot;: &quot;Nehemiah 1–13&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;night_inspection_0_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Survey ruined walls without alerting opponents.&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Nehemiah:night_inspection:night_inspection_1"><header><h3>Page 2 · night_inspection_1</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_03_night_inspection/b_core_action/nehemiah_act3_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_03_night_inspection/b_core_action/nehemiah_act3_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_03_night_inspection/b_core_action/nehemiah_act3_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_03_night_inspection/b_core_action/nehemiah_act3_b_background.svg"></div><figcaption>background<br>assets/svg/act_03_night_inspection/b_core_action/nehemiah_act3_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_03_night_inspection/b_core_action/nehemiah_act3_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_03_night_inspection/b_core_action/nehemiah_act3_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_03_night_inspection/b_core_action/nehemiah_act3_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_03_night_inspection/b_core_action/nehemiah_act3_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Can prayerful planning rebuild both walls and communal justice? — Night Inspection is the next step in that question. <small>(fade)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;night_inspection_1&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;night_inspection_1_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Can prayerful planning rebuild both walls and communal justice? — Night Inspection is the next step in that question.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Nehemiah:night_inspection:night_inspection_2"><header><h3>Page 3 · night_inspection_2</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Reuses an earlier layer set in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_03_night_inspection/b_core_action/nehemiah_act3_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_03_night_inspection/b_core_action/nehemiah_act3_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_03_night_inspection/b_core_action/nehemiah_act3_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_03_night_inspection/b_core_action/nehemiah_act3_b_background.svg"></div><figcaption>background<br>assets/svg/act_03_night_inspection/b_core_action/nehemiah_act3_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_03_night_inspection/b_core_action/nehemiah_act3_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_03_night_inspection/b_core_action/nehemiah_act3_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_03_night_inspection/b_core_action/nehemiah_act3_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_03_night_inspection/b_core_action/nehemiah_act3_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">god:</span> The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment. <small>(bounce)</small></p><p class="text"><span class="speaker">god:</span> THE WORD STANDS <small>(bounce)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;night_inspection_2&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;night_inspection_2_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    },
+    {
+      &quot;id&quot;: &quot;night_inspection_2_sfx&quot;,
+      &quot;type&quot;: &quot;sfx&quot;,
+      &quot;sfx&quot;: true,
+      &quot;text&quot;: &quot;THE WORD STANDS&quot;,
+      &quot;position&quot;: &quot;top-middle&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;sfx-impact&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 2
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Nehemiah:night_inspection:night_inspection_3"><header><h3>Page 4 · night_inspection_3</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_03_night_inspection/c_resolve/nehemiah_act3_c_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_03_night_inspection/c_resolve/nehemiah_act3_c_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_03_night_inspection/c_resolve/nehemiah_act3_c_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_03_night_inspection/c_resolve/nehemiah_act3_c_background.svg"></div><figcaption>background<br>assets/svg/act_03_night_inspection/c_resolve/nehemiah_act3_c_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_03_night_inspection/c_resolve/nehemiah_act3_c_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_03_night_inspection/c_resolve/nehemiah_act3_c_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_03_night_inspection/c_resolve/nehemiah_act3_c_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_03_night_inspection/c_resolve/nehemiah_act3_c_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite. <small>(fade)</small></p><p>Choice: Walk on with the lesson → The story keeps its shape and the player carries the reflection forward.</p><p>Choice: Rest here a moment → A pause does not change the outcome. It only lets the player breathe.</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;night_inspection_3&quot;,
+  &quot;choices&quot;: [
+    {
+      &quot;label&quot;: &quot;Walk on with the lesson&quot;,
+      &quot;note&quot;: &quot;The story keeps its shape and the player carries the reflection forward.&quot;
+    },
+    {
+      &quot;label&quot;: &quot;Rest here a moment&quot;,
+      &quot;note&quot;: &quot;A pause does not change the outcome. It only lets the player breathe.&quot;
+    }
+  ],
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;night_inspection_3_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><h2 id="ch4">4. Ch.4 · Rise and Build</h2><p class="chapter">Chapter game: Assign families to adjacent wall sections. · Manifest has no explicit game mapping; check runtime. Export audit: <strong>not-connected</strong> .</p><details><summary>Chapter extras / game plan</summary><pre>{
+  &quot;chapter&quot;: {
+    &quot;number&quot;: 4,
+    &quot;title&quot;: &quot;Rise and Build&quot;,
+    &quot;game&quot;: &quot;Assign families to adjacent wall sections.&quot;,
+    &quot;engine&quot;: &quot;fit-pieces&quot;
+  },
+  &quot;planned&quot;: {
+    &quot;chapter&quot;: 4,
+    &quot;id&quot;: &quot;rise_and_build&quot;,
+    &quot;chapterTitle&quot;: &quot;Rise and Build&quot;,
+    &quot;storyAction&quot;: &quot;Assign families to adjacent wall sections.&quot;,
+    &quot;mechanic&quot;: &quot;route&quot;,
+    &quot;title&quot;: &quot;Rise and Build — Tilting Maze adaptation&quot;,
+    &quot;rules&quot;: &quot;Choose adjacent route cells to guide a marker to the goal; use taps instead of device tilt.&quot;,
+    &quot;source&quot;: &quot;https://github.com/he-is-talha/html-css-javascript-games/tree/main/21-Tilting-Maze-Game&quot;,
+    &quot;status&quot;: &quot;planned&quot;,
+    &quot;success&quot;: &quot;Show Well done! and Chapter complete! with comic SFX; show “You can continue the story.” then Continue →.&quot;,
+    &quot;skip&quot;: &quot;Skip → continues the adventure without recording a game win.&quot;
+  },
+  &quot;exported&quot;: {
+    &quot;chapter&quot;: 4,
+    &quot;id&quot;: &quot;rise_and_build&quot;,
+    &quot;title&quot;: &quot;Ch.4 · Rise and Build&quot;,
+    &quot;status&quot;: &quot;not-connected&quot;,
+    &quot;kind&quot;: null,
+    &quot;source&quot;: &quot;Nehemiah/data/act4_rise_and_build.json&quot;
+  },
+  &quot;act&quot;: {
+    &quot;id&quot;: &quot;rise_and_build&quot;,
+    &quot;name&quot;: &quot;Ch.4 · Rise and Build&quot;,
+    &quot;file&quot;: &quot;act4_rise_and_build.json&quot;,
+    &quot;scene&quot;: &quot;rise_and_build&quot;,
+    &quot;foreground&quot;: &quot;fg_rise_and_build&quot;,
+    &quot;assetFolder&quot;: &quot;act_04_rise_and_build&quot;,
+    &quot;assetStem&quot;: &quot;nehemiah_act4&quot;,
+    &quot;particle&quot;: &quot;dawn&quot;,
+    &quot;bg&quot;: &quot;radial-gradient(circle at 50% 30%, #1a1024, #060402 65%)&quot;,
+    &quot;sceneLayers&quot;: {
+      &quot;a_establish&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_04_rise_and_build/a_establish/nehemiah_act4_a_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_04_rise_and_build/a_establish/nehemiah_act4_a_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_04_rise_and_build/a_establish/nehemiah_act4_a_foreground.svg&quot;
+      },
+      &quot;b_core_action&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_04_rise_and_build/b_core_action/nehemiah_act4_b_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_04_rise_and_build/b_core_action/nehemiah_act4_b_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_04_rise_and_build/b_core_action/nehemiah_act4_b_foreground.svg&quot;
+      },
+      &quot;c_resolve&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_04_rise_and_build/c_resolve/nehemiah_act4_c_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_04_rise_and_build/c_resolve/nehemiah_act4_c_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_04_rise_and_build/c_resolve/nehemiah_act4_c_foreground.svg&quot;
+      }
+    },
+    &quot;materials&quot;: [
+      &quot;assets/materials/wall_brick-herringbone.svg&quot;,
+      &quot;assets/materials/stone-flagstone.svg&quot;,
+      &quot;assets/materials/hammered_gold-hammered.svg&quot;
+    ],
+    &quot;svg&quot;: &quot;placeholder&quot;,
+    &quot;index&quot;: 3,
+    &quot;artFolder&quot;: &quot;assets/svg/act_04_rise_and_build&quot;
+  }
+}</pre></details><article data-review="Nehemiah:rise_and_build:rise_and_build_0"><header><h3>Page 1 · rise_and_build_0</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_04_rise_and_build/a_establish/nehemiah_act4_a_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_04_rise_and_build/a_establish/nehemiah_act4_a_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_04_rise_and_build/a_establish/nehemiah_act4_a_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_04_rise_and_build/a_establish/nehemiah_act4_a_background.svg"></div><figcaption>background<br>assets/svg/act_04_rise_and_build/a_establish/nehemiah_act4_a_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_04_rise_and_build/a_establish/nehemiah_act4_a_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_04_rise_and_build/a_establish/nehemiah_act4_a_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_04_rise_and_build/a_establish/nehemiah_act4_a_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_04_rise_and_build/a_establish/nehemiah_act4_a_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Assign families to adjacent wall sections. <small>(fade)</small></p><p>Reference: Nehemiah 1–13</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;rise_and_build_0&quot;,
+  &quot;cite&quot;: &quot;Nehemiah 1–13&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;rise_and_build_0_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Assign families to adjacent wall sections.&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Nehemiah:rise_and_build:rise_and_build_1"><header><h3>Page 2 · rise_and_build_1</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_04_rise_and_build/b_core_action/nehemiah_act4_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_04_rise_and_build/b_core_action/nehemiah_act4_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_04_rise_and_build/b_core_action/nehemiah_act4_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_04_rise_and_build/b_core_action/nehemiah_act4_b_background.svg"></div><figcaption>background<br>assets/svg/act_04_rise_and_build/b_core_action/nehemiah_act4_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_04_rise_and_build/b_core_action/nehemiah_act4_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_04_rise_and_build/b_core_action/nehemiah_act4_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_04_rise_and_build/b_core_action/nehemiah_act4_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_04_rise_and_build/b_core_action/nehemiah_act4_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Can prayerful planning rebuild both walls and communal justice? — Rise and Build is the next step in that question. <small>(fade)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;rise_and_build_1&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;rise_and_build_1_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Can prayerful planning rebuild both walls and communal justice? — Rise and Build is the next step in that question.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Nehemiah:rise_and_build:rise_and_build_2"><header><h3>Page 3 · rise_and_build_2</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Reuses an earlier layer set in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_04_rise_and_build/b_core_action/nehemiah_act4_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_04_rise_and_build/b_core_action/nehemiah_act4_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_04_rise_and_build/b_core_action/nehemiah_act4_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_04_rise_and_build/b_core_action/nehemiah_act4_b_background.svg"></div><figcaption>background<br>assets/svg/act_04_rise_and_build/b_core_action/nehemiah_act4_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_04_rise_and_build/b_core_action/nehemiah_act4_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_04_rise_and_build/b_core_action/nehemiah_act4_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_04_rise_and_build/b_core_action/nehemiah_act4_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_04_rise_and_build/b_core_action/nehemiah_act4_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">god:</span> The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment. <small>(bounce)</small></p><p class="text"><span class="speaker">god:</span> THE WORD STANDS <small>(bounce)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;rise_and_build_2&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;rise_and_build_2_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    },
+    {
+      &quot;id&quot;: &quot;rise_and_build_2_sfx&quot;,
+      &quot;type&quot;: &quot;sfx&quot;,
+      &quot;sfx&quot;: true,
+      &quot;text&quot;: &quot;THE WORD STANDS&quot;,
+      &quot;position&quot;: &quot;top-middle&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;sfx-impact&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 2
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Nehemiah:rise_and_build:rise_and_build_3"><header><h3>Page 4 · rise_and_build_3</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_04_rise_and_build/c_resolve/nehemiah_act4_c_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_04_rise_and_build/c_resolve/nehemiah_act4_c_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_04_rise_and_build/c_resolve/nehemiah_act4_c_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_04_rise_and_build/c_resolve/nehemiah_act4_c_background.svg"></div><figcaption>background<br>assets/svg/act_04_rise_and_build/c_resolve/nehemiah_act4_c_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_04_rise_and_build/c_resolve/nehemiah_act4_c_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_04_rise_and_build/c_resolve/nehemiah_act4_c_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_04_rise_and_build/c_resolve/nehemiah_act4_c_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_04_rise_and_build/c_resolve/nehemiah_act4_c_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite. <small>(fade)</small></p><p>Choice: Walk on with the lesson → The story keeps its shape and the player carries the reflection forward.</p><p>Choice: Rest here a moment → A pause does not change the outcome. It only lets the player breathe.</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;rise_and_build_3&quot;,
+  &quot;choices&quot;: [
+    {
+      &quot;label&quot;: &quot;Walk on with the lesson&quot;,
+      &quot;note&quot;: &quot;The story keeps its shape and the player carries the reflection forward.&quot;
+    },
+    {
+      &quot;label&quot;: &quot;Rest here a moment&quot;,
+      &quot;note&quot;: &quot;A pause does not change the outcome. It only lets the player breathe.&quot;
+    }
+  ],
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;rise_and_build_3_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><h2 id="ch5">5. Ch.5 · Sword and Trowel</h2><p class="chapter">Chapter game: Balance guarding with construction. · Manifest has no explicit game mapping; check runtime. Export audit: <strong>not-connected</strong> .</p><details><summary>Chapter extras / game plan</summary><pre>{
+  &quot;chapter&quot;: {
+    &quot;number&quot;: 5,
+    &quot;title&quot;: &quot;Sword and Trowel&quot;,
+    &quot;game&quot;: &quot;Balance guarding with construction.&quot;,
+    &quot;engine&quot;: &quot;keep-balance&quot;
+  },
+  &quot;planned&quot;: {
+    &quot;chapter&quot;: 5,
+    &quot;id&quot;: &quot;sword_and_trowel&quot;,
+    &quot;chapterTitle&quot;: &quot;Sword and Trowel&quot;,
+    &quot;storyAction&quot;: &quot;Balance guarding with construction.&quot;,
+    &quot;mechanic&quot;: &quot;packing&quot;,
+    &quot;title&quot;: &quot;Sword and Trowel — Tetris adaptation&quot;,
+    &quot;rules&quot;: &quot;Rotate and place a small set of fixed pieces into an outline; no falling timer.&quot;,
+    &quot;source&quot;: &quot;https://github.com/he-is-talha/html-css-javascript-games/tree/main/20-Tetris-Game&quot;,
+    &quot;status&quot;: &quot;planned&quot;,
+    &quot;success&quot;: &quot;Show Well done! and Chapter complete! with comic SFX; show “You can continue the story.” then Continue →.&quot;,
+    &quot;skip&quot;: &quot;Skip → continues the adventure without recording a game win.&quot;
+  },
+  &quot;exported&quot;: {
+    &quot;chapter&quot;: 5,
+    &quot;id&quot;: &quot;sword_and_trowel&quot;,
+    &quot;title&quot;: &quot;Ch.5 · Sword and Trowel&quot;,
+    &quot;status&quot;: &quot;not-connected&quot;,
+    &quot;kind&quot;: null,
+    &quot;source&quot;: &quot;Nehemiah/data/act5_sword_and_trowel.json&quot;
+  },
+  &quot;act&quot;: {
+    &quot;id&quot;: &quot;sword_and_trowel&quot;,
+    &quot;name&quot;: &quot;Ch.5 · Sword and Trowel&quot;,
+    &quot;file&quot;: &quot;act5_sword_and_trowel.json&quot;,
+    &quot;scene&quot;: &quot;sword_and_trowel&quot;,
+    &quot;foreground&quot;: &quot;fg_sword_and_trowel&quot;,
+    &quot;assetFolder&quot;: &quot;act_05_sword_and_trowel&quot;,
+    &quot;assetStem&quot;: &quot;nehemiah_act5&quot;,
+    &quot;particle&quot;: &quot;dusk&quot;,
+    &quot;bg&quot;: &quot;radial-gradient(circle at 50% 30%, #241810, #060402 65%)&quot;,
+    &quot;sceneLayers&quot;: {
+      &quot;a_establish&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_05_sword_and_trowel/a_establish/nehemiah_act5_a_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_05_sword_and_trowel/a_establish/nehemiah_act5_a_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_05_sword_and_trowel/a_establish/nehemiah_act5_a_foreground.svg&quot;
+      },
+      &quot;b_core_action&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_05_sword_and_trowel/b_core_action/nehemiah_act5_b_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_05_sword_and_trowel/b_core_action/nehemiah_act5_b_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_05_sword_and_trowel/b_core_action/nehemiah_act5_b_foreground.svg&quot;
+      },
+      &quot;c_resolve&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_05_sword_and_trowel/c_resolve/nehemiah_act5_c_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_05_sword_and_trowel/c_resolve/nehemiah_act5_c_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_05_sword_and_trowel/c_resolve/nehemiah_act5_c_foreground.svg&quot;
+      }
+    },
+    &quot;materials&quot;: [
+      &quot;assets/materials/wall_brick-herringbone.svg&quot;,
+      &quot;assets/materials/stone-flagstone.svg&quot;
+    ],
+    &quot;svg&quot;: &quot;placeholder&quot;,
+    &quot;index&quot;: 4,
+    &quot;artFolder&quot;: &quot;assets/svg/act_05_sword_and_trowel&quot;
+  }
+}</pre></details><article data-review="Nehemiah:sword_and_trowel:sword_and_trowel_0"><header><h3>Page 1 · sword_and_trowel_0</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_05_sword_and_trowel/a_establish/nehemiah_act5_a_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_05_sword_and_trowel/a_establish/nehemiah_act5_a_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_05_sword_and_trowel/a_establish/nehemiah_act5_a_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_05_sword_and_trowel/a_establish/nehemiah_act5_a_background.svg"></div><figcaption>background<br>assets/svg/act_05_sword_and_trowel/a_establish/nehemiah_act5_a_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_05_sword_and_trowel/a_establish/nehemiah_act5_a_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_05_sword_and_trowel/a_establish/nehemiah_act5_a_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_05_sword_and_trowel/a_establish/nehemiah_act5_a_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_05_sword_and_trowel/a_establish/nehemiah_act5_a_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Balance guarding with construction. <small>(fade)</small></p><p>Reference: Nehemiah 1–13</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;sword_and_trowel_0&quot;,
+  &quot;cite&quot;: &quot;Nehemiah 1–13&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;sword_and_trowel_0_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Balance guarding with construction.&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Nehemiah:sword_and_trowel:sword_and_trowel_1"><header><h3>Page 2 · sword_and_trowel_1</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_05_sword_and_trowel/b_core_action/nehemiah_act5_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_05_sword_and_trowel/b_core_action/nehemiah_act5_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_05_sword_and_trowel/b_core_action/nehemiah_act5_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_05_sword_and_trowel/b_core_action/nehemiah_act5_b_background.svg"></div><figcaption>background<br>assets/svg/act_05_sword_and_trowel/b_core_action/nehemiah_act5_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_05_sword_and_trowel/b_core_action/nehemiah_act5_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_05_sword_and_trowel/b_core_action/nehemiah_act5_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_05_sword_and_trowel/b_core_action/nehemiah_act5_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_05_sword_and_trowel/b_core_action/nehemiah_act5_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Can prayerful planning rebuild both walls and communal justice? — Sword and Trowel is the next step in that question. <small>(fade)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;sword_and_trowel_1&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;sword_and_trowel_1_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Can prayerful planning rebuild both walls and communal justice? — Sword and Trowel is the next step in that question.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Nehemiah:sword_and_trowel:sword_and_trowel_2"><header><h3>Page 3 · sword_and_trowel_2</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Reuses an earlier layer set in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_05_sword_and_trowel/b_core_action/nehemiah_act5_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_05_sword_and_trowel/b_core_action/nehemiah_act5_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_05_sword_and_trowel/b_core_action/nehemiah_act5_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_05_sword_and_trowel/b_core_action/nehemiah_act5_b_background.svg"></div><figcaption>background<br>assets/svg/act_05_sword_and_trowel/b_core_action/nehemiah_act5_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_05_sword_and_trowel/b_core_action/nehemiah_act5_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_05_sword_and_trowel/b_core_action/nehemiah_act5_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_05_sword_and_trowel/b_core_action/nehemiah_act5_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_05_sword_and_trowel/b_core_action/nehemiah_act5_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">god:</span> The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment. <small>(bounce)</small></p><p class="text"><span class="speaker">god:</span> THE WORD STANDS <small>(bounce)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;sword_and_trowel_2&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;sword_and_trowel_2_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    },
+    {
+      &quot;id&quot;: &quot;sword_and_trowel_2_sfx&quot;,
+      &quot;type&quot;: &quot;sfx&quot;,
+      &quot;sfx&quot;: true,
+      &quot;text&quot;: &quot;THE WORD STANDS&quot;,
+      &quot;position&quot;: &quot;top-middle&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;sfx-impact&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 2
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Nehemiah:sword_and_trowel:sword_and_trowel_3"><header><h3>Page 4 · sword_and_trowel_3</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_05_sword_and_trowel/c_resolve/nehemiah_act5_c_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_05_sword_and_trowel/c_resolve/nehemiah_act5_c_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_05_sword_and_trowel/c_resolve/nehemiah_act5_c_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_05_sword_and_trowel/c_resolve/nehemiah_act5_c_background.svg"></div><figcaption>background<br>assets/svg/act_05_sword_and_trowel/c_resolve/nehemiah_act5_c_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_05_sword_and_trowel/c_resolve/nehemiah_act5_c_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_05_sword_and_trowel/c_resolve/nehemiah_act5_c_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_05_sword_and_trowel/c_resolve/nehemiah_act5_c_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_05_sword_and_trowel/c_resolve/nehemiah_act5_c_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite. <small>(fade)</small></p><p>Choice: Walk on with the lesson → The story keeps its shape and the player carries the reflection forward.</p><p>Choice: Rest here a moment → A pause does not change the outcome. It only lets the player breathe.</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;sword_and_trowel_3&quot;,
+  &quot;choices&quot;: [
+    {
+      &quot;label&quot;: &quot;Walk on with the lesson&quot;,
+      &quot;note&quot;: &quot;The story keeps its shape and the player carries the reflection forward.&quot;
+    },
+    {
+      &quot;label&quot;: &quot;Rest here a moment&quot;,
+      &quot;note&quot;: &quot;A pause does not change the outcome. It only lets the player breathe.&quot;
+    }
+  ],
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;sword_and_trowel_3_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><h2 id="ch6">6. Ch.6 · The Outcry</h2><p class="chapter">Chapter game: Cancel exploitative debts and restore fields. · Manifest has no explicit game mapping; check runtime. Export audit: <strong>not-connected</strong> .</p><details><summary>Chapter extras / game plan</summary><pre>{
+  &quot;chapter&quot;: {
+    &quot;number&quot;: 6,
+    &quot;title&quot;: &quot;The Outcry&quot;,
+    &quot;game&quot;: &quot;Cancel exploitative debts and restore fields.&quot;,
+    &quot;engine&quot;: &quot;keep-balance&quot;
+  },
+  &quot;planned&quot;: {
+    &quot;chapter&quot;: 6,
+    &quot;id&quot;: &quot;the_outcry&quot;,
+    &quot;chapterTitle&quot;: &quot;The Outcry&quot;,
+    &quot;storyAction&quot;: &quot;Cancel exploitative debts and restore fields.&quot;,
+    &quot;mechanic&quot;: &quot;crossing&quot;,
+    &quot;title&quot;: &quot;The Outcry — Frogger adaptation&quot;,
+    &quot;rules&quot;: &quot;Move one lane at a time when the passage is clear; pause the lanes while reading.&quot;,
+    &quot;source&quot;: &quot;https://github.com/he-is-talha/html-css-javascript-games/tree/main/46-Frogger-Game&quot;,
+    &quot;status&quot;: &quot;planned&quot;,
+    &quot;success&quot;: &quot;Show Well done! and Chapter complete! with comic SFX; show “You can continue the story.” then Continue →.&quot;,
+    &quot;skip&quot;: &quot;Skip → continues the adventure without recording a game win.&quot;
+  },
+  &quot;exported&quot;: {
+    &quot;chapter&quot;: 6,
+    &quot;id&quot;: &quot;the_outcry&quot;,
+    &quot;title&quot;: &quot;Ch.6 · The Outcry&quot;,
+    &quot;status&quot;: &quot;not-connected&quot;,
+    &quot;kind&quot;: null,
+    &quot;source&quot;: &quot;Nehemiah/data/act6_the_outcry.json&quot;
+  },
+  &quot;act&quot;: {
+    &quot;id&quot;: &quot;the_outcry&quot;,
+    &quot;name&quot;: &quot;Ch.6 · The Outcry&quot;,
+    &quot;file&quot;: &quot;act6_the_outcry.json&quot;,
+    &quot;scene&quot;: &quot;the_outcry&quot;,
+    &quot;foreground&quot;: &quot;fg_the_outcry&quot;,
+    &quot;assetFolder&quot;: &quot;act_06_the_outcry&quot;,
+    &quot;assetStem&quot;: &quot;nehemiah_act6&quot;,
+    &quot;particle&quot;: &quot;ember&quot;,
+    &quot;bg&quot;: &quot;radial-gradient(circle at 50% 30%, #1a2a14, #060402 65%)&quot;,
+    &quot;sceneLayers&quot;: {
+      &quot;a_establish&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_06_the_outcry/a_establish/nehemiah_act6_a_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_06_the_outcry/a_establish/nehemiah_act6_a_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_06_the_outcry/a_establish/nehemiah_act6_a_foreground.svg&quot;
+      },
+      &quot;b_core_action&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_06_the_outcry/b_core_action/nehemiah_act6_b_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_06_the_outcry/b_core_action/nehemiah_act6_b_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_06_the_outcry/b_core_action/nehemiah_act6_b_foreground.svg&quot;
+      },
+      &quot;c_resolve&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_06_the_outcry/c_resolve/nehemiah_act6_c_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_06_the_outcry/c_resolve/nehemiah_act6_c_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_06_the_outcry/c_resolve/nehemiah_act6_c_foreground.svg&quot;
+      }
+    },
+    &quot;materials&quot;: [
+      &quot;assets/materials/wall_brick-herringbone.svg&quot;,
+      &quot;assets/materials/stone-flagstone.svg&quot;,
+      &quot;assets/materials/wood_oak-planks3.svg&quot;,
+      &quot;assets/materials/fabric_weave-basket.svg&quot;,
+      &quot;assets/materials/hammered_gold-hammered.svg&quot;,
+      &quot;assets/materials/desert_sand-dunes.svg&quot;
+    ],
+    &quot;svg&quot;: &quot;placeholder&quot;,
+    &quot;index&quot;: 5,
+    &quot;artFolder&quot;: &quot;assets/svg/act_06_the_outcry&quot;
+  }
+}</pre></details><article data-review="Nehemiah:the_outcry:the_outcry_0"><header><h3>Page 1 · the_outcry_0</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_06_the_outcry/a_establish/nehemiah_act6_a_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_06_the_outcry/a_establish/nehemiah_act6_a_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_06_the_outcry/a_establish/nehemiah_act6_a_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_06_the_outcry/a_establish/nehemiah_act6_a_background.svg"></div><figcaption>background<br>assets/svg/act_06_the_outcry/a_establish/nehemiah_act6_a_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_06_the_outcry/a_establish/nehemiah_act6_a_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_06_the_outcry/a_establish/nehemiah_act6_a_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_06_the_outcry/a_establish/nehemiah_act6_a_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_06_the_outcry/a_establish/nehemiah_act6_a_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Cancel exploitative debts and restore fields. <small>(fade)</small></p><p>Reference: Nehemiah 1–13</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_outcry_0&quot;,
+  &quot;cite&quot;: &quot;Nehemiah 1–13&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_outcry_0_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Cancel exploitative debts and restore fields.&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Nehemiah:the_outcry:the_outcry_1"><header><h3>Page 2 · the_outcry_1</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_06_the_outcry/b_core_action/nehemiah_act6_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_06_the_outcry/b_core_action/nehemiah_act6_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_06_the_outcry/b_core_action/nehemiah_act6_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_06_the_outcry/b_core_action/nehemiah_act6_b_background.svg"></div><figcaption>background<br>assets/svg/act_06_the_outcry/b_core_action/nehemiah_act6_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_06_the_outcry/b_core_action/nehemiah_act6_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_06_the_outcry/b_core_action/nehemiah_act6_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_06_the_outcry/b_core_action/nehemiah_act6_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_06_the_outcry/b_core_action/nehemiah_act6_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Can prayerful planning rebuild both walls and communal justice? — The Outcry is the next step in that question. <small>(fade)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_outcry_1&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_outcry_1_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Can prayerful planning rebuild both walls and communal justice? — The Outcry is the next step in that question.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Nehemiah:the_outcry:the_outcry_2"><header><h3>Page 3 · the_outcry_2</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Reuses an earlier layer set in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_06_the_outcry/b_core_action/nehemiah_act6_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_06_the_outcry/b_core_action/nehemiah_act6_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_06_the_outcry/b_core_action/nehemiah_act6_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_06_the_outcry/b_core_action/nehemiah_act6_b_background.svg"></div><figcaption>background<br>assets/svg/act_06_the_outcry/b_core_action/nehemiah_act6_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_06_the_outcry/b_core_action/nehemiah_act6_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_06_the_outcry/b_core_action/nehemiah_act6_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_06_the_outcry/b_core_action/nehemiah_act6_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_06_the_outcry/b_core_action/nehemiah_act6_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">god:</span> The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment. <small>(bounce)</small></p><p class="text"><span class="speaker">god:</span> THE WORD STANDS <small>(bounce)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_outcry_2&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_outcry_2_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    },
+    {
+      &quot;id&quot;: &quot;the_outcry_2_sfx&quot;,
+      &quot;type&quot;: &quot;sfx&quot;,
+      &quot;sfx&quot;: true,
+      &quot;text&quot;: &quot;THE WORD STANDS&quot;,
+      &quot;position&quot;: &quot;top-middle&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;sfx-impact&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 2
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Nehemiah:the_outcry:the_outcry_3"><header><h3>Page 4 · the_outcry_3</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_06_the_outcry/c_resolve/nehemiah_act6_c_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_06_the_outcry/c_resolve/nehemiah_act6_c_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_06_the_outcry/c_resolve/nehemiah_act6_c_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_06_the_outcry/c_resolve/nehemiah_act6_c_background.svg"></div><figcaption>background<br>assets/svg/act_06_the_outcry/c_resolve/nehemiah_act6_c_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_06_the_outcry/c_resolve/nehemiah_act6_c_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_06_the_outcry/c_resolve/nehemiah_act6_c_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_06_the_outcry/c_resolve/nehemiah_act6_c_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_06_the_outcry/c_resolve/nehemiah_act6_c_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite. <small>(fade)</small></p><p>Choice: Walk on with the lesson → The story keeps its shape and the player carries the reflection forward.</p><p>Choice: Rest here a moment → A pause does not change the outcome. It only lets the player breathe.</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_outcry_3&quot;,
+  &quot;choices&quot;: [
+    {
+      &quot;label&quot;: &quot;Walk on with the lesson&quot;,
+      &quot;note&quot;: &quot;The story keeps its shape and the player carries the reflection forward.&quot;
+    },
+    {
+      &quot;label&quot;: &quot;Rest here a moment&quot;,
+      &quot;note&quot;: &quot;A pause does not change the outcome. It only lets the player breathe.&quot;
+    }
+  ],
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_outcry_3_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><h2 id="ch7">7. Ch.7 · Plots and Rumours</h2><p class="chapter">Chapter game: Recognise distractions designed to stop the work. · Manifest has no explicit game mapping; check runtime. Export audit: <strong>not-connected</strong> .</p><details><summary>Chapter extras / game plan</summary><pre>{
+  &quot;chapter&quot;: {
+    &quot;number&quot;: 7,
+    &quot;title&quot;: &quot;Plots and Rumours&quot;,
+    &quot;game&quot;: &quot;Recognise distractions designed to stop the work.&quot;,
+    &quot;engine&quot;: &quot;match-it-up&quot;
+  },
+  &quot;planned&quot;: {
+    &quot;chapter&quot;: 7,
+    &quot;id&quot;: &quot;plots_and_rumours&quot;,
+    &quot;chapterTitle&quot;: &quot;Plots and Rumours&quot;,
+    &quot;storyAction&quot;: &quot;Recognise distractions designed to stop the work.&quot;,
+    &quot;mechanic&quot;: &quot;search&quot;,
+    &quot;title&quot;: &quot;Plots and Rumours — Minesweeper adaptation&quot;,
+    &quot;rules&quot;: &quot;Reveal safe locations using adjacent-count clues; a mistaken choice gives a hint, never an explosion.&quot;,
+    &quot;source&quot;: &quot;https://github.com/he-is-talha/html-css-javascript-games/tree/main/16-Minesweeper-Game&quot;,
+    &quot;status&quot;: &quot;planned&quot;,
+    &quot;success&quot;: &quot;Show Well done! and Chapter complete! with comic SFX; show “You can continue the story.” then Continue →.&quot;,
+    &quot;skip&quot;: &quot;Skip → continues the adventure without recording a game win.&quot;
+  },
+  &quot;exported&quot;: {
+    &quot;chapter&quot;: 7,
+    &quot;id&quot;: &quot;plots_and_rumours&quot;,
+    &quot;title&quot;: &quot;Ch.7 · Plots and Rumours&quot;,
+    &quot;status&quot;: &quot;not-connected&quot;,
+    &quot;kind&quot;: null,
+    &quot;source&quot;: &quot;Nehemiah/data/act7_plots_and_rumours.json&quot;
+  },
+  &quot;act&quot;: {
+    &quot;id&quot;: &quot;plots_and_rumours&quot;,
+    &quot;name&quot;: &quot;Ch.7 · Plots and Rumours&quot;,
+    &quot;file&quot;: &quot;act7_plots_and_rumours.json&quot;,
+    &quot;scene&quot;: &quot;plots_and_rumours&quot;,
+    &quot;foreground&quot;: &quot;fg_plots_and_rumours&quot;,
+    &quot;assetFolder&quot;: &quot;act_07_plots_and_rumours&quot;,
+    &quot;assetStem&quot;: &quot;nehemiah_act7&quot;,
+    &quot;particle&quot;: &quot;dawn&quot;,
+    &quot;bg&quot;: &quot;radial-gradient(circle at 50% 30%, #2a1a10, #060402 65%)&quot;,
+    &quot;sceneLayers&quot;: {
+      &quot;a_establish&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_07_plots_and_rumours/a_establish/nehemiah_act7_a_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_07_plots_and_rumours/a_establish/nehemiah_act7_a_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_07_plots_and_rumours/a_establish/nehemiah_act7_a_foreground.svg&quot;
+      },
+      &quot;b_core_action&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_07_plots_and_rumours/b_core_action/nehemiah_act7_b_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_07_plots_and_rumours/b_core_action/nehemiah_act7_b_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_07_plots_and_rumours/b_core_action/nehemiah_act7_b_foreground.svg&quot;
+      },
+      &quot;c_resolve&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_07_plots_and_rumours/c_resolve/nehemiah_act7_c_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_07_plots_and_rumours/c_resolve/nehemiah_act7_c_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_07_plots_and_rumours/c_resolve/nehemiah_act7_c_foreground.svg&quot;
+      }
+    },
+    &quot;materials&quot;: [
+      &quot;assets/materials/wall_brick-herringbone.svg&quot;,
+      &quot;assets/materials/stone-flagstone.svg&quot;
+    ],
+    &quot;svg&quot;: &quot;placeholder&quot;,
+    &quot;index&quot;: 6,
+    &quot;artFolder&quot;: &quot;assets/svg/act_07_plots_and_rumours&quot;
+  }
+}</pre></details><article data-review="Nehemiah:plots_and_rumours:plots_and_rumours_0"><header><h3>Page 1 · plots_and_rumours_0</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_07_plots_and_rumours/a_establish/nehemiah_act7_a_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_07_plots_and_rumours/a_establish/nehemiah_act7_a_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_07_plots_and_rumours/a_establish/nehemiah_act7_a_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_07_plots_and_rumours/a_establish/nehemiah_act7_a_background.svg"></div><figcaption>background<br>assets/svg/act_07_plots_and_rumours/a_establish/nehemiah_act7_a_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_07_plots_and_rumours/a_establish/nehemiah_act7_a_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_07_plots_and_rumours/a_establish/nehemiah_act7_a_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_07_plots_and_rumours/a_establish/nehemiah_act7_a_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_07_plots_and_rumours/a_establish/nehemiah_act7_a_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Recognise distractions designed to stop the work. <small>(fade)</small></p><p>Reference: Nehemiah 1–13</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;plots_and_rumours_0&quot;,
+  &quot;cite&quot;: &quot;Nehemiah 1–13&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;plots_and_rumours_0_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Recognise distractions designed to stop the work.&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Nehemiah:plots_and_rumours:plots_and_rumours_1"><header><h3>Page 2 · plots_and_rumours_1</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_07_plots_and_rumours/b_core_action/nehemiah_act7_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_07_plots_and_rumours/b_core_action/nehemiah_act7_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_07_plots_and_rumours/b_core_action/nehemiah_act7_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_07_plots_and_rumours/b_core_action/nehemiah_act7_b_background.svg"></div><figcaption>background<br>assets/svg/act_07_plots_and_rumours/b_core_action/nehemiah_act7_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_07_plots_and_rumours/b_core_action/nehemiah_act7_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_07_plots_and_rumours/b_core_action/nehemiah_act7_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_07_plots_and_rumours/b_core_action/nehemiah_act7_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_07_plots_and_rumours/b_core_action/nehemiah_act7_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Can prayerful planning rebuild both walls and communal justice? — Plots and Rumours is the next step in that question. <small>(fade)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;plots_and_rumours_1&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;plots_and_rumours_1_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Can prayerful planning rebuild both walls and communal justice? — Plots and Rumours is the next step in that question.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Nehemiah:plots_and_rumours:plots_and_rumours_2"><header><h3>Page 3 · plots_and_rumours_2</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Reuses an earlier layer set in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_07_plots_and_rumours/b_core_action/nehemiah_act7_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_07_plots_and_rumours/b_core_action/nehemiah_act7_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_07_plots_and_rumours/b_core_action/nehemiah_act7_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_07_plots_and_rumours/b_core_action/nehemiah_act7_b_background.svg"></div><figcaption>background<br>assets/svg/act_07_plots_and_rumours/b_core_action/nehemiah_act7_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_07_plots_and_rumours/b_core_action/nehemiah_act7_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_07_plots_and_rumours/b_core_action/nehemiah_act7_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_07_plots_and_rumours/b_core_action/nehemiah_act7_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_07_plots_and_rumours/b_core_action/nehemiah_act7_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">god:</span> The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment. <small>(bounce)</small></p><p class="text"><span class="speaker">god:</span> THE WORD STANDS <small>(bounce)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;plots_and_rumours_2&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;plots_and_rumours_2_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    },
+    {
+      &quot;id&quot;: &quot;plots_and_rumours_2_sfx&quot;,
+      &quot;type&quot;: &quot;sfx&quot;,
+      &quot;sfx&quot;: true,
+      &quot;text&quot;: &quot;THE WORD STANDS&quot;,
+      &quot;position&quot;: &quot;top-middle&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;sfx-impact&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 2
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Nehemiah:plots_and_rumours:plots_and_rumours_3"><header><h3>Page 4 · plots_and_rumours_3</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_07_plots_and_rumours/c_resolve/nehemiah_act7_c_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_07_plots_and_rumours/c_resolve/nehemiah_act7_c_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_07_plots_and_rumours/c_resolve/nehemiah_act7_c_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_07_plots_and_rumours/c_resolve/nehemiah_act7_c_background.svg"></div><figcaption>background<br>assets/svg/act_07_plots_and_rumours/c_resolve/nehemiah_act7_c_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_07_plots_and_rumours/c_resolve/nehemiah_act7_c_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_07_plots_and_rumours/c_resolve/nehemiah_act7_c_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_07_plots_and_rumours/c_resolve/nehemiah_act7_c_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_07_plots_and_rumours/c_resolve/nehemiah_act7_c_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite. <small>(fade)</small></p><p>Choice: Walk on with the lesson → The story keeps its shape and the player carries the reflection forward.</p><p>Choice: Rest here a moment → A pause does not change the outcome. It only lets the player breathe.</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;plots_and_rumours_3&quot;,
+  &quot;choices&quot;: [
+    {
+      &quot;label&quot;: &quot;Walk on with the lesson&quot;,
+      &quot;note&quot;: &quot;The story keeps its shape and the player carries the reflection forward.&quot;
+    },
+    {
+      &quot;label&quot;: &quot;Rest here a moment&quot;,
+      &quot;note&quot;: &quot;A pause does not change the outcome. It only lets the player breathe.&quot;
+    }
+  ],
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;plots_and_rumours_3_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><h2 id="ch8">8. Ch.8 · The Wall Completed</h2><p class="chapter">Chapter game: Close the final gap and set gatekeepers. · Manifest has no explicit game mapping; check runtime. Export audit: <strong>not-connected</strong> .</p><details><summary>Chapter extras / game plan</summary><pre>{
+  &quot;chapter&quot;: {
+    &quot;number&quot;: 8,
+    &quot;title&quot;: &quot;The Wall Completed&quot;,
+    &quot;game&quot;: &quot;Close the final gap and set gatekeepers.&quot;,
+    &quot;engine&quot;: &quot;tap-sequence&quot;
+  },
+  &quot;planned&quot;: {
+    &quot;chapter&quot;: 8,
+    &quot;id&quot;: &quot;the_wall_completed&quot;,
+    &quot;chapterTitle&quot;: &quot;The Wall Completed&quot;,
+    &quot;storyAction&quot;: &quot;Close the final gap and set gatekeepers.&quot;,
+    &quot;mechanic&quot;: &quot;faith-crafting&quot;,
+    &quot;title&quot;: &quot;Nehemiah: Built by Faith&quot;,
+    &quot;rules&quot;: &quot;Gather materials → select recipe ingredients → combine → use the finished objects in the story scene.&quot;,
+    &quot;source&quot;: &quot;local-crafting-examples&quot;,
+    &quot;status&quot;: &quot;planned&quot;,
+    &quot;success&quot;: &quot;Show Well done! and Chapter complete! with comic SFX; show “You can continue the story.” then Continue →.&quot;,
+    &quot;skip&quot;: &quot;Skip → continues the adventure without recording a game win.&quot;
+  },
+  &quot;exported&quot;: {
+    &quot;chapter&quot;: 8,
+    &quot;id&quot;: &quot;the_wall_completed&quot;,
+    &quot;title&quot;: &quot;Ch.8 · The Wall Completed&quot;,
+    &quot;status&quot;: &quot;not-connected&quot;,
+    &quot;kind&quot;: null,
+    &quot;source&quot;: &quot;Nehemiah/data/act8_the_wall_completed.json&quot;
+  },
+  &quot;act&quot;: {
+    &quot;id&quot;: &quot;the_wall_completed&quot;,
+    &quot;name&quot;: &quot;Ch.8 · The Wall Completed&quot;,
+    &quot;file&quot;: &quot;act8_the_wall_completed.json&quot;,
+    &quot;scene&quot;: &quot;the_wall_completed&quot;,
+    &quot;foreground&quot;: &quot;fg_the_wall_completed&quot;,
+    &quot;assetFolder&quot;: &quot;act_08_the_wall_completed&quot;,
+    &quot;assetStem&quot;: &quot;nehemiah_act8&quot;,
+    &quot;particle&quot;: &quot;dusk&quot;,
+    &quot;bg&quot;: &quot;radial-gradient(circle at 50% 30%, #1a0e08, #060402 65%)&quot;,
+    &quot;sceneLayers&quot;: {
+      &quot;a_establish&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_08_the_wall_completed/a_establish/nehemiah_act8_a_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_08_the_wall_completed/a_establish/nehemiah_act8_a_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_08_the_wall_completed/a_establish/nehemiah_act8_a_foreground.svg&quot;
+      },
+      &quot;b_core_action&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_08_the_wall_completed/b_core_action/nehemiah_act8_b_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_08_the_wall_completed/b_core_action/nehemiah_act8_b_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_08_the_wall_completed/b_core_action/nehemiah_act8_b_foreground.svg&quot;
+      },
+      &quot;c_resolve&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_08_the_wall_completed/c_resolve/nehemiah_act8_c_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_08_the_wall_completed/c_resolve/nehemiah_act8_c_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_08_the_wall_completed/c_resolve/nehemiah_act8_c_foreground.svg&quot;
+      }
+    },
+    &quot;materials&quot;: [
+      &quot;assets/materials/wall_brick-herringbone.svg&quot;,
+      &quot;assets/materials/stone-flagstone.svg&quot;
+    ],
+    &quot;svg&quot;: &quot;placeholder&quot;,
+    &quot;index&quot;: 7,
+    &quot;artFolder&quot;: &quot;assets/svg/act_08_the_wall_completed&quot;
+  }
+}</pre></details><article data-review="Nehemiah:the_wall_completed:the_wall_completed_0"><header><h3>Page 1 · the_wall_completed_0</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_08_the_wall_completed/a_establish/nehemiah_act8_a_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_08_the_wall_completed/a_establish/nehemiah_act8_a_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_08_the_wall_completed/a_establish/nehemiah_act8_a_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_08_the_wall_completed/a_establish/nehemiah_act8_a_background.svg"></div><figcaption>background<br>assets/svg/act_08_the_wall_completed/a_establish/nehemiah_act8_a_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_08_the_wall_completed/a_establish/nehemiah_act8_a_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_08_the_wall_completed/a_establish/nehemiah_act8_a_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_08_the_wall_completed/a_establish/nehemiah_act8_a_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_08_the_wall_completed/a_establish/nehemiah_act8_a_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Close the final gap and set gatekeepers. <small>(fade)</small></p><p>Reference: Nehemiah 1–13</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_wall_completed_0&quot;,
+  &quot;cite&quot;: &quot;Nehemiah 1–13&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_wall_completed_0_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Close the final gap and set gatekeepers.&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Nehemiah:the_wall_completed:the_wall_completed_1"><header><h3>Page 2 · the_wall_completed_1</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_08_the_wall_completed/b_core_action/nehemiah_act8_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_08_the_wall_completed/b_core_action/nehemiah_act8_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_08_the_wall_completed/b_core_action/nehemiah_act8_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_08_the_wall_completed/b_core_action/nehemiah_act8_b_background.svg"></div><figcaption>background<br>assets/svg/act_08_the_wall_completed/b_core_action/nehemiah_act8_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_08_the_wall_completed/b_core_action/nehemiah_act8_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_08_the_wall_completed/b_core_action/nehemiah_act8_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_08_the_wall_completed/b_core_action/nehemiah_act8_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_08_the_wall_completed/b_core_action/nehemiah_act8_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Can prayerful planning rebuild both walls and communal justice? — The Wall Completed is the next step in that question. <small>(fade)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_wall_completed_1&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_wall_completed_1_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Can prayerful planning rebuild both walls and communal justice? — The Wall Completed is the next step in that question.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Nehemiah:the_wall_completed:the_wall_completed_2"><header><h3>Page 3 · the_wall_completed_2</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Reuses an earlier layer set in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_08_the_wall_completed/b_core_action/nehemiah_act8_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_08_the_wall_completed/b_core_action/nehemiah_act8_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_08_the_wall_completed/b_core_action/nehemiah_act8_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_08_the_wall_completed/b_core_action/nehemiah_act8_b_background.svg"></div><figcaption>background<br>assets/svg/act_08_the_wall_completed/b_core_action/nehemiah_act8_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_08_the_wall_completed/b_core_action/nehemiah_act8_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_08_the_wall_completed/b_core_action/nehemiah_act8_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_08_the_wall_completed/b_core_action/nehemiah_act8_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_08_the_wall_completed/b_core_action/nehemiah_act8_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">god:</span> The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment. <small>(bounce)</small></p><p class="text"><span class="speaker">god:</span> THE WORD STANDS <small>(bounce)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_wall_completed_2&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_wall_completed_2_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    },
+    {
+      &quot;id&quot;: &quot;the_wall_completed_2_sfx&quot;,
+      &quot;type&quot;: &quot;sfx&quot;,
+      &quot;sfx&quot;: true,
+      &quot;text&quot;: &quot;THE WORD STANDS&quot;,
+      &quot;position&quot;: &quot;top-middle&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;sfx-impact&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 2
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Nehemiah:the_wall_completed:the_wall_completed_3"><header><h3>Page 4 · the_wall_completed_3</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_08_the_wall_completed/c_resolve/nehemiah_act8_c_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_08_the_wall_completed/c_resolve/nehemiah_act8_c_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_08_the_wall_completed/c_resolve/nehemiah_act8_c_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_08_the_wall_completed/c_resolve/nehemiah_act8_c_background.svg"></div><figcaption>background<br>assets/svg/act_08_the_wall_completed/c_resolve/nehemiah_act8_c_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_08_the_wall_completed/c_resolve/nehemiah_act8_c_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_08_the_wall_completed/c_resolve/nehemiah_act8_c_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_08_the_wall_completed/c_resolve/nehemiah_act8_c_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_08_the_wall_completed/c_resolve/nehemiah_act8_c_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite. <small>(fade)</small></p><p>Choice: Walk on with the lesson → The story keeps its shape and the player carries the reflection forward.</p><p>Choice: Rest here a moment → A pause does not change the outcome. It only lets the player breathe.</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_wall_completed_3&quot;,
+  &quot;choices&quot;: [
+    {
+      &quot;label&quot;: &quot;Walk on with the lesson&quot;,
+      &quot;note&quot;: &quot;The story keeps its shape and the player carries the reflection forward.&quot;
+    },
+    {
+      &quot;label&quot;: &quot;Rest here a moment&quot;,
+      &quot;note&quot;: &quot;A pause does not change the outcome. It only lets the player breathe.&quot;
+    }
+  ],
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_wall_completed_3_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><h2 id="ch9">9. Ch.9 · The Book Read</h2><p class="chapter">Chapter game: Rebuild the platform and help the people understand. · Manifest has no explicit game mapping; check runtime. Export audit: <strong>not-connected</strong> .</p><details><summary>Chapter extras / game plan</summary><pre>{
+  &quot;chapter&quot;: {
+    &quot;number&quot;: 9,
+    &quot;title&quot;: &quot;The Book Read&quot;,
+    &quot;game&quot;: &quot;Rebuild the platform and help the people understand.&quot;,
+    &quot;engine&quot;: &quot;fit-pieces&quot;
+  },
+  &quot;planned&quot;: {
+    &quot;chapter&quot;: 9,
+    &quot;id&quot;: &quot;the_book_read&quot;,
+    &quot;chapterTitle&quot;: &quot;The Book Read&quot;,
+    &quot;storyAction&quot;: &quot;Rebuild the platform and help the people understand.&quot;,
+    &quot;mechanic&quot;: &quot;picture&quot;,
+    &quot;title&quot;: &quot;The Book Read — Nonogram adaptation&quot;,
+    &quot;rules&quot;: &quot;Fill a small picture grid from row and column clues; provide a reveal-one-cell hint.&quot;,
+    &quot;source&quot;: &quot;https://github.com/he-is-talha/html-css-javascript-games/tree/main/49-Nonogram-Game&quot;,
+    &quot;status&quot;: &quot;planned&quot;,
+    &quot;success&quot;: &quot;Show Well done! and Chapter complete! with comic SFX; show “You can continue the story.” then Continue →.&quot;,
+    &quot;skip&quot;: &quot;Skip → continues the adventure without recording a game win.&quot;
+  },
+  &quot;exported&quot;: {
+    &quot;chapter&quot;: 9,
+    &quot;id&quot;: &quot;the_book_read&quot;,
+    &quot;title&quot;: &quot;Ch.9 · The Book Read&quot;,
+    &quot;status&quot;: &quot;not-connected&quot;,
+    &quot;kind&quot;: null,
+    &quot;source&quot;: &quot;Nehemiah/data/act9_the_book_read.json&quot;
+  },
+  &quot;act&quot;: {
+    &quot;id&quot;: &quot;the_book_read&quot;,
+    &quot;name&quot;: &quot;Ch.9 · The Book Read&quot;,
+    &quot;file&quot;: &quot;act9_the_book_read.json&quot;,
+    &quot;scene&quot;: &quot;the_book_read&quot;,
+    &quot;foreground&quot;: &quot;fg_the_book_read&quot;,
+    &quot;assetFolder&quot;: &quot;act_09_the_book_read&quot;,
+    &quot;assetStem&quot;: &quot;nehemiah_act9&quot;,
+    &quot;particle&quot;: &quot;ember&quot;,
+    &quot;bg&quot;: &quot;radial-gradient(circle at 50% 30%, #241a10, #060402 65%)&quot;,
+    &quot;sceneLayers&quot;: {
+      &quot;a_establish&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_09_the_book_read/a_establish/nehemiah_act9_a_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_09_the_book_read/a_establish/nehemiah_act9_a_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_09_the_book_read/a_establish/nehemiah_act9_a_foreground.svg&quot;
+      },
+      &quot;b_core_action&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_09_the_book_read/b_core_action/nehemiah_act9_b_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_09_the_book_read/b_core_action/nehemiah_act9_b_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_09_the_book_read/b_core_action/nehemiah_act9_b_foreground.svg&quot;
+      },
+      &quot;c_resolve&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_09_the_book_read/c_resolve/nehemiah_act9_c_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_09_the_book_read/c_resolve/nehemiah_act9_c_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_09_the_book_read/c_resolve/nehemiah_act9_c_foreground.svg&quot;
+      }
+    },
+    &quot;materials&quot;: [
+      &quot;assets/materials/wall_brick-herringbone.svg&quot;,
+      &quot;assets/materials/stone-flagstone.svg&quot;,
+      &quot;assets/materials/wood_oak-planks3.svg&quot;
+    ],
+    &quot;svg&quot;: &quot;placeholder&quot;,
+    &quot;index&quot;: 8,
+    &quot;artFolder&quot;: &quot;assets/svg/act_09_the_book_read&quot;
+  }
+}</pre></details><article data-review="Nehemiah:the_book_read:the_book_read_0"><header><h3>Page 1 · the_book_read_0</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_09_the_book_read/a_establish/nehemiah_act9_a_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_09_the_book_read/a_establish/nehemiah_act9_a_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_09_the_book_read/a_establish/nehemiah_act9_a_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_09_the_book_read/a_establish/nehemiah_act9_a_background.svg"></div><figcaption>background<br>assets/svg/act_09_the_book_read/a_establish/nehemiah_act9_a_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_09_the_book_read/a_establish/nehemiah_act9_a_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_09_the_book_read/a_establish/nehemiah_act9_a_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_09_the_book_read/a_establish/nehemiah_act9_a_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_09_the_book_read/a_establish/nehemiah_act9_a_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Rebuild the platform and help the people understand. <small>(fade)</small></p><p>Reference: Nehemiah 1–13</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_book_read_0&quot;,
+  &quot;cite&quot;: &quot;Nehemiah 1–13&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_book_read_0_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Rebuild the platform and help the people understand.&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Nehemiah:the_book_read:the_book_read_1"><header><h3>Page 2 · the_book_read_1</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_09_the_book_read/b_core_action/nehemiah_act9_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_09_the_book_read/b_core_action/nehemiah_act9_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_09_the_book_read/b_core_action/nehemiah_act9_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_09_the_book_read/b_core_action/nehemiah_act9_b_background.svg"></div><figcaption>background<br>assets/svg/act_09_the_book_read/b_core_action/nehemiah_act9_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_09_the_book_read/b_core_action/nehemiah_act9_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_09_the_book_read/b_core_action/nehemiah_act9_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_09_the_book_read/b_core_action/nehemiah_act9_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_09_the_book_read/b_core_action/nehemiah_act9_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Can prayerful planning rebuild both walls and communal justice? — The Book Read is the next step in that question. <small>(fade)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_book_read_1&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_book_read_1_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Can prayerful planning rebuild both walls and communal justice? — The Book Read is the next step in that question.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Nehemiah:the_book_read:the_book_read_2"><header><h3>Page 3 · the_book_read_2</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Reuses an earlier layer set in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_09_the_book_read/b_core_action/nehemiah_act9_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_09_the_book_read/b_core_action/nehemiah_act9_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_09_the_book_read/b_core_action/nehemiah_act9_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_09_the_book_read/b_core_action/nehemiah_act9_b_background.svg"></div><figcaption>background<br>assets/svg/act_09_the_book_read/b_core_action/nehemiah_act9_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_09_the_book_read/b_core_action/nehemiah_act9_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_09_the_book_read/b_core_action/nehemiah_act9_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_09_the_book_read/b_core_action/nehemiah_act9_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_09_the_book_read/b_core_action/nehemiah_act9_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">god:</span> The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment. <small>(bounce)</small></p><p class="text"><span class="speaker">god:</span> THE WORD STANDS <small>(bounce)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_book_read_2&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_book_read_2_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    },
+    {
+      &quot;id&quot;: &quot;the_book_read_2_sfx&quot;,
+      &quot;type&quot;: &quot;sfx&quot;,
+      &quot;sfx&quot;: true,
+      &quot;text&quot;: &quot;THE WORD STANDS&quot;,
+      &quot;position&quot;: &quot;top-middle&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;sfx-impact&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 2
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Nehemiah:the_book_read:the_book_read_3"><header><h3>Page 4 · the_book_read_3</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_09_the_book_read/c_resolve/nehemiah_act9_c_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_09_the_book_read/c_resolve/nehemiah_act9_c_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_09_the_book_read/c_resolve/nehemiah_act9_c_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_09_the_book_read/c_resolve/nehemiah_act9_c_background.svg"></div><figcaption>background<br>assets/svg/act_09_the_book_read/c_resolve/nehemiah_act9_c_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_09_the_book_read/c_resolve/nehemiah_act9_c_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_09_the_book_read/c_resolve/nehemiah_act9_c_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_09_the_book_read/c_resolve/nehemiah_act9_c_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_09_the_book_read/c_resolve/nehemiah_act9_c_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite. <small>(fade)</small></p><p>Choice: Walk on with the lesson → The story keeps its shape and the player carries the reflection forward.</p><p>Choice: Rest here a moment → A pause does not change the outcome. It only lets the player breathe.</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_book_read_3&quot;,
+  &quot;choices&quot;: [
+    {
+      &quot;label&quot;: &quot;Walk on with the lesson&quot;,
+      &quot;note&quot;: &quot;The story keeps its shape and the player carries the reflection forward.&quot;
+    },
+    {
+      &quot;label&quot;: &quot;Rest here a moment&quot;,
+      &quot;note&quot;: &quot;A pause does not change the outcome. It only lets the player breathe.&quot;
+    }
+  ],
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_book_read_3_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><h2 id="ch10">10. Ch.10 · Reform</h2><p class="chapter">Chapter game: Inspect storerooms and restore shared commitments. · Manifest has no explicit game mapping; check runtime. Export audit: <strong>not-connected</strong> .</p><details><summary>Chapter extras / game plan</summary><pre>{
+  &quot;chapter&quot;: {
+    &quot;number&quot;: 10,
+    &quot;title&quot;: &quot;Reform&quot;,
+    &quot;game&quot;: &quot;Inspect storerooms and restore shared commitments.&quot;,
+    &quot;engine&quot;: &quot;keep-balance&quot;
+  },
+  &quot;planned&quot;: {
+    &quot;chapter&quot;: 10,
+    &quot;id&quot;: &quot;reform&quot;,
+    &quot;chapterTitle&quot;: &quot;Reform&quot;,
+    &quot;storyAction&quot;: &quot;Inspect storerooms and restore shared commitments.&quot;,
+    &quot;mechanic&quot;: &quot;order&quot;,
+    &quot;title&quot;: &quot;Reform — Sliding Puzzle adaptation&quot;,
+    &quot;rules&quot;: &quot;Slide illustrated tiles into the story order; allow an easy reset and step hint.&quot;,
+    &quot;source&quot;: &quot;https://github.com/he-is-talha/html-css-javascript-games/tree/main/37-Sliding-Puzzle-Game&quot;,
+    &quot;status&quot;: &quot;planned&quot;,
+    &quot;success&quot;: &quot;Show Well done! and Chapter complete! with comic SFX; show “You can continue the story.” then Continue →.&quot;,
+    &quot;skip&quot;: &quot;Skip → continues the adventure without recording a game win.&quot;
+  },
+  &quot;exported&quot;: {
+    &quot;chapter&quot;: 10,
+    &quot;id&quot;: &quot;reform&quot;,
+    &quot;title&quot;: &quot;Ch.10 · Reform&quot;,
+    &quot;status&quot;: &quot;not-connected&quot;,
+    &quot;kind&quot;: null,
+    &quot;source&quot;: &quot;Nehemiah/data/act10_reform.json&quot;
+  },
+  &quot;act&quot;: {
+    &quot;id&quot;: &quot;reform&quot;,
+    &quot;name&quot;: &quot;Ch.10 · Reform&quot;,
+    &quot;file&quot;: &quot;act10_reform.json&quot;,
+    &quot;scene&quot;: &quot;reform&quot;,
+    &quot;foreground&quot;: &quot;fg_reform&quot;,
+    &quot;assetFolder&quot;: &quot;act_10_reform&quot;,
+    &quot;assetStem&quot;: &quot;nehemiah_act10&quot;,
+    &quot;particle&quot;: &quot;dawn&quot;,
+    &quot;bg&quot;: &quot;radial-gradient(circle at 50% 30%, #2d1a0e, #060402 65%)&quot;,
+    &quot;sceneLayers&quot;: {
+      &quot;a_establish&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_10_reform/a_establish/nehemiah_act10_a_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_10_reform/a_establish/nehemiah_act10_a_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_10_reform/a_establish/nehemiah_act10_a_foreground.svg&quot;
+      },
+      &quot;b_core_action&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_10_reform/b_core_action/nehemiah_act10_b_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_10_reform/b_core_action/nehemiah_act10_b_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_10_reform/b_core_action/nehemiah_act10_b_foreground.svg&quot;
+      },
+      &quot;c_resolve&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_10_reform/c_resolve/nehemiah_act10_c_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_10_reform/c_resolve/nehemiah_act10_c_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_10_reform/c_resolve/nehemiah_act10_c_foreground.svg&quot;
+      }
+    },
+    &quot;materials&quot;: [
+      &quot;assets/materials/wall_brick-herringbone.svg&quot;,
+      &quot;assets/materials/stone-flagstone.svg&quot;
+    ],
+    &quot;svg&quot;: &quot;placeholder&quot;,
+    &quot;index&quot;: 9,
+    &quot;artFolder&quot;: &quot;assets/svg/act_10_reform&quot;
+  }
+}</pre></details><article data-review="Nehemiah:reform:reform_0"><header><h3>Page 1 · reform_0</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_10_reform/a_establish/nehemiah_act10_a_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_10_reform/a_establish/nehemiah_act10_a_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_10_reform/a_establish/nehemiah_act10_a_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_10_reform/a_establish/nehemiah_act10_a_background.svg"></div><figcaption>background<br>assets/svg/act_10_reform/a_establish/nehemiah_act10_a_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_10_reform/a_establish/nehemiah_act10_a_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_10_reform/a_establish/nehemiah_act10_a_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_10_reform/a_establish/nehemiah_act10_a_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_10_reform/a_establish/nehemiah_act10_a_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Inspect storerooms and restore shared commitments. <small>(fade)</small></p><p>Reference: Nehemiah 1–13</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;reform_0&quot;,
+  &quot;cite&quot;: &quot;Nehemiah 1–13&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;reform_0_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Inspect storerooms and restore shared commitments.&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Nehemiah:reform:reform_1"><header><h3>Page 2 · reform_1</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_10_reform/b_core_action/nehemiah_act10_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_10_reform/b_core_action/nehemiah_act10_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_10_reform/b_core_action/nehemiah_act10_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_10_reform/b_core_action/nehemiah_act10_b_background.svg"></div><figcaption>background<br>assets/svg/act_10_reform/b_core_action/nehemiah_act10_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_10_reform/b_core_action/nehemiah_act10_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_10_reform/b_core_action/nehemiah_act10_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_10_reform/b_core_action/nehemiah_act10_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_10_reform/b_core_action/nehemiah_act10_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Can prayerful planning rebuild both walls and communal justice? — Reform is the next step in that question. <small>(fade)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;reform_1&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;reform_1_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Can prayerful planning rebuild both walls and communal justice? — Reform is the next step in that question.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Nehemiah:reform:reform_2"><header><h3>Page 3 · reform_2</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Reuses an earlier layer set in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_10_reform/b_core_action/nehemiah_act10_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_10_reform/b_core_action/nehemiah_act10_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_10_reform/b_core_action/nehemiah_act10_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_10_reform/b_core_action/nehemiah_act10_b_background.svg"></div><figcaption>background<br>assets/svg/act_10_reform/b_core_action/nehemiah_act10_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_10_reform/b_core_action/nehemiah_act10_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_10_reform/b_core_action/nehemiah_act10_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_10_reform/b_core_action/nehemiah_act10_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_10_reform/b_core_action/nehemiah_act10_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">god:</span> The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment. <small>(bounce)</small></p><p class="text"><span class="speaker">god:</span> THE WORD STANDS <small>(bounce)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;reform_2&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;reform_2_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    },
+    {
+      &quot;id&quot;: &quot;reform_2_sfx&quot;,
+      &quot;type&quot;: &quot;sfx&quot;,
+      &quot;sfx&quot;: true,
+      &quot;text&quot;: &quot;THE WORD STANDS&quot;,
+      &quot;position&quot;: &quot;top-middle&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;sfx-impact&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 2
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Nehemiah:reform:reform_3"><header><h3>Page 4 · reform_3</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_10_reform/c_resolve/nehemiah_act10_c_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_10_reform/c_resolve/nehemiah_act10_c_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_10_reform/c_resolve/nehemiah_act10_c_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_10_reform/c_resolve/nehemiah_act10_c_background.svg"></div><figcaption>background<br>assets/svg/act_10_reform/c_resolve/nehemiah_act10_c_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_10_reform/c_resolve/nehemiah_act10_c_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_10_reform/c_resolve/nehemiah_act10_c_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_10_reform/c_resolve/nehemiah_act10_c_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_10_reform/c_resolve/nehemiah_act10_c_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite. <small>(fade)</small></p><p>Choice: Walk on with the lesson → The story keeps its shape and the player carries the reflection forward.</p><p>Choice: Rest here a moment → A pause does not change the outcome. It only lets the player breathe.</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;reform_3&quot;,
+  &quot;choices&quot;: [
+    {
+      &quot;label&quot;: &quot;Walk on with the lesson&quot;,
+      &quot;note&quot;: &quot;The story keeps its shape and the player carries the reflection forward.&quot;
+    },
+    {
+      &quot;label&quot;: &quot;Rest here a moment&quot;,
+      &quot;note&quot;: &quot;A pause does not change the outcome. It only lets the player breathe.&quot;
+    }
+  ],
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;reform_3_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article></main><script>document.querySelectorAll('[data-review]').forEach(el=>{const key='bible-qa:'+el.dataset.review,s=el.querySelector('select'),t=el.querySelector('textarea');try{const v=JSON.parse(localStorage.getItem(key)||'null');if(v){s.value=v.status;t.value=v.notes}}catch{};for(const field of [s,t])field.addEventListener('input',()=>{try{localStorage.setItem(key,JSON.stringify({status:s.value,notes:t.value}))}catch{}})});document.querySelector('#exportNotes').addEventListener('click',()=>{const reviews=[...document.querySelectorAll('[data-review]')].map(el=>({page:el.dataset.review,status:el.querySelector('select').value,notes:el.querySelector('textarea').value})).filter(r=>r.status!=='Not reviewed'||r.notes);const url=URL.createObjectURL(new Blob([JSON.stringify(reviews,null,2)],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download='story-review-notes.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)})</script></html>

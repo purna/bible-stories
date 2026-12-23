@@ -1,0 +1,2008 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Jacob QA</title><style>*{box-sizing:border-box}body{font:16px/1.55 system-ui,sans-serif;color:#28313c;background:#f3f1eb;margin:0}main{max-width:1320px;margin:auto;padding:24px}a{color:#155d86}h1,h2,h3{line-height:1.2}h1{font-size:2rem}h2{border-bottom:2px solid #c8b99b;padding-bottom:.5rem;margin-top:2rem}article{background:white;border:1px solid #dbd6c9;border-radius:12px;padding:18px;margin:16px 0;break-inside:avoid}header{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}header h3{margin:0}.stats{display:flex;flex-wrap:wrap;gap:10px}.stat{background:#e5e9e3;border-radius:8px;padding:8px 12px}.warn{color:#8a4016;font-weight:650}.ok{color:#286540}figure{margin:0;min-width:0}figcaption{font-size:.8rem;overflow-wrap:anywhere;margin-top:5px}img{width:100%;display:block;aspect-ratio:16/9;object-fit:contain;background:transparent}.layers{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.layer,.composite{background:repeating-conic-gradient(#deddd6 0% 25%,#f5f4ee 0% 50%) 50%/20px 20px;border:1px solid #ddd;border-radius:6px;overflow:hidden}.composite{position:relative;aspect-ratio:16/9;max-width:800px;margin:12px auto}.composite img{position:absolute;inset:0;height:100%;object-fit:contain}.missing{display:grid;place-items:center;aspect-ratio:16/9;color:#8a4016}.panel{display:grid;grid-template-columns:1fr 1fr;gap:20px}.text{font-size:1.08rem}.speaker{font-weight:bold;color:#595044}details{margin:10px 0}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px;background:#f3f4f4;padding:10px}textarea{width:100%;min-height:70px;padding:8px;font:inherit}select,button{padding:8px;font:inherit}table{border-collapse:collapse;width:100%}td,th{padding:8px;text-align:left;border-bottom:1px solid #d9d5ca}audio{width:100%;max-width:350px}nav{display:flex;flex-wrap:wrap;gap:12px}.chapter{font-size:.9rem;color:#545b60}@media(max-width:780px){main{padding:12px}.panel{grid-template-columns:1fr}.layers{grid-template-columns:1fr 1fr 1fr}.table-wrap{overflow:auto}}@media print{textarea,select,button,nav{display:none}body{background:white}article{border:1px solid #bbb}}</style><main><nav><a href="../../__docs/story-qa/index.html">All stories</a><a href="../index.html">Play story</a></nav><h1>Jacob — story QA</h1><p>Live comic data, not the design plan. Review text for ages 6–12 (audience 6–16), Scripture faithfulness, animation and visual composition. A present asset is not necessarily finished artwork. Notes and review status are stored locally in this browser.</p><p><button type="button" id="exportNotes">Export review notes</button></p><p>Story reference: Genesis 25–50</p><nav><a href="#ch1">Ch. 1</a><a href="#ch2">Ch. 2</a><a href="#ch3">Ch. 3</a><a href="#ch4">Ch. 4</a><a href="#ch5">Ch. 5</a><a href="#ch6">Ch. 6</a><a href="#ch7">Ch. 7</a><a href="#ch8">Ch. 8</a><a href="#ch9">Ch. 9</a><a href="#ch10">Ch. 10</a></nav><h2 id="ch1">1. Ch.1 · The Birthright</h2><p class="chapter">Chapter game: Weigh hunger against a lasting inheritance. · Manifest has no explicit game mapping; check runtime. Export audit: <strong>not-connected</strong> .</p><details><summary>Chapter extras / game plan</summary><pre>{
+  &quot;chapter&quot;: {
+    &quot;number&quot;: 1,
+    &quot;title&quot;: &quot;The Birthright&quot;,
+    &quot;game&quot;: &quot;Weigh hunger against a lasting inheritance.&quot;,
+    &quot;engine&quot;: &quot;look-closely&quot;
+  },
+  &quot;planned&quot;: {
+    &quot;chapter&quot;: 1,
+    &quot;id&quot;: &quot;the_birthright&quot;,
+    &quot;chapterTitle&quot;: &quot;The Birthright&quot;,
+    &quot;storyAction&quot;: &quot;Weigh hunger against a lasting inheritance.&quot;,
+    &quot;mechanic&quot;: &quot;memory&quot;,
+    &quot;title&quot;: &quot;The Birthright — Memory cards adaptation&quot;,
+    &quot;rules&quot;: &quot;Reveal pairs of illustrated story objects; matched pairs stay visible.&quot;,
+    &quot;source&quot;: &quot;https://github.com/he-is-talha/html-css-javascript-games/tree/main/22-Memory-Card-Game&quot;,
+    &quot;status&quot;: &quot;planned&quot;,
+    &quot;success&quot;: &quot;Show Well done! and Chapter complete! with comic SFX; show “You can continue the story.” then Continue →.&quot;,
+    &quot;skip&quot;: &quot;Skip → continues the adventure without recording a game win.&quot;
+  },
+  &quot;exported&quot;: {
+    &quot;chapter&quot;: 1,
+    &quot;id&quot;: &quot;the_birthright&quot;,
+    &quot;title&quot;: &quot;Ch.1 · The Birthright&quot;,
+    &quot;status&quot;: &quot;not-connected&quot;,
+    &quot;kind&quot;: null,
+    &quot;source&quot;: &quot;Jacob/data/act1_the_birthright.json&quot;
+  },
+  &quot;act&quot;: {
+    &quot;id&quot;: &quot;the_birthright&quot;,
+    &quot;name&quot;: &quot;Ch.1 · The Birthright&quot;,
+    &quot;file&quot;: &quot;act1_the_birthright.json&quot;,
+    &quot;scene&quot;: &quot;the_birthright&quot;,
+    &quot;foreground&quot;: &quot;fg_the_birthright&quot;,
+    &quot;assetFolder&quot;: &quot;act_01_the_birthright&quot;,
+    &quot;assetStem&quot;: &quot;jacob_act1&quot;,
+    &quot;particle&quot;: &quot;dawn&quot;,
+    &quot;bg&quot;: &quot;radial-gradient(circle at 50% 30%, #1a2a1a, #060402 65%)&quot;,
+    &quot;sceneLayers&quot;: {
+      &quot;a_establish&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_01_the_birthright/a_establish/jacob_act1_a_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_01_the_birthright/a_establish/jacob_act1_a_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_01_the_birthright/a_establish/jacob_act1_a_foreground.svg&quot;
+      },
+      &quot;b_core_action&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_01_the_birthright/b_core_action/jacob_act1_b_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_01_the_birthright/b_core_action/jacob_act1_b_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_01_the_birthright/b_core_action/jacob_act1_b_foreground.svg&quot;
+      },
+      &quot;c_resolve&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_01_the_birthright/c_resolve/jacob_act1_c_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_01_the_birthright/c_resolve/jacob_act1_c_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_01_the_birthright/c_resolve/jacob_act1_c_foreground.svg&quot;
+      }
+    },
+    &quot;materials&quot;: [
+      &quot;assets/materials/desert_sand-dunes.svg&quot;,
+      &quot;assets/materials/wood_oak-planks3.svg&quot;,
+      &quot;assets/materials/grass-tufts.svg&quot;
+    ],
+    &quot;svg&quot;: &quot;placeholder&quot;,
+    &quot;index&quot;: 0,
+    &quot;artFolder&quot;: &quot;assets/svg/act_01_the_birthright&quot;
+  }
+}</pre></details><article data-review="Jacob:the_birthright:the_birthright_0"><header><h3>Page 1 · the_birthright_0</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_01_the_birthright/a_establish/jacob_act1_a_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_01_the_birthright/a_establish/jacob_act1_a_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_01_the_birthright/a_establish/jacob_act1_a_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_01_the_birthright/a_establish/jacob_act1_a_background.svg"></div><figcaption>background<br>assets/svg/act_01_the_birthright/a_establish/jacob_act1_a_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_01_the_birthright/a_establish/jacob_act1_a_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_01_the_birthright/a_establish/jacob_act1_a_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_01_the_birthright/a_establish/jacob_act1_a_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_01_the_birthright/a_establish/jacob_act1_a_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Weigh hunger against a lasting inheritance. <small>(fade)</small></p><p>Reference: Genesis 25–50</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_birthright_0&quot;,
+  &quot;cite&quot;: &quot;Genesis 25–50&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_birthright_0_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Weigh hunger against a lasting inheritance.&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Jacob:the_birthright:the_birthright_1"><header><h3>Page 2 · the_birthright_1</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_01_the_birthright/b_core_action/jacob_act1_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_01_the_birthright/b_core_action/jacob_act1_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_01_the_birthright/b_core_action/jacob_act1_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_01_the_birthright/b_core_action/jacob_act1_b_background.svg"></div><figcaption>background<br>assets/svg/act_01_the_birthright/b_core_action/jacob_act1_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_01_the_birthright/b_core_action/jacob_act1_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_01_the_birthright/b_core_action/jacob_act1_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_01_the_birthright/b_core_action/jacob_act1_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_01_the_birthright/b_core_action/jacob_act1_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Can a grasping deceiver become someone who receives blessing without stealing it? — The Birthright is the next step in that question. <small>(fade)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_birthright_1&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_birthright_1_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Can a grasping deceiver become someone who receives blessing without stealing it? — The Birthright is the next step in that question.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Jacob:the_birthright:the_birthright_2"><header><h3>Page 3 · the_birthright_2</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Reuses an earlier layer set in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_01_the_birthright/b_core_action/jacob_act1_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_01_the_birthright/b_core_action/jacob_act1_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_01_the_birthright/b_core_action/jacob_act1_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_01_the_birthright/b_core_action/jacob_act1_b_background.svg"></div><figcaption>background<br>assets/svg/act_01_the_birthright/b_core_action/jacob_act1_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_01_the_birthright/b_core_action/jacob_act1_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_01_the_birthright/b_core_action/jacob_act1_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_01_the_birthright/b_core_action/jacob_act1_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_01_the_birthright/b_core_action/jacob_act1_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">god:</span> The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment. <small>(bounce)</small></p><p class="text"><span class="speaker">god:</span> THE WORD STANDS <small>(bounce)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_birthright_2&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_birthright_2_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    },
+    {
+      &quot;id&quot;: &quot;the_birthright_2_sfx&quot;,
+      &quot;type&quot;: &quot;sfx&quot;,
+      &quot;sfx&quot;: true,
+      &quot;text&quot;: &quot;THE WORD STANDS&quot;,
+      &quot;position&quot;: &quot;top-middle&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;sfx-impact&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 2
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Jacob:the_birthright:the_birthright_3"><header><h3>Page 4 · the_birthright_3</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_01_the_birthright/c_resolve/jacob_act1_c_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_01_the_birthright/c_resolve/jacob_act1_c_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_01_the_birthright/c_resolve/jacob_act1_c_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_01_the_birthright/c_resolve/jacob_act1_c_background.svg"></div><figcaption>background<br>assets/svg/act_01_the_birthright/c_resolve/jacob_act1_c_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_01_the_birthright/c_resolve/jacob_act1_c_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_01_the_birthright/c_resolve/jacob_act1_c_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_01_the_birthright/c_resolve/jacob_act1_c_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_01_the_birthright/c_resolve/jacob_act1_c_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite. <small>(fade)</small></p><p>Choice: Walk on with the lesson → The story keeps its shape and the player carries the reflection forward.</p><p>Choice: Rest here a moment → A pause does not change the outcome. It only lets the player breathe.</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_birthright_3&quot;,
+  &quot;choices&quot;: [
+    {
+      &quot;label&quot;: &quot;Walk on with the lesson&quot;,
+      &quot;note&quot;: &quot;The story keeps its shape and the player carries the reflection forward.&quot;
+    },
+    {
+      &quot;label&quot;: &quot;Rest here a moment&quot;,
+      &quot;note&quot;: &quot;A pause does not change the outcome. It only lets the player breathe.&quot;
+    }
+  ],
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_birthright_3_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><h2 id="ch2">2. Ch.2 · The Stolen Blessing</h2><p class="chapter">Chapter game: Assemble the disguise, then witness its cost. · Manifest has no explicit game mapping; check runtime. Export audit: <strong>not-connected</strong> .</p><details><summary>Chapter extras / game plan</summary><pre>{
+  &quot;chapter&quot;: {
+    &quot;number&quot;: 2,
+    &quot;title&quot;: &quot;The Stolen Blessing&quot;,
+    &quot;game&quot;: &quot;Assemble the disguise, then witness its cost.&quot;,
+    &quot;engine&quot;: &quot;fit-pieces&quot;
+  },
+  &quot;planned&quot;: {
+    &quot;chapter&quot;: 2,
+    &quot;id&quot;: &quot;the_stolen_blessing&quot;,
+    &quot;chapterTitle&quot;: &quot;The Stolen Blessing&quot;,
+    &quot;storyAction&quot;: &quot;Assemble the disguise, then witness its cost.&quot;,
+    &quot;mechanic&quot;: &quot;sequence&quot;,
+    &quot;title&quot;: &quot;The Stolen Blessing — Simon Says adaptation&quot;,
+    &quot;rules&quot;: &quot;Repeat a short visual signal sequence; add one signal after each round.&quot;,
+    &quot;source&quot;: &quot;https://github.com/he-is-talha/html-css-javascript-games/tree/main/36-Simon-Says-Game&quot;,
+    &quot;status&quot;: &quot;planned&quot;,
+    &quot;success&quot;: &quot;Show Well done! and Chapter complete! with comic SFX; show “You can continue the story.” then Continue →.&quot;,
+    &quot;skip&quot;: &quot;Skip → continues the adventure without recording a game win.&quot;
+  },
+  &quot;exported&quot;: {
+    &quot;chapter&quot;: 2,
+    &quot;id&quot;: &quot;the_stolen_blessing&quot;,
+    &quot;title&quot;: &quot;Ch.2 · The Stolen Blessing&quot;,
+    &quot;status&quot;: &quot;not-connected&quot;,
+    &quot;kind&quot;: null,
+    &quot;source&quot;: &quot;Jacob/data/act2_the_stolen_blessing.json&quot;
+  },
+  &quot;act&quot;: {
+    &quot;id&quot;: &quot;the_stolen_blessing&quot;,
+    &quot;name&quot;: &quot;Ch.2 · The Stolen Blessing&quot;,
+    &quot;file&quot;: &quot;act2_the_stolen_blessing.json&quot;,
+    &quot;scene&quot;: &quot;the_stolen_blessing&quot;,
+    &quot;foreground&quot;: &quot;fg_the_stolen_blessing&quot;,
+    &quot;assetFolder&quot;: &quot;act_02_the_stolen_blessing&quot;,
+    &quot;assetStem&quot;: &quot;jacob_act2&quot;,
+    &quot;particle&quot;: &quot;dusk&quot;,
+    &quot;bg&quot;: &quot;radial-gradient(circle at 50% 30%, #2d1a0e, #060402 65%)&quot;,
+    &quot;sceneLayers&quot;: {
+      &quot;a_establish&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_02_the_stolen_blessing/a_establish/jacob_act2_a_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_02_the_stolen_blessing/a_establish/jacob_act2_a_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_02_the_stolen_blessing/a_establish/jacob_act2_a_foreground.svg&quot;
+      },
+      &quot;b_core_action&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_02_the_stolen_blessing/b_core_action/jacob_act2_b_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_02_the_stolen_blessing/b_core_action/jacob_act2_b_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_02_the_stolen_blessing/b_core_action/jacob_act2_b_foreground.svg&quot;
+      },
+      &quot;c_resolve&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_02_the_stolen_blessing/c_resolve/jacob_act2_c_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_02_the_stolen_blessing/c_resolve/jacob_act2_c_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_02_the_stolen_blessing/c_resolve/jacob_act2_c_foreground.svg&quot;
+      }
+    },
+    &quot;materials&quot;: [
+      &quot;assets/materials/wood_oak-planks3.svg&quot;,
+      &quot;assets/materials/fabric_weave-basket.svg&quot;,
+      &quot;assets/materials/grass-tufts.svg&quot;
+    ],
+    &quot;svg&quot;: &quot;placeholder&quot;,
+    &quot;index&quot;: 1,
+    &quot;artFolder&quot;: &quot;assets/svg/act_02_the_stolen_blessing&quot;
+  }
+}</pre></details><article data-review="Jacob:the_stolen_blessing:the_stolen_blessing_0"><header><h3>Page 1 · the_stolen_blessing_0</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_02_the_stolen_blessing/a_establish/jacob_act2_a_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_02_the_stolen_blessing/a_establish/jacob_act2_a_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_02_the_stolen_blessing/a_establish/jacob_act2_a_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_02_the_stolen_blessing/a_establish/jacob_act2_a_background.svg"></div><figcaption>background<br>assets/svg/act_02_the_stolen_blessing/a_establish/jacob_act2_a_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_02_the_stolen_blessing/a_establish/jacob_act2_a_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_02_the_stolen_blessing/a_establish/jacob_act2_a_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_02_the_stolen_blessing/a_establish/jacob_act2_a_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_02_the_stolen_blessing/a_establish/jacob_act2_a_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Assemble the disguise, then witness its cost. <small>(fade)</small></p><p>Reference: Genesis 25–50</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_stolen_blessing_0&quot;,
+  &quot;cite&quot;: &quot;Genesis 25–50&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_stolen_blessing_0_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Assemble the disguise, then witness its cost.&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Jacob:the_stolen_blessing:the_stolen_blessing_1"><header><h3>Page 2 · the_stolen_blessing_1</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_02_the_stolen_blessing/b_core_action/jacob_act2_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_02_the_stolen_blessing/b_core_action/jacob_act2_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_02_the_stolen_blessing/b_core_action/jacob_act2_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_02_the_stolen_blessing/b_core_action/jacob_act2_b_background.svg"></div><figcaption>background<br>assets/svg/act_02_the_stolen_blessing/b_core_action/jacob_act2_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_02_the_stolen_blessing/b_core_action/jacob_act2_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_02_the_stolen_blessing/b_core_action/jacob_act2_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_02_the_stolen_blessing/b_core_action/jacob_act2_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_02_the_stolen_blessing/b_core_action/jacob_act2_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Can a grasping deceiver become someone who receives blessing without stealing it? — The Stolen Blessing is the next step in that question. <small>(fade)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_stolen_blessing_1&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_stolen_blessing_1_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Can a grasping deceiver become someone who receives blessing without stealing it? — The Stolen Blessing is the next step in that question.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Jacob:the_stolen_blessing:the_stolen_blessing_2"><header><h3>Page 3 · the_stolen_blessing_2</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Reuses an earlier layer set in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_02_the_stolen_blessing/b_core_action/jacob_act2_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_02_the_stolen_blessing/b_core_action/jacob_act2_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_02_the_stolen_blessing/b_core_action/jacob_act2_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_02_the_stolen_blessing/b_core_action/jacob_act2_b_background.svg"></div><figcaption>background<br>assets/svg/act_02_the_stolen_blessing/b_core_action/jacob_act2_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_02_the_stolen_blessing/b_core_action/jacob_act2_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_02_the_stolen_blessing/b_core_action/jacob_act2_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_02_the_stolen_blessing/b_core_action/jacob_act2_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_02_the_stolen_blessing/b_core_action/jacob_act2_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">god:</span> The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment. <small>(bounce)</small></p><p class="text"><span class="speaker">god:</span> THE WORD STANDS <small>(bounce)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_stolen_blessing_2&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_stolen_blessing_2_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    },
+    {
+      &quot;id&quot;: &quot;the_stolen_blessing_2_sfx&quot;,
+      &quot;type&quot;: &quot;sfx&quot;,
+      &quot;sfx&quot;: true,
+      &quot;text&quot;: &quot;THE WORD STANDS&quot;,
+      &quot;position&quot;: &quot;top-middle&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;sfx-impact&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 2
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Jacob:the_stolen_blessing:the_stolen_blessing_3"><header><h3>Page 4 · the_stolen_blessing_3</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_02_the_stolen_blessing/c_resolve/jacob_act2_c_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_02_the_stolen_blessing/c_resolve/jacob_act2_c_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_02_the_stolen_blessing/c_resolve/jacob_act2_c_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_02_the_stolen_blessing/c_resolve/jacob_act2_c_background.svg"></div><figcaption>background<br>assets/svg/act_02_the_stolen_blessing/c_resolve/jacob_act2_c_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_02_the_stolen_blessing/c_resolve/jacob_act2_c_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_02_the_stolen_blessing/c_resolve/jacob_act2_c_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_02_the_stolen_blessing/c_resolve/jacob_act2_c_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_02_the_stolen_blessing/c_resolve/jacob_act2_c_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite. <small>(fade)</small></p><p>Choice: Walk on with the lesson → The story keeps its shape and the player carries the reflection forward.</p><p>Choice: Rest here a moment → A pause does not change the outcome. It only lets the player breathe.</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_stolen_blessing_3&quot;,
+  &quot;choices&quot;: [
+    {
+      &quot;label&quot;: &quot;Walk on with the lesson&quot;,
+      &quot;note&quot;: &quot;The story keeps its shape and the player carries the reflection forward.&quot;
+    },
+    {
+      &quot;label&quot;: &quot;Rest here a moment&quot;,
+      &quot;note&quot;: &quot;A pause does not change the outcome. It only lets the player breathe.&quot;
+    }
+  ],
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_stolen_blessing_3_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><h2 id="ch3">3. Ch.3 · Bethel</h2><p class="chapter">Chapter game: Build the stone pillar after the ladder dream. · Manifest has no explicit game mapping; check runtime. Export audit: <strong>not-connected</strong> .</p><details><summary>Chapter extras / game plan</summary><pre>{
+  &quot;chapter&quot;: {
+    &quot;number&quot;: 3,
+    &quot;title&quot;: &quot;Bethel&quot;,
+    &quot;game&quot;: &quot;Build the stone pillar after the ladder dream.&quot;,
+    &quot;engine&quot;: &quot;fit-pieces&quot;
+  },
+  &quot;planned&quot;: {
+    &quot;chapter&quot;: 3,
+    &quot;id&quot;: &quot;bethel&quot;,
+    &quot;chapterTitle&quot;: &quot;Bethel&quot;,
+    &quot;storyAction&quot;: &quot;Build the stone pillar after the ladder dream.&quot;,
+    &quot;mechanic&quot;: &quot;faith-crafting&quot;,
+    &quot;title&quot;: &quot;Jacob: Built by Faith&quot;,
+    &quot;rules&quot;: &quot;Gather materials → select recipe ingredients → combine → use the finished objects in the story scene.&quot;,
+    &quot;source&quot;: &quot;local-crafting-examples&quot;,
+    &quot;status&quot;: &quot;planned&quot;,
+    &quot;success&quot;: &quot;Show Well done! and Chapter complete! with comic SFX; show “You can continue the story.” then Continue →.&quot;,
+    &quot;skip&quot;: &quot;Skip → continues the adventure without recording a game win.&quot;
+  },
+  &quot;exported&quot;: {
+    &quot;chapter&quot;: 3,
+    &quot;id&quot;: &quot;bethel&quot;,
+    &quot;title&quot;: &quot;Ch.3 · Bethel&quot;,
+    &quot;status&quot;: &quot;not-connected&quot;,
+    &quot;kind&quot;: null,
+    &quot;source&quot;: &quot;Jacob/data/act3_bethel.json&quot;
+  },
+  &quot;act&quot;: {
+    &quot;id&quot;: &quot;bethel&quot;,
+    &quot;name&quot;: &quot;Ch.3 · Bethel&quot;,
+    &quot;file&quot;: &quot;act3_bethel.json&quot;,
+    &quot;scene&quot;: &quot;bethel&quot;,
+    &quot;foreground&quot;: &quot;fg_bethel&quot;,
+    &quot;assetFolder&quot;: &quot;act_03_bethel&quot;,
+    &quot;assetStem&quot;: &quot;jacob_act3&quot;,
+    &quot;particle&quot;: &quot;ember&quot;,
+    &quot;bg&quot;: &quot;radial-gradient(circle at 50% 30%, #2a1a10, #060402 65%)&quot;,
+    &quot;sceneLayers&quot;: {
+      &quot;a_establish&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_03_bethel/a_establish/jacob_act3_a_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_03_bethel/a_establish/jacob_act3_a_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_03_bethel/a_establish/jacob_act3_a_foreground.svg&quot;
+      },
+      &quot;b_core_action&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_03_bethel/b_core_action/jacob_act3_b_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_03_bethel/b_core_action/jacob_act3_b_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_03_bethel/b_core_action/jacob_act3_b_foreground.svg&quot;
+      },
+      &quot;c_resolve&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_03_bethel/c_resolve/jacob_act3_c_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_03_bethel/c_resolve/jacob_act3_c_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_03_bethel/c_resolve/jacob_act3_c_foreground.svg&quot;
+      }
+    },
+    &quot;materials&quot;: [
+      &quot;assets/materials/stone-flagstone.svg&quot;
+    ],
+    &quot;svg&quot;: &quot;placeholder&quot;,
+    &quot;index&quot;: 2,
+    &quot;artFolder&quot;: &quot;assets/svg/act_03_bethel&quot;
+  }
+}</pre></details><article data-review="Jacob:bethel:bethel_0"><header><h3>Page 1 · bethel_0</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_03_bethel/a_establish/jacob_act3_a_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_03_bethel/a_establish/jacob_act3_a_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_03_bethel/a_establish/jacob_act3_a_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_03_bethel/a_establish/jacob_act3_a_background.svg"></div><figcaption>background<br>assets/svg/act_03_bethel/a_establish/jacob_act3_a_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_03_bethel/a_establish/jacob_act3_a_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_03_bethel/a_establish/jacob_act3_a_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_03_bethel/a_establish/jacob_act3_a_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_03_bethel/a_establish/jacob_act3_a_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Build the stone pillar after the ladder dream. <small>(fade)</small></p><p>Reference: Genesis 25–50</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;bethel_0&quot;,
+  &quot;cite&quot;: &quot;Genesis 25–50&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;bethel_0_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Build the stone pillar after the ladder dream.&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Jacob:bethel:bethel_1"><header><h3>Page 2 · bethel_1</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_03_bethel/b_core_action/jacob_act3_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_03_bethel/b_core_action/jacob_act3_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_03_bethel/b_core_action/jacob_act3_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_03_bethel/b_core_action/jacob_act3_b_background.svg"></div><figcaption>background<br>assets/svg/act_03_bethel/b_core_action/jacob_act3_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_03_bethel/b_core_action/jacob_act3_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_03_bethel/b_core_action/jacob_act3_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_03_bethel/b_core_action/jacob_act3_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_03_bethel/b_core_action/jacob_act3_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Can a grasping deceiver become someone who receives blessing without stealing it? — Bethel is the next step in that question. <small>(fade)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;bethel_1&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;bethel_1_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Can a grasping deceiver become someone who receives blessing without stealing it? — Bethel is the next step in that question.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Jacob:bethel:bethel_2"><header><h3>Page 3 · bethel_2</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Reuses an earlier layer set in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_03_bethel/b_core_action/jacob_act3_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_03_bethel/b_core_action/jacob_act3_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_03_bethel/b_core_action/jacob_act3_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_03_bethel/b_core_action/jacob_act3_b_background.svg"></div><figcaption>background<br>assets/svg/act_03_bethel/b_core_action/jacob_act3_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_03_bethel/b_core_action/jacob_act3_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_03_bethel/b_core_action/jacob_act3_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_03_bethel/b_core_action/jacob_act3_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_03_bethel/b_core_action/jacob_act3_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">god:</span> The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment. <small>(bounce)</small></p><p class="text"><span class="speaker">god:</span> THE WORD STANDS <small>(bounce)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;bethel_2&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;bethel_2_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    },
+    {
+      &quot;id&quot;: &quot;bethel_2_sfx&quot;,
+      &quot;type&quot;: &quot;sfx&quot;,
+      &quot;sfx&quot;: true,
+      &quot;text&quot;: &quot;THE WORD STANDS&quot;,
+      &quot;position&quot;: &quot;top-middle&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;sfx-impact&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 2
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Jacob:bethel:bethel_3"><header><h3>Page 4 · bethel_3</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_03_bethel/c_resolve/jacob_act3_c_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_03_bethel/c_resolve/jacob_act3_c_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_03_bethel/c_resolve/jacob_act3_c_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_03_bethel/c_resolve/jacob_act3_c_background.svg"></div><figcaption>background<br>assets/svg/act_03_bethel/c_resolve/jacob_act3_c_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_03_bethel/c_resolve/jacob_act3_c_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_03_bethel/c_resolve/jacob_act3_c_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_03_bethel/c_resolve/jacob_act3_c_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_03_bethel/c_resolve/jacob_act3_c_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite. <small>(fade)</small></p><p>Choice: Walk on with the lesson → The story keeps its shape and the player carries the reflection forward.</p><p>Choice: Rest here a moment → A pause does not change the outcome. It only lets the player breathe.</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;bethel_3&quot;,
+  &quot;choices&quot;: [
+    {
+      &quot;label&quot;: &quot;Walk on with the lesson&quot;,
+      &quot;note&quot;: &quot;The story keeps its shape and the player carries the reflection forward.&quot;
+    },
+    {
+      &quot;label&quot;: &quot;Rest here a moment&quot;,
+      &quot;note&quot;: &quot;A pause does not change the outcome. It only lets the player breathe.&quot;
+    }
+  ],
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;bethel_3_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><h2 id="ch4">4. Ch.4 · Rachel at the Well</h2><p class="chapter">Chapter game: Move the stone and water the flock. · Manifest has no explicit game mapping; check runtime. Export audit: <strong>not-connected</strong> .</p><details><summary>Chapter extras / game plan</summary><pre>{
+  &quot;chapter&quot;: {
+    &quot;number&quot;: 4,
+    &quot;title&quot;: &quot;Rachel at the Well&quot;,
+    &quot;game&quot;: &quot;Move the stone and water the flock.&quot;,
+    &quot;engine&quot;: &quot;gather-with-care&quot;
+  },
+  &quot;planned&quot;: {
+    &quot;chapter&quot;: 4,
+    &quot;id&quot;: &quot;rachel_at_the_well&quot;,
+    &quot;chapterTitle&quot;: &quot;Rachel at the Well&quot;,
+    &quot;storyAction&quot;: &quot;Move the stone and water the flock.&quot;,
+    &quot;mechanic&quot;: &quot;catch&quot;,
+    &quot;title&quot;: &quot;Rachel at the Well — Insect Catch adaptation&quot;,
+    &quot;rules&quot;: &quot;Tap the requested moving story objects; ignore unrelated objects without a penalty.&quot;,
+    &quot;source&quot;: &quot;https://github.com/he-is-talha/html-css-javascript-games/tree/main/26-Insect-Catch-Game&quot;,
+    &quot;status&quot;: &quot;planned&quot;,
+    &quot;success&quot;: &quot;Show Well done! and Chapter complete! with comic SFX; show “You can continue the story.” then Continue →.&quot;,
+    &quot;skip&quot;: &quot;Skip → continues the adventure without recording a game win.&quot;
+  },
+  &quot;exported&quot;: {
+    &quot;chapter&quot;: 4,
+    &quot;id&quot;: &quot;rachel_at_the_well&quot;,
+    &quot;title&quot;: &quot;Ch.4 · Rachel at the Well&quot;,
+    &quot;status&quot;: &quot;not-connected&quot;,
+    &quot;kind&quot;: null,
+    &quot;source&quot;: &quot;Jacob/data/act4_rachel_at_the_well.json&quot;
+  },
+  &quot;act&quot;: {
+    &quot;id&quot;: &quot;rachel_at_the_well&quot;,
+    &quot;name&quot;: &quot;Ch.4 · Rachel at the Well&quot;,
+    &quot;file&quot;: &quot;act4_rachel_at_the_well.json&quot;,
+    &quot;scene&quot;: &quot;rachel_at_the_well&quot;,
+    &quot;foreground&quot;: &quot;fg_rachel_at_the_well&quot;,
+    &quot;assetFolder&quot;: &quot;act_04_rachel_at_the_well&quot;,
+    &quot;assetStem&quot;: &quot;jacob_act4&quot;,
+    &quot;particle&quot;: &quot;dawn&quot;,
+    &quot;bg&quot;: &quot;radial-gradient(circle at 50% 30%, #1a1024, #060402 65%)&quot;,
+    &quot;sceneLayers&quot;: {
+      &quot;a_establish&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_04_rachel_at_the_well/a_establish/jacob_act4_a_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_04_rachel_at_the_well/a_establish/jacob_act4_a_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_04_rachel_at_the_well/a_establish/jacob_act4_a_foreground.svg&quot;
+      },
+      &quot;b_core_action&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_04_rachel_at_the_well/b_core_action/jacob_act4_b_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_04_rachel_at_the_well/b_core_action/jacob_act4_b_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_04_rachel_at_the_well/b_core_action/jacob_act4_b_foreground.svg&quot;
+      },
+      &quot;c_resolve&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_04_rachel_at_the_well/c_resolve/jacob_act4_c_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_04_rachel_at_the_well/c_resolve/jacob_act4_c_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_04_rachel_at_the_well/c_resolve/jacob_act4_c_foreground.svg&quot;
+      }
+    },
+    &quot;materials&quot;: [
+      &quot;assets/materials/stone-flagstone.svg&quot;,
+      &quot;assets/materials/water_still-eddies.svg&quot;,
+      &quot;assets/materials/grass-tufts.svg&quot;
+    ],
+    &quot;svg&quot;: &quot;placeholder&quot;,
+    &quot;index&quot;: 3,
+    &quot;artFolder&quot;: &quot;assets/svg/act_04_rachel_at_the_well&quot;
+  }
+}</pre></details><article data-review="Jacob:rachel_at_the_well:rachel_at_the_well_0"><header><h3>Page 1 · rachel_at_the_well_0</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_04_rachel_at_the_well/a_establish/jacob_act4_a_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_04_rachel_at_the_well/a_establish/jacob_act4_a_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_04_rachel_at_the_well/a_establish/jacob_act4_a_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_04_rachel_at_the_well/a_establish/jacob_act4_a_background.svg"></div><figcaption>background<br>assets/svg/act_04_rachel_at_the_well/a_establish/jacob_act4_a_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_04_rachel_at_the_well/a_establish/jacob_act4_a_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_04_rachel_at_the_well/a_establish/jacob_act4_a_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_04_rachel_at_the_well/a_establish/jacob_act4_a_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_04_rachel_at_the_well/a_establish/jacob_act4_a_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Move the stone and water the flock. <small>(fade)</small></p><p>Reference: Genesis 25–50</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;rachel_at_the_well_0&quot;,
+  &quot;cite&quot;: &quot;Genesis 25–50&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;rachel_at_the_well_0_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Move the stone and water the flock.&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Jacob:rachel_at_the_well:rachel_at_the_well_1"><header><h3>Page 2 · rachel_at_the_well_1</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_04_rachel_at_the_well/b_core_action/jacob_act4_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_04_rachel_at_the_well/b_core_action/jacob_act4_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_04_rachel_at_the_well/b_core_action/jacob_act4_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_04_rachel_at_the_well/b_core_action/jacob_act4_b_background.svg"></div><figcaption>background<br>assets/svg/act_04_rachel_at_the_well/b_core_action/jacob_act4_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_04_rachel_at_the_well/b_core_action/jacob_act4_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_04_rachel_at_the_well/b_core_action/jacob_act4_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_04_rachel_at_the_well/b_core_action/jacob_act4_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_04_rachel_at_the_well/b_core_action/jacob_act4_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Can a grasping deceiver become someone who receives blessing without stealing it? — Rachel at the Well is the next step in that question. <small>(fade)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;rachel_at_the_well_1&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;rachel_at_the_well_1_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Can a grasping deceiver become someone who receives blessing without stealing it? — Rachel at the Well is the next step in that question.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Jacob:rachel_at_the_well:rachel_at_the_well_2"><header><h3>Page 3 · rachel_at_the_well_2</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Reuses an earlier layer set in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_04_rachel_at_the_well/b_core_action/jacob_act4_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_04_rachel_at_the_well/b_core_action/jacob_act4_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_04_rachel_at_the_well/b_core_action/jacob_act4_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_04_rachel_at_the_well/b_core_action/jacob_act4_b_background.svg"></div><figcaption>background<br>assets/svg/act_04_rachel_at_the_well/b_core_action/jacob_act4_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_04_rachel_at_the_well/b_core_action/jacob_act4_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_04_rachel_at_the_well/b_core_action/jacob_act4_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_04_rachel_at_the_well/b_core_action/jacob_act4_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_04_rachel_at_the_well/b_core_action/jacob_act4_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">god:</span> The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment. <small>(bounce)</small></p><p class="text"><span class="speaker">god:</span> THE WORD STANDS <small>(bounce)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;rachel_at_the_well_2&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;rachel_at_the_well_2_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    },
+    {
+      &quot;id&quot;: &quot;rachel_at_the_well_2_sfx&quot;,
+      &quot;type&quot;: &quot;sfx&quot;,
+      &quot;sfx&quot;: true,
+      &quot;text&quot;: &quot;THE WORD STANDS&quot;,
+      &quot;position&quot;: &quot;top-middle&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;sfx-impact&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 2
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Jacob:rachel_at_the_well:rachel_at_the_well_3"><header><h3>Page 4 · rachel_at_the_well_3</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_04_rachel_at_the_well/c_resolve/jacob_act4_c_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_04_rachel_at_the_well/c_resolve/jacob_act4_c_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_04_rachel_at_the_well/c_resolve/jacob_act4_c_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_04_rachel_at_the_well/c_resolve/jacob_act4_c_background.svg"></div><figcaption>background<br>assets/svg/act_04_rachel_at_the_well/c_resolve/jacob_act4_c_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_04_rachel_at_the_well/c_resolve/jacob_act4_c_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_04_rachel_at_the_well/c_resolve/jacob_act4_c_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_04_rachel_at_the_well/c_resolve/jacob_act4_c_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_04_rachel_at_the_well/c_resolve/jacob_act4_c_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite. <small>(fade)</small></p><p>Choice: Walk on with the lesson → The story keeps its shape and the player carries the reflection forward.</p><p>Choice: Rest here a moment → A pause does not change the outcome. It only lets the player breathe.</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;rachel_at_the_well_3&quot;,
+  &quot;choices&quot;: [
+    {
+      &quot;label&quot;: &quot;Walk on with the lesson&quot;,
+      &quot;note&quot;: &quot;The story keeps its shape and the player carries the reflection forward.&quot;
+    },
+    {
+      &quot;label&quot;: &quot;Rest here a moment&quot;,
+      &quot;note&quot;: &quot;A pause does not change the outcome. It only lets the player breathe.&quot;
+    }
+  ],
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;rachel_at_the_well_3_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><h2 id="ch5">5. Ch.5 · Laban’s Bargain</h2><p class="chapter">Chapter game: Track changing wages and wedding promises. · Manifest has no explicit game mapping; check runtime. Export audit: <strong>not-connected</strong> .</p><details><summary>Chapter extras / game plan</summary><pre>{
+  &quot;chapter&quot;: {
+    &quot;number&quot;: 5,
+    &quot;title&quot;: &quot;Laban’s Bargain&quot;,
+    &quot;game&quot;: &quot;Track changing wages and wedding promises.&quot;,
+    &quot;engine&quot;: &quot;watch-and-move&quot;
+  },
+  &quot;planned&quot;: {
+    &quot;chapter&quot;: 5,
+    &quot;id&quot;: &quot;laban_s_bargain&quot;,
+    &quot;chapterTitle&quot;: &quot;Laban’s Bargain&quot;,
+    &quot;storyAction&quot;: &quot;Track changing wages and wedding promises.&quot;,
+    &quot;mechanic&quot;: &quot;route&quot;,
+    &quot;title&quot;: &quot;Laban’s Bargain — Tilting Maze adaptation&quot;,
+    &quot;rules&quot;: &quot;Choose adjacent route cells to guide a marker to the goal; use taps instead of device tilt.&quot;,
+    &quot;source&quot;: &quot;https://github.com/he-is-talha/html-css-javascript-games/tree/main/21-Tilting-Maze-Game&quot;,
+    &quot;status&quot;: &quot;planned&quot;,
+    &quot;success&quot;: &quot;Show Well done! and Chapter complete! with comic SFX; show “You can continue the story.” then Continue →.&quot;,
+    &quot;skip&quot;: &quot;Skip → continues the adventure without recording a game win.&quot;
+  },
+  &quot;exported&quot;: {
+    &quot;chapter&quot;: 5,
+    &quot;id&quot;: &quot;laban_s_bargain&quot;,
+    &quot;title&quot;: &quot;Ch.5 · Laban’s Bargain&quot;,
+    &quot;status&quot;: &quot;not-connected&quot;,
+    &quot;kind&quot;: null,
+    &quot;source&quot;: &quot;Jacob/data/act5_laban_s_bargain.json&quot;
+  },
+  &quot;act&quot;: {
+    &quot;id&quot;: &quot;laban_s_bargain&quot;,
+    &quot;name&quot;: &quot;Ch.5 · Laban’s Bargain&quot;,
+    &quot;file&quot;: &quot;act5_laban_s_bargain.json&quot;,
+    &quot;scene&quot;: &quot;laban_s_bargain&quot;,
+    &quot;foreground&quot;: &quot;fg_laban_s_bargain&quot;,
+    &quot;assetFolder&quot;: &quot;act_05_laban_s_bargain&quot;,
+    &quot;assetStem&quot;: &quot;jacob_act5&quot;,
+    &quot;particle&quot;: &quot;dusk&quot;,
+    &quot;bg&quot;: &quot;radial-gradient(circle at 50% 30%, #241810, #060402 65%)&quot;,
+    &quot;sceneLayers&quot;: {
+      &quot;a_establish&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_05_laban_s_bargain/a_establish/jacob_act5_a_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_05_laban_s_bargain/a_establish/jacob_act5_a_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_05_laban_s_bargain/a_establish/jacob_act5_a_foreground.svg&quot;
+      },
+      &quot;b_core_action&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_05_laban_s_bargain/b_core_action/jacob_act5_b_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_05_laban_s_bargain/b_core_action/jacob_act5_b_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_05_laban_s_bargain/b_core_action/jacob_act5_b_foreground.svg&quot;
+      },
+      &quot;c_resolve&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_05_laban_s_bargain/c_resolve/jacob_act5_c_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_05_laban_s_bargain/c_resolve/jacob_act5_c_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_05_laban_s_bargain/c_resolve/jacob_act5_c_foreground.svg&quot;
+      }
+    },
+    &quot;materials&quot;: [
+      &quot;assets/materials/wood_oak-planks3.svg&quot;,
+      &quot;assets/materials/fabric_weave-basket.svg&quot;,
+      &quot;assets/materials/grass-tufts.svg&quot;
+    ],
+    &quot;svg&quot;: &quot;placeholder&quot;,
+    &quot;index&quot;: 4,
+    &quot;artFolder&quot;: &quot;assets/svg/act_05_laban_s_bargain&quot;
+  }
+}</pre></details><article data-review="Jacob:laban_s_bargain:laban_s_bargain_0"><header><h3>Page 1 · laban_s_bargain_0</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_05_laban_s_bargain/a_establish/jacob_act5_a_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_05_laban_s_bargain/a_establish/jacob_act5_a_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_05_laban_s_bargain/a_establish/jacob_act5_a_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_05_laban_s_bargain/a_establish/jacob_act5_a_background.svg"></div><figcaption>background<br>assets/svg/act_05_laban_s_bargain/a_establish/jacob_act5_a_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_05_laban_s_bargain/a_establish/jacob_act5_a_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_05_laban_s_bargain/a_establish/jacob_act5_a_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_05_laban_s_bargain/a_establish/jacob_act5_a_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_05_laban_s_bargain/a_establish/jacob_act5_a_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Track changing wages and wedding promises. <small>(fade)</small></p><p>Reference: Genesis 25–50</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;laban_s_bargain_0&quot;,
+  &quot;cite&quot;: &quot;Genesis 25–50&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;laban_s_bargain_0_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Track changing wages and wedding promises.&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Jacob:laban_s_bargain:laban_s_bargain_1"><header><h3>Page 2 · laban_s_bargain_1</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_05_laban_s_bargain/b_core_action/jacob_act5_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_05_laban_s_bargain/b_core_action/jacob_act5_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_05_laban_s_bargain/b_core_action/jacob_act5_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_05_laban_s_bargain/b_core_action/jacob_act5_b_background.svg"></div><figcaption>background<br>assets/svg/act_05_laban_s_bargain/b_core_action/jacob_act5_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_05_laban_s_bargain/b_core_action/jacob_act5_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_05_laban_s_bargain/b_core_action/jacob_act5_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_05_laban_s_bargain/b_core_action/jacob_act5_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_05_laban_s_bargain/b_core_action/jacob_act5_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Can a grasping deceiver become someone who receives blessing without stealing it? — Laban’s Bargain is the next step in that question. <small>(fade)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;laban_s_bargain_1&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;laban_s_bargain_1_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Can a grasping deceiver become someone who receives blessing without stealing it? — Laban’s Bargain is the next step in that question.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Jacob:laban_s_bargain:laban_s_bargain_2"><header><h3>Page 3 · laban_s_bargain_2</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Reuses an earlier layer set in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_05_laban_s_bargain/b_core_action/jacob_act5_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_05_laban_s_bargain/b_core_action/jacob_act5_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_05_laban_s_bargain/b_core_action/jacob_act5_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_05_laban_s_bargain/b_core_action/jacob_act5_b_background.svg"></div><figcaption>background<br>assets/svg/act_05_laban_s_bargain/b_core_action/jacob_act5_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_05_laban_s_bargain/b_core_action/jacob_act5_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_05_laban_s_bargain/b_core_action/jacob_act5_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_05_laban_s_bargain/b_core_action/jacob_act5_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_05_laban_s_bargain/b_core_action/jacob_act5_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">god:</span> The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment. <small>(bounce)</small></p><p class="text"><span class="speaker">god:</span> THE WORD STANDS <small>(bounce)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;laban_s_bargain_2&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;laban_s_bargain_2_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    },
+    {
+      &quot;id&quot;: &quot;laban_s_bargain_2_sfx&quot;,
+      &quot;type&quot;: &quot;sfx&quot;,
+      &quot;sfx&quot;: true,
+      &quot;text&quot;: &quot;THE WORD STANDS&quot;,
+      &quot;position&quot;: &quot;top-middle&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;sfx-impact&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 2
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Jacob:laban_s_bargain:laban_s_bargain_3"><header><h3>Page 4 · laban_s_bargain_3</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_05_laban_s_bargain/c_resolve/jacob_act5_c_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_05_laban_s_bargain/c_resolve/jacob_act5_c_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_05_laban_s_bargain/c_resolve/jacob_act5_c_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_05_laban_s_bargain/c_resolve/jacob_act5_c_background.svg"></div><figcaption>background<br>assets/svg/act_05_laban_s_bargain/c_resolve/jacob_act5_c_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_05_laban_s_bargain/c_resolve/jacob_act5_c_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_05_laban_s_bargain/c_resolve/jacob_act5_c_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_05_laban_s_bargain/c_resolve/jacob_act5_c_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_05_laban_s_bargain/c_resolve/jacob_act5_c_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite. <small>(fade)</small></p><p>Choice: Walk on with the lesson → The story keeps its shape and the player carries the reflection forward.</p><p>Choice: Rest here a moment → A pause does not change the outcome. It only lets the player breathe.</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;laban_s_bargain_3&quot;,
+  &quot;choices&quot;: [
+    {
+      &quot;label&quot;: &quot;Walk on with the lesson&quot;,
+      &quot;note&quot;: &quot;The story keeps its shape and the player carries the reflection forward.&quot;
+    },
+    {
+      &quot;label&quot;: &quot;Rest here a moment&quot;,
+      &quot;note&quot;: &quot;A pause does not change the outcome. It only lets the player breathe.&quot;
+    }
+  ],
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;laban_s_bargain_3_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><h2 id="ch6">6. Ch.6 · The Flocks</h2><p class="chapter">Chapter game: Sort speckled and spotted animals fairly. · Manifest has no explicit game mapping; check runtime. Export audit: <strong>not-connected</strong> .</p><details><summary>Chapter extras / game plan</summary><pre>{
+  &quot;chapter&quot;: {
+    &quot;number&quot;: 6,
+    &quot;title&quot;: &quot;The Flocks&quot;,
+    &quot;game&quot;: &quot;Sort speckled and spotted animals fairly.&quot;,
+    &quot;engine&quot;: &quot;match-it-up&quot;
+  },
+  &quot;planned&quot;: {
+    &quot;chapter&quot;: 6,
+    &quot;id&quot;: &quot;the_flocks&quot;,
+    &quot;chapterTitle&quot;: &quot;The Flocks&quot;,
+    &quot;storyAction&quot;: &quot;Sort speckled and spotted animals fairly.&quot;,
+    &quot;mechanic&quot;: &quot;crossing&quot;,
+    &quot;title&quot;: &quot;The Flocks — Frogger adaptation&quot;,
+    &quot;rules&quot;: &quot;Move one lane at a time when the passage is clear; pause the lanes while reading.&quot;,
+    &quot;source&quot;: &quot;https://github.com/he-is-talha/html-css-javascript-games/tree/main/46-Frogger-Game&quot;,
+    &quot;status&quot;: &quot;planned&quot;,
+    &quot;success&quot;: &quot;Show Well done! and Chapter complete! with comic SFX; show “You can continue the story.” then Continue →.&quot;,
+    &quot;skip&quot;: &quot;Skip → continues the adventure without recording a game win.&quot;
+  },
+  &quot;exported&quot;: {
+    &quot;chapter&quot;: 6,
+    &quot;id&quot;: &quot;the_flocks&quot;,
+    &quot;title&quot;: &quot;Ch.6 · The Flocks&quot;,
+    &quot;status&quot;: &quot;not-connected&quot;,
+    &quot;kind&quot;: null,
+    &quot;source&quot;: &quot;Jacob/data/act6_the_flocks.json&quot;
+  },
+  &quot;act&quot;: {
+    &quot;id&quot;: &quot;the_flocks&quot;,
+    &quot;name&quot;: &quot;Ch.6 · The Flocks&quot;,
+    &quot;file&quot;: &quot;act6_the_flocks.json&quot;,
+    &quot;scene&quot;: &quot;the_flocks&quot;,
+    &quot;foreground&quot;: &quot;fg_the_flocks&quot;,
+    &quot;assetFolder&quot;: &quot;act_06_the_flocks&quot;,
+    &quot;assetStem&quot;: &quot;jacob_act6&quot;,
+    &quot;particle&quot;: &quot;ember&quot;,
+    &quot;bg&quot;: &quot;radial-gradient(circle at 50% 30%, #1a2a14, #060402 65%)&quot;,
+    &quot;sceneLayers&quot;: {
+      &quot;a_establish&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_06_the_flocks/a_establish/jacob_act6_a_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_06_the_flocks/a_establish/jacob_act6_a_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_06_the_flocks/a_establish/jacob_act6_a_foreground.svg&quot;
+      },
+      &quot;b_core_action&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_06_the_flocks/b_core_action/jacob_act6_b_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_06_the_flocks/b_core_action/jacob_act6_b_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_06_the_flocks/b_core_action/jacob_act6_b_foreground.svg&quot;
+      },
+      &quot;c_resolve&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_06_the_flocks/c_resolve/jacob_act6_c_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_06_the_flocks/c_resolve/jacob_act6_c_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_06_the_flocks/c_resolve/jacob_act6_c_foreground.svg&quot;
+      }
+    },
+    &quot;materials&quot;: [
+      &quot;assets/materials/wood_oak-planks3.svg&quot;,
+      &quot;assets/materials/water_still-eddies.svg&quot;,
+      &quot;assets/materials/grass-tufts.svg&quot;
+    ],
+    &quot;svg&quot;: &quot;placeholder&quot;,
+    &quot;index&quot;: 5,
+    &quot;artFolder&quot;: &quot;assets/svg/act_06_the_flocks&quot;
+  }
+}</pre></details><article data-review="Jacob:the_flocks:the_flocks_0"><header><h3>Page 1 · the_flocks_0</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_06_the_flocks/a_establish/jacob_act6_a_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_06_the_flocks/a_establish/jacob_act6_a_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_06_the_flocks/a_establish/jacob_act6_a_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_06_the_flocks/a_establish/jacob_act6_a_background.svg"></div><figcaption>background<br>assets/svg/act_06_the_flocks/a_establish/jacob_act6_a_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_06_the_flocks/a_establish/jacob_act6_a_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_06_the_flocks/a_establish/jacob_act6_a_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_06_the_flocks/a_establish/jacob_act6_a_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_06_the_flocks/a_establish/jacob_act6_a_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Sort speckled and spotted animals fairly. <small>(fade)</small></p><p>Reference: Genesis 25–50</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_flocks_0&quot;,
+  &quot;cite&quot;: &quot;Genesis 25–50&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_flocks_0_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Sort speckled and spotted animals fairly.&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Jacob:the_flocks:the_flocks_1"><header><h3>Page 2 · the_flocks_1</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_06_the_flocks/b_core_action/jacob_act6_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_06_the_flocks/b_core_action/jacob_act6_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_06_the_flocks/b_core_action/jacob_act6_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_06_the_flocks/b_core_action/jacob_act6_b_background.svg"></div><figcaption>background<br>assets/svg/act_06_the_flocks/b_core_action/jacob_act6_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_06_the_flocks/b_core_action/jacob_act6_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_06_the_flocks/b_core_action/jacob_act6_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_06_the_flocks/b_core_action/jacob_act6_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_06_the_flocks/b_core_action/jacob_act6_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Can a grasping deceiver become someone who receives blessing without stealing it? — The Flocks is the next step in that question. <small>(fade)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_flocks_1&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_flocks_1_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Can a grasping deceiver become someone who receives blessing without stealing it? — The Flocks is the next step in that question.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Jacob:the_flocks:the_flocks_2"><header><h3>Page 3 · the_flocks_2</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Reuses an earlier layer set in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_06_the_flocks/b_core_action/jacob_act6_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_06_the_flocks/b_core_action/jacob_act6_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_06_the_flocks/b_core_action/jacob_act6_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_06_the_flocks/b_core_action/jacob_act6_b_background.svg"></div><figcaption>background<br>assets/svg/act_06_the_flocks/b_core_action/jacob_act6_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_06_the_flocks/b_core_action/jacob_act6_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_06_the_flocks/b_core_action/jacob_act6_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_06_the_flocks/b_core_action/jacob_act6_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_06_the_flocks/b_core_action/jacob_act6_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">god:</span> The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment. <small>(bounce)</small></p><p class="text"><span class="speaker">god:</span> THE WORD STANDS <small>(bounce)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_flocks_2&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_flocks_2_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    },
+    {
+      &quot;id&quot;: &quot;the_flocks_2_sfx&quot;,
+      &quot;type&quot;: &quot;sfx&quot;,
+      &quot;sfx&quot;: true,
+      &quot;text&quot;: &quot;THE WORD STANDS&quot;,
+      &quot;position&quot;: &quot;top-middle&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;sfx-impact&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 2
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Jacob:the_flocks:the_flocks_3"><header><h3>Page 4 · the_flocks_3</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_06_the_flocks/c_resolve/jacob_act6_c_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_06_the_flocks/c_resolve/jacob_act6_c_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_06_the_flocks/c_resolve/jacob_act6_c_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_06_the_flocks/c_resolve/jacob_act6_c_background.svg"></div><figcaption>background<br>assets/svg/act_06_the_flocks/c_resolve/jacob_act6_c_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_06_the_flocks/c_resolve/jacob_act6_c_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_06_the_flocks/c_resolve/jacob_act6_c_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_06_the_flocks/c_resolve/jacob_act6_c_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_06_the_flocks/c_resolve/jacob_act6_c_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite. <small>(fade)</small></p><p>Choice: Walk on with the lesson → The story keeps its shape and the player carries the reflection forward.</p><p>Choice: Rest here a moment → A pause does not change the outcome. It only lets the player breathe.</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_flocks_3&quot;,
+  &quot;choices&quot;: [
+    {
+      &quot;label&quot;: &quot;Walk on with the lesson&quot;,
+      &quot;note&quot;: &quot;The story keeps its shape and the player carries the reflection forward.&quot;
+    },
+    {
+      &quot;label&quot;: &quot;Rest here a moment&quot;,
+      &quot;note&quot;: &quot;A pause does not change the outcome. It only lets the player breathe.&quot;
+    }
+  ],
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_flocks_3_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><h2 id="ch7">7. Ch.7 · Leaving Haran</h2><p class="chapter">Chapter game: Pack the camp before Laban catches up. · Manifest has no explicit game mapping; check runtime. Export audit: <strong>not-connected</strong> .</p><details><summary>Chapter extras / game plan</summary><pre>{
+  &quot;chapter&quot;: {
+    &quot;number&quot;: 7,
+    &quot;title&quot;: &quot;Leaving Haran&quot;,
+    &quot;game&quot;: &quot;Pack the camp before Laban catches up.&quot;,
+    &quot;engine&quot;: &quot;gather-with-care&quot;
+  },
+  &quot;planned&quot;: {
+    &quot;chapter&quot;: 7,
+    &quot;id&quot;: &quot;leaving_haran&quot;,
+    &quot;chapterTitle&quot;: &quot;Leaving Haran&quot;,
+    &quot;storyAction&quot;: &quot;Pack the camp before Laban catches up.&quot;,
+    &quot;mechanic&quot;: &quot;stack&quot;,
+    &quot;title&quot;: &quot;Leaving Haran — Tower Blocks adaptation&quot;,
+    &quot;rules&quot;: &quot;Place a moving building piece over a marked foundation; use a wide timing window.&quot;,
+    &quot;source&quot;: &quot;https://github.com/he-is-talha/html-css-javascript-games/tree/main/13-Tower-Blocks&quot;,
+    &quot;status&quot;: &quot;planned&quot;,
+    &quot;success&quot;: &quot;Show Well done! and Chapter complete! with comic SFX; show “You can continue the story.” then Continue →.&quot;,
+    &quot;skip&quot;: &quot;Skip → continues the adventure without recording a game win.&quot;
+  },
+  &quot;exported&quot;: {
+    &quot;chapter&quot;: 7,
+    &quot;id&quot;: &quot;leaving_haran&quot;,
+    &quot;title&quot;: &quot;Ch.7 · Leaving Haran&quot;,
+    &quot;status&quot;: &quot;not-connected&quot;,
+    &quot;kind&quot;: null,
+    &quot;source&quot;: &quot;Jacob/data/act7_leaving_haran.json&quot;
+  },
+  &quot;act&quot;: {
+    &quot;id&quot;: &quot;leaving_haran&quot;,
+    &quot;name&quot;: &quot;Ch.7 · Leaving Haran&quot;,
+    &quot;file&quot;: &quot;act7_leaving_haran.json&quot;,
+    &quot;scene&quot;: &quot;leaving_haran&quot;,
+    &quot;foreground&quot;: &quot;fg_leaving_haran&quot;,
+    &quot;assetFolder&quot;: &quot;act_07_leaving_haran&quot;,
+    &quot;assetStem&quot;: &quot;jacob_act7&quot;,
+    &quot;particle&quot;: &quot;dawn&quot;,
+    &quot;bg&quot;: &quot;radial-gradient(circle at 50% 30%, #2a1a10, #060402 65%)&quot;,
+    &quot;sceneLayers&quot;: {
+      &quot;a_establish&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_07_leaving_haran/a_establish/jacob_act7_a_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_07_leaving_haran/a_establish/jacob_act7_a_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_07_leaving_haran/a_establish/jacob_act7_a_foreground.svg&quot;
+      },
+      &quot;b_core_action&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_07_leaving_haran/b_core_action/jacob_act7_b_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_07_leaving_haran/b_core_action/jacob_act7_b_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_07_leaving_haran/b_core_action/jacob_act7_b_foreground.svg&quot;
+      },
+      &quot;c_resolve&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_07_leaving_haran/c_resolve/jacob_act7_c_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_07_leaving_haran/c_resolve/jacob_act7_c_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_07_leaving_haran/c_resolve/jacob_act7_c_foreground.svg&quot;
+      }
+    },
+    &quot;materials&quot;: [
+      &quot;assets/materials/desert_sand-dunes.svg&quot;,
+      &quot;assets/materials/wood_oak-planks3.svg&quot;,
+      &quot;assets/materials/fabric_weave-basket.svg&quot;,
+      &quot;assets/materials/water_still-eddies.svg&quot;
+    ],
+    &quot;svg&quot;: &quot;placeholder&quot;,
+    &quot;index&quot;: 6,
+    &quot;artFolder&quot;: &quot;assets/svg/act_07_leaving_haran&quot;
+  }
+}</pre></details><article data-review="Jacob:leaving_haran:leaving_haran_0"><header><h3>Page 1 · leaving_haran_0</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_07_leaving_haran/a_establish/jacob_act7_a_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_07_leaving_haran/a_establish/jacob_act7_a_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_07_leaving_haran/a_establish/jacob_act7_a_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_07_leaving_haran/a_establish/jacob_act7_a_background.svg"></div><figcaption>background<br>assets/svg/act_07_leaving_haran/a_establish/jacob_act7_a_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_07_leaving_haran/a_establish/jacob_act7_a_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_07_leaving_haran/a_establish/jacob_act7_a_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_07_leaving_haran/a_establish/jacob_act7_a_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_07_leaving_haran/a_establish/jacob_act7_a_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Pack the camp before Laban catches up. <small>(fade)</small></p><p>Reference: Genesis 25–50</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;leaving_haran_0&quot;,
+  &quot;cite&quot;: &quot;Genesis 25–50&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;leaving_haran_0_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Pack the camp before Laban catches up.&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Jacob:leaving_haran:leaving_haran_1"><header><h3>Page 2 · leaving_haran_1</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_07_leaving_haran/b_core_action/jacob_act7_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_07_leaving_haran/b_core_action/jacob_act7_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_07_leaving_haran/b_core_action/jacob_act7_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_07_leaving_haran/b_core_action/jacob_act7_b_background.svg"></div><figcaption>background<br>assets/svg/act_07_leaving_haran/b_core_action/jacob_act7_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_07_leaving_haran/b_core_action/jacob_act7_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_07_leaving_haran/b_core_action/jacob_act7_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_07_leaving_haran/b_core_action/jacob_act7_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_07_leaving_haran/b_core_action/jacob_act7_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Can a grasping deceiver become someone who receives blessing without stealing it? — Leaving Haran is the next step in that question. <small>(fade)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;leaving_haran_1&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;leaving_haran_1_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Can a grasping deceiver become someone who receives blessing without stealing it? — Leaving Haran is the next step in that question.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Jacob:leaving_haran:leaving_haran_2"><header><h3>Page 3 · leaving_haran_2</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Reuses an earlier layer set in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_07_leaving_haran/b_core_action/jacob_act7_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_07_leaving_haran/b_core_action/jacob_act7_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_07_leaving_haran/b_core_action/jacob_act7_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_07_leaving_haran/b_core_action/jacob_act7_b_background.svg"></div><figcaption>background<br>assets/svg/act_07_leaving_haran/b_core_action/jacob_act7_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_07_leaving_haran/b_core_action/jacob_act7_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_07_leaving_haran/b_core_action/jacob_act7_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_07_leaving_haran/b_core_action/jacob_act7_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_07_leaving_haran/b_core_action/jacob_act7_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">god:</span> The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment. <small>(bounce)</small></p><p class="text"><span class="speaker">god:</span> THE WORD STANDS <small>(bounce)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;leaving_haran_2&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;leaving_haran_2_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    },
+    {
+      &quot;id&quot;: &quot;leaving_haran_2_sfx&quot;,
+      &quot;type&quot;: &quot;sfx&quot;,
+      &quot;sfx&quot;: true,
+      &quot;text&quot;: &quot;THE WORD STANDS&quot;,
+      &quot;position&quot;: &quot;top-middle&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;sfx-impact&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 2
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Jacob:leaving_haran:leaving_haran_3"><header><h3>Page 4 · leaving_haran_3</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_07_leaving_haran/c_resolve/jacob_act7_c_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_07_leaving_haran/c_resolve/jacob_act7_c_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_07_leaving_haran/c_resolve/jacob_act7_c_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_07_leaving_haran/c_resolve/jacob_act7_c_background.svg"></div><figcaption>background<br>assets/svg/act_07_leaving_haran/c_resolve/jacob_act7_c_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_07_leaving_haran/c_resolve/jacob_act7_c_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_07_leaving_haran/c_resolve/jacob_act7_c_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_07_leaving_haran/c_resolve/jacob_act7_c_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_07_leaving_haran/c_resolve/jacob_act7_c_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite. <small>(fade)</small></p><p>Choice: Walk on with the lesson → The story keeps its shape and the player carries the reflection forward.</p><p>Choice: Rest here a moment → A pause does not change the outcome. It only lets the player breathe.</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;leaving_haran_3&quot;,
+  &quot;choices&quot;: [
+    {
+      &quot;label&quot;: &quot;Walk on with the lesson&quot;,
+      &quot;note&quot;: &quot;The story keeps its shape and the player carries the reflection forward.&quot;
+    },
+    {
+      &quot;label&quot;: &quot;Rest here a moment&quot;,
+      &quot;note&quot;: &quot;A pause does not change the outcome. It only lets the player breathe.&quot;
+    }
+  ],
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;leaving_haran_3_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><h2 id="ch8">8. Ch.8 · The Night Wrestling</h2><p class="chapter">Chapter game: Hold on through the night and receive a new name. · Manifest has no explicit game mapping; check runtime. Export audit: <strong>not-connected</strong> .</p><details><summary>Chapter extras / game plan</summary><pre>{
+  &quot;chapter&quot;: {
+    &quot;number&quot;: 8,
+    &quot;title&quot;: &quot;The Night Wrestling&quot;,
+    &quot;game&quot;: &quot;Hold on through the night and receive a new name.&quot;,
+    &quot;engine&quot;: &quot;ready-then-act&quot;
+  },
+  &quot;planned&quot;: {
+    &quot;chapter&quot;: 8,
+    &quot;id&quot;: &quot;the_night_wrestling&quot;,
+    &quot;chapterTitle&quot;: &quot;The Night Wrestling&quot;,
+    &quot;storyAction&quot;: &quot;Hold on through the night and receive a new name.&quot;,
+    &quot;mechanic&quot;: &quot;packing&quot;,
+    &quot;title&quot;: &quot;The Night Wrestling — Tetris adaptation&quot;,
+    &quot;rules&quot;: &quot;Rotate and place a small set of fixed pieces into an outline; no falling timer.&quot;,
+    &quot;source&quot;: &quot;https://github.com/he-is-talha/html-css-javascript-games/tree/main/20-Tetris-Game&quot;,
+    &quot;status&quot;: &quot;planned&quot;,
+    &quot;success&quot;: &quot;Show Well done! and Chapter complete! with comic SFX; show “You can continue the story.” then Continue →.&quot;,
+    &quot;skip&quot;: &quot;Skip → continues the adventure without recording a game win.&quot;
+  },
+  &quot;exported&quot;: {
+    &quot;chapter&quot;: 8,
+    &quot;id&quot;: &quot;the_night_wrestling&quot;,
+    &quot;title&quot;: &quot;Ch.8 · The Night Wrestling&quot;,
+    &quot;status&quot;: &quot;not-connected&quot;,
+    &quot;kind&quot;: null,
+    &quot;source&quot;: &quot;Jacob/data/act8_the_night_wrestling.json&quot;
+  },
+  &quot;act&quot;: {
+    &quot;id&quot;: &quot;the_night_wrestling&quot;,
+    &quot;name&quot;: &quot;Ch.8 · The Night Wrestling&quot;,
+    &quot;file&quot;: &quot;act8_the_night_wrestling.json&quot;,
+    &quot;scene&quot;: &quot;the_night_wrestling&quot;,
+    &quot;foreground&quot;: &quot;fg_the_night_wrestling&quot;,
+    &quot;assetFolder&quot;: &quot;act_08_the_night_wrestling&quot;,
+    &quot;assetStem&quot;: &quot;jacob_act8&quot;,
+    &quot;particle&quot;: &quot;dusk&quot;,
+    &quot;bg&quot;: &quot;radial-gradient(circle at 50% 30%, #1a0e08, #060402 65%)&quot;,
+    &quot;sceneLayers&quot;: {
+      &quot;a_establish&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_08_the_night_wrestling/a_establish/jacob_act8_a_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_08_the_night_wrestling/a_establish/jacob_act8_a_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_08_the_night_wrestling/a_establish/jacob_act8_a_foreground.svg&quot;
+      },
+      &quot;b_core_action&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_08_the_night_wrestling/b_core_action/jacob_act8_b_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_08_the_night_wrestling/b_core_action/jacob_act8_b_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_08_the_night_wrestling/b_core_action/jacob_act8_b_foreground.svg&quot;
+      },
+      &quot;c_resolve&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_08_the_night_wrestling/c_resolve/jacob_act8_c_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_08_the_night_wrestling/c_resolve/jacob_act8_c_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_08_the_night_wrestling/c_resolve/jacob_act8_c_foreground.svg&quot;
+      }
+    },
+    &quot;materials&quot;: [
+      &quot;assets/materials/wood_oak-planks3.svg&quot;,
+      &quot;assets/materials/water_still-eddies.svg&quot;
+    ],
+    &quot;svg&quot;: &quot;placeholder&quot;,
+    &quot;index&quot;: 7,
+    &quot;artFolder&quot;: &quot;assets/svg/act_08_the_night_wrestling&quot;
+  }
+}</pre></details><article data-review="Jacob:the_night_wrestling:the_night_wrestling_0"><header><h3>Page 1 · the_night_wrestling_0</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_08_the_night_wrestling/a_establish/jacob_act8_a_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_08_the_night_wrestling/a_establish/jacob_act8_a_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_08_the_night_wrestling/a_establish/jacob_act8_a_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_08_the_night_wrestling/a_establish/jacob_act8_a_background.svg"></div><figcaption>background<br>assets/svg/act_08_the_night_wrestling/a_establish/jacob_act8_a_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_08_the_night_wrestling/a_establish/jacob_act8_a_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_08_the_night_wrestling/a_establish/jacob_act8_a_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_08_the_night_wrestling/a_establish/jacob_act8_a_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_08_the_night_wrestling/a_establish/jacob_act8_a_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Hold on through the night and receive a new name. <small>(fade)</small></p><p>Reference: Genesis 25–50</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_night_wrestling_0&quot;,
+  &quot;cite&quot;: &quot;Genesis 25–50&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_night_wrestling_0_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Hold on through the night and receive a new name.&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Jacob:the_night_wrestling:the_night_wrestling_1"><header><h3>Page 2 · the_night_wrestling_1</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_08_the_night_wrestling/b_core_action/jacob_act8_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_08_the_night_wrestling/b_core_action/jacob_act8_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_08_the_night_wrestling/b_core_action/jacob_act8_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_08_the_night_wrestling/b_core_action/jacob_act8_b_background.svg"></div><figcaption>background<br>assets/svg/act_08_the_night_wrestling/b_core_action/jacob_act8_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_08_the_night_wrestling/b_core_action/jacob_act8_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_08_the_night_wrestling/b_core_action/jacob_act8_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_08_the_night_wrestling/b_core_action/jacob_act8_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_08_the_night_wrestling/b_core_action/jacob_act8_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Can a grasping deceiver become someone who receives blessing without stealing it? — The Night Wrestling is the next step in that question. <small>(fade)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_night_wrestling_1&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_night_wrestling_1_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Can a grasping deceiver become someone who receives blessing without stealing it? — The Night Wrestling is the next step in that question.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Jacob:the_night_wrestling:the_night_wrestling_2"><header><h3>Page 3 · the_night_wrestling_2</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Reuses an earlier layer set in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_08_the_night_wrestling/b_core_action/jacob_act8_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_08_the_night_wrestling/b_core_action/jacob_act8_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_08_the_night_wrestling/b_core_action/jacob_act8_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_08_the_night_wrestling/b_core_action/jacob_act8_b_background.svg"></div><figcaption>background<br>assets/svg/act_08_the_night_wrestling/b_core_action/jacob_act8_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_08_the_night_wrestling/b_core_action/jacob_act8_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_08_the_night_wrestling/b_core_action/jacob_act8_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_08_the_night_wrestling/b_core_action/jacob_act8_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_08_the_night_wrestling/b_core_action/jacob_act8_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">god:</span> The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment. <small>(bounce)</small></p><p class="text"><span class="speaker">god:</span> THE WORD STANDS <small>(bounce)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_night_wrestling_2&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_night_wrestling_2_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    },
+    {
+      &quot;id&quot;: &quot;the_night_wrestling_2_sfx&quot;,
+      &quot;type&quot;: &quot;sfx&quot;,
+      &quot;sfx&quot;: true,
+      &quot;text&quot;: &quot;THE WORD STANDS&quot;,
+      &quot;position&quot;: &quot;top-middle&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;sfx-impact&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 2
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Jacob:the_night_wrestling:the_night_wrestling_3"><header><h3>Page 4 · the_night_wrestling_3</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_08_the_night_wrestling/c_resolve/jacob_act8_c_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_08_the_night_wrestling/c_resolve/jacob_act8_c_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_08_the_night_wrestling/c_resolve/jacob_act8_c_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_08_the_night_wrestling/c_resolve/jacob_act8_c_background.svg"></div><figcaption>background<br>assets/svg/act_08_the_night_wrestling/c_resolve/jacob_act8_c_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_08_the_night_wrestling/c_resolve/jacob_act8_c_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_08_the_night_wrestling/c_resolve/jacob_act8_c_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_08_the_night_wrestling/c_resolve/jacob_act8_c_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_08_the_night_wrestling/c_resolve/jacob_act8_c_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite. <small>(fade)</small></p><p>Choice: Walk on with the lesson → The story keeps its shape and the player carries the reflection forward.</p><p>Choice: Rest here a moment → A pause does not change the outcome. It only lets the player breathe.</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_night_wrestling_3&quot;,
+  &quot;choices&quot;: [
+    {
+      &quot;label&quot;: &quot;Walk on with the lesson&quot;,
+      &quot;note&quot;: &quot;The story keeps its shape and the player carries the reflection forward.&quot;
+    },
+    {
+      &quot;label&quot;: &quot;Rest here a moment&quot;,
+      &quot;note&quot;: &quot;A pause does not change the outcome. It only lets the player breathe.&quot;
+    }
+  ],
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_night_wrestling_3_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><h2 id="ch9">9. Ch.9 · Meeting Esau</h2><p class="chapter">Chapter game: Arrange gifts, then step forward unarmed. · Manifest has no explicit game mapping; check runtime. Export audit: <strong>not-connected</strong> .</p><details><summary>Chapter extras / game plan</summary><pre>{
+  &quot;chapter&quot;: {
+    &quot;number&quot;: 9,
+    &quot;title&quot;: &quot;Meeting Esau&quot;,
+    &quot;game&quot;: &quot;Arrange gifts, then step forward unarmed.&quot;,
+    &quot;engine&quot;: &quot;tap-sequence&quot;
+  },
+  &quot;planned&quot;: {
+    &quot;chapter&quot;: 9,
+    &quot;id&quot;: &quot;meeting_esau&quot;,
+    &quot;chapterTitle&quot;: &quot;Meeting Esau&quot;,
+    &quot;storyAction&quot;: &quot;Arrange gifts, then step forward unarmed.&quot;,
+    &quot;mechanic&quot;: &quot;order&quot;,
+    &quot;title&quot;: &quot;Meeting Esau — Sliding Puzzle adaptation&quot;,
+    &quot;rules&quot;: &quot;Slide illustrated tiles into the story order; allow an easy reset and step hint.&quot;,
+    &quot;source&quot;: &quot;https://github.com/he-is-talha/html-css-javascript-games/tree/main/37-Sliding-Puzzle-Game&quot;,
+    &quot;status&quot;: &quot;planned&quot;,
+    &quot;success&quot;: &quot;Show Well done! and Chapter complete! with comic SFX; show “You can continue the story.” then Continue →.&quot;,
+    &quot;skip&quot;: &quot;Skip → continues the adventure without recording a game win.&quot;
+  },
+  &quot;exported&quot;: {
+    &quot;chapter&quot;: 9,
+    &quot;id&quot;: &quot;meeting_esau&quot;,
+    &quot;title&quot;: &quot;Ch.9 · Meeting Esau&quot;,
+    &quot;status&quot;: &quot;not-connected&quot;,
+    &quot;kind&quot;: null,
+    &quot;source&quot;: &quot;Jacob/data/act9_meeting_esau.json&quot;
+  },
+  &quot;act&quot;: {
+    &quot;id&quot;: &quot;meeting_esau&quot;,
+    &quot;name&quot;: &quot;Ch.9 · Meeting Esau&quot;,
+    &quot;file&quot;: &quot;act9_meeting_esau.json&quot;,
+    &quot;scene&quot;: &quot;meeting_esau&quot;,
+    &quot;foreground&quot;: &quot;fg_meeting_esau&quot;,
+    &quot;assetFolder&quot;: &quot;act_09_meeting_esau&quot;,
+    &quot;assetStem&quot;: &quot;jacob_act9&quot;,
+    &quot;particle&quot;: &quot;ember&quot;,
+    &quot;bg&quot;: &quot;radial-gradient(circle at 50% 30%, #241a10, #060402 65%)&quot;,
+    &quot;sceneLayers&quot;: {
+      &quot;a_establish&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_09_meeting_esau/a_establish/jacob_act9_a_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_09_meeting_esau/a_establish/jacob_act9_a_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_09_meeting_esau/a_establish/jacob_act9_a_foreground.svg&quot;
+      },
+      &quot;b_core_action&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_09_meeting_esau/b_core_action/jacob_act9_b_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_09_meeting_esau/b_core_action/jacob_act9_b_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_09_meeting_esau/b_core_action/jacob_act9_b_foreground.svg&quot;
+      },
+      &quot;c_resolve&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_09_meeting_esau/c_resolve/jacob_act9_c_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_09_meeting_esau/c_resolve/jacob_act9_c_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_09_meeting_esau/c_resolve/jacob_act9_c_foreground.svg&quot;
+      }
+    },
+    &quot;materials&quot;: [
+      &quot;assets/materials/desert_sand-dunes.svg&quot;,
+      &quot;assets/materials/wood_oak-planks3.svg&quot;,
+      &quot;assets/materials/fabric_weave-basket.svg&quot;
+    ],
+    &quot;svg&quot;: &quot;placeholder&quot;,
+    &quot;index&quot;: 8,
+    &quot;artFolder&quot;: &quot;assets/svg/act_09_meeting_esau&quot;
+  }
+}</pre></details><article data-review="Jacob:meeting_esau:meeting_esau_0"><header><h3>Page 1 · meeting_esau_0</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_09_meeting_esau/a_establish/jacob_act9_a_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_09_meeting_esau/a_establish/jacob_act9_a_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_09_meeting_esau/a_establish/jacob_act9_a_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_09_meeting_esau/a_establish/jacob_act9_a_background.svg"></div><figcaption>background<br>assets/svg/act_09_meeting_esau/a_establish/jacob_act9_a_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_09_meeting_esau/a_establish/jacob_act9_a_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_09_meeting_esau/a_establish/jacob_act9_a_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_09_meeting_esau/a_establish/jacob_act9_a_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_09_meeting_esau/a_establish/jacob_act9_a_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Arrange gifts, then step forward unarmed. <small>(fade)</small></p><p>Reference: Genesis 25–50</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;meeting_esau_0&quot;,
+  &quot;cite&quot;: &quot;Genesis 25–50&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;meeting_esau_0_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Arrange gifts, then step forward unarmed.&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Jacob:meeting_esau:meeting_esau_1"><header><h3>Page 2 · meeting_esau_1</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_09_meeting_esau/b_core_action/jacob_act9_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_09_meeting_esau/b_core_action/jacob_act9_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_09_meeting_esau/b_core_action/jacob_act9_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_09_meeting_esau/b_core_action/jacob_act9_b_background.svg"></div><figcaption>background<br>assets/svg/act_09_meeting_esau/b_core_action/jacob_act9_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_09_meeting_esau/b_core_action/jacob_act9_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_09_meeting_esau/b_core_action/jacob_act9_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_09_meeting_esau/b_core_action/jacob_act9_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_09_meeting_esau/b_core_action/jacob_act9_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Can a grasping deceiver become someone who receives blessing without stealing it? — Meeting Esau is the next step in that question. <small>(fade)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;meeting_esau_1&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;meeting_esau_1_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Can a grasping deceiver become someone who receives blessing without stealing it? — Meeting Esau is the next step in that question.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Jacob:meeting_esau:meeting_esau_2"><header><h3>Page 3 · meeting_esau_2</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Reuses an earlier layer set in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_09_meeting_esau/b_core_action/jacob_act9_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_09_meeting_esau/b_core_action/jacob_act9_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_09_meeting_esau/b_core_action/jacob_act9_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_09_meeting_esau/b_core_action/jacob_act9_b_background.svg"></div><figcaption>background<br>assets/svg/act_09_meeting_esau/b_core_action/jacob_act9_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_09_meeting_esau/b_core_action/jacob_act9_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_09_meeting_esau/b_core_action/jacob_act9_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_09_meeting_esau/b_core_action/jacob_act9_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_09_meeting_esau/b_core_action/jacob_act9_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">god:</span> The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment. <small>(bounce)</small></p><p class="text"><span class="speaker">god:</span> THE WORD STANDS <small>(bounce)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;meeting_esau_2&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;meeting_esau_2_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    },
+    {
+      &quot;id&quot;: &quot;meeting_esau_2_sfx&quot;,
+      &quot;type&quot;: &quot;sfx&quot;,
+      &quot;sfx&quot;: true,
+      &quot;text&quot;: &quot;THE WORD STANDS&quot;,
+      &quot;position&quot;: &quot;top-middle&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;sfx-impact&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 2
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Jacob:meeting_esau:meeting_esau_3"><header><h3>Page 4 · meeting_esau_3</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_09_meeting_esau/c_resolve/jacob_act9_c_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_09_meeting_esau/c_resolve/jacob_act9_c_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_09_meeting_esau/c_resolve/jacob_act9_c_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_09_meeting_esau/c_resolve/jacob_act9_c_background.svg"></div><figcaption>background<br>assets/svg/act_09_meeting_esau/c_resolve/jacob_act9_c_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_09_meeting_esau/c_resolve/jacob_act9_c_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_09_meeting_esau/c_resolve/jacob_act9_c_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_09_meeting_esau/c_resolve/jacob_act9_c_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_09_meeting_esau/c_resolve/jacob_act9_c_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite. <small>(fade)</small></p><p>Choice: Walk on with the lesson → The story keeps its shape and the player carries the reflection forward.</p><p>Choice: Rest here a moment → A pause does not change the outcome. It only lets the player breathe.</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;meeting_esau_3&quot;,
+  &quot;choices&quot;: [
+    {
+      &quot;label&quot;: &quot;Walk on with the lesson&quot;,
+      &quot;note&quot;: &quot;The story keeps its shape and the player carries the reflection forward.&quot;
+    },
+    {
+      &quot;label&quot;: &quot;Rest here a moment&quot;,
+      &quot;note&quot;: &quot;A pause does not change the outcome. It only lets the player breathe.&quot;
+    }
+  ],
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;meeting_esau_3_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><h2 id="ch10">10. Ch.10 · Joseph’s Coats</h2><p class="chapter">Chapter game: Recognise favouritism forming in the household. · Manifest has no explicit game mapping; check runtime. Export audit: <strong>not-connected</strong> .</p><details><summary>Chapter extras / game plan</summary><pre>{
+  &quot;chapter&quot;: {
+    &quot;number&quot;: 10,
+    &quot;title&quot;: &quot;Joseph’s Coats&quot;,
+    &quot;game&quot;: &quot;Recognise favouritism forming in the household.&quot;,
+    &quot;engine&quot;: &quot;match-it-up&quot;
+  },
+  &quot;planned&quot;: {
+    &quot;chapter&quot;: 10,
+    &quot;id&quot;: &quot;joseph_s_coats&quot;,
+    &quot;chapterTitle&quot;: &quot;Joseph’s Coats&quot;,
+    &quot;storyAction&quot;: &quot;Recognise favouritism forming in the household.&quot;,
+    &quot;mechanic&quot;: &quot;search&quot;,
+    &quot;title&quot;: &quot;Joseph’s Coats — Minesweeper adaptation&quot;,
+    &quot;rules&quot;: &quot;Reveal safe locations using adjacent-count clues; a mistaken choice gives a hint, never an explosion.&quot;,
+    &quot;source&quot;: &quot;https://github.com/he-is-talha/html-css-javascript-games/tree/main/16-Minesweeper-Game&quot;,
+    &quot;status&quot;: &quot;planned&quot;,
+    &quot;success&quot;: &quot;Show Well done! and Chapter complete! with comic SFX; show “You can continue the story.” then Continue →.&quot;,
+    &quot;skip&quot;: &quot;Skip → continues the adventure without recording a game win.&quot;
+  },
+  &quot;exported&quot;: {
+    &quot;chapter&quot;: 10,
+    &quot;id&quot;: &quot;joseph_s_coats&quot;,
+    &quot;title&quot;: &quot;Ch.10 · Joseph’s Coats&quot;,
+    &quot;status&quot;: &quot;not-connected&quot;,
+    &quot;kind&quot;: null,
+    &quot;source&quot;: &quot;Jacob/data/act10_joseph_s_coats.json&quot;
+  },
+  &quot;act&quot;: {
+    &quot;id&quot;: &quot;joseph_s_coats&quot;,
+    &quot;name&quot;: &quot;Ch.10 · Joseph’s Coats&quot;,
+    &quot;file&quot;: &quot;act10_joseph_s_coats.json&quot;,
+    &quot;scene&quot;: &quot;joseph_s_coats&quot;,
+    &quot;foreground&quot;: &quot;fg_joseph_s_coats&quot;,
+    &quot;assetFolder&quot;: &quot;act_10_joseph_s_coats&quot;,
+    &quot;assetStem&quot;: &quot;jacob_act10&quot;,
+    &quot;particle&quot;: &quot;dawn&quot;,
+    &quot;bg&quot;: &quot;radial-gradient(circle at 50% 30%, #2d1a0e, #060402 65%)&quot;,
+    &quot;sceneLayers&quot;: {
+      &quot;a_establish&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_10_joseph_s_coats/a_establish/jacob_act10_a_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_10_joseph_s_coats/a_establish/jacob_act10_a_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_10_joseph_s_coats/a_establish/jacob_act10_a_foreground.svg&quot;
+      },
+      &quot;b_core_action&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_10_joseph_s_coats/b_core_action/jacob_act10_b_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_10_joseph_s_coats/b_core_action/jacob_act10_b_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_10_joseph_s_coats/b_core_action/jacob_act10_b_foreground.svg&quot;
+      },
+      &quot;c_resolve&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_10_joseph_s_coats/c_resolve/jacob_act10_c_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_10_joseph_s_coats/c_resolve/jacob_act10_c_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_10_joseph_s_coats/c_resolve/jacob_act10_c_foreground.svg&quot;
+      }
+    },
+    &quot;materials&quot;: [
+      &quot;assets/materials/fabric_weave-basket.svg&quot;,
+      &quot;assets/materials/grass-tufts.svg&quot;
+    ],
+    &quot;svg&quot;: &quot;placeholder&quot;,
+    &quot;index&quot;: 9,
+    &quot;artFolder&quot;: &quot;assets/svg/act_10_joseph_s_coats&quot;
+  }
+}</pre></details><article data-review="Jacob:joseph_s_coats:joseph_s_coats_0"><header><h3>Page 1 · joseph_s_coats_0</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_10_joseph_s_coats/a_establish/jacob_act10_a_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_10_joseph_s_coats/a_establish/jacob_act10_a_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_10_joseph_s_coats/a_establish/jacob_act10_a_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_10_joseph_s_coats/a_establish/jacob_act10_a_background.svg"></div><figcaption>background<br>assets/svg/act_10_joseph_s_coats/a_establish/jacob_act10_a_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_10_joseph_s_coats/a_establish/jacob_act10_a_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_10_joseph_s_coats/a_establish/jacob_act10_a_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_10_joseph_s_coats/a_establish/jacob_act10_a_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_10_joseph_s_coats/a_establish/jacob_act10_a_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Recognise favouritism forming in the household. <small>(fade)</small></p><p>Reference: Genesis 25–50</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;joseph_s_coats_0&quot;,
+  &quot;cite&quot;: &quot;Genesis 25–50&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;joseph_s_coats_0_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Recognise favouritism forming in the household.&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Jacob:joseph_s_coats:joseph_s_coats_1"><header><h3>Page 2 · joseph_s_coats_1</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_10_joseph_s_coats/b_core_action/jacob_act10_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_10_joseph_s_coats/b_core_action/jacob_act10_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_10_joseph_s_coats/b_core_action/jacob_act10_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_10_joseph_s_coats/b_core_action/jacob_act10_b_background.svg"></div><figcaption>background<br>assets/svg/act_10_joseph_s_coats/b_core_action/jacob_act10_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_10_joseph_s_coats/b_core_action/jacob_act10_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_10_joseph_s_coats/b_core_action/jacob_act10_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_10_joseph_s_coats/b_core_action/jacob_act10_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_10_joseph_s_coats/b_core_action/jacob_act10_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Can a grasping deceiver become someone who receives blessing without stealing it? — Joseph’s Coats is the next step in that question. <small>(fade)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;joseph_s_coats_1&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;joseph_s_coats_1_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Can a grasping deceiver become someone who receives blessing without stealing it? — Joseph’s Coats is the next step in that question.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Jacob:joseph_s_coats:joseph_s_coats_2"><header><h3>Page 3 · joseph_s_coats_2</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Reuses an earlier layer set in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_10_joseph_s_coats/b_core_action/jacob_act10_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_10_joseph_s_coats/b_core_action/jacob_act10_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_10_joseph_s_coats/b_core_action/jacob_act10_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_10_joseph_s_coats/b_core_action/jacob_act10_b_background.svg"></div><figcaption>background<br>assets/svg/act_10_joseph_s_coats/b_core_action/jacob_act10_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_10_joseph_s_coats/b_core_action/jacob_act10_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_10_joseph_s_coats/b_core_action/jacob_act10_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_10_joseph_s_coats/b_core_action/jacob_act10_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_10_joseph_s_coats/b_core_action/jacob_act10_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">god:</span> The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment. <small>(bounce)</small></p><p class="text"><span class="speaker">god:</span> THE WORD STANDS <small>(bounce)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;joseph_s_coats_2&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;joseph_s_coats_2_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    },
+    {
+      &quot;id&quot;: &quot;joseph_s_coats_2_sfx&quot;,
+      &quot;type&quot;: &quot;sfx&quot;,
+      &quot;sfx&quot;: true,
+      &quot;text&quot;: &quot;THE WORD STANDS&quot;,
+      &quot;position&quot;: &quot;top-middle&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;sfx-impact&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 2
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Jacob:joseph_s_coats:joseph_s_coats_3"><header><h3>Page 4 · joseph_s_coats_3</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_10_joseph_s_coats/c_resolve/jacob_act10_c_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_10_joseph_s_coats/c_resolve/jacob_act10_c_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_10_joseph_s_coats/c_resolve/jacob_act10_c_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_10_joseph_s_coats/c_resolve/jacob_act10_c_background.svg"></div><figcaption>background<br>assets/svg/act_10_joseph_s_coats/c_resolve/jacob_act10_c_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_10_joseph_s_coats/c_resolve/jacob_act10_c_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_10_joseph_s_coats/c_resolve/jacob_act10_c_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_10_joseph_s_coats/c_resolve/jacob_act10_c_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_10_joseph_s_coats/c_resolve/jacob_act10_c_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite. <small>(fade)</small></p><p>Choice: Walk on with the lesson → The story keeps its shape and the player carries the reflection forward.</p><p>Choice: Rest here a moment → A pause does not change the outcome. It only lets the player breathe.</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;joseph_s_coats_3&quot;,
+  &quot;choices&quot;: [
+    {
+      &quot;label&quot;: &quot;Walk on with the lesson&quot;,
+      &quot;note&quot;: &quot;The story keeps its shape and the player carries the reflection forward.&quot;
+    },
+    {
+      &quot;label&quot;: &quot;Rest here a moment&quot;,
+      &quot;note&quot;: &quot;A pause does not change the outcome. It only lets the player breathe.&quot;
+    }
+  ],
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;joseph_s_coats_3_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article></main><script>document.querySelectorAll('[data-review]').forEach(el=>{const key='bible-qa:'+el.dataset.review,s=el.querySelector('select'),t=el.querySelector('textarea');try{const v=JSON.parse(localStorage.getItem(key)||'null');if(v){s.value=v.status;t.value=v.notes}}catch{};for(const field of [s,t])field.addEventListener('input',()=>{try{localStorage.setItem(key,JSON.stringify({status:s.value,notes:t.value}))}catch{}})});document.querySelector('#exportNotes').addEventListener('click',()=>{const reviews=[...document.querySelectorAll('[data-review]')].map(el=>({page:el.dataset.review,status:el.querySelector('select').value,notes:el.querySelector('textarea').value})).filter(r=>r.status!=='Not reviewed'||r.notes);const url=URL.createObjectURL(new Blob([JSON.stringify(reviews,null,2)],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download='story-review-notes.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)})</script></html>

@@ -1,0 +1,1818 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Elisha QA</title><style>*{box-sizing:border-box}body{font:16px/1.55 system-ui,sans-serif;color:#28313c;background:#f3f1eb;margin:0}main{max-width:1320px;margin:auto;padding:24px}a{color:#155d86}h1,h2,h3{line-height:1.2}h1{font-size:2rem}h2{border-bottom:2px solid #c8b99b;padding-bottom:.5rem;margin-top:2rem}article{background:white;border:1px solid #dbd6c9;border-radius:12px;padding:18px;margin:16px 0;break-inside:avoid}header{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}header h3{margin:0}.stats{display:flex;flex-wrap:wrap;gap:10px}.stat{background:#e5e9e3;border-radius:8px;padding:8px 12px}.warn{color:#8a4016;font-weight:650}.ok{color:#286540}figure{margin:0;min-width:0}figcaption{font-size:.8rem;overflow-wrap:anywhere;margin-top:5px}img{width:100%;display:block;aspect-ratio:16/9;object-fit:contain;background:transparent}.layers{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.layer,.composite{background:repeating-conic-gradient(#deddd6 0% 25%,#f5f4ee 0% 50%) 50%/20px 20px;border:1px solid #ddd;border-radius:6px;overflow:hidden}.composite{position:relative;aspect-ratio:16/9;max-width:800px;margin:12px auto}.composite img{position:absolute;inset:0;height:100%;object-fit:contain}.missing{display:grid;place-items:center;aspect-ratio:16/9;color:#8a4016}.panel{display:grid;grid-template-columns:1fr 1fr;gap:20px}.text{font-size:1.08rem}.speaker{font-weight:bold;color:#595044}details{margin:10px 0}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px;background:#f3f4f4;padding:10px}textarea{width:100%;min-height:70px;padding:8px;font:inherit}select,button{padding:8px;font:inherit}table{border-collapse:collapse;width:100%}td,th{padding:8px;text-align:left;border-bottom:1px solid #d9d5ca}audio{width:100%;max-width:350px}nav{display:flex;flex-wrap:wrap;gap:12px}.chapter{font-size:.9rem;color:#545b60}@media(max-width:780px){main{padding:12px}.panel{grid-template-columns:1fr}.layers{grid-template-columns:1fr 1fr 1fr}.table-wrap{overflow:auto}}@media print{textarea,select,button,nav{display:none}body{background:white}article{border:1px solid #bbb}}</style><main><nav><a href="../../__docs/story-qa/index.html">All stories</a><a href="../index.html">Play story</a></nav><h1>Elisha — story QA</h1><p>Live comic data, not the design plan. Review text for ages 6–12 (audience 6–16), Scripture faithfulness, animation and visual composition. A present asset is not necessarily finished artwork. Notes and review status are stored locally in this browser.</p><p><button type="button" id="exportNotes">Export review notes</button></p><p>Story reference: 1 Kings 19; 2 Kings 2–13</p><nav><a href="#ch1">Ch. 1</a><a href="#ch2">Ch. 2</a><a href="#ch3">Ch. 3</a><a href="#ch4">Ch. 4</a><a href="#ch5">Ch. 5</a><a href="#ch6">Ch. 6</a><a href="#ch7">Ch. 7</a><a href="#ch8">Ch. 8</a><a href="#ch9">Ch. 9</a></nav><h2 id="ch1">1. Ch.1 · The Mantle</h2><p class="chapter">Chapter game: Leave the plough and follow Elijah. · Manifest has no explicit game mapping; check runtime. Export audit: <strong>not-connected</strong> .</p><details><summary>Chapter extras / game plan</summary><pre>{
+  &quot;chapter&quot;: {
+    &quot;number&quot;: 1,
+    &quot;title&quot;: &quot;The Mantle&quot;,
+    &quot;game&quot;: &quot;Leave the plough and follow Elijah.&quot;,
+    &quot;engine&quot;: &quot;find-path&quot;
+  },
+  &quot;planned&quot;: {
+    &quot;chapter&quot;: 1,
+    &quot;id&quot;: &quot;the_mantle&quot;,
+    &quot;chapterTitle&quot;: &quot;The Mantle&quot;,
+    &quot;storyAction&quot;: &quot;Leave the plough and follow Elijah.&quot;,
+    &quot;mechanic&quot;: &quot;memory&quot;,
+    &quot;title&quot;: &quot;The Mantle — Memory cards adaptation&quot;,
+    &quot;rules&quot;: &quot;Reveal pairs of illustrated story objects; matched pairs stay visible.&quot;,
+    &quot;source&quot;: &quot;https://github.com/he-is-talha/html-css-javascript-games/tree/main/22-Memory-Card-Game&quot;,
+    &quot;status&quot;: &quot;planned&quot;,
+    &quot;success&quot;: &quot;Show Well done! and Chapter complete! with comic SFX; show “You can continue the story.” then Continue →.&quot;,
+    &quot;skip&quot;: &quot;Skip → continues the adventure without recording a game win.&quot;
+  },
+  &quot;exported&quot;: {
+    &quot;chapter&quot;: 1,
+    &quot;id&quot;: &quot;the_mantle&quot;,
+    &quot;title&quot;: &quot;Ch.1 · The Mantle&quot;,
+    &quot;status&quot;: &quot;not-connected&quot;,
+    &quot;kind&quot;: null,
+    &quot;source&quot;: &quot;Elisha/data/act1_the_mantle.json&quot;
+  },
+  &quot;act&quot;: {
+    &quot;id&quot;: &quot;the_mantle&quot;,
+    &quot;name&quot;: &quot;Ch.1 · The Mantle&quot;,
+    &quot;file&quot;: &quot;act1_the_mantle.json&quot;,
+    &quot;scene&quot;: &quot;the_mantle&quot;,
+    &quot;foreground&quot;: &quot;fg_the_mantle&quot;,
+    &quot;assetFolder&quot;: &quot;act_01_the_mantle&quot;,
+    &quot;assetStem&quot;: &quot;elisha_act1&quot;,
+    &quot;particle&quot;: &quot;dawn&quot;,
+    &quot;bg&quot;: &quot;radial-gradient(circle at 50% 30%, #1a2a1a, #060402 65%)&quot;,
+    &quot;sceneLayers&quot;: {
+      &quot;a_establish&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_01_the_mantle/a_establish/elisha_act1_a_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_01_the_mantle/a_establish/elisha_act1_a_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_01_the_mantle/a_establish/elisha_act1_a_foreground.svg&quot;
+      },
+      &quot;b_core_action&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_01_the_mantle/b_core_action/elisha_act1_b_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_01_the_mantle/b_core_action/elisha_act1_b_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_01_the_mantle/b_core_action/elisha_act1_b_foreground.svg&quot;
+      },
+      &quot;c_resolve&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_01_the_mantle/c_resolve/elisha_act1_c_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_01_the_mantle/c_resolve/elisha_act1_c_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_01_the_mantle/c_resolve/elisha_act1_c_foreground.svg&quot;
+      }
+    },
+    &quot;materials&quot;: [
+      &quot;assets/materials/water_still-eddies.svg&quot;,
+      &quot;assets/materials/water_fast-churn.svg&quot;,
+      &quot;assets/materials/wood_oak-planks3.svg&quot;,
+      &quot;assets/materials/stone-flagstone.svg&quot;,
+      &quot;assets/materials/fabric_weave-basket.svg&quot;,
+      &quot;assets/materials/leaves-canopy.svg&quot;
+    ],
+    &quot;svg&quot;: &quot;placeholder&quot;,
+    &quot;index&quot;: 0,
+    &quot;artFolder&quot;: &quot;assets/svg/act_01_the_mantle&quot;
+  }
+}</pre></details><article data-review="Elisha:the_mantle:the_mantle_0"><header><h3>Page 1 · the_mantle_0</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_01_the_mantle/a_establish/elisha_act1_a_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_01_the_mantle/a_establish/elisha_act1_a_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_01_the_mantle/a_establish/elisha_act1_a_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_01_the_mantle/a_establish/elisha_act1_a_background.svg"></div><figcaption>background<br>assets/svg/act_01_the_mantle/a_establish/elisha_act1_a_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_01_the_mantle/a_establish/elisha_act1_a_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_01_the_mantle/a_establish/elisha_act1_a_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_01_the_mantle/a_establish/elisha_act1_a_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_01_the_mantle/a_establish/elisha_act1_a_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Leave the plough and follow Elijah. <small>(fade)</small></p><p>Reference: 1 Kings 19; 2 Kings 2–13</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_mantle_0&quot;,
+  &quot;cite&quot;: &quot;1 Kings 19; 2 Kings 2–13&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_mantle_0_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Leave the plough and follow Elijah.&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Elisha:the_mantle:the_mantle_1"><header><h3>Page 2 · the_mantle_1</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_01_the_mantle/b_core_action/elisha_act1_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_01_the_mantle/b_core_action/elisha_act1_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_01_the_mantle/b_core_action/elisha_act1_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_01_the_mantle/b_core_action/elisha_act1_b_background.svg"></div><figcaption>background<br>assets/svg/act_01_the_mantle/b_core_action/elisha_act1_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_01_the_mantle/b_core_action/elisha_act1_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_01_the_mantle/b_core_action/elisha_act1_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_01_the_mantle/b_core_action/elisha_act1_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_01_the_mantle/b_core_action/elisha_act1_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> How can everyday acts of mercy reveal faithful power? — The Mantle is the next step in that question. <small>(fade)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_mantle_1&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_mantle_1_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;How can everyday acts of mercy reveal faithful power? — The Mantle is the next step in that question.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Elisha:the_mantle:the_mantle_2"><header><h3>Page 3 · the_mantle_2</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Reuses an earlier layer set in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_01_the_mantle/b_core_action/elisha_act1_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_01_the_mantle/b_core_action/elisha_act1_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_01_the_mantle/b_core_action/elisha_act1_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_01_the_mantle/b_core_action/elisha_act1_b_background.svg"></div><figcaption>background<br>assets/svg/act_01_the_mantle/b_core_action/elisha_act1_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_01_the_mantle/b_core_action/elisha_act1_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_01_the_mantle/b_core_action/elisha_act1_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_01_the_mantle/b_core_action/elisha_act1_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_01_the_mantle/b_core_action/elisha_act1_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">god:</span> The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment. <small>(bounce)</small></p><p class="text"><span class="speaker">god:</span> THE WORD STANDS <small>(bounce)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_mantle_2&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_mantle_2_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    },
+    {
+      &quot;id&quot;: &quot;the_mantle_2_sfx&quot;,
+      &quot;type&quot;: &quot;sfx&quot;,
+      &quot;sfx&quot;: true,
+      &quot;text&quot;: &quot;THE WORD STANDS&quot;,
+      &quot;position&quot;: &quot;top-middle&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;sfx-impact&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 2
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Elisha:the_mantle:the_mantle_3"><header><h3>Page 4 · the_mantle_3</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_01_the_mantle/c_resolve/elisha_act1_c_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_01_the_mantle/c_resolve/elisha_act1_c_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_01_the_mantle/c_resolve/elisha_act1_c_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_01_the_mantle/c_resolve/elisha_act1_c_background.svg"></div><figcaption>background<br>assets/svg/act_01_the_mantle/c_resolve/elisha_act1_c_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_01_the_mantle/c_resolve/elisha_act1_c_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_01_the_mantle/c_resolve/elisha_act1_c_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_01_the_mantle/c_resolve/elisha_act1_c_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_01_the_mantle/c_resolve/elisha_act1_c_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite. <small>(fade)</small></p><p>Choice: Walk on with the lesson → The story keeps its shape and the player carries the reflection forward.</p><p>Choice: Rest here a moment → A pause does not change the outcome. It only lets the player breathe.</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_mantle_3&quot;,
+  &quot;choices&quot;: [
+    {
+      &quot;label&quot;: &quot;Walk on with the lesson&quot;,
+      &quot;note&quot;: &quot;The story keeps its shape and the player carries the reflection forward.&quot;
+    },
+    {
+      &quot;label&quot;: &quot;Rest here a moment&quot;,
+      &quot;note&quot;: &quot;A pause does not change the outcome. It only lets the player breathe.&quot;
+    }
+  ],
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_mantle_3_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><h2 id="ch2">2. Ch.2 · The Jordan</h2><p class="chapter">Chapter game: Strike the water and cross. · Manifest has no explicit game mapping; check runtime. Export audit: <strong>not-connected</strong> .</p><details><summary>Chapter extras / game plan</summary><pre>{
+  &quot;chapter&quot;: {
+    &quot;number&quot;: 2,
+    &quot;title&quot;: &quot;The Jordan&quot;,
+    &quot;game&quot;: &quot;Strike the water and cross.&quot;,
+    &quot;engine&quot;: &quot;find-path&quot;
+  },
+  &quot;planned&quot;: {
+    &quot;chapter&quot;: 2,
+    &quot;id&quot;: &quot;the_jordan&quot;,
+    &quot;chapterTitle&quot;: &quot;The Jordan&quot;,
+    &quot;storyAction&quot;: &quot;Strike the water and cross.&quot;,
+    &quot;mechanic&quot;: &quot;route&quot;,
+    &quot;title&quot;: &quot;The Jordan — Tilting Maze adaptation&quot;,
+    &quot;rules&quot;: &quot;Choose adjacent route cells to guide a marker to the goal; use taps instead of device tilt.&quot;,
+    &quot;source&quot;: &quot;https://github.com/he-is-talha/html-css-javascript-games/tree/main/21-Tilting-Maze-Game&quot;,
+    &quot;status&quot;: &quot;planned&quot;,
+    &quot;success&quot;: &quot;Show Well done! and Chapter complete! with comic SFX; show “You can continue the story.” then Continue →.&quot;,
+    &quot;skip&quot;: &quot;Skip → continues the adventure without recording a game win.&quot;
+  },
+  &quot;exported&quot;: {
+    &quot;chapter&quot;: 2,
+    &quot;id&quot;: &quot;the_jordan&quot;,
+    &quot;title&quot;: &quot;Ch.2 · The Jordan&quot;,
+    &quot;status&quot;: &quot;not-connected&quot;,
+    &quot;kind&quot;: null,
+    &quot;source&quot;: &quot;Elisha/data/act2_the_jordan.json&quot;
+  },
+  &quot;act&quot;: {
+    &quot;id&quot;: &quot;the_jordan&quot;,
+    &quot;name&quot;: &quot;Ch.2 · The Jordan&quot;,
+    &quot;file&quot;: &quot;act2_the_jordan.json&quot;,
+    &quot;scene&quot;: &quot;the_jordan&quot;,
+    &quot;foreground&quot;: &quot;fg_the_jordan&quot;,
+    &quot;assetFolder&quot;: &quot;act_02_the_jordan&quot;,
+    &quot;assetStem&quot;: &quot;elisha_act2&quot;,
+    &quot;particle&quot;: &quot;dusk&quot;,
+    &quot;bg&quot;: &quot;radial-gradient(circle at 50% 30%, #2d1a0e, #060402 65%)&quot;,
+    &quot;sceneLayers&quot;: {
+      &quot;a_establish&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_02_the_jordan/a_establish/elisha_act2_a_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_02_the_jordan/a_establish/elisha_act2_a_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_02_the_jordan/a_establish/elisha_act2_a_foreground.svg&quot;
+      },
+      &quot;b_core_action&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_02_the_jordan/b_core_action/elisha_act2_b_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_02_the_jordan/b_core_action/elisha_act2_b_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_02_the_jordan/b_core_action/elisha_act2_b_foreground.svg&quot;
+      },
+      &quot;c_resolve&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_02_the_jordan/c_resolve/elisha_act2_c_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_02_the_jordan/c_resolve/elisha_act2_c_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_02_the_jordan/c_resolve/elisha_act2_c_foreground.svg&quot;
+      }
+    },
+    &quot;materials&quot;: [
+      &quot;assets/materials/water_still-eddies.svg&quot;,
+      &quot;assets/materials/water_fast-churn.svg&quot;,
+      &quot;assets/materials/stone-flagstone.svg&quot;,
+      &quot;assets/materials/leaves-canopy.svg&quot;
+    ],
+    &quot;svg&quot;: &quot;placeholder&quot;,
+    &quot;index&quot;: 1,
+    &quot;artFolder&quot;: &quot;assets/svg/act_02_the_jordan&quot;
+  }
+}</pre></details><article data-review="Elisha:the_jordan:the_jordan_0"><header><h3>Page 1 · the_jordan_0</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_02_the_jordan/a_establish/elisha_act2_a_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_02_the_jordan/a_establish/elisha_act2_a_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_02_the_jordan/a_establish/elisha_act2_a_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_02_the_jordan/a_establish/elisha_act2_a_background.svg"></div><figcaption>background<br>assets/svg/act_02_the_jordan/a_establish/elisha_act2_a_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_02_the_jordan/a_establish/elisha_act2_a_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_02_the_jordan/a_establish/elisha_act2_a_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_02_the_jordan/a_establish/elisha_act2_a_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_02_the_jordan/a_establish/elisha_act2_a_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Strike the water and cross. <small>(fade)</small></p><p>Reference: 1 Kings 19; 2 Kings 2–13</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_jordan_0&quot;,
+  &quot;cite&quot;: &quot;1 Kings 19; 2 Kings 2–13&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_jordan_0_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Strike the water and cross.&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Elisha:the_jordan:the_jordan_1"><header><h3>Page 2 · the_jordan_1</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_02_the_jordan/b_core_action/elisha_act2_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_02_the_jordan/b_core_action/elisha_act2_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_02_the_jordan/b_core_action/elisha_act2_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_02_the_jordan/b_core_action/elisha_act2_b_background.svg"></div><figcaption>background<br>assets/svg/act_02_the_jordan/b_core_action/elisha_act2_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_02_the_jordan/b_core_action/elisha_act2_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_02_the_jordan/b_core_action/elisha_act2_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_02_the_jordan/b_core_action/elisha_act2_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_02_the_jordan/b_core_action/elisha_act2_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> How can everyday acts of mercy reveal faithful power? — The Jordan is the next step in that question. <small>(fade)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_jordan_1&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_jordan_1_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;How can everyday acts of mercy reveal faithful power? — The Jordan is the next step in that question.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Elisha:the_jordan:the_jordan_2"><header><h3>Page 3 · the_jordan_2</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Reuses an earlier layer set in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_02_the_jordan/b_core_action/elisha_act2_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_02_the_jordan/b_core_action/elisha_act2_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_02_the_jordan/b_core_action/elisha_act2_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_02_the_jordan/b_core_action/elisha_act2_b_background.svg"></div><figcaption>background<br>assets/svg/act_02_the_jordan/b_core_action/elisha_act2_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_02_the_jordan/b_core_action/elisha_act2_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_02_the_jordan/b_core_action/elisha_act2_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_02_the_jordan/b_core_action/elisha_act2_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_02_the_jordan/b_core_action/elisha_act2_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">god:</span> The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment. <small>(bounce)</small></p><p class="text"><span class="speaker">god:</span> THE WORD STANDS <small>(bounce)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_jordan_2&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_jordan_2_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    },
+    {
+      &quot;id&quot;: &quot;the_jordan_2_sfx&quot;,
+      &quot;type&quot;: &quot;sfx&quot;,
+      &quot;sfx&quot;: true,
+      &quot;text&quot;: &quot;THE WORD STANDS&quot;,
+      &quot;position&quot;: &quot;top-middle&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;sfx-impact&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 2
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Elisha:the_jordan:the_jordan_3"><header><h3>Page 4 · the_jordan_3</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_02_the_jordan/c_resolve/elisha_act2_c_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_02_the_jordan/c_resolve/elisha_act2_c_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_02_the_jordan/c_resolve/elisha_act2_c_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_02_the_jordan/c_resolve/elisha_act2_c_background.svg"></div><figcaption>background<br>assets/svg/act_02_the_jordan/c_resolve/elisha_act2_c_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_02_the_jordan/c_resolve/elisha_act2_c_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_02_the_jordan/c_resolve/elisha_act2_c_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_02_the_jordan/c_resolve/elisha_act2_c_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_02_the_jordan/c_resolve/elisha_act2_c_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite. <small>(fade)</small></p><p>Choice: Walk on with the lesson → The story keeps its shape and the player carries the reflection forward.</p><p>Choice: Rest here a moment → A pause does not change the outcome. It only lets the player breathe.</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_jordan_3&quot;,
+  &quot;choices&quot;: [
+    {
+      &quot;label&quot;: &quot;Walk on with the lesson&quot;,
+      &quot;note&quot;: &quot;The story keeps its shape and the player carries the reflection forward.&quot;
+    },
+    {
+      &quot;label&quot;: &quot;Rest here a moment&quot;,
+      &quot;note&quot;: &quot;A pause does not change the outcome. It only lets the player breathe.&quot;
+    }
+  ],
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_jordan_3_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><h2 id="ch3">3. Ch.3 · The Widow’s Oil</h2><p class="chapter">Chapter game: Collect jars and pour without waste. · Manifest has no explicit game mapping; check runtime. Export audit: <strong>not-connected</strong> .</p><details><summary>Chapter extras / game plan</summary><pre>{
+  &quot;chapter&quot;: {
+    &quot;number&quot;: 3,
+    &quot;title&quot;: &quot;The Widow’s Oil&quot;,
+    &quot;game&quot;: &quot;Collect jars and pour without waste.&quot;,
+    &quot;engine&quot;: &quot;gather-with-care&quot;
+  },
+  &quot;planned&quot;: {
+    &quot;chapter&quot;: 3,
+    &quot;id&quot;: &quot;the_widow_s_oil&quot;,
+    &quot;chapterTitle&quot;: &quot;The Widow’s Oil&quot;,
+    &quot;storyAction&quot;: &quot;Collect jars and pour without waste.&quot;,
+    &quot;mechanic&quot;: &quot;faith-crafting&quot;,
+    &quot;title&quot;: &quot;Elisha: Built by Faith&quot;,
+    &quot;rules&quot;: &quot;Gather materials → select recipe ingredients → combine → use the finished objects in the story scene.&quot;,
+    &quot;source&quot;: &quot;local-crafting-examples&quot;,
+    &quot;status&quot;: &quot;planned&quot;,
+    &quot;success&quot;: &quot;Show Well done! and Chapter complete! with comic SFX; show “You can continue the story.” then Continue →.&quot;,
+    &quot;skip&quot;: &quot;Skip → continues the adventure without recording a game win.&quot;
+  },
+  &quot;exported&quot;: {
+    &quot;chapter&quot;: 3,
+    &quot;id&quot;: &quot;the_widow_s_oil&quot;,
+    &quot;title&quot;: &quot;Ch.3 · The Widow’s Oil&quot;,
+    &quot;status&quot;: &quot;not-connected&quot;,
+    &quot;kind&quot;: null,
+    &quot;source&quot;: &quot;Elisha/data/act3_the_widow_s_oil.json&quot;
+  },
+  &quot;act&quot;: {
+    &quot;id&quot;: &quot;the_widow_s_oil&quot;,
+    &quot;name&quot;: &quot;Ch.3 · The Widow’s Oil&quot;,
+    &quot;file&quot;: &quot;act3_the_widow_s_oil.json&quot;,
+    &quot;scene&quot;: &quot;the_widow_s_oil&quot;,
+    &quot;foreground&quot;: &quot;fg_the_widow_s_oil&quot;,
+    &quot;assetFolder&quot;: &quot;act_03_the_widow_s_oil&quot;,
+    &quot;assetStem&quot;: &quot;elisha_act3&quot;,
+    &quot;particle&quot;: &quot;ember&quot;,
+    &quot;bg&quot;: &quot;radial-gradient(circle at 50% 30%, #2a1a10, #060402 65%)&quot;,
+    &quot;sceneLayers&quot;: {
+      &quot;a_establish&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_03_the_widow_s_oil/a_establish/elisha_act3_a_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_03_the_widow_s_oil/a_establish/elisha_act3_a_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_03_the_widow_s_oil/a_establish/elisha_act3_a_foreground.svg&quot;
+      },
+      &quot;b_core_action&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_03_the_widow_s_oil/b_core_action/elisha_act3_b_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_03_the_widow_s_oil/b_core_action/elisha_act3_b_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_03_the_widow_s_oil/b_core_action/elisha_act3_b_foreground.svg&quot;
+      },
+      &quot;c_resolve&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_03_the_widow_s_oil/c_resolve/elisha_act3_c_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_03_the_widow_s_oil/c_resolve/elisha_act3_c_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_03_the_widow_s_oil/c_resolve/elisha_act3_c_foreground.svg&quot;
+      }
+    },
+    &quot;materials&quot;: [
+      &quot;assets/materials/water_still-eddies.svg&quot;,
+      &quot;assets/materials/water_fast-churn.svg&quot;,
+      &quot;assets/materials/wood_oak-planks3.svg&quot;,
+      &quot;assets/materials/stone-flagstone.svg&quot;,
+      &quot;assets/materials/fabric_weave-basket.svg&quot;,
+      &quot;assets/materials/leaves-canopy.svg&quot;
+    ],
+    &quot;svg&quot;: &quot;placeholder&quot;,
+    &quot;index&quot;: 2,
+    &quot;artFolder&quot;: &quot;assets/svg/act_03_the_widow_s_oil&quot;
+  }
+}</pre></details><article data-review="Elisha:the_widow_s_oil:the_widow_s_oil_0"><header><h3>Page 1 · the_widow_s_oil_0</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_03_the_widow_s_oil/a_establish/elisha_act3_a_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_03_the_widow_s_oil/a_establish/elisha_act3_a_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_03_the_widow_s_oil/a_establish/elisha_act3_a_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_03_the_widow_s_oil/a_establish/elisha_act3_a_background.svg"></div><figcaption>background<br>assets/svg/act_03_the_widow_s_oil/a_establish/elisha_act3_a_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_03_the_widow_s_oil/a_establish/elisha_act3_a_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_03_the_widow_s_oil/a_establish/elisha_act3_a_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_03_the_widow_s_oil/a_establish/elisha_act3_a_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_03_the_widow_s_oil/a_establish/elisha_act3_a_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Collect jars and pour without waste. <small>(fade)</small></p><p>Reference: 1 Kings 19; 2 Kings 2–13</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_widow_s_oil_0&quot;,
+  &quot;cite&quot;: &quot;1 Kings 19; 2 Kings 2–13&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_widow_s_oil_0_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Collect jars and pour without waste.&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Elisha:the_widow_s_oil:the_widow_s_oil_1"><header><h3>Page 2 · the_widow_s_oil_1</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_03_the_widow_s_oil/b_core_action/elisha_act3_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_03_the_widow_s_oil/b_core_action/elisha_act3_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_03_the_widow_s_oil/b_core_action/elisha_act3_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_03_the_widow_s_oil/b_core_action/elisha_act3_b_background.svg"></div><figcaption>background<br>assets/svg/act_03_the_widow_s_oil/b_core_action/elisha_act3_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_03_the_widow_s_oil/b_core_action/elisha_act3_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_03_the_widow_s_oil/b_core_action/elisha_act3_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_03_the_widow_s_oil/b_core_action/elisha_act3_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_03_the_widow_s_oil/b_core_action/elisha_act3_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> How can everyday acts of mercy reveal faithful power? — The Widow’s Oil is the next step in that question. <small>(fade)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_widow_s_oil_1&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_widow_s_oil_1_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;How can everyday acts of mercy reveal faithful power? — The Widow’s Oil is the next step in that question.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Elisha:the_widow_s_oil:the_widow_s_oil_2"><header><h3>Page 3 · the_widow_s_oil_2</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Reuses an earlier layer set in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_03_the_widow_s_oil/b_core_action/elisha_act3_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_03_the_widow_s_oil/b_core_action/elisha_act3_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_03_the_widow_s_oil/b_core_action/elisha_act3_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_03_the_widow_s_oil/b_core_action/elisha_act3_b_background.svg"></div><figcaption>background<br>assets/svg/act_03_the_widow_s_oil/b_core_action/elisha_act3_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_03_the_widow_s_oil/b_core_action/elisha_act3_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_03_the_widow_s_oil/b_core_action/elisha_act3_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_03_the_widow_s_oil/b_core_action/elisha_act3_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_03_the_widow_s_oil/b_core_action/elisha_act3_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">god:</span> The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment. <small>(bounce)</small></p><p class="text"><span class="speaker">god:</span> THE WORD STANDS <small>(bounce)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_widow_s_oil_2&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_widow_s_oil_2_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    },
+    {
+      &quot;id&quot;: &quot;the_widow_s_oil_2_sfx&quot;,
+      &quot;type&quot;: &quot;sfx&quot;,
+      &quot;sfx&quot;: true,
+      &quot;text&quot;: &quot;THE WORD STANDS&quot;,
+      &quot;position&quot;: &quot;top-middle&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;sfx-impact&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 2
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Elisha:the_widow_s_oil:the_widow_s_oil_3"><header><h3>Page 4 · the_widow_s_oil_3</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_03_the_widow_s_oil/c_resolve/elisha_act3_c_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_03_the_widow_s_oil/c_resolve/elisha_act3_c_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_03_the_widow_s_oil/c_resolve/elisha_act3_c_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_03_the_widow_s_oil/c_resolve/elisha_act3_c_background.svg"></div><figcaption>background<br>assets/svg/act_03_the_widow_s_oil/c_resolve/elisha_act3_c_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_03_the_widow_s_oil/c_resolve/elisha_act3_c_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_03_the_widow_s_oil/c_resolve/elisha_act3_c_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_03_the_widow_s_oil/c_resolve/elisha_act3_c_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_03_the_widow_s_oil/c_resolve/elisha_act3_c_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite. <small>(fade)</small></p><p>Choice: Walk on with the lesson → The story keeps its shape and the player carries the reflection forward.</p><p>Choice: Rest here a moment → A pause does not change the outcome. It only lets the player breathe.</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_widow_s_oil_3&quot;,
+  &quot;choices&quot;: [
+    {
+      &quot;label&quot;: &quot;Walk on with the lesson&quot;,
+      &quot;note&quot;: &quot;The story keeps its shape and the player carries the reflection forward.&quot;
+    },
+    {
+      &quot;label&quot;: &quot;Rest here a moment&quot;,
+      &quot;note&quot;: &quot;A pause does not change the outcome. It only lets the player breathe.&quot;
+    }
+  ],
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_widow_s_oil_3_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><h2 id="ch4">4. Ch.4 · The Shunammite Room</h2><p class="chapter">Chapter game: Arrange a simple guest room. · Manifest has no explicit game mapping; check runtime. Export audit: <strong>not-connected</strong> .</p><details><summary>Chapter extras / game plan</summary><pre>{
+  &quot;chapter&quot;: {
+    &quot;number&quot;: 4,
+    &quot;title&quot;: &quot;The Shunammite Room&quot;,
+    &quot;game&quot;: &quot;Arrange a simple guest room.&quot;,
+    &quot;engine&quot;: &quot;tap-sequence&quot;
+  },
+  &quot;planned&quot;: {
+    &quot;chapter&quot;: 4,
+    &quot;id&quot;: &quot;the_shunammite_room&quot;,
+    &quot;chapterTitle&quot;: &quot;The Shunammite Room&quot;,
+    &quot;storyAction&quot;: &quot;Arrange a simple guest room.&quot;,
+    &quot;mechanic&quot;: &quot;order&quot;,
+    &quot;title&quot;: &quot;The Shunammite Room — Sliding Puzzle adaptation&quot;,
+    &quot;rules&quot;: &quot;Slide illustrated tiles into the story order; allow an easy reset and step hint.&quot;,
+    &quot;source&quot;: &quot;https://github.com/he-is-talha/html-css-javascript-games/tree/main/37-Sliding-Puzzle-Game&quot;,
+    &quot;status&quot;: &quot;planned&quot;,
+    &quot;success&quot;: &quot;Show Well done! and Chapter complete! with comic SFX; show “You can continue the story.” then Continue →.&quot;,
+    &quot;skip&quot;: &quot;Skip → continues the adventure without recording a game win.&quot;
+  },
+  &quot;exported&quot;: {
+    &quot;chapter&quot;: 4,
+    &quot;id&quot;: &quot;the_shunammite_room&quot;,
+    &quot;title&quot;: &quot;Ch.4 · The Shunammite Room&quot;,
+    &quot;status&quot;: &quot;not-connected&quot;,
+    &quot;kind&quot;: null,
+    &quot;source&quot;: &quot;Elisha/data/act4_the_shunammite_room.json&quot;
+  },
+  &quot;act&quot;: {
+    &quot;id&quot;: &quot;the_shunammite_room&quot;,
+    &quot;name&quot;: &quot;Ch.4 · The Shunammite Room&quot;,
+    &quot;file&quot;: &quot;act4_the_shunammite_room.json&quot;,
+    &quot;scene&quot;: &quot;the_shunammite_room&quot;,
+    &quot;foreground&quot;: &quot;fg_the_shunammite_room&quot;,
+    &quot;assetFolder&quot;: &quot;act_04_the_shunammite_room&quot;,
+    &quot;assetStem&quot;: &quot;elisha_act4&quot;,
+    &quot;particle&quot;: &quot;dawn&quot;,
+    &quot;bg&quot;: &quot;radial-gradient(circle at 50% 30%, #1a1024, #060402 65%)&quot;,
+    &quot;sceneLayers&quot;: {
+      &quot;a_establish&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_04_the_shunammite_room/a_establish/elisha_act4_a_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_04_the_shunammite_room/a_establish/elisha_act4_a_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_04_the_shunammite_room/a_establish/elisha_act4_a_foreground.svg&quot;
+      },
+      &quot;b_core_action&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_04_the_shunammite_room/b_core_action/elisha_act4_b_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_04_the_shunammite_room/b_core_action/elisha_act4_b_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_04_the_shunammite_room/b_core_action/elisha_act4_b_foreground.svg&quot;
+      },
+      &quot;c_resolve&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_04_the_shunammite_room/c_resolve/elisha_act4_c_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_04_the_shunammite_room/c_resolve/elisha_act4_c_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_04_the_shunammite_room/c_resolve/elisha_act4_c_foreground.svg&quot;
+      }
+    },
+    &quot;materials&quot;: [
+      &quot;assets/materials/stone-flagstone.svg&quot;
+    ],
+    &quot;svg&quot;: &quot;placeholder&quot;,
+    &quot;index&quot;: 3,
+    &quot;artFolder&quot;: &quot;assets/svg/act_04_the_shunammite_room&quot;
+  }
+}</pre></details><article data-review="Elisha:the_shunammite_room:the_shunammite_room_0"><header><h3>Page 1 · the_shunammite_room_0</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_04_the_shunammite_room/a_establish/elisha_act4_a_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_04_the_shunammite_room/a_establish/elisha_act4_a_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_04_the_shunammite_room/a_establish/elisha_act4_a_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_04_the_shunammite_room/a_establish/elisha_act4_a_background.svg"></div><figcaption>background<br>assets/svg/act_04_the_shunammite_room/a_establish/elisha_act4_a_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_04_the_shunammite_room/a_establish/elisha_act4_a_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_04_the_shunammite_room/a_establish/elisha_act4_a_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_04_the_shunammite_room/a_establish/elisha_act4_a_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_04_the_shunammite_room/a_establish/elisha_act4_a_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Arrange a simple guest room. <small>(fade)</small></p><p>Reference: 1 Kings 19; 2 Kings 2–13</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_shunammite_room_0&quot;,
+  &quot;cite&quot;: &quot;1 Kings 19; 2 Kings 2–13&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_shunammite_room_0_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Arrange a simple guest room.&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Elisha:the_shunammite_room:the_shunammite_room_1"><header><h3>Page 2 · the_shunammite_room_1</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_04_the_shunammite_room/b_core_action/elisha_act4_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_04_the_shunammite_room/b_core_action/elisha_act4_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_04_the_shunammite_room/b_core_action/elisha_act4_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_04_the_shunammite_room/b_core_action/elisha_act4_b_background.svg"></div><figcaption>background<br>assets/svg/act_04_the_shunammite_room/b_core_action/elisha_act4_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_04_the_shunammite_room/b_core_action/elisha_act4_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_04_the_shunammite_room/b_core_action/elisha_act4_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_04_the_shunammite_room/b_core_action/elisha_act4_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_04_the_shunammite_room/b_core_action/elisha_act4_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> How can everyday acts of mercy reveal faithful power? — The Shunammite Room is the next step in that question. <small>(fade)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_shunammite_room_1&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_shunammite_room_1_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;How can everyday acts of mercy reveal faithful power? — The Shunammite Room is the next step in that question.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Elisha:the_shunammite_room:the_shunammite_room_2"><header><h3>Page 3 · the_shunammite_room_2</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Reuses an earlier layer set in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_04_the_shunammite_room/b_core_action/elisha_act4_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_04_the_shunammite_room/b_core_action/elisha_act4_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_04_the_shunammite_room/b_core_action/elisha_act4_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_04_the_shunammite_room/b_core_action/elisha_act4_b_background.svg"></div><figcaption>background<br>assets/svg/act_04_the_shunammite_room/b_core_action/elisha_act4_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_04_the_shunammite_room/b_core_action/elisha_act4_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_04_the_shunammite_room/b_core_action/elisha_act4_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_04_the_shunammite_room/b_core_action/elisha_act4_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_04_the_shunammite_room/b_core_action/elisha_act4_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">god:</span> The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment. <small>(bounce)</small></p><p class="text"><span class="speaker">god:</span> THE WORD STANDS <small>(bounce)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_shunammite_room_2&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_shunammite_room_2_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    },
+    {
+      &quot;id&quot;: &quot;the_shunammite_room_2_sfx&quot;,
+      &quot;type&quot;: &quot;sfx&quot;,
+      &quot;sfx&quot;: true,
+      &quot;text&quot;: &quot;THE WORD STANDS&quot;,
+      &quot;position&quot;: &quot;top-middle&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;sfx-impact&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 2
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Elisha:the_shunammite_room:the_shunammite_room_3"><header><h3>Page 4 · the_shunammite_room_3</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_04_the_shunammite_room/c_resolve/elisha_act4_c_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_04_the_shunammite_room/c_resolve/elisha_act4_c_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_04_the_shunammite_room/c_resolve/elisha_act4_c_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_04_the_shunammite_room/c_resolve/elisha_act4_c_background.svg"></div><figcaption>background<br>assets/svg/act_04_the_shunammite_room/c_resolve/elisha_act4_c_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_04_the_shunammite_room/c_resolve/elisha_act4_c_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_04_the_shunammite_room/c_resolve/elisha_act4_c_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_04_the_shunammite_room/c_resolve/elisha_act4_c_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_04_the_shunammite_room/c_resolve/elisha_act4_c_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite. <small>(fade)</small></p><p>Choice: Walk on with the lesson → The story keeps its shape and the player carries the reflection forward.</p><p>Choice: Rest here a moment → A pause does not change the outcome. It only lets the player breathe.</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_shunammite_room_3&quot;,
+  &quot;choices&quot;: [
+    {
+      &quot;label&quot;: &quot;Walk on with the lesson&quot;,
+      &quot;note&quot;: &quot;The story keeps its shape and the player carries the reflection forward.&quot;
+    },
+    {
+      &quot;label&quot;: &quot;Rest here a moment&quot;,
+      &quot;note&quot;: &quot;A pause does not change the outcome. It only lets the player breathe.&quot;
+    }
+  ],
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_shunammite_room_3_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><h2 id="ch5">5. Ch.5 · The Child</h2><p class="chapter">Chapter game: Climb to the room and persist in care. · Manifest has no explicit game mapping; check runtime. Export audit: <strong>not-connected</strong> .</p><details><summary>Chapter extras / game plan</summary><pre>{
+  &quot;chapter&quot;: {
+    &quot;number&quot;: 5,
+    &quot;title&quot;: &quot;The Child&quot;,
+    &quot;game&quot;: &quot;Climb to the room and persist in care.&quot;,
+    &quot;engine&quot;: &quot;find-path&quot;
+  },
+  &quot;planned&quot;: {
+    &quot;chapter&quot;: 5,
+    &quot;id&quot;: &quot;the_child&quot;,
+    &quot;chapterTitle&quot;: &quot;The Child&quot;,
+    &quot;storyAction&quot;: &quot;Climb to the room and persist in care.&quot;,
+    &quot;mechanic&quot;: &quot;sequence&quot;,
+    &quot;title&quot;: &quot;The Child — Simon Says adaptation&quot;,
+    &quot;rules&quot;: &quot;Repeat a short visual signal sequence; add one signal after each round.&quot;,
+    &quot;source&quot;: &quot;https://github.com/he-is-talha/html-css-javascript-games/tree/main/36-Simon-Says-Game&quot;,
+    &quot;status&quot;: &quot;planned&quot;,
+    &quot;success&quot;: &quot;Show Well done! and Chapter complete! with comic SFX; show “You can continue the story.” then Continue →.&quot;,
+    &quot;skip&quot;: &quot;Skip → continues the adventure without recording a game win.&quot;
+  },
+  &quot;exported&quot;: {
+    &quot;chapter&quot;: 5,
+    &quot;id&quot;: &quot;the_child&quot;,
+    &quot;title&quot;: &quot;Ch.5 · The Child&quot;,
+    &quot;status&quot;: &quot;not-connected&quot;,
+    &quot;kind&quot;: null,
+    &quot;source&quot;: &quot;Elisha/data/act5_the_child.json&quot;
+  },
+  &quot;act&quot;: {
+    &quot;id&quot;: &quot;the_child&quot;,
+    &quot;name&quot;: &quot;Ch.5 · The Child&quot;,
+    &quot;file&quot;: &quot;act5_the_child.json&quot;,
+    &quot;scene&quot;: &quot;the_child&quot;,
+    &quot;foreground&quot;: &quot;fg_the_child&quot;,
+    &quot;assetFolder&quot;: &quot;act_05_the_child&quot;,
+    &quot;assetStem&quot;: &quot;elisha_act5&quot;,
+    &quot;particle&quot;: &quot;dusk&quot;,
+    &quot;bg&quot;: &quot;radial-gradient(circle at 50% 30%, #241810, #060402 65%)&quot;,
+    &quot;sceneLayers&quot;: {
+      &quot;a_establish&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_05_the_child/a_establish/elisha_act5_a_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_05_the_child/a_establish/elisha_act5_a_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_05_the_child/a_establish/elisha_act5_a_foreground.svg&quot;
+      },
+      &quot;b_core_action&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_05_the_child/b_core_action/elisha_act5_b_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_05_the_child/b_core_action/elisha_act5_b_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_05_the_child/b_core_action/elisha_act5_b_foreground.svg&quot;
+      },
+      &quot;c_resolve&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_05_the_child/c_resolve/elisha_act5_c_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_05_the_child/c_resolve/elisha_act5_c_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_05_the_child/c_resolve/elisha_act5_c_foreground.svg&quot;
+      }
+    },
+    &quot;materials&quot;: [
+      &quot;assets/materials/water_still-eddies.svg&quot;,
+      &quot;assets/materials/water_fast-churn.svg&quot;,
+      &quot;assets/materials/wood_oak-planks3.svg&quot;,
+      &quot;assets/materials/stone-flagstone.svg&quot;,
+      &quot;assets/materials/fabric_weave-basket.svg&quot;,
+      &quot;assets/materials/leaves-canopy.svg&quot;
+    ],
+    &quot;svg&quot;: &quot;placeholder&quot;,
+    &quot;index&quot;: 4,
+    &quot;artFolder&quot;: &quot;assets/svg/act_05_the_child&quot;
+  }
+}</pre></details><article data-review="Elisha:the_child:the_child_0"><header><h3>Page 1 · the_child_0</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_05_the_child/a_establish/elisha_act5_a_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_05_the_child/a_establish/elisha_act5_a_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_05_the_child/a_establish/elisha_act5_a_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_05_the_child/a_establish/elisha_act5_a_background.svg"></div><figcaption>background<br>assets/svg/act_05_the_child/a_establish/elisha_act5_a_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_05_the_child/a_establish/elisha_act5_a_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_05_the_child/a_establish/elisha_act5_a_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_05_the_child/a_establish/elisha_act5_a_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_05_the_child/a_establish/elisha_act5_a_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Climb to the room and persist in care. <small>(fade)</small></p><p>Reference: 1 Kings 19; 2 Kings 2–13</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_child_0&quot;,
+  &quot;cite&quot;: &quot;1 Kings 19; 2 Kings 2–13&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_child_0_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Climb to the room and persist in care.&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Elisha:the_child:the_child_1"><header><h3>Page 2 · the_child_1</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_05_the_child/b_core_action/elisha_act5_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_05_the_child/b_core_action/elisha_act5_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_05_the_child/b_core_action/elisha_act5_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_05_the_child/b_core_action/elisha_act5_b_background.svg"></div><figcaption>background<br>assets/svg/act_05_the_child/b_core_action/elisha_act5_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_05_the_child/b_core_action/elisha_act5_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_05_the_child/b_core_action/elisha_act5_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_05_the_child/b_core_action/elisha_act5_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_05_the_child/b_core_action/elisha_act5_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> How can everyday acts of mercy reveal faithful power? — The Child is the next step in that question. <small>(fade)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_child_1&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_child_1_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;How can everyday acts of mercy reveal faithful power? — The Child is the next step in that question.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Elisha:the_child:the_child_2"><header><h3>Page 3 · the_child_2</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Reuses an earlier layer set in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_05_the_child/b_core_action/elisha_act5_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_05_the_child/b_core_action/elisha_act5_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_05_the_child/b_core_action/elisha_act5_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_05_the_child/b_core_action/elisha_act5_b_background.svg"></div><figcaption>background<br>assets/svg/act_05_the_child/b_core_action/elisha_act5_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_05_the_child/b_core_action/elisha_act5_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_05_the_child/b_core_action/elisha_act5_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_05_the_child/b_core_action/elisha_act5_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_05_the_child/b_core_action/elisha_act5_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">god:</span> The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment. <small>(bounce)</small></p><p class="text"><span class="speaker">god:</span> THE WORD STANDS <small>(bounce)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_child_2&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_child_2_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    },
+    {
+      &quot;id&quot;: &quot;the_child_2_sfx&quot;,
+      &quot;type&quot;: &quot;sfx&quot;,
+      &quot;sfx&quot;: true,
+      &quot;text&quot;: &quot;THE WORD STANDS&quot;,
+      &quot;position&quot;: &quot;top-middle&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;sfx-impact&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 2
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Elisha:the_child:the_child_3"><header><h3>Page 4 · the_child_3</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_05_the_child/c_resolve/elisha_act5_c_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_05_the_child/c_resolve/elisha_act5_c_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_05_the_child/c_resolve/elisha_act5_c_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_05_the_child/c_resolve/elisha_act5_c_background.svg"></div><figcaption>background<br>assets/svg/act_05_the_child/c_resolve/elisha_act5_c_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_05_the_child/c_resolve/elisha_act5_c_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_05_the_child/c_resolve/elisha_act5_c_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_05_the_child/c_resolve/elisha_act5_c_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_05_the_child/c_resolve/elisha_act5_c_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite. <small>(fade)</small></p><p>Choice: Walk on with the lesson → The story keeps its shape and the player carries the reflection forward.</p><p>Choice: Rest here a moment → A pause does not change the outcome. It only lets the player breathe.</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_child_3&quot;,
+  &quot;choices&quot;: [
+    {
+      &quot;label&quot;: &quot;Walk on with the lesson&quot;,
+      &quot;note&quot;: &quot;The story keeps its shape and the player carries the reflection forward.&quot;
+    },
+    {
+      &quot;label&quot;: &quot;Rest here a moment&quot;,
+      &quot;note&quot;: &quot;A pause does not change the outcome. It only lets the player breathe.&quot;
+    }
+  ],
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_child_3_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><h2 id="ch6">6. Ch.6 · Naaman</h2><p class="chapter">Chapter game: Guide the commander through seven Jordan immersions. · Manifest has no explicit game mapping; check runtime. Export audit: <strong>not-connected</strong> .</p><details><summary>Chapter extras / game plan</summary><pre>{
+  &quot;chapter&quot;: {
+    &quot;number&quot;: 6,
+    &quot;title&quot;: &quot;Naaman&quot;,
+    &quot;game&quot;: &quot;Guide the commander through seven Jordan immersions.&quot;,
+    &quot;engine&quot;: &quot;find-path&quot;
+  },
+  &quot;planned&quot;: {
+    &quot;chapter&quot;: 6,
+    &quot;id&quot;: &quot;naaman&quot;,
+    &quot;chapterTitle&quot;: &quot;Naaman&quot;,
+    &quot;storyAction&quot;: &quot;Guide the commander through seven Jordan immersions.&quot;,
+    &quot;mechanic&quot;: &quot;crossing&quot;,
+    &quot;title&quot;: &quot;Naaman — Frogger adaptation&quot;,
+    &quot;rules&quot;: &quot;Move one lane at a time when the passage is clear; pause the lanes while reading.&quot;,
+    &quot;source&quot;: &quot;https://github.com/he-is-talha/html-css-javascript-games/tree/main/46-Frogger-Game&quot;,
+    &quot;status&quot;: &quot;planned&quot;,
+    &quot;success&quot;: &quot;Show Well done! and Chapter complete! with comic SFX; show “You can continue the story.” then Continue →.&quot;,
+    &quot;skip&quot;: &quot;Skip → continues the adventure without recording a game win.&quot;
+  },
+  &quot;exported&quot;: {
+    &quot;chapter&quot;: 6,
+    &quot;id&quot;: &quot;naaman&quot;,
+    &quot;title&quot;: &quot;Ch.6 · Naaman&quot;,
+    &quot;status&quot;: &quot;not-connected&quot;,
+    &quot;kind&quot;: null,
+    &quot;source&quot;: &quot;Elisha/data/act6_naaman.json&quot;
+  },
+  &quot;act&quot;: {
+    &quot;id&quot;: &quot;naaman&quot;,
+    &quot;name&quot;: &quot;Ch.6 · Naaman&quot;,
+    &quot;file&quot;: &quot;act6_naaman.json&quot;,
+    &quot;scene&quot;: &quot;naaman&quot;,
+    &quot;foreground&quot;: &quot;fg_naaman&quot;,
+    &quot;assetFolder&quot;: &quot;act_06_naaman&quot;,
+    &quot;assetStem&quot;: &quot;elisha_act6&quot;,
+    &quot;particle&quot;: &quot;ember&quot;,
+    &quot;bg&quot;: &quot;radial-gradient(circle at 50% 30%, #1a2a14, #060402 65%)&quot;,
+    &quot;sceneLayers&quot;: {
+      &quot;a_establish&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_06_naaman/a_establish/elisha_act6_a_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_06_naaman/a_establish/elisha_act6_a_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_06_naaman/a_establish/elisha_act6_a_foreground.svg&quot;
+      },
+      &quot;b_core_action&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_06_naaman/b_core_action/elisha_act6_b_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_06_naaman/b_core_action/elisha_act6_b_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_06_naaman/b_core_action/elisha_act6_b_foreground.svg&quot;
+      },
+      &quot;c_resolve&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_06_naaman/c_resolve/elisha_act6_c_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_06_naaman/c_resolve/elisha_act6_c_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_06_naaman/c_resolve/elisha_act6_c_foreground.svg&quot;
+      }
+    },
+    &quot;materials&quot;: [
+      &quot;assets/materials/water_still-eddies.svg&quot;,
+      &quot;assets/materials/water_fast-churn.svg&quot;
+    ],
+    &quot;svg&quot;: &quot;placeholder&quot;,
+    &quot;index&quot;: 5,
+    &quot;artFolder&quot;: &quot;assets/svg/act_06_naaman&quot;
+  }
+}</pre></details><article data-review="Elisha:naaman:naaman_0"><header><h3>Page 1 · naaman_0</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_06_naaman/a_establish/elisha_act6_a_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_06_naaman/a_establish/elisha_act6_a_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_06_naaman/a_establish/elisha_act6_a_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_06_naaman/a_establish/elisha_act6_a_background.svg"></div><figcaption>background<br>assets/svg/act_06_naaman/a_establish/elisha_act6_a_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_06_naaman/a_establish/elisha_act6_a_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_06_naaman/a_establish/elisha_act6_a_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_06_naaman/a_establish/elisha_act6_a_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_06_naaman/a_establish/elisha_act6_a_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Guide the commander through seven Jordan immersions. <small>(fade)</small></p><p>Reference: 1 Kings 19; 2 Kings 2–13</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;naaman_0&quot;,
+  &quot;cite&quot;: &quot;1 Kings 19; 2 Kings 2–13&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;naaman_0_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Guide the commander through seven Jordan immersions.&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Elisha:naaman:naaman_1"><header><h3>Page 2 · naaman_1</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_06_naaman/b_core_action/elisha_act6_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_06_naaman/b_core_action/elisha_act6_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_06_naaman/b_core_action/elisha_act6_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_06_naaman/b_core_action/elisha_act6_b_background.svg"></div><figcaption>background<br>assets/svg/act_06_naaman/b_core_action/elisha_act6_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_06_naaman/b_core_action/elisha_act6_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_06_naaman/b_core_action/elisha_act6_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_06_naaman/b_core_action/elisha_act6_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_06_naaman/b_core_action/elisha_act6_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> How can everyday acts of mercy reveal faithful power? — Naaman is the next step in that question. <small>(fade)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;naaman_1&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;naaman_1_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;How can everyday acts of mercy reveal faithful power? — Naaman is the next step in that question.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Elisha:naaman:naaman_2"><header><h3>Page 3 · naaman_2</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Reuses an earlier layer set in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_06_naaman/b_core_action/elisha_act6_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_06_naaman/b_core_action/elisha_act6_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_06_naaman/b_core_action/elisha_act6_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_06_naaman/b_core_action/elisha_act6_b_background.svg"></div><figcaption>background<br>assets/svg/act_06_naaman/b_core_action/elisha_act6_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_06_naaman/b_core_action/elisha_act6_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_06_naaman/b_core_action/elisha_act6_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_06_naaman/b_core_action/elisha_act6_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_06_naaman/b_core_action/elisha_act6_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">god:</span> The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment. <small>(bounce)</small></p><p class="text"><span class="speaker">god:</span> THE WORD STANDS <small>(bounce)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;naaman_2&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;naaman_2_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    },
+    {
+      &quot;id&quot;: &quot;naaman_2_sfx&quot;,
+      &quot;type&quot;: &quot;sfx&quot;,
+      &quot;sfx&quot;: true,
+      &quot;text&quot;: &quot;THE WORD STANDS&quot;,
+      &quot;position&quot;: &quot;top-middle&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;sfx-impact&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 2
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Elisha:naaman:naaman_3"><header><h3>Page 4 · naaman_3</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_06_naaman/c_resolve/elisha_act6_c_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_06_naaman/c_resolve/elisha_act6_c_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_06_naaman/c_resolve/elisha_act6_c_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_06_naaman/c_resolve/elisha_act6_c_background.svg"></div><figcaption>background<br>assets/svg/act_06_naaman/c_resolve/elisha_act6_c_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_06_naaman/c_resolve/elisha_act6_c_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_06_naaman/c_resolve/elisha_act6_c_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_06_naaman/c_resolve/elisha_act6_c_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_06_naaman/c_resolve/elisha_act6_c_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite. <small>(fade)</small></p><p>Choice: Walk on with the lesson → The story keeps its shape and the player carries the reflection forward.</p><p>Choice: Rest here a moment → A pause does not change the outcome. It only lets the player breathe.</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;naaman_3&quot;,
+  &quot;choices&quot;: [
+    {
+      &quot;label&quot;: &quot;Walk on with the lesson&quot;,
+      &quot;note&quot;: &quot;The story keeps its shape and the player carries the reflection forward.&quot;
+    },
+    {
+      &quot;label&quot;: &quot;Rest here a moment&quot;,
+      &quot;note&quot;: &quot;A pause does not change the outcome. It only lets the player breathe.&quot;
+    }
+  ],
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;naaman_3_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><h2 id="ch7">7. Ch.7 · The Floating Axe</h2><p class="chapter">Chapter game: Mark where the borrowed iron fell. · Manifest has no explicit game mapping; check runtime. Export audit: <strong>not-connected</strong> .</p><details><summary>Chapter extras / game plan</summary><pre>{
+  &quot;chapter&quot;: {
+    &quot;number&quot;: 7,
+    &quot;title&quot;: &quot;The Floating Axe&quot;,
+    &quot;game&quot;: &quot;Mark where the borrowed iron fell.&quot;,
+    &quot;engine&quot;: &quot;tap-sequence&quot;
+  },
+  &quot;planned&quot;: {
+    &quot;chapter&quot;: 7,
+    &quot;id&quot;: &quot;the_floating_axe&quot;,
+    &quot;chapterTitle&quot;: &quot;The Floating Axe&quot;,
+    &quot;storyAction&quot;: &quot;Mark where the borrowed iron fell.&quot;,
+    &quot;mechanic&quot;: &quot;stack&quot;,
+    &quot;title&quot;: &quot;The Floating Axe — Tower Blocks adaptation&quot;,
+    &quot;rules&quot;: &quot;Place a moving building piece over a marked foundation; use a wide timing window.&quot;,
+    &quot;source&quot;: &quot;https://github.com/he-is-talha/html-css-javascript-games/tree/main/13-Tower-Blocks&quot;,
+    &quot;status&quot;: &quot;planned&quot;,
+    &quot;success&quot;: &quot;Show Well done! and Chapter complete! with comic SFX; show “You can continue the story.” then Continue →.&quot;,
+    &quot;skip&quot;: &quot;Skip → continues the adventure without recording a game win.&quot;
+  },
+  &quot;exported&quot;: {
+    &quot;chapter&quot;: 7,
+    &quot;id&quot;: &quot;the_floating_axe&quot;,
+    &quot;title&quot;: &quot;Ch.7 · The Floating Axe&quot;,
+    &quot;status&quot;: &quot;not-connected&quot;,
+    &quot;kind&quot;: null,
+    &quot;source&quot;: &quot;Elisha/data/act7_the_floating_axe.json&quot;
+  },
+  &quot;act&quot;: {
+    &quot;id&quot;: &quot;the_floating_axe&quot;,
+    &quot;name&quot;: &quot;Ch.7 · The Floating Axe&quot;,
+    &quot;file&quot;: &quot;act7_the_floating_axe.json&quot;,
+    &quot;scene&quot;: &quot;the_floating_axe&quot;,
+    &quot;foreground&quot;: &quot;fg_the_floating_axe&quot;,
+    &quot;assetFolder&quot;: &quot;act_07_the_floating_axe&quot;,
+    &quot;assetStem&quot;: &quot;elisha_act7&quot;,
+    &quot;particle&quot;: &quot;dawn&quot;,
+    &quot;bg&quot;: &quot;radial-gradient(circle at 50% 30%, #2a1a10, #060402 65%)&quot;,
+    &quot;sceneLayers&quot;: {
+      &quot;a_establish&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_07_the_floating_axe/a_establish/elisha_act7_a_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_07_the_floating_axe/a_establish/elisha_act7_a_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_07_the_floating_axe/a_establish/elisha_act7_a_foreground.svg&quot;
+      },
+      &quot;b_core_action&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_07_the_floating_axe/b_core_action/elisha_act7_b_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_07_the_floating_axe/b_core_action/elisha_act7_b_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_07_the_floating_axe/b_core_action/elisha_act7_b_foreground.svg&quot;
+      },
+      &quot;c_resolve&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_07_the_floating_axe/c_resolve/elisha_act7_c_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_07_the_floating_axe/c_resolve/elisha_act7_c_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_07_the_floating_axe/c_resolve/elisha_act7_c_foreground.svg&quot;
+      }
+    },
+    &quot;materials&quot;: [
+      &quot;assets/materials/water_still-eddies.svg&quot;,
+      &quot;assets/materials/water_fast-churn.svg&quot;,
+      &quot;assets/materials/wood_oak-planks3.svg&quot;
+    ],
+    &quot;svg&quot;: &quot;placeholder&quot;,
+    &quot;index&quot;: 6,
+    &quot;artFolder&quot;: &quot;assets/svg/act_07_the_floating_axe&quot;
+  }
+}</pre></details><article data-review="Elisha:the_floating_axe:the_floating_axe_0"><header><h3>Page 1 · the_floating_axe_0</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_07_the_floating_axe/a_establish/elisha_act7_a_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_07_the_floating_axe/a_establish/elisha_act7_a_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_07_the_floating_axe/a_establish/elisha_act7_a_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_07_the_floating_axe/a_establish/elisha_act7_a_background.svg"></div><figcaption>background<br>assets/svg/act_07_the_floating_axe/a_establish/elisha_act7_a_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_07_the_floating_axe/a_establish/elisha_act7_a_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_07_the_floating_axe/a_establish/elisha_act7_a_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_07_the_floating_axe/a_establish/elisha_act7_a_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_07_the_floating_axe/a_establish/elisha_act7_a_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Mark where the borrowed iron fell. <small>(fade)</small></p><p>Reference: 1 Kings 19; 2 Kings 2–13</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_floating_axe_0&quot;,
+  &quot;cite&quot;: &quot;1 Kings 19; 2 Kings 2–13&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_floating_axe_0_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Mark where the borrowed iron fell.&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Elisha:the_floating_axe:the_floating_axe_1"><header><h3>Page 2 · the_floating_axe_1</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_07_the_floating_axe/b_core_action/elisha_act7_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_07_the_floating_axe/b_core_action/elisha_act7_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_07_the_floating_axe/b_core_action/elisha_act7_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_07_the_floating_axe/b_core_action/elisha_act7_b_background.svg"></div><figcaption>background<br>assets/svg/act_07_the_floating_axe/b_core_action/elisha_act7_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_07_the_floating_axe/b_core_action/elisha_act7_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_07_the_floating_axe/b_core_action/elisha_act7_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_07_the_floating_axe/b_core_action/elisha_act7_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_07_the_floating_axe/b_core_action/elisha_act7_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> How can everyday acts of mercy reveal faithful power? — The Floating Axe is the next step in that question. <small>(fade)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_floating_axe_1&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_floating_axe_1_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;How can everyday acts of mercy reveal faithful power? — The Floating Axe is the next step in that question.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Elisha:the_floating_axe:the_floating_axe_2"><header><h3>Page 3 · the_floating_axe_2</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Reuses an earlier layer set in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_07_the_floating_axe/b_core_action/elisha_act7_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_07_the_floating_axe/b_core_action/elisha_act7_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_07_the_floating_axe/b_core_action/elisha_act7_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_07_the_floating_axe/b_core_action/elisha_act7_b_background.svg"></div><figcaption>background<br>assets/svg/act_07_the_floating_axe/b_core_action/elisha_act7_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_07_the_floating_axe/b_core_action/elisha_act7_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_07_the_floating_axe/b_core_action/elisha_act7_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_07_the_floating_axe/b_core_action/elisha_act7_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_07_the_floating_axe/b_core_action/elisha_act7_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">god:</span> The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment. <small>(bounce)</small></p><p class="text"><span class="speaker">god:</span> THE WORD STANDS <small>(bounce)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_floating_axe_2&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_floating_axe_2_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    },
+    {
+      &quot;id&quot;: &quot;the_floating_axe_2_sfx&quot;,
+      &quot;type&quot;: &quot;sfx&quot;,
+      &quot;sfx&quot;: true,
+      &quot;text&quot;: &quot;THE WORD STANDS&quot;,
+      &quot;position&quot;: &quot;top-middle&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;sfx-impact&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 2
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Elisha:the_floating_axe:the_floating_axe_3"><header><h3>Page 4 · the_floating_axe_3</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_07_the_floating_axe/c_resolve/elisha_act7_c_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_07_the_floating_axe/c_resolve/elisha_act7_c_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_07_the_floating_axe/c_resolve/elisha_act7_c_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_07_the_floating_axe/c_resolve/elisha_act7_c_background.svg"></div><figcaption>background<br>assets/svg/act_07_the_floating_axe/c_resolve/elisha_act7_c_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_07_the_floating_axe/c_resolve/elisha_act7_c_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_07_the_floating_axe/c_resolve/elisha_act7_c_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_07_the_floating_axe/c_resolve/elisha_act7_c_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_07_the_floating_axe/c_resolve/elisha_act7_c_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite. <small>(fade)</small></p><p>Choice: Walk on with the lesson → The story keeps its shape and the player carries the reflection forward.</p><p>Choice: Rest here a moment → A pause does not change the outcome. It only lets the player breathe.</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_floating_axe_3&quot;,
+  &quot;choices&quot;: [
+    {
+      &quot;label&quot;: &quot;Walk on with the lesson&quot;,
+      &quot;note&quot;: &quot;The story keeps its shape and the player carries the reflection forward.&quot;
+    },
+    {
+      &quot;label&quot;: &quot;Rest here a moment&quot;,
+      &quot;note&quot;: &quot;A pause does not change the outcome. It only lets the player breathe.&quot;
+    }
+  ],
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_floating_axe_3_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><h2 id="ch8">8. Ch.8 · The Unseen Army</h2><p class="chapter">Chapter game: Reveal protection around the frightened servant. · Manifest has no explicit game mapping; check runtime. Export audit: <strong>not-connected</strong> .</p><details><summary>Chapter extras / game plan</summary><pre>{
+  &quot;chapter&quot;: {
+    &quot;number&quot;: 8,
+    &quot;title&quot;: &quot;The Unseen Army&quot;,
+    &quot;game&quot;: &quot;Reveal protection around the frightened servant.&quot;,
+    &quot;engine&quot;: &quot;watch-and-move&quot;
+  },
+  &quot;planned&quot;: {
+    &quot;chapter&quot;: 8,
+    &quot;id&quot;: &quot;the_unseen_army&quot;,
+    &quot;chapterTitle&quot;: &quot;The Unseen Army&quot;,
+    &quot;storyAction&quot;: &quot;Reveal protection around the frightened servant.&quot;,
+    &quot;mechanic&quot;: &quot;packing&quot;,
+    &quot;title&quot;: &quot;The Unseen Army — Tetris adaptation&quot;,
+    &quot;rules&quot;: &quot;Rotate and place a small set of fixed pieces into an outline; no falling timer.&quot;,
+    &quot;source&quot;: &quot;https://github.com/he-is-talha/html-css-javascript-games/tree/main/20-Tetris-Game&quot;,
+    &quot;status&quot;: &quot;planned&quot;,
+    &quot;success&quot;: &quot;Show Well done! and Chapter complete! with comic SFX; show “You can continue the story.” then Continue →.&quot;,
+    &quot;skip&quot;: &quot;Skip → continues the adventure without recording a game win.&quot;
+  },
+  &quot;exported&quot;: {
+    &quot;chapter&quot;: 8,
+    &quot;id&quot;: &quot;the_unseen_army&quot;,
+    &quot;title&quot;: &quot;Ch.8 · The Unseen Army&quot;,
+    &quot;status&quot;: &quot;not-connected&quot;,
+    &quot;kind&quot;: null,
+    &quot;source&quot;: &quot;Elisha/data/act8_the_unseen_army.json&quot;
+  },
+  &quot;act&quot;: {
+    &quot;id&quot;: &quot;the_unseen_army&quot;,
+    &quot;name&quot;: &quot;Ch.8 · The Unseen Army&quot;,
+    &quot;file&quot;: &quot;act8_the_unseen_army.json&quot;,
+    &quot;scene&quot;: &quot;the_unseen_army&quot;,
+    &quot;foreground&quot;: &quot;fg_the_unseen_army&quot;,
+    &quot;assetFolder&quot;: &quot;act_08_the_unseen_army&quot;,
+    &quot;assetStem&quot;: &quot;elisha_act8&quot;,
+    &quot;particle&quot;: &quot;dusk&quot;,
+    &quot;bg&quot;: &quot;radial-gradient(circle at 50% 30%, #1a0e08, #060402 65%)&quot;,
+    &quot;sceneLayers&quot;: {
+      &quot;a_establish&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_08_the_unseen_army/a_establish/elisha_act8_a_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_08_the_unseen_army/a_establish/elisha_act8_a_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_08_the_unseen_army/a_establish/elisha_act8_a_foreground.svg&quot;
+      },
+      &quot;b_core_action&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_08_the_unseen_army/b_core_action/elisha_act8_b_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_08_the_unseen_army/b_core_action/elisha_act8_b_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_08_the_unseen_army/b_core_action/elisha_act8_b_foreground.svg&quot;
+      },
+      &quot;c_resolve&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_08_the_unseen_army/c_resolve/elisha_act8_c_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_08_the_unseen_army/c_resolve/elisha_act8_c_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_08_the_unseen_army/c_resolve/elisha_act8_c_foreground.svg&quot;
+      }
+    },
+    &quot;materials&quot;: [
+      &quot;assets/materials/stone-flagstone.svg&quot;
+    ],
+    &quot;svg&quot;: &quot;placeholder&quot;,
+    &quot;index&quot;: 7,
+    &quot;artFolder&quot;: &quot;assets/svg/act_08_the_unseen_army&quot;
+  }
+}</pre></details><article data-review="Elisha:the_unseen_army:the_unseen_army_0"><header><h3>Page 1 · the_unseen_army_0</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_08_the_unseen_army/a_establish/elisha_act8_a_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_08_the_unseen_army/a_establish/elisha_act8_a_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_08_the_unseen_army/a_establish/elisha_act8_a_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_08_the_unseen_army/a_establish/elisha_act8_a_background.svg"></div><figcaption>background<br>assets/svg/act_08_the_unseen_army/a_establish/elisha_act8_a_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_08_the_unseen_army/a_establish/elisha_act8_a_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_08_the_unseen_army/a_establish/elisha_act8_a_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_08_the_unseen_army/a_establish/elisha_act8_a_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_08_the_unseen_army/a_establish/elisha_act8_a_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Reveal protection around the frightened servant. <small>(fade)</small></p><p>Reference: 1 Kings 19; 2 Kings 2–13</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_unseen_army_0&quot;,
+  &quot;cite&quot;: &quot;1 Kings 19; 2 Kings 2–13&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_unseen_army_0_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Reveal protection around the frightened servant.&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Elisha:the_unseen_army:the_unseen_army_1"><header><h3>Page 2 · the_unseen_army_1</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_08_the_unseen_army/b_core_action/elisha_act8_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_08_the_unseen_army/b_core_action/elisha_act8_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_08_the_unseen_army/b_core_action/elisha_act8_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_08_the_unseen_army/b_core_action/elisha_act8_b_background.svg"></div><figcaption>background<br>assets/svg/act_08_the_unseen_army/b_core_action/elisha_act8_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_08_the_unseen_army/b_core_action/elisha_act8_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_08_the_unseen_army/b_core_action/elisha_act8_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_08_the_unseen_army/b_core_action/elisha_act8_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_08_the_unseen_army/b_core_action/elisha_act8_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> How can everyday acts of mercy reveal faithful power? — The Unseen Army is the next step in that question. <small>(fade)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_unseen_army_1&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_unseen_army_1_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;How can everyday acts of mercy reveal faithful power? — The Unseen Army is the next step in that question.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Elisha:the_unseen_army:the_unseen_army_2"><header><h3>Page 3 · the_unseen_army_2</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Reuses an earlier layer set in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_08_the_unseen_army/b_core_action/elisha_act8_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_08_the_unseen_army/b_core_action/elisha_act8_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_08_the_unseen_army/b_core_action/elisha_act8_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_08_the_unseen_army/b_core_action/elisha_act8_b_background.svg"></div><figcaption>background<br>assets/svg/act_08_the_unseen_army/b_core_action/elisha_act8_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_08_the_unseen_army/b_core_action/elisha_act8_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_08_the_unseen_army/b_core_action/elisha_act8_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_08_the_unseen_army/b_core_action/elisha_act8_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_08_the_unseen_army/b_core_action/elisha_act8_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">god:</span> The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment. <small>(bounce)</small></p><p class="text"><span class="speaker">god:</span> THE WORD STANDS <small>(bounce)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_unseen_army_2&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_unseen_army_2_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    },
+    {
+      &quot;id&quot;: &quot;the_unseen_army_2_sfx&quot;,
+      &quot;type&quot;: &quot;sfx&quot;,
+      &quot;sfx&quot;: true,
+      &quot;text&quot;: &quot;THE WORD STANDS&quot;,
+      &quot;position&quot;: &quot;top-middle&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;sfx-impact&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 2
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Elisha:the_unseen_army:the_unseen_army_3"><header><h3>Page 4 · the_unseen_army_3</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_08_the_unseen_army/c_resolve/elisha_act8_c_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_08_the_unseen_army/c_resolve/elisha_act8_c_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_08_the_unseen_army/c_resolve/elisha_act8_c_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_08_the_unseen_army/c_resolve/elisha_act8_c_background.svg"></div><figcaption>background<br>assets/svg/act_08_the_unseen_army/c_resolve/elisha_act8_c_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_08_the_unseen_army/c_resolve/elisha_act8_c_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_08_the_unseen_army/c_resolve/elisha_act8_c_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_08_the_unseen_army/c_resolve/elisha_act8_c_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_08_the_unseen_army/c_resolve/elisha_act8_c_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite. <small>(fade)</small></p><p>Choice: Walk on with the lesson → The story keeps its shape and the player carries the reflection forward.</p><p>Choice: Rest here a moment → A pause does not change the outcome. It only lets the player breathe.</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_unseen_army_3&quot;,
+  &quot;choices&quot;: [
+    {
+      &quot;label&quot;: &quot;Walk on with the lesson&quot;,
+      &quot;note&quot;: &quot;The story keeps its shape and the player carries the reflection forward.&quot;
+    },
+    {
+      &quot;label&quot;: &quot;Rest here a moment&quot;,
+      &quot;note&quot;: &quot;A pause does not change the outcome. It only lets the player breathe.&quot;
+    }
+  ],
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_unseen_army_3_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><h2 id="ch9">9. Ch.9 · A Blind Feast</h2><p class="chapter">Chapter game: Lead enemies safely to a meal instead of an ambush. · Manifest has no explicit game mapping; check runtime. Export audit: <strong>not-connected</strong> .</p><details><summary>Chapter extras / game plan</summary><pre>{
+  &quot;chapter&quot;: {
+    &quot;number&quot;: 9,
+    &quot;title&quot;: &quot;A Blind Feast&quot;,
+    &quot;game&quot;: &quot;Lead enemies safely to a meal instead of an ambush.&quot;,
+    &quot;engine&quot;: &quot;find-path&quot;
+  },
+  &quot;planned&quot;: {
+    &quot;chapter&quot;: 9,
+    &quot;id&quot;: &quot;a_blind_feast&quot;,
+    &quot;chapterTitle&quot;: &quot;A Blind Feast&quot;,
+    &quot;storyAction&quot;: &quot;Lead enemies safely to a meal instead of an ambush.&quot;,
+    &quot;mechanic&quot;: &quot;search&quot;,
+    &quot;title&quot;: &quot;A Blind Feast — Minesweeper adaptation&quot;,
+    &quot;rules&quot;: &quot;Reveal safe locations using adjacent-count clues; a mistaken choice gives a hint, never an explosion.&quot;,
+    &quot;source&quot;: &quot;https://github.com/he-is-talha/html-css-javascript-games/tree/main/16-Minesweeper-Game&quot;,
+    &quot;status&quot;: &quot;planned&quot;,
+    &quot;success&quot;: &quot;Show Well done! and Chapter complete! with comic SFX; show “You can continue the story.” then Continue →.&quot;,
+    &quot;skip&quot;: &quot;Skip → continues the adventure without recording a game win.&quot;
+  },
+  &quot;exported&quot;: {
+    &quot;chapter&quot;: 9,
+    &quot;id&quot;: &quot;a_blind_feast&quot;,
+    &quot;title&quot;: &quot;Ch.9 · A Blind Feast&quot;,
+    &quot;status&quot;: &quot;not-connected&quot;,
+    &quot;kind&quot;: null,
+    &quot;source&quot;: &quot;Elisha/data/act9_a_blind_feast.json&quot;
+  },
+  &quot;act&quot;: {
+    &quot;id&quot;: &quot;a_blind_feast&quot;,
+    &quot;name&quot;: &quot;Ch.9 · A Blind Feast&quot;,
+    &quot;file&quot;: &quot;act9_a_blind_feast.json&quot;,
+    &quot;scene&quot;: &quot;a_blind_feast&quot;,
+    &quot;foreground&quot;: &quot;fg_a_blind_feast&quot;,
+    &quot;assetFolder&quot;: &quot;act_09_a_blind_feast&quot;,
+    &quot;assetStem&quot;: &quot;elisha_act9&quot;,
+    &quot;particle&quot;: &quot;ember&quot;,
+    &quot;bg&quot;: &quot;radial-gradient(circle at 50% 30%, #241a10, #060402 65%)&quot;,
+    &quot;sceneLayers&quot;: {
+      &quot;a_establish&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_09_a_blind_feast/a_establish/elisha_act9_a_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_09_a_blind_feast/a_establish/elisha_act9_a_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_09_a_blind_feast/a_establish/elisha_act9_a_foreground.svg&quot;
+      },
+      &quot;b_core_action&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_09_a_blind_feast/b_core_action/elisha_act9_b_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_09_a_blind_feast/b_core_action/elisha_act9_b_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_09_a_blind_feast/b_core_action/elisha_act9_b_foreground.svg&quot;
+      },
+      &quot;c_resolve&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_09_a_blind_feast/c_resolve/elisha_act9_c_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_09_a_blind_feast/c_resolve/elisha_act9_c_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_09_a_blind_feast/c_resolve/elisha_act9_c_foreground.svg&quot;
+      }
+    },
+    &quot;materials&quot;: [
+      &quot;assets/materials/water_still-eddies.svg&quot;,
+      &quot;assets/materials/water_fast-churn.svg&quot;,
+      &quot;assets/materials/wood_oak-planks3.svg&quot;,
+      &quot;assets/materials/stone-flagstone.svg&quot;,
+      &quot;assets/materials/fabric_weave-basket.svg&quot;,
+      &quot;assets/materials/leaves-canopy.svg&quot;
+    ],
+    &quot;svg&quot;: &quot;placeholder&quot;,
+    &quot;index&quot;: 8,
+    &quot;artFolder&quot;: &quot;assets/svg/act_09_a_blind_feast&quot;
+  }
+}</pre></details><article data-review="Elisha:a_blind_feast:a_blind_feast_0"><header><h3>Page 1 · a_blind_feast_0</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_09_a_blind_feast/a_establish/elisha_act9_a_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_09_a_blind_feast/a_establish/elisha_act9_a_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_09_a_blind_feast/a_establish/elisha_act9_a_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_09_a_blind_feast/a_establish/elisha_act9_a_background.svg"></div><figcaption>background<br>assets/svg/act_09_a_blind_feast/a_establish/elisha_act9_a_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_09_a_blind_feast/a_establish/elisha_act9_a_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_09_a_blind_feast/a_establish/elisha_act9_a_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_09_a_blind_feast/a_establish/elisha_act9_a_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_09_a_blind_feast/a_establish/elisha_act9_a_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Lead enemies safely to a meal instead of an ambush. <small>(fade)</small></p><p>Reference: 1 Kings 19; 2 Kings 2–13</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;a_blind_feast_0&quot;,
+  &quot;cite&quot;: &quot;1 Kings 19; 2 Kings 2–13&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;a_blind_feast_0_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Lead enemies safely to a meal instead of an ambush.&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Elisha:a_blind_feast:a_blind_feast_1"><header><h3>Page 2 · a_blind_feast_1</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_09_a_blind_feast/b_core_action/elisha_act9_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_09_a_blind_feast/b_core_action/elisha_act9_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_09_a_blind_feast/b_core_action/elisha_act9_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_09_a_blind_feast/b_core_action/elisha_act9_b_background.svg"></div><figcaption>background<br>assets/svg/act_09_a_blind_feast/b_core_action/elisha_act9_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_09_a_blind_feast/b_core_action/elisha_act9_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_09_a_blind_feast/b_core_action/elisha_act9_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_09_a_blind_feast/b_core_action/elisha_act9_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_09_a_blind_feast/b_core_action/elisha_act9_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> How can everyday acts of mercy reveal faithful power? — A Blind Feast is the next step in that question. <small>(fade)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;a_blind_feast_1&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;a_blind_feast_1_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;How can everyday acts of mercy reveal faithful power? — A Blind Feast is the next step in that question.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Elisha:a_blind_feast:a_blind_feast_2"><header><h3>Page 3 · a_blind_feast_2</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Reuses an earlier layer set in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_09_a_blind_feast/b_core_action/elisha_act9_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_09_a_blind_feast/b_core_action/elisha_act9_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_09_a_blind_feast/b_core_action/elisha_act9_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_09_a_blind_feast/b_core_action/elisha_act9_b_background.svg"></div><figcaption>background<br>assets/svg/act_09_a_blind_feast/b_core_action/elisha_act9_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_09_a_blind_feast/b_core_action/elisha_act9_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_09_a_blind_feast/b_core_action/elisha_act9_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_09_a_blind_feast/b_core_action/elisha_act9_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_09_a_blind_feast/b_core_action/elisha_act9_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">god:</span> The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment. <small>(bounce)</small></p><p class="text"><span class="speaker">god:</span> THE WORD STANDS <small>(bounce)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;a_blind_feast_2&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;a_blind_feast_2_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    },
+    {
+      &quot;id&quot;: &quot;a_blind_feast_2_sfx&quot;,
+      &quot;type&quot;: &quot;sfx&quot;,
+      &quot;sfx&quot;: true,
+      &quot;text&quot;: &quot;THE WORD STANDS&quot;,
+      &quot;position&quot;: &quot;top-middle&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;sfx-impact&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 2
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Elisha:a_blind_feast:a_blind_feast_3"><header><h3>Page 4 · a_blind_feast_3</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_09_a_blind_feast/c_resolve/elisha_act9_c_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_09_a_blind_feast/c_resolve/elisha_act9_c_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_09_a_blind_feast/c_resolve/elisha_act9_c_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_09_a_blind_feast/c_resolve/elisha_act9_c_background.svg"></div><figcaption>background<br>assets/svg/act_09_a_blind_feast/c_resolve/elisha_act9_c_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_09_a_blind_feast/c_resolve/elisha_act9_c_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_09_a_blind_feast/c_resolve/elisha_act9_c_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_09_a_blind_feast/c_resolve/elisha_act9_c_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_09_a_blind_feast/c_resolve/elisha_act9_c_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite. <small>(fade)</small></p><p>Choice: Walk on with the lesson → The story keeps its shape and the player carries the reflection forward.</p><p>Choice: Rest here a moment → A pause does not change the outcome. It only lets the player breathe.</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;a_blind_feast_3&quot;,
+  &quot;choices&quot;: [
+    {
+      &quot;label&quot;: &quot;Walk on with the lesson&quot;,
+      &quot;note&quot;: &quot;The story keeps its shape and the player carries the reflection forward.&quot;
+    },
+    {
+      &quot;label&quot;: &quot;Rest here a moment&quot;,
+      &quot;note&quot;: &quot;A pause does not change the outcome. It only lets the player breathe.&quot;
+    }
+  ],
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;a_blind_feast_3_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article></main><script>document.querySelectorAll('[data-review]').forEach(el=>{const key='bible-qa:'+el.dataset.review,s=el.querySelector('select'),t=el.querySelector('textarea');try{const v=JSON.parse(localStorage.getItem(key)||'null');if(v){s.value=v.status;t.value=v.notes}}catch{};for(const field of [s,t])field.addEventListener('input',()=>{try{localStorage.setItem(key,JSON.stringify({status:s.value,notes:t.value}))}catch{}})});document.querySelector('#exportNotes').addEventListener('click',()=>{const reviews=[...document.querySelectorAll('[data-review]')].map(el=>({page:el.dataset.review,status:el.querySelector('select').value,notes:el.querySelector('textarea').value})).filter(r=>r.status!=='Not reviewed'||r.notes);const url=URL.createObjectURL(new Blob([JSON.stringify(reviews,null,2)],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download='story-review-notes.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)})</script></html>

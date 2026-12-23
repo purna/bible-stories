@@ -1,0 +1,1218 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Jonah QA</title><style>*{box-sizing:border-box}body{font:16px/1.55 system-ui,sans-serif;color:#28313c;background:#f3f1eb;margin:0}main{max-width:1320px;margin:auto;padding:24px}a{color:#155d86}h1,h2,h3{line-height:1.2}h1{font-size:2rem}h2{border-bottom:2px solid #c8b99b;padding-bottom:.5rem;margin-top:2rem}article{background:white;border:1px solid #dbd6c9;border-radius:12px;padding:18px;margin:16px 0;break-inside:avoid}header{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}header h3{margin:0}.stats{display:flex;flex-wrap:wrap;gap:10px}.stat{background:#e5e9e3;border-radius:8px;padding:8px 12px}.warn{color:#8a4016;font-weight:650}.ok{color:#286540}figure{margin:0;min-width:0}figcaption{font-size:.8rem;overflow-wrap:anywhere;margin-top:5px}img{width:100%;display:block;aspect-ratio:16/9;object-fit:contain;background:transparent}.layers{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.layer,.composite{background:repeating-conic-gradient(#deddd6 0% 25%,#f5f4ee 0% 50%) 50%/20px 20px;border:1px solid #ddd;border-radius:6px;overflow:hidden}.composite{position:relative;aspect-ratio:16/9;max-width:800px;margin:12px auto}.composite img{position:absolute;inset:0;height:100%;object-fit:contain}.missing{display:grid;place-items:center;aspect-ratio:16/9;color:#8a4016}.panel{display:grid;grid-template-columns:1fr 1fr;gap:20px}.text{font-size:1.08rem}.speaker{font-weight:bold;color:#595044}details{margin:10px 0}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px;background:#f3f4f4;padding:10px}textarea{width:100%;min-height:70px;padding:8px;font:inherit}select,button{padding:8px;font:inherit}table{border-collapse:collapse;width:100%}td,th{padding:8px;text-align:left;border-bottom:1px solid #d9d5ca}audio{width:100%;max-width:350px}nav{display:flex;flex-wrap:wrap;gap:12px}.chapter{font-size:.9rem;color:#545b60}@media(max-width:780px){main{padding:12px}.panel{grid-template-columns:1fr}.layers{grid-template-columns:1fr 1fr 1fr}.table-wrap{overflow:auto}}@media print{textarea,select,button,nav{display:none}body{background:white}article{border:1px solid #bbb}}</style><main><nav><a href="../../__docs/story-qa/index.html">All stories</a><a href="../index.html">Play story</a></nav><h1>Jonah — story QA</h1><p>Live comic data, not the design plan. Review text for ages 6–12 (audience 6–16), Scripture faithfulness, animation and visual composition. A present asset is not necessarily finished artwork. Notes and review status are stored locally in this browser.</p><p><button type="button" id="exportNotes">Export review notes</button></p><p>Story reference: Jonah 1–4</p><nav><a href="#ch1">Ch. 1</a><a href="#ch2">Ch. 2</a><a href="#ch3">Ch. 3</a><a href="#ch4">Ch. 4</a></nav><h2 id="ch1">1. Dialogue: Escaping</h2><p class="chapter">Chapter game: Choose cargo and board the ship going the wrong way. · {&quot;plugin&quot;:&quot;jonah&quot;,&quot;chapter&quot;:0}. Export audit: <strong>live-copy</strong> <a href="../../__games/games/Jonah/chapter-01.html">Open game export</a>.</p><details><summary>Chapter extras / game plan</summary><pre>{
+  &quot;chapter&quot;: {
+    &quot;number&quot;: 1,
+    &quot;title&quot;: &quot;Run to the Sea&quot;,
+    &quot;game&quot;: &quot;Choose cargo and board the ship going the wrong way.&quot;,
+    &quot;engine&quot;: &quot;look-closely&quot;,
+    &quot;sceneLayers&quot;: {
+      &quot;a_establish&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_01_ship_map/a_establish/jonah_act1_a_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_01_ship_map/a_establish/jonah_act1_a_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_01_ship_map/a_establish/jonah_act1_a_foreground.svg&quot;
+      },
+      &quot;b_core_action&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_01_ship_map/b_core_action/jonah_act1_b_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_01_ship_map/b_core_action/jonah_act1_b_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_01_ship_map/b_core_action/jonah_act1_b_foreground.svg&quot;
+      },
+      &quot;c_resolve&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_01_ship_map/c_resolve/jonah_act1_c_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_01_ship_map/c_resolve/jonah_act1_c_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_01_ship_map/c_resolve/jonah_act1_c_foreground.svg&quot;
+      }
+    },
+    &quot;assetFolder&quot;: &quot;act_01_ship_map&quot;,
+    &quot;assetStem&quot;: &quot;jonah_act1&quot;,
+    &quot;materials&quot;: [
+      &quot;assets/materials/water_fast-churn.svg&quot;,
+      &quot;assets/materials/water_still-eddies.svg&quot;,
+      &quot;assets/materials/wood_dark-plank.svg&quot;
+    ]
+  },
+  &quot;planned&quot;: {
+    &quot;chapter&quot;: 1,
+    &quot;id&quot;: &quot;escaping&quot;,
+    &quot;chapterTitle&quot;: &quot;Dialogue: Escaping&quot;,
+    &quot;storyAction&quot;: &quot;Complete a visual task based on the “Dialogue: Escaping” comic panels.&quot;,
+    &quot;mechanic&quot;: &quot;memory&quot;,
+    &quot;title&quot;: &quot;Dialogue: Escaping — Memory cards adaptation&quot;,
+    &quot;rules&quot;: &quot;Reveal pairs of illustrated story objects; matched pairs stay visible.&quot;,
+    &quot;source&quot;: &quot;https://github.com/he-is-talha/html-css-javascript-games/tree/main/22-Memory-Card-Game&quot;,
+    &quot;status&quot;: &quot;planned&quot;,
+    &quot;success&quot;: &quot;Show Well done! and Chapter complete! with comic SFX; show “You can continue the story.” then Continue →.&quot;,
+    &quot;skip&quot;: &quot;Skip → continues the adventure without recording a game win.&quot;
+  },
+  &quot;exported&quot;: {
+    &quot;chapter&quot;: 1,
+    &quot;id&quot;: &quot;escaping&quot;,
+    &quot;title&quot;: &quot;Dialogue: Escaping&quot;,
+    &quot;status&quot;: &quot;live-copy&quot;,
+    &quot;kind&quot;: &quot;jonah&quot;,
+    &quot;source&quot;: &quot;Jonah/data/act1_escaping.json&quot;,
+    &quot;file&quot;: &quot;chapter-01.html&quot;,
+    &quot;line&quot;: null
+  },
+  &quot;act&quot;: {
+    &quot;id&quot;: &quot;escaping&quot;,
+    &quot;name&quot;: &quot;Dialogue: Escaping&quot;,
+    &quot;file&quot;: &quot;act1_escaping.json&quot;,
+    &quot;game&quot;: {
+      &quot;plugin&quot;: &quot;jonah&quot;,
+      &quot;chapter&quot;: 0
+    },
+    &quot;bg&quot;: &quot;radial-gradient(circle at 30% 20%, #1c3a63, #0d2238 65%, #071220)&quot;,
+    &quot;particle&quot;: &quot;dusk&quot;,
+    &quot;svg&quot;: &quot;Act1_01_A_small_town_by_the_sea&quot;,
+    &quot;audio&quot;: &quot;assets/music/Act1_Salt_on_the_Tracks.mp3&quot;,
+    &quot;sceneLayers&quot;: {
+      &quot;a_establish&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_01_ship_map/a_establish/jonah_act1_a_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_01_ship_map/a_establish/jonah_act1_a_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_01_ship_map/a_establish/jonah_act1_a_foreground.svg&quot;
+      },
+      &quot;b_core_action&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_01_ship_map/b_core_action/jonah_act1_b_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_01_ship_map/b_core_action/jonah_act1_b_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_01_ship_map/b_core_action/jonah_act1_b_foreground.svg&quot;
+      },
+      &quot;c_resolve&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_01_ship_map/c_resolve/jonah_act1_c_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_01_ship_map/c_resolve/jonah_act1_c_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_01_ship_map/c_resolve/jonah_act1_c_foreground.svg&quot;
+      }
+    },
+    &quot;assetFolder&quot;: &quot;act_01_ship_map&quot;,
+    &quot;assetStem&quot;: &quot;jonah_act1&quot;
+  }
+}</pre></details><article data-review="Jonah:escaping:escaping_0"><header><h3>Page 1 · escaping_0</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_01_ship_map/a_establish/jonah_act1_a_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_01_ship_map/a_establish/jonah_act1_a_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_01_ship_map/a_establish/jonah_act1_a_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_01_ship_map/a_establish/jonah_act1_a_background.svg"></div><figcaption>background<br>assets/svg/act_01_ship_map/a_establish/jonah_act1_a_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_01_ship_map/a_establish/jonah_act1_a_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_01_ship_map/a_establish/jonah_act1_a_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_01_ship_map/a_establish/jonah_act1_a_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_01_ship_map/a_establish/jonah_act1_a_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Long ago, in a small town by the sea, there lived a man named Jonah. <small>(fade)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;speaker&quot;: &quot;narrator&quot;,
+  &quot;fx&quot;: &quot;fade&quot;,
+  &quot;align&quot;: &quot;left&quot;,
+  &quot;svg&quot;: &quot;Act1_01_A_small_town_by_the_sea&quot;,
+  &quot;id&quot;: &quot;escaping_0&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;escaping_0_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Long ago, in a small town by the sea, there lived a man named Jonah.&quot;,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;delay&quot;: 800
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Jonah:escaping:escaping_1"><header><h3>Page 2 · escaping_1</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_01_ship_map/b_core_action/jonah_act1_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_01_ship_map/b_core_action/jonah_act1_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_01_ship_map/b_core_action/jonah_act1_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_01_ship_map/b_core_action/jonah_act1_b_background.svg"></div><figcaption>background<br>assets/svg/act_01_ship_map/b_core_action/jonah_act1_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_01_ship_map/b_core_action/jonah_act1_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_01_ship_map/b_core_action/jonah_act1_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_01_ship_map/b_core_action/jonah_act1_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_01_ship_map/b_core_action/jonah_act1_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">god:</span> Jonah! Go to the great city of Nineveh. Tell them I see how they treat each other, and it must change. <small>(bounce)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;speaker&quot;: &quot;god&quot;,
+  &quot;fx&quot;: &quot;bounce&quot;,
+  &quot;align&quot;: &quot;right&quot;,
+  &quot;svg&quot;: &quot;Act1_02_The_Call_to_Nineveh&quot;,
+  &quot;id&quot;: &quot;escaping_1&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;escaping_1_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Jonah! Go to the great city of Nineveh. Tell them I see how they treat each other, and it must change.&quot;,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;right&quot;,
+      &quot;position&quot;: &quot;middle-right&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;delay&quot;: 800
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Jonah:escaping:escaping_2"><header><h3>Page 3 · escaping_2</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Reuses an earlier layer set in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_01_ship_map/b_core_action/jonah_act1_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_01_ship_map/b_core_action/jonah_act1_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_01_ship_map/b_core_action/jonah_act1_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_01_ship_map/b_core_action/jonah_act1_b_background.svg"></div><figcaption>background<br>assets/svg/act_01_ship_map/b_core_action/jonah_act1_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_01_ship_map/b_core_action/jonah_act1_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_01_ship_map/b_core_action/jonah_act1_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_01_ship_map/b_core_action/jonah_act1_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_01_ship_map/b_core_action/jonah_act1_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">jonah:</span> Nineveh?! Those people are loud, and rude, and NOT my problem. <small>(type)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;speaker&quot;: &quot;jonah&quot;,
+  &quot;fx&quot;: &quot;type&quot;,
+  &quot;align&quot;: &quot;left&quot;,
+  &quot;svg&quot;: &quot;Act1_03_Nineveh&quot;,
+  &quot;id&quot;: &quot;escaping_2&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;escaping_2_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Nineveh?! Those people are loud, and rude, and NOT my problem.&quot;,
+      &quot;speaker&quot;: &quot;jonah&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;entryFx&quot;: &quot;type&quot;,
+      &quot;delay&quot;: 800
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Jonah:escaping:escaping_3"><header><h3>Page 4 · escaping_3</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Reuses an earlier layer set in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_01_ship_map/b_core_action/jonah_act1_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_01_ship_map/b_core_action/jonah_act1_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_01_ship_map/b_core_action/jonah_act1_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_01_ship_map/b_core_action/jonah_act1_b_background.svg"></div><figcaption>background<br>assets/svg/act_01_ship_map/b_core_action/jonah_act1_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_01_ship_map/b_core_action/jonah_act1_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_01_ship_map/b_core_action/jonah_act1_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_01_ship_map/b_core_action/jonah_act1_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_01_ship_map/b_core_action/jonah_act1_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">jonah:</span> Nope. Nope nope nope. I am going the other way. As far as boats can go. <small>(wave)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;speaker&quot;: &quot;jonah&quot;,
+  &quot;fx&quot;: &quot;wave&quot;,
+  &quot;svg&quot;: &quot;Act1_04_Nope_Going_the_other_way&quot;,
+  &quot;id&quot;: &quot;escaping_3&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;escaping_3_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Nope. Nope nope nope. I am going the other way. As far as boats can go.&quot;,
+      &quot;speaker&quot;: &quot;jonah&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;entryFx&quot;: &quot;wave&quot;,
+      &quot;delay&quot;: 800
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Jonah:escaping:escaping_4"><header><h3>Page 5 · escaping_4</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Reuses an earlier layer set in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_01_ship_map/b_core_action/jonah_act1_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_01_ship_map/b_core_action/jonah_act1_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_01_ship_map/b_core_action/jonah_act1_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_01_ship_map/b_core_action/jonah_act1_b_background.svg"></div><figcaption>background<br>assets/svg/act_01_ship_map/b_core_action/jonah_act1_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_01_ship_map/b_core_action/jonah_act1_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_01_ship_map/b_core_action/jonah_act1_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_01_ship_map/b_core_action/jonah_act1_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_01_ship_map/b_core_action/jonah_act1_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> So Jonah packed a bag, ran to the docks at Joppa, and looked for a ship. <small>(fade)</small></p><p>Choice: Buy a ticket super fast → Jonah buys the very first ticket he sees. The ship is still headed to Tarshish.</p><p>Choice: Hide behind a crate first → Jonah peeks around a crate... then buys a ticket anyway. Tarshish it is.</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;speaker&quot;: &quot;narrator&quot;,
+  &quot;fx&quot;: &quot;fade&quot;,
+  &quot;align&quot;: &quot;center&quot;,
+  &quot;svg&quot;: &quot;Act1_05_The_Docks_at_Joppa&quot;,
+  &quot;choices&quot;: [
+    {
+      &quot;label&quot;: &quot;Buy a ticket super fast&quot;,
+      &quot;note&quot;: &quot;Jonah buys the very first ticket he sees. The ship is still headed to Tarshish.&quot;
+    },
+    {
+      &quot;label&quot;: &quot;Hide behind a crate first&quot;,
+      &quot;note&quot;: &quot;Jonah peeks around a crate... then buys a ticket anyway. Tarshish it is.&quot;
+    }
+  ],
+  &quot;id&quot;: &quot;escaping_4&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;escaping_4_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;So Jonah packed a bag, ran to the docks at Joppa, and looked for a ship.&quot;,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;delay&quot;: 800
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Jonah:escaping:escaping_5"><header><h3>Page 6 · escaping_5</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Reuses an earlier layer set in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_01_ship_map/b_core_action/jonah_act1_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_01_ship_map/b_core_action/jonah_act1_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_01_ship_map/b_core_action/jonah_act1_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_01_ship_map/b_core_action/jonah_act1_b_background.svg"></div><figcaption>background<br>assets/svg/act_01_ship_map/b_core_action/jonah_act1_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_01_ship_map/b_core_action/jonah_act1_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_01_ship_map/b_core_action/jonah_act1_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_01_ship_map/b_core_action/jonah_act1_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_01_ship_map/b_core_action/jonah_act1_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> He found a ship sailing to Tarshish — which was in the exact opposite direction of Nineveh. <small>(type)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> </p><div><small>../shared/audio/jonah/sfx/sea_waves.mp3</small><br><audio controls preload="none" src="../../shared/audio/jonah/sfx/sea_waves.mp3"></audio></div><details><summary>All page data and extras</summary><pre>{
+  &quot;speaker&quot;: &quot;narrator&quot;,
+  &quot;audioSfx&quot;: &quot;../shared/audio/jonah/sfx/sea_waves.mp3&quot;,
+  &quot;fx&quot;: &quot;type&quot;,
+  &quot;svg&quot;: &quot;Act1_05_Found_a_ship_to_Tarshish&quot;,
+  &quot;id&quot;: &quot;escaping_5&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;escaping_5_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;He found a ship sailing to Tarshish — which was in the exact opposite direction of Nineveh.&quot;,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;entryFx&quot;: &quot;type&quot;,
+      &quot;delay&quot;: 800
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Jonah:escaping:escaping_6"><header><h3>Page 7 · escaping_6</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Reuses an earlier layer set in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_01_ship_map/b_core_action/jonah_act1_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_01_ship_map/b_core_action/jonah_act1_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_01_ship_map/b_core_action/jonah_act1_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_01_ship_map/b_core_action/jonah_act1_b_background.svg"></div><figcaption>background<br>assets/svg/act_01_ship_map/b_core_action/jonah_act1_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_01_ship_map/b_core_action/jonah_act1_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_01_ship_map/b_core_action/jonah_act1_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_01_ship_map/b_core_action/jonah_act1_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_01_ship_map/b_core_action/jonah_act1_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">jonah:</span> Perfect. If I just sail away fast enough, maybe I can outrun a job I don&#39;t want to do. <small>(fade)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;speaker&quot;: &quot;jonah&quot;,
+  &quot;fx&quot;: &quot;fade&quot;,
+  &quot;svg&quot;: &quot;Act1_07_Sail_away_fast_enough&quot;,
+  &quot;id&quot;: &quot;escaping_6&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;escaping_6_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Perfect. If I just sail away fast enough, maybe I can outrun a job I don&#39;t want to do.&quot;,
+      &quot;speaker&quot;: &quot;jonah&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;delay&quot;: 800
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Jonah:escaping:escaping_7"><header><h3>Page 8 · escaping_7</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_01_ship_map/c_resolve/jonah_act1_c_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_01_ship_map/c_resolve/jonah_act1_c_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_01_ship_map/c_resolve/jonah_act1_c_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_01_ship_map/c_resolve/jonah_act1_c_background.svg"></div><figcaption>background<br>assets/svg/act_01_ship_map/c_resolve/jonah_act1_c_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_01_ship_map/c_resolve/jonah_act1_c_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_01_ship_map/c_resolve/jonah_act1_c_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_01_ship_map/c_resolve/jonah_act1_c_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_01_ship_map/c_resolve/jonah_act1_c_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Jonah climbed aboard, went below deck, curled up... and fell fast asleep. <small>(fade)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;speaker&quot;: &quot;narrator&quot;,
+  &quot;fx&quot;: &quot;fade&quot;,
+  &quot;svg&quot;: &quot;Act1_08_Fast_asleep_below_deck&quot;,
+  &quot;id&quot;: &quot;escaping_7&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;escaping_7_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Jonah climbed aboard, went below deck, curled up... and fell fast asleep.&quot;,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;delay&quot;: 800
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><h2 id="ch2">2. Feeling Trapped</h2><p class="chapter">Chapter game: Secure the deck and uncover Jonah’s flight. · {&quot;plugin&quot;:&quot;jonah&quot;,&quot;chapter&quot;:1}. Export audit: <strong>live-copy</strong> <a href="../../__games/games/Jonah/chapter-02.html">Open game export</a>.</p><details><summary>Chapter extras / game plan</summary><pre>{
+  &quot;chapter&quot;: {
+    &quot;number&quot;: 2,
+    &quot;title&quot;: &quot;The Storm&quot;,
+    &quot;game&quot;: &quot;Secure the deck and uncover Jonah’s flight.&quot;,
+    &quot;engine&quot;: &quot;look-closely&quot;,
+    &quot;sceneLayers&quot;: {
+      &quot;a_establish&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_02_whale_map/a_establish/jonah_act2_a_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_02_whale_map/a_establish/jonah_act2_a_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_02_whale_map/a_establish/jonah_act2_a_foreground.svg&quot;
+      },
+      &quot;b_core_action&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_foreground.svg&quot;
+      },
+      &quot;c_resolve&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_02_whale_map/c_resolve/jonah_act2_c_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_02_whale_map/c_resolve/jonah_act2_c_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_02_whale_map/c_resolve/jonah_act2_c_foreground.svg&quot;
+      }
+    },
+    &quot;assetFolder&quot;: &quot;act_02_whale_map&quot;,
+    &quot;assetStem&quot;: &quot;jonah_act2&quot;,
+    &quot;materials&quot;: [
+      &quot;assets/materials/water_fast-churn.svg&quot;,
+      &quot;assets/materials/water_still-eddies.svg&quot;,
+      &quot;assets/materials/wood_dark-plank.svg&quot;,
+      &quot;assets/materials/leaves-canopy.svg&quot;
+    ]
+  },
+  &quot;planned&quot;: {
+    &quot;chapter&quot;: 2,
+    &quot;id&quot;: &quot;trapped&quot;,
+    &quot;chapterTitle&quot;: &quot;Feeling Trapped&quot;,
+    &quot;storyAction&quot;: &quot;Complete a visual task based on the “Feeling Trapped” comic panels.&quot;,
+    &quot;mechanic&quot;: &quot;sequence&quot;,
+    &quot;title&quot;: &quot;Feeling Trapped — Simon Says adaptation&quot;,
+    &quot;rules&quot;: &quot;Repeat a short visual signal sequence; add one signal after each round.&quot;,
+    &quot;source&quot;: &quot;https://github.com/he-is-talha/html-css-javascript-games/tree/main/36-Simon-Says-Game&quot;,
+    &quot;status&quot;: &quot;planned&quot;,
+    &quot;success&quot;: &quot;Show Well done! and Chapter complete! with comic SFX; show “You can continue the story.” then Continue →.&quot;,
+    &quot;skip&quot;: &quot;Skip → continues the adventure without recording a game win.&quot;
+  },
+  &quot;exported&quot;: {
+    &quot;chapter&quot;: 2,
+    &quot;id&quot;: &quot;trapped&quot;,
+    &quot;title&quot;: &quot;Feeling Trapped&quot;,
+    &quot;status&quot;: &quot;live-copy&quot;,
+    &quot;kind&quot;: &quot;jonah&quot;,
+    &quot;source&quot;: &quot;Jonah/data/act2_trapped.json&quot;,
+    &quot;file&quot;: &quot;chapter-02.html&quot;,
+    &quot;line&quot;: null
+  },
+  &quot;act&quot;: {
+    &quot;id&quot;: &quot;trapped&quot;,
+    &quot;name&quot;: &quot;Feeling Trapped&quot;,
+    &quot;file&quot;: &quot;act2_trapped.json&quot;,
+    &quot;game&quot;: {
+      &quot;plugin&quot;: &quot;jonah&quot;,
+      &quot;chapter&quot;: 1
+    },
+    &quot;bg&quot;: &quot;radial-gradient(circle at 50% 30%, #14335a, #0A1930 60%, #050b18)&quot;,
+    &quot;particle&quot;: &quot;storm&quot;,
+    &quot;svg&quot;: &quot;Act2_01_Sky_turned_the_color_of_a_bruise&quot;,
+    &quot;audio&quot;: &quot;assets/music/Act2_Beneath_the_Heavy_Current.mp3&quot;,
+    &quot;sceneLayers&quot;: {
+      &quot;a_establish&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_02_whale_map/a_establish/jonah_act2_a_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_02_whale_map/a_establish/jonah_act2_a_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_02_whale_map/a_establish/jonah_act2_a_foreground.svg&quot;
+      },
+      &quot;b_core_action&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_foreground.svg&quot;
+      },
+      &quot;c_resolve&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_02_whale_map/c_resolve/jonah_act2_c_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_02_whale_map/c_resolve/jonah_act2_c_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_02_whale_map/c_resolve/jonah_act2_c_foreground.svg&quot;
+      }
+    },
+    &quot;assetFolder&quot;: &quot;act_02_whale_map&quot;,
+    &quot;assetStem&quot;: &quot;jonah_act2&quot;
+  }
+}</pre></details><article data-review="Jonah:trapped:trapped_0"><header><h3>Page 1 · trapped_0</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_02_whale_map/a_establish/jonah_act2_a_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_02_whale_map/a_establish/jonah_act2_a_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_02_whale_map/a_establish/jonah_act2_a_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_02_whale_map/a_establish/jonah_act2_a_background.svg"></div><figcaption>background<br>assets/svg/act_02_whale_map/a_establish/jonah_act2_a_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_02_whale_map/a_establish/jonah_act2_a_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_02_whale_map/a_establish/jonah_act2_a_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_02_whale_map/a_establish/jonah_act2_a_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_02_whale_map/a_establish/jonah_act2_a_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Out on the water, the sky turned the color of a bruise. The wind began to howl. <small>(shake)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> </p><div><small>../shared/audio/jonah/sfx/storm_wind.mp3</small><br><audio controls preload="none" src="../../shared/audio/jonah/sfx/storm_wind.mp3"></audio></div><details><summary>All page data and extras</summary><pre>{
+  &quot;speaker&quot;: &quot;narrator&quot;,
+  &quot;audioSfx&quot;: &quot;../shared/audio/jonah/sfx/storm_wind.mp3&quot;,
+  &quot;fx&quot;: &quot;shake&quot;,
+  &quot;align&quot;: &quot;left&quot;,
+  &quot;svg&quot;: &quot;Act2_01_Sky_turned_the_color_of_a_bruise&quot;,
+  &quot;id&quot;: &quot;trapped_0&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;trapped_0_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Out on the water, the sky turned the color of a bruise. The wind began to howl.&quot;,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;entryFx&quot;: &quot;shake&quot;,
+      &quot;delay&quot;: 800
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Jonah:trapped:trapped_1"><header><h3>Page 2 · trapped_1</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_background.svg"></div><figcaption>background<br>assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">sailors:</span> ALL HANDS! THE SEA IS EATING THE SHIP! <small>(shake)</small></p><p class="text"><span class="speaker">sailors:</span> CRASH! <small>(shake)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;speaker&quot;: &quot;sailors&quot;,
+  &quot;fx&quot;: &quot;shake&quot;,
+  &quot;align&quot;: &quot;center&quot;,
+  &quot;svg&quot;: &quot;Act2_02_The_sea_is_eating_the_ship&quot;,
+  &quot;id&quot;: &quot;trapped_1&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;trapped_1_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;ALL HANDS! THE SEA IS EATING THE SHIP!&quot;,
+      &quot;speaker&quot;: &quot;sailors&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;entryFx&quot;: &quot;shake&quot;,
+      &quot;delay&quot;: 800
+    },
+    {
+      &quot;id&quot;: &quot;trapped_1_sfx&quot;,
+      &quot;type&quot;: &quot;sfx&quot;,
+      &quot;sfx&quot;: true,
+      &quot;text&quot;: &quot;CRASH!&quot;,
+      &quot;position&quot;: &quot;top-middle&quot;,
+      &quot;style&quot;: &quot;sfx-impact&quot;,
+      &quot;delay&quot;: 800
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Jonah:trapped:trapped_2"><header><h3>Page 3 · trapped_2</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Reuses an earlier layer set in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_background.svg"></div><figcaption>background<br>assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Waves the size of houses slammed the deck. The sailors threw cargo overboard, praying to anyone who&#39;d listen. <small>(shake)</small></p><p>Choice: Jonah stays quiet below → Jonah tries to sleep through it. The storm gets louder anyway.</p><p>Choice: Jonah grips the mast → Jonah holds on tight. The storm doesn&#39;t care. It keeps roaring.</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;speaker&quot;: &quot;narrator&quot;,
+  &quot;fx&quot;: &quot;shake&quot;,
+  &quot;align&quot;: &quot;right&quot;,
+  &quot;svg&quot;: &quot;Act2_03_Sailors_threw_cargo_overboard&quot;,
+  &quot;choices&quot;: [
+    {
+      &quot;label&quot;: &quot;Jonah stays quiet below&quot;,
+      &quot;note&quot;: &quot;Jonah tries to sleep through it. The storm gets louder anyway.&quot;
+    },
+    {
+      &quot;label&quot;: &quot;Jonah grips the mast&quot;,
+      &quot;note&quot;: &quot;Jonah holds on tight. The storm doesn&#39;t care. It keeps roaring.&quot;
+    }
+  ],
+  &quot;id&quot;: &quot;trapped_2&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;trapped_2_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Waves the size of houses slammed the deck. The sailors threw cargo overboard, praying to anyone who&#39;d listen.&quot;,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;right&quot;,
+      &quot;position&quot;: &quot;middle-right&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;entryFx&quot;: &quot;shake&quot;,
+      &quot;delay&quot;: 800
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Jonah:trapped:trapped_3"><header><h3>Page 4 · trapped_3</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Reuses an earlier layer set in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_background.svg"></div><figcaption>background<br>assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">sailors:</span> Sleeping man! Wake up! Whoever&#39;s fault this storm is — CONFESS! <small>(shake)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;speaker&quot;: &quot;sailors&quot;,
+  &quot;fx&quot;: &quot;shake&quot;,
+  &quot;svg&quot;: &quot;Act2_04_Wake_up_Confess&quot;,
+  &quot;id&quot;: &quot;trapped_3&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;trapped_3_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Sleeping man! Wake up! Whoever&#39;s fault this storm is — CONFESS!&quot;,
+      &quot;speaker&quot;: &quot;sailors&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;entryFx&quot;: &quot;shake&quot;,
+      &quot;delay&quot;: 800
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Jonah:trapped:trapped_4"><header><h3>Page 5 · trapped_4</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Reuses an earlier layer set in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_background.svg"></div><figcaption>background<br>assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">jonah:</span> ...It&#39;s me. I ran from something I was supposed to do. <small>(fade)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;speaker&quot;: &quot;jonah&quot;,
+  &quot;fx&quot;: &quot;fade&quot;,
+  &quot;svg&quot;: &quot;Act2_05_Its_me_I_ran&quot;,
+  &quot;id&quot;: &quot;trapped_4&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;trapped_4_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;...It&#39;s me. I ran from something I was supposed to do.&quot;,
+      &quot;speaker&quot;: &quot;jonah&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;delay&quot;: 800
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Jonah:trapped:trapped_5"><header><h3>Page 6 · trapped_5</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Reuses an earlier layer set in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_background.svg"></div><figcaption>background<br>assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">jonah:</span> Throw me in — maybe the sea will calm down. <small>(fade)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;speaker&quot;: &quot;jonah&quot;,
+  &quot;fx&quot;: &quot;fade&quot;,
+  &quot;svg&quot;: &quot;Act2_06_Throw_me_in&quot;,
+  &quot;id&quot;: &quot;trapped_5&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;trapped_5_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Throw me in — maybe the sea will calm down.&quot;,
+      &quot;speaker&quot;: &quot;jonah&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;delay&quot;: 800
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Jonah:trapped:trapped_6"><header><h3>Page 7 · trapped_6</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Reuses an earlier layer set in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_background.svg"></div><figcaption>background<br>assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> The sailors didn&#39;t want to. But the storm gave them no choice. <small>(fade)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;speaker&quot;: &quot;narrator&quot;,
+  &quot;fx&quot;: &quot;fade&quot;,
+  &quot;svg&quot;: &quot;Act2_07_The_storm_gave_them_no_choice&quot;,
+  &quot;id&quot;: &quot;trapped_6&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;trapped_6_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The sailors didn&#39;t want to. But the storm gave them no choice.&quot;,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;delay&quot;: 800
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Jonah:trapped:trapped_7"><header><h3>Page 8 · trapped_7</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Reuses an earlier layer set in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_background.svg"></div><figcaption>background<br>assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Jonah hit the cold, dark water — and the moment he did, the storm went silent. <small>(fade)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> </p><div><small>../shared/audio/jonah/sfx/ocean_splash.mp3</small><br><audio controls preload="none" src="../../shared/audio/jonah/sfx/ocean_splash.mp3"></audio></div><details><summary>All page data and extras</summary><pre>{
+  &quot;speaker&quot;: &quot;narrator&quot;,
+  &quot;audioSfx&quot;: &quot;../shared/audio/jonah/sfx/ocean_splash.mp3&quot;,
+  &quot;fx&quot;: &quot;fade&quot;,
+  &quot;svg&quot;: &quot;Act2_08_Jonah_hit_the_water_the_storm_went_silent&quot;,
+  &quot;id&quot;: &quot;trapped_7&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;trapped_7_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Jonah hit the cold, dark water — and the moment he did, the storm went silent.&quot;,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;delay&quot;: 800
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Jonah:trapped:trapped_8"><header><h3>Page 9 · trapped_8</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Reuses an earlier layer set in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_background.svg"></div><figcaption>background<br>assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Down, down, down he sank... until something HUGE rose up beneath him. <small>(fade)</small></p><p class="text"><span class="speaker">narrator:</span> GULP! <small>(fade)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;speaker&quot;: &quot;narrator&quot;,
+  &quot;fx&quot;: &quot;fade&quot;,
+  &quot;svg&quot;: &quot;Act2_09_Down_down_something_HUGE_rose_up&quot;,
+  &quot;id&quot;: &quot;trapped_8&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;trapped_8_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Down, down, down he sank... until something HUGE rose up beneath him.&quot;,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;delay&quot;: 800
+    },
+    {
+      &quot;id&quot;: &quot;trapped_8_sfx&quot;,
+      &quot;type&quot;: &quot;sfx&quot;,
+      &quot;sfx&quot;: true,
+      &quot;text&quot;: &quot;GULP!&quot;,
+      &quot;position&quot;: &quot;top-middle&quot;,
+      &quot;style&quot;: &quot;sfx-impact&quot;,
+      &quot;delay&quot;: 800
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Jonah:trapped:trapped_9"><header><h3>Page 10 · trapped_9</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Reuses an earlier layer set in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_background.svg"></div><figcaption>background<br>assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> A colossal whale opened its enormous jaws and swallowed Jonah whole. <small>(bounce)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;speaker&quot;: &quot;narrator&quot;,
+  &quot;fx&quot;: &quot;bounce&quot;,
+  &quot;svg&quot;: &quot;Act2_10_A_colossal_whale_opened_its_enormous_jaws&quot;,
+  &quot;id&quot;: &quot;trapped_9&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;trapped_9_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;A colossal whale opened its enormous jaws and swallowed Jonah whole.&quot;,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;delay&quot;: 800
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Jonah:trapped:trapped_10"><header><h3>Page 11 · trapped_10</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Reuses an earlier layer set in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_background.svg"></div><figcaption>background<br>assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">jonah:</span> It&#39;s... dark in here. And warm. And it smells like the bottom of the sea. <small>(fade)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> </p><div><small>../shared/audio/jonah/sfx/deep_bubbles.mp3</small><br><audio controls preload="none" src="../../shared/audio/jonah/sfx/deep_bubbles.mp3"></audio></div><details><summary>All page data and extras</summary><pre>{
+  &quot;speaker&quot;: &quot;jonah&quot;,
+  &quot;audioSfx&quot;: &quot;../shared/audio/jonah/sfx/deep_bubbles.mp3&quot;,
+  &quot;fx&quot;: &quot;fade&quot;,
+  &quot;svg&quot;: &quot;Act2_11_Dark_warm_smells_like_the_sea&quot;,
+  &quot;id&quot;: &quot;trapped_10&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;trapped_10_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;It&#39;s... dark in here. And warm. And it smells like the bottom of the sea.&quot;,
+      &quot;speaker&quot;: &quot;jonah&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;delay&quot;: 800
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Jonah:trapped:trapped_11"><header><h3>Page 12 · trapped_11</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Reuses an earlier layer set in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_background.svg"></div><figcaption>background<br>assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> For three days, Jonah sat inside the belly of the whale, wrapped in ribs like a cave, with nothing to do but think. <small>(fade)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;speaker&quot;: &quot;narrator&quot;,
+  &quot;fx&quot;: &quot;fade&quot;,
+  &quot;svg&quot;: &quot;Act2_12_Three_days_wrapped_in_ribs_like_a_cave&quot;,
+  &quot;id&quot;: &quot;trapped_11&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;trapped_11_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;For three days, Jonah sat inside the belly of the whale, wrapped in ribs like a cave, with nothing to do but think.&quot;,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;delay&quot;: 800
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Jonah:trapped:trapped_12"><header><h3>Page 13 · trapped_12</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Reuses an earlier layer set in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_background.svg"></div><figcaption>background<br>assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_02_whale_map/b_core_action/jonah_act2_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">jonah:</span> I ran because I was scared. Not of Nineveh — of what it would mean to actually go there. <small>(type)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;speaker&quot;: &quot;jonah&quot;,
+  &quot;fx&quot;: &quot;type&quot;,
+  &quot;svg&quot;: &quot;Act2_13_I_ran_because_I_was_scared&quot;,
+  &quot;id&quot;: &quot;trapped_12&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;trapped_12_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;I ran because I was scared. Not of Nineveh — of what it would mean to actually go there.&quot;,
+      &quot;speaker&quot;: &quot;jonah&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;entryFx&quot;: &quot;type&quot;,
+      &quot;delay&quot;: 800
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Jonah:trapped:trapped_13"><header><h3>Page 14 · trapped_13</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_02_whale_map/c_resolve/jonah_act2_c_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_02_whale_map/c_resolve/jonah_act2_c_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_02_whale_map/c_resolve/jonah_act2_c_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_02_whale_map/c_resolve/jonah_act2_c_background.svg"></div><figcaption>background<br>assets/svg/act_02_whale_map/c_resolve/jonah_act2_c_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_02_whale_map/c_resolve/jonah_act2_c_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_02_whale_map/c_resolve/jonah_act2_c_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_02_whale_map/c_resolve/jonah_act2_c_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_02_whale_map/c_resolve/jonah_act2_c_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">jonah:</span> Okay. I hear you. I&#39;ll go. Just... please, get me out of this fish. <small>(fade)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;speaker&quot;: &quot;jonah&quot;,
+  &quot;fx&quot;: &quot;fade&quot;,
+  &quot;svg&quot;: &quot;Act2_14_Okay_I_hear_you_Ill_go&quot;,
+  &quot;id&quot;: &quot;trapped_13&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;trapped_13_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Okay. I hear you. I&#39;ll go. Just... please, get me out of this fish.&quot;,
+      &quot;speaker&quot;: &quot;jonah&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;delay&quot;: 800
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><h2 id="ch3">3. The Mission</h2><p class="chapter">Chapter game: Navigate sinking currents toward the great fish. · {&quot;plugin&quot;:&quot;jonah&quot;,&quot;chapter&quot;:2}. Export audit: <strong>live-copy</strong> <a href="../../__games/games/Jonah/chapter-03.html">Open game export</a>.</p><details><summary>Chapter extras / game plan</summary><pre>{
+  &quot;chapter&quot;: {
+    &quot;number&quot;: 3,
+    &quot;title&quot;: &quot;Into the Deep&quot;,
+    &quot;game&quot;: &quot;Navigate sinking currents toward the great fish.&quot;,
+    &quot;engine&quot;: &quot;find-path&quot;,
+    &quot;sceneLayers&quot;: {
+      &quot;a_establish&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_03_nineveh_map/a_establish/jonah_act3_a_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_03_nineveh_map/a_establish/jonah_act3_a_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_03_nineveh_map/a_establish/jonah_act3_a_foreground.svg&quot;
+      },
+      &quot;b_core_action&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_03_nineveh_map/b_core_action/jonah_act3_b_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_03_nineveh_map/b_core_action/jonah_act3_b_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_03_nineveh_map/b_core_action/jonah_act3_b_foreground.svg&quot;
+      },
+      &quot;c_resolve&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_03_nineveh_map/c_resolve/jonah_act3_c_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_03_nineveh_map/c_resolve/jonah_act3_c_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_03_nineveh_map/c_resolve/jonah_act3_c_foreground.svg&quot;
+      }
+    },
+    &quot;assetFolder&quot;: &quot;act_03_nineveh_map&quot;,
+    &quot;assetStem&quot;: &quot;jonah_act3&quot;,
+    &quot;materials&quot;: [
+      &quot;assets/materials/water_fast-churn.svg&quot;,
+      &quot;assets/materials/water_still-eddies.svg&quot;,
+      &quot;assets/materials/desert_sand-dunes.svg&quot;,
+      &quot;assets/materials/leaves-canopy.svg&quot;,
+      &quot;assets/materials/fabric_weave-basket.svg&quot;
+    ]
+  },
+  &quot;planned&quot;: {
+    &quot;chapter&quot;: 3,
+    &quot;id&quot;: &quot;mission&quot;,
+    &quot;chapterTitle&quot;: &quot;The Mission&quot;,
+    &quot;storyAction&quot;: &quot;Complete a visual task based on the “The Mission” comic panels.&quot;,
+    &quot;mechanic&quot;: &quot;faith-crafting&quot;,
+    &quot;title&quot;: &quot;Jonah: Built by Faith&quot;,
+    &quot;rules&quot;: &quot;Gather materials → select recipe ingredients → combine → use the finished objects in the story scene.&quot;,
+    &quot;source&quot;: &quot;local-crafting-examples&quot;,
+    &quot;status&quot;: &quot;planned&quot;,
+    &quot;success&quot;: &quot;Show Well done! and Chapter complete! with comic SFX; show “You can continue the story.” then Continue →.&quot;,
+    &quot;skip&quot;: &quot;Skip → continues the adventure without recording a game win.&quot;
+  },
+  &quot;exported&quot;: {
+    &quot;chapter&quot;: 3,
+    &quot;id&quot;: &quot;mission&quot;,
+    &quot;title&quot;: &quot;The Mission&quot;,
+    &quot;status&quot;: &quot;live-copy&quot;,
+    &quot;kind&quot;: &quot;jonah&quot;,
+    &quot;source&quot;: &quot;Jonah/data/act3_mission.json&quot;,
+    &quot;file&quot;: &quot;chapter-03.html&quot;,
+    &quot;line&quot;: null
+  },
+  &quot;act&quot;: {
+    &quot;id&quot;: &quot;mission&quot;,
+    &quot;name&quot;: &quot;The Mission&quot;,
+    &quot;file&quot;: &quot;act3_mission.json&quot;,
+    &quot;game&quot;: {
+      &quot;plugin&quot;: &quot;jonah&quot;,
+      &quot;chapter&quot;: 2
+    },
+    &quot;bg&quot;: &quot;radial-gradient(circle at 60% 20%, #4a3a1a, #5c4033 65%, #23160a)&quot;,
+    &quot;particle&quot;: &quot;desert&quot;,
+    &quot;svg&quot;: &quot;Act3_01_Sucked_from_the_deep_spat_onto_the_sand&quot;,
+    &quot;audio&quot;: &quot;assets/music/Act3_Beyond_the_Western_Gate.mp3&quot;,
+    &quot;sceneLayers&quot;: {
+      &quot;a_establish&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_03_nineveh_map/a_establish/jonah_act5_a_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_03_nineveh_map/a_establish/jonah_act5_a_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_03_nineveh_map/a_establish/jonah_act5_a_foreground.svg&quot;
+      },
+      &quot;b_core_action&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_03_nineveh_map/b_core_action/jonah_act5_b_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_03_nineveh_map/b_core_action/jonah_act5_b_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_03_nineveh_map/b_core_action/jonah_act5_b_foreground.svg&quot;
+      },
+      &quot;c_resolve&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_03_nineveh_map/c_resolve/jonah_act5_c_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_03_nineveh_map/c_resolve/jonah_act5_c_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_03_nineveh_map/c_resolve/jonah_act5_c_foreground.svg&quot;
+      }
+    },
+    &quot;assetFolder&quot;: &quot;act_03_nineveh_map&quot;,
+    &quot;assetStem&quot;: &quot;jonah_act5&quot;
+  }
+}</pre></details><article data-review="Jonah:mission:mission_0"><header><h3>Page 1 · mission_0</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_03_nineveh_map/a_establish/jonah_act5_a_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_03_nineveh_map/a_establish/jonah_act5_a_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_03_nineveh_map/a_establish/jonah_act5_a_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_03_nineveh_map/a_establish/jonah_act5_a_background.svg"></div><figcaption>background<br>assets/svg/act_03_nineveh_map/a_establish/jonah_act5_a_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_03_nineveh_map/a_establish/jonah_act5_a_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_03_nineveh_map/a_establish/jonah_act5_a_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_03_nineveh_map/a_establish/jonah_act5_a_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_03_nineveh_map/a_establish/jonah_act5_a_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> The whale swam to shore and spat Jonah out onto the sand. <small>(bounce)</small></p><p class="text"><span class="speaker">narrator:</span> PTOOEY! <small>(bounce)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;speaker&quot;: &quot;narrator&quot;,
+  &quot;fx&quot;: &quot;bounce&quot;,
+  &quot;svg&quot;: &quot;Act3_01_Sucked_from_the_deep_spat_onto_the_sand&quot;,
+  &quot;id&quot;: &quot;mission_0&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;mission_0_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The whale swam to shore and spat Jonah out onto the sand.&quot;,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;delay&quot;: 800
+    },
+    {
+      &quot;id&quot;: &quot;mission_0_sfx&quot;,
+      &quot;type&quot;: &quot;sfx&quot;,
+      &quot;sfx&quot;: true,
+      &quot;text&quot;: &quot;PTOOEY!&quot;,
+      &quot;position&quot;: &quot;top-middle&quot;,
+      &quot;style&quot;: &quot;sfx-impact&quot;,
+      &quot;delay&quot;: 800
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Jonah:mission:mission_1"><header><h3>Page 2 · mission_1</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_03_nineveh_map/b_core_action/jonah_act5_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_03_nineveh_map/b_core_action/jonah_act5_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_03_nineveh_map/b_core_action/jonah_act5_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_03_nineveh_map/b_core_action/jonah_act5_b_background.svg"></div><figcaption>background<br>assets/svg/act_03_nineveh_map/b_core_action/jonah_act5_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_03_nineveh_map/b_core_action/jonah_act5_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_03_nineveh_map/b_core_action/jonah_act5_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_03_nineveh_map/b_core_action/jonah_act5_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_03_nineveh_map/b_core_action/jonah_act5_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">god:</span> Jonah. Go to Nineveh. I&#39;m still asking. <small>(bounce)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;speaker&quot;: &quot;god&quot;,
+  &quot;fx&quot;: &quot;bounce&quot;,
+  &quot;align&quot;: &quot;center&quot;,
+  &quot;svg&quot;: &quot;Act3_02_The_second_call&quot;,
+  &quot;id&quot;: &quot;mission_1&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;mission_1_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Jonah. Go to Nineveh. I&#39;m still asking.&quot;,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;delay&quot;: 800
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Jonah:mission:mission_2"><header><h3>Page 3 · mission_2</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Reuses an earlier layer set in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_03_nineveh_map/b_core_action/jonah_act5_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_03_nineveh_map/b_core_action/jonah_act5_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_03_nineveh_map/b_core_action/jonah_act5_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_03_nineveh_map/b_core_action/jonah_act5_b_background.svg"></div><figcaption>background<br>assets/svg/act_03_nineveh_map/b_core_action/jonah_act5_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_03_nineveh_map/b_core_action/jonah_act5_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_03_nineveh_map/b_core_action/jonah_act5_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_03_nineveh_map/b_core_action/jonah_act5_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_03_nineveh_map/b_core_action/jonah_act5_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">jonah:</span> ...Okay. This time, I&#39;m actually going. <small>(type)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;speaker&quot;: &quot;jonah&quot;,
+  &quot;fx&quot;: &quot;type&quot;,
+  &quot;svg&quot;: &quot;Act3_03_Actually_going&quot;,
+  &quot;id&quot;: &quot;mission_2&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;mission_2_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;...Okay. This time, I&#39;m actually going.&quot;,
+      &quot;speaker&quot;: &quot;jonah&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;entryFx&quot;: &quot;type&quot;,
+      &quot;delay&quot;: 800
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Jonah:mission:mission_3"><header><h3>Page 4 · mission_3</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Reuses an earlier layer set in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_03_nineveh_map/b_core_action/jonah_act5_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_03_nineveh_map/b_core_action/jonah_act5_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_03_nineveh_map/b_core_action/jonah_act5_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_03_nineveh_map/b_core_action/jonah_act5_b_background.svg"></div><figcaption>background<br>assets/svg/act_03_nineveh_map/b_core_action/jonah_act5_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_03_nineveh_map/b_core_action/jonah_act5_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_03_nineveh_map/b_core_action/jonah_act5_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_03_nineveh_map/b_core_action/jonah_act5_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_03_nineveh_map/b_core_action/jonah_act5_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Jonah walked for days until the ancient towers and grand arches of Nineveh rose in front of him. <small>(fade)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;speaker&quot;: &quot;narrator&quot;,
+  &quot;fx&quot;: &quot;fade&quot;,
+  &quot;svg&quot;: &quot;Act3_04_Journey_on_the_long_dusty_road&quot;,
+  &quot;id&quot;: &quot;mission_3&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;mission_3_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Jonah walked for days until the ancient towers and grand arches of Nineveh rose in front of him.&quot;,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;delay&quot;: 800
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Jonah:mission:mission_4"><header><h3>Page 5 · mission_4</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Reuses an earlier layer set in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_03_nineveh_map/b_core_action/jonah_act5_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_03_nineveh_map/b_core_action/jonah_act5_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_03_nineveh_map/b_core_action/jonah_act5_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_03_nineveh_map/b_core_action/jonah_act5_b_background.svg"></div><figcaption>background<br>assets/svg/act_03_nineveh_map/b_core_action/jonah_act5_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_03_nineveh_map/b_core_action/jonah_act5_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_03_nineveh_map/b_core_action/jonah_act5_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_03_nineveh_map/b_core_action/jonah_act5_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_03_nineveh_map/b_core_action/jonah_act5_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">jonah:</span> PEOPLE OF NINEVEH! Forty days from now, this city will fall — unless something changes! <small>(bounce)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;speaker&quot;: &quot;jonah&quot;,
+  &quot;fx&quot;: &quot;bounce&quot;,
+  &quot;svg&quot;: &quot;Act3_05_PEOPLE_OF_NINEVEH&quot;,
+  &quot;id&quot;: &quot;mission_4&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;mission_4_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;PEOPLE OF NINEVEH! Forty days from now, this city will fall — unless something changes!&quot;,
+      &quot;speaker&quot;: &quot;jonah&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;delay&quot;: 800
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Jonah:mission:mission_5"><header><h3>Page 6 · mission_5</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Reuses an earlier layer set in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_03_nineveh_map/b_core_action/jonah_act5_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_03_nineveh_map/b_core_action/jonah_act5_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_03_nineveh_map/b_core_action/jonah_act5_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_03_nineveh_map/b_core_action/jonah_act5_b_background.svg"></div><figcaption>background<br>assets/svg/act_03_nineveh_map/b_core_action/jonah_act5_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_03_nineveh_map/b_core_action/jonah_act5_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_03_nineveh_map/b_core_action/jonah_act5_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_03_nineveh_map/b_core_action/jonah_act5_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_03_nineveh_map/b_core_action/jonah_act5_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Jonah expected them to laugh. Instead, something surprising happened. <small>(fade)</small></p><p>Choice: The king puts on sackcloth → The king takes off his crown, puts on rough cloth, and sits in the ashes to show he&#39;s sorry.</p><p>Choice: Even the animals fast → The people declare a city-wide fast — even the goats and camels skip their dinner!</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;speaker&quot;: &quot;narrator&quot;,
+  &quot;fx&quot;: &quot;fade&quot;,
+  &quot;svg&quot;: &quot;Act3_06_Surprising_reaction_from_the_King&quot;,
+  &quot;align&quot;: &quot;left&quot;,
+  &quot;choices&quot;: [
+    {
+      &quot;label&quot;: &quot;The king puts on sackcloth&quot;,
+      &quot;note&quot;: &quot;The king takes off his crown, puts on rough cloth, and sits in the ashes to show he&#39;s sorry.&quot;
+    },
+    {
+      &quot;label&quot;: &quot;Even the animals fast&quot;,
+      &quot;note&quot;: &quot;The people declare a city-wide fast — even the goats and camels skip their dinner!&quot;
+    }
+  ],
+  &quot;id&quot;: &quot;mission_5&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;mission_5_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Jonah expected them to laugh. Instead, something surprising happened.&quot;,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;delay&quot;: 800
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Jonah:mission:mission_6"><header><h3>Page 7 · mission_6</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Reuses an earlier layer set in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_03_nineveh_map/b_core_action/jonah_act5_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_03_nineveh_map/b_core_action/jonah_act5_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_03_nineveh_map/b_core_action/jonah_act5_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_03_nineveh_map/b_core_action/jonah_act5_b_background.svg"></div><figcaption>background<br>assets/svg/act_03_nineveh_map/b_core_action/jonah_act5_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_03_nineveh_map/b_core_action/jonah_act5_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_03_nineveh_map/b_core_action/jonah_act5_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_03_nineveh_map/b_core_action/jonah_act5_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_03_nineveh_map/b_core_action/jonah_act5_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> From the biggest palace to the smallest hut, the whole city said the same thing: we can do better. <small>(fade)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;speaker&quot;: &quot;narrator&quot;,
+  &quot;fx&quot;: &quot;fade&quot;,
+  &quot;svg&quot;: &quot;Act3_07_City_wide_change&quot;,
+  &quot;id&quot;: &quot;mission_6&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;mission_6_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;From the biggest palace to the smallest hut, the whole city said the same thing: we can do better.&quot;,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;delay&quot;: 800
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Jonah:mission:mission_7"><header><h3>Page 8 · mission_7</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_03_nineveh_map/c_resolve/jonah_act5_c_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_03_nineveh_map/c_resolve/jonah_act5_c_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_03_nineveh_map/c_resolve/jonah_act5_c_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_03_nineveh_map/c_resolve/jonah_act5_c_background.svg"></div><figcaption>background<br>assets/svg/act_03_nineveh_map/c_resolve/jonah_act5_c_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_03_nineveh_map/c_resolve/jonah_act5_c_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_03_nineveh_map/c_resolve/jonah_act5_c_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_03_nineveh_map/c_resolve/jonah_act5_c_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_03_nineveh_map/c_resolve/jonah_act5_c_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> And because they were willing to change... the city was spared. <small>(type)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;speaker&quot;: &quot;narrator&quot;,
+  &quot;fx&quot;: &quot;type&quot;,
+  &quot;svg&quot;: &quot;Act3_08_City_Spared&quot;,
+  &quot;id&quot;: &quot;mission_7&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;mission_7_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;And because they were willing to change... the city was spared.&quot;,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;entryFx&quot;: &quot;type&quot;,
+      &quot;delay&quot;: 800
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><h2 id="ch4">4. Reflection</h2><p class="chapter">Chapter game: Reassemble Jonah’s prayer from psalm fragments. · {&quot;plugin&quot;:&quot;jonah&quot;,&quot;chapter&quot;:3}. Export audit: <strong>live-copy</strong> <a href="../../__games/games/Jonah/chapter-04.html">Open game export</a>.</p><details><summary>Chapter extras / game plan</summary><pre>{
+  &quot;chapter&quot;: {
+    &quot;number&quot;: 4,
+    &quot;title&quot;: &quot;Prayer Below&quot;,
+    &quot;game&quot;: &quot;Reassemble Jonah’s prayer from psalm fragments.&quot;,
+    &quot;engine&quot;: &quot;fit-pieces&quot;,
+    &quot;sceneLayers&quot;: {
+      &quot;a_establish&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_04_figtree_map/a_establish/jonah_act4_a_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_04_figtree_map/a_establish/jonah_act4_a_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_04_figtree_map/a_establish/jonah_act4_a_foreground.svg&quot;
+      },
+      &quot;b_core_action&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_04_figtree_map/b_core_action/jonah_act4_b_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_04_figtree_map/b_core_action/jonah_act4_b_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_04_figtree_map/b_core_action/jonah_act4_b_foreground.svg&quot;
+      },
+      &quot;c_resolve&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_04_figtree_map/c_resolve/jonah_act4_c_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_04_figtree_map/c_resolve/jonah_act4_c_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_04_figtree_map/c_resolve/jonah_act4_c_foreground.svg&quot;
+      }
+    },
+    &quot;assetFolder&quot;: &quot;act_04_figtree_map&quot;,
+    &quot;assetStem&quot;: &quot;jonah_act4&quot;,
+    &quot;materials&quot;: [
+      &quot;assets/materials/desert_sand-dunes.svg&quot;,
+      &quot;assets/materials/leaves-canopy.svg&quot;
+    ]
+  },
+  &quot;planned&quot;: {
+    &quot;chapter&quot;: 4,
+    &quot;id&quot;: &quot;reflection&quot;,
+    &quot;chapterTitle&quot;: &quot;Reflection&quot;,
+    &quot;storyAction&quot;: &quot;Complete a visual task based on the “Reflection” comic panels.&quot;,
+    &quot;mechanic&quot;: &quot;route&quot;,
+    &quot;title&quot;: &quot;Reflection — Tilting Maze adaptation&quot;,
+    &quot;rules&quot;: &quot;Choose adjacent route cells to guide a marker to the goal; use taps instead of device tilt.&quot;,
+    &quot;source&quot;: &quot;https://github.com/he-is-talha/html-css-javascript-games/tree/main/21-Tilting-Maze-Game&quot;,
+    &quot;status&quot;: &quot;planned&quot;,
+    &quot;success&quot;: &quot;Show Well done! and Chapter complete! with comic SFX; show “You can continue the story.” then Continue →.&quot;,
+    &quot;skip&quot;: &quot;Skip → continues the adventure without recording a game win.&quot;
+  },
+  &quot;exported&quot;: {
+    &quot;chapter&quot;: 4,
+    &quot;id&quot;: &quot;reflection&quot;,
+    &quot;title&quot;: &quot;Reflection&quot;,
+    &quot;status&quot;: &quot;live-copy&quot;,
+    &quot;kind&quot;: &quot;jonah&quot;,
+    &quot;source&quot;: &quot;Jonah/data/act4_reflection.json&quot;,
+    &quot;file&quot;: &quot;chapter-04.html&quot;,
+    &quot;line&quot;: null
+  },
+  &quot;act&quot;: {
+    &quot;id&quot;: &quot;reflection&quot;,
+    &quot;name&quot;: &quot;Reflection&quot;,
+    &quot;file&quot;: &quot;act4_reflection.json&quot;,
+    &quot;game&quot;: {
+      &quot;plugin&quot;: &quot;jonah&quot;,
+      &quot;chapter&quot;: 3
+    },
+    &quot;bg&quot;: &quot;radial-gradient(circle at 40% 70%, #1e4d6b, #102a43 65%, #071220)&quot;,
+    &quot;particle&quot;: &quot;constellation&quot;,
+    &quot;svg&quot;: &quot;Act4_01_They_were_SPARED&quot;,
+    &quot;audio&quot;: &quot;assets/music/Act4_Running_from_Nineveh.mp3&quot;,
+    &quot;sceneLayers&quot;: {
+      &quot;a_establish&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_04_figtree_map/a_establish/jonah_act9_a_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_04_figtree_map/a_establish/jonah_act9_a_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_04_figtree_map/a_establish/jonah_act9_a_foreground.svg&quot;
+      },
+      &quot;b_core_action&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_04_figtree_map/b_core_action/jonah_act9_b_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_04_figtree_map/b_core_action/jonah_act9_b_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_04_figtree_map/b_core_action/jonah_act9_b_foreground.svg&quot;
+      },
+      &quot;c_resolve&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_04_figtree_map/c_resolve/jonah_act9_c_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_04_figtree_map/c_resolve/jonah_act9_c_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_04_figtree_map/c_resolve/jonah_act9_c_foreground.svg&quot;
+      }
+    },
+    &quot;assetFolder&quot;: &quot;act_04_figtree_map&quot;,
+    &quot;assetStem&quot;: &quot;jonah_act9&quot;
+  }
+}</pre></details><article data-review="Jonah:reflection:reflection_0"><header><h3>Page 1 · reflection_0</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_04_figtree_map/a_establish/jonah_act9_a_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_04_figtree_map/a_establish/jonah_act9_a_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_04_figtree_map/a_establish/jonah_act9_a_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_04_figtree_map/a_establish/jonah_act9_a_background.svg"></div><figcaption>background<br>assets/svg/act_04_figtree_map/a_establish/jonah_act9_a_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_04_figtree_map/a_establish/jonah_act9_a_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_04_figtree_map/a_establish/jonah_act9_a_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_04_figtree_map/a_establish/jonah_act9_a_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_04_figtree_map/a_establish/jonah_act9_a_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">jonah:</span> They were SPARED?! I walked all that way and now everyone just... gets to be fine?! <small>(shake)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;speaker&quot;: &quot;jonah&quot;,
+  &quot;fx&quot;: &quot;shake&quot;,
+  &quot;align&quot;: &quot;left&quot;,
+  &quot;svg&quot;: &quot;Act4_01_They_were_SPARED&quot;,
+  &quot;id&quot;: &quot;reflection_0&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;reflection_0_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;They were SPARED?! I walked all that way and now everyone just... gets to be fine?!&quot;,
+      &quot;speaker&quot;: &quot;jonah&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;entryFx&quot;: &quot;shake&quot;,
+      &quot;delay&quot;: 800
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Jonah:reflection:reflection_1"><header><h3>Page 2 · reflection_1</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_04_figtree_map/b_core_action/jonah_act9_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_04_figtree_map/b_core_action/jonah_act9_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_04_figtree_map/b_core_action/jonah_act9_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_04_figtree_map/b_core_action/jonah_act9_b_background.svg"></div><figcaption>background<br>assets/svg/act_04_figtree_map/b_core_action/jonah_act9_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_04_figtree_map/b_core_action/jonah_act9_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_04_figtree_map/b_core_action/jonah_act9_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_04_figtree_map/b_core_action/jonah_act9_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_04_figtree_map/b_core_action/jonah_act9_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Jonah stomped off outside the city, sat under a leafy fig tree, and sulked in its shade. <small>(fade)</small></p><p>Choice: Jonah stays grumpy → Jonah crosses his arms. He is, in fact, extremely grumpy.</p><p>Choice: Jonah kicks a pebble → Jonah kicks a pebble into the dirt. Still grumpy.</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;speaker&quot;: &quot;narrator&quot;,
+  &quot;fx&quot;: &quot;fade&quot;,
+  &quot;align&quot;: &quot;right&quot;,
+  &quot;svg&quot;: &quot;Act4_02_Jonah_stomped_off_sat_under_a_fig_tree&quot;,
+  &quot;choices&quot;: [
+    {
+      &quot;label&quot;: &quot;Jonah stays grumpy&quot;,
+      &quot;note&quot;: &quot;Jonah crosses his arms. He is, in fact, extremely grumpy.&quot;
+    },
+    {
+      &quot;label&quot;: &quot;Jonah kicks a pebble&quot;,
+      &quot;note&quot;: &quot;Jonah kicks a pebble into the dirt. Still grumpy.&quot;
+    }
+  ],
+  &quot;id&quot;: &quot;reflection_1&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;reflection_1_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Jonah stomped off outside the city, sat under a leafy fig tree, and sulked in its shade.&quot;,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;right&quot;,
+      &quot;position&quot;: &quot;middle-right&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;delay&quot;: 800
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Jonah:reflection:reflection_2"><header><h3>Page 3 · reflection_2</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Reuses an earlier layer set in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_04_figtree_map/b_core_action/jonah_act9_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_04_figtree_map/b_core_action/jonah_act9_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_04_figtree_map/b_core_action/jonah_act9_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_04_figtree_map/b_core_action/jonah_act9_b_background.svg"></div><figcaption>background<br>assets/svg/act_04_figtree_map/b_core_action/jonah_act9_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_04_figtree_map/b_core_action/jonah_act9_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_04_figtree_map/b_core_action/jonah_act9_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_04_figtree_map/b_core_action/jonah_act9_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_04_figtree_map/b_core_action/jonah_act9_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Overnight, a worm nibbled the roots, and the plant withered away completely. <small>(fade)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;speaker&quot;: &quot;narrator&quot;,
+  &quot;fx&quot;: &quot;fade&quot;,
+  &quot;svg&quot;: &quot;Act4_03_worm_nibbled_the_roots_and_the_plant_withered&quot;,
+  &quot;id&quot;: &quot;reflection_2&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;reflection_2_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Overnight, a worm nibbled the roots, and the plant withered away completely.&quot;,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;delay&quot;: 800
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Jonah:reflection:reflection_3"><header><h3>Page 4 · reflection_3</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Reuses an earlier layer set in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_04_figtree_map/b_core_action/jonah_act9_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_04_figtree_map/b_core_action/jonah_act9_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_04_figtree_map/b_core_action/jonah_act9_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_04_figtree_map/b_core_action/jonah_act9_b_background.svg"></div><figcaption>background<br>assets/svg/act_04_figtree_map/b_core_action/jonah_act9_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_04_figtree_map/b_core_action/jonah_act9_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_04_figtree_map/b_core_action/jonah_act9_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_04_figtree_map/b_core_action/jonah_act9_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_04_figtree_map/b_core_action/jonah_act9_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">jonah:</span> My favorite tree! Gone! Why does everything I care about disappear?! <small>(type)</small></p><p class="text"><span class="speaker">jonah:</span> ARGH! <small>(type)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;speaker&quot;: &quot;jonah&quot;,
+  &quot;fx&quot;: &quot;type&quot;,
+  &quot;svg&quot;: &quot;Act4_04_My_favorite_tree_Gone&quot;,
+  &quot;id&quot;: &quot;reflection_3&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;reflection_3_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;My favorite tree! Gone! Why does everything I care about disappear?!&quot;,
+      &quot;speaker&quot;: &quot;jonah&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;entryFx&quot;: &quot;type&quot;,
+      &quot;delay&quot;: 800
+    },
+    {
+      &quot;id&quot;: &quot;reflection_3_sfx&quot;,
+      &quot;type&quot;: &quot;sfx&quot;,
+      &quot;sfx&quot;: true,
+      &quot;text&quot;: &quot;ARGH!&quot;,
+      &quot;position&quot;: &quot;top-middle&quot;,
+      &quot;style&quot;: &quot;sfx-impact&quot;,
+      &quot;delay&quot;: 800
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Jonah:reflection:reflection_4"><header><h3>Page 5 · reflection_4</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Reuses an earlier layer set in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_04_figtree_map/b_core_action/jonah_act9_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_04_figtree_map/b_core_action/jonah_act9_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_04_figtree_map/b_core_action/jonah_act9_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_04_figtree_map/b_core_action/jonah_act9_b_background.svg"></div><figcaption>background<br>assets/svg/act_04_figtree_map/b_core_action/jonah_act9_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_04_figtree_map/b_core_action/jonah_act9_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_04_figtree_map/b_core_action/jonah_act9_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_04_figtree_map/b_core_action/jonah_act9_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_04_figtree_map/b_core_action/jonah_act9_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">god:</span> You&#39;re upset about one small plant that you didn&#39;t even plant yourself. <small>(fade)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;speaker&quot;: &quot;god&quot;,
+  &quot;fx&quot;: &quot;fade&quot;,
+  &quot;svg&quot;: &quot;Act4_05_Youre_upset_about_one_small_plant&quot;,
+  &quot;id&quot;: &quot;reflection_4&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;reflection_4_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;You&#39;re upset about one small plant that you didn&#39;t even plant yourself.&quot;,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;delay&quot;: 800
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Jonah:reflection:reflection_5"><header><h3>Page 6 · reflection_5</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Reuses an earlier layer set in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_04_figtree_map/b_core_action/jonah_act9_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_04_figtree_map/b_core_action/jonah_act9_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_04_figtree_map/b_core_action/jonah_act9_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_04_figtree_map/b_core_action/jonah_act9_b_background.svg"></div><figcaption>background<br>assets/svg/act_04_figtree_map/b_core_action/jonah_act9_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_04_figtree_map/b_core_action/jonah_act9_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_04_figtree_map/b_core_action/jonah_act9_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_04_figtree_map/b_core_action/jonah_act9_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_04_figtree_map/b_core_action/jonah_act9_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">god:</span> So why is it so hard to believe I&#39;d care about a whole city full of people — even ones who made mistakes? <small>(fade)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;speaker&quot;: &quot;god&quot;,
+  &quot;fx&quot;: &quot;fade&quot;,
+  &quot;svg&quot;: &quot;Act4_06_care_about_a_whole_city_full_of_people&quot;,
+  &quot;id&quot;: &quot;reflection_5&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;reflection_5_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;So why is it so hard to believe I&#39;d care about a whole city full of people — even ones who made mistakes?&quot;,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;delay&quot;: 800
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Jonah:reflection:reflection_6"><header><h3>Page 7 · reflection_6</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Reuses an earlier layer set in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_04_figtree_map/b_core_action/jonah_act9_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_04_figtree_map/b_core_action/jonah_act9_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_04_figtree_map/b_core_action/jonah_act9_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_04_figtree_map/b_core_action/jonah_act9_b_background.svg"></div><figcaption>background<br>assets/svg/act_04_figtree_map/b_core_action/jonah_act9_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_04_figtree_map/b_core_action/jonah_act9_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_04_figtree_map/b_core_action/jonah_act9_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_04_figtree_map/b_core_action/jonah_act9_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_04_figtree_map/b_core_action/jonah_act9_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">jonah:</span> ...I guess I wanted them to get in trouble. But I got a second chance too. Out of a fish, of all places. <small>(fade)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;speaker&quot;: &quot;jonah&quot;,
+  &quot;fx&quot;: &quot;fade&quot;,
+  &quot;svg&quot;: &quot;Act4_05_Youre_upset_about_one_small_plant&quot;,
+  &quot;id&quot;: &quot;reflection_6&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;reflection_6_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;...I guess I wanted them to get in trouble. But I got a second chance too. Out of a fish, of all places.&quot;,
+      &quot;speaker&quot;: &quot;jonah&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;delay&quot;: 800
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Jonah:reflection:reflection_7"><header><h3>Page 8 · reflection_7</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Reuses an earlier layer set in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_04_figtree_map/b_core_action/jonah_act9_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_04_figtree_map/b_core_action/jonah_act9_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_04_figtree_map/b_core_action/jonah_act9_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_04_figtree_map/b_core_action/jonah_act9_b_background.svg"></div><figcaption>background<br>assets/svg/act_04_figtree_map/b_core_action/jonah_act9_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_04_figtree_map/b_core_action/jonah_act9_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_04_figtree_map/b_core_action/jonah_act9_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_04_figtree_map/b_core_action/jonah_act9_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_04_figtree_map/b_core_action/jonah_act9_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> And Jonah sat in the quiet, and understood — everyone stumbles sometimes. Everyone deserves a way back. <small>(type)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;speaker&quot;: &quot;narrator&quot;,
+  &quot;fx&quot;: &quot;type&quot;,
+  &quot;svg&quot;: &quot;Act4_07_everyone_stumbles_sometimes&quot;,
+  &quot;id&quot;: &quot;reflection_7&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;reflection_7_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;And Jonah sat in the quiet, and understood — everyone stumbles sometimes. Everyone deserves a way back.&quot;,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;entryFx&quot;: &quot;type&quot;,
+      &quot;delay&quot;: 800
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Jonah:reflection:reflection_8"><header><h3>Page 9 · reflection_8</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_04_figtree_map/c_resolve/jonah_act9_c_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_04_figtree_map/c_resolve/jonah_act9_c_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_04_figtree_map/c_resolve/jonah_act9_c_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_04_figtree_map/c_resolve/jonah_act9_c_background.svg"></div><figcaption>background<br>assets/svg/act_04_figtree_map/c_resolve/jonah_act9_c_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_04_figtree_map/c_resolve/jonah_act9_c_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_04_figtree_map/c_resolve/jonah_act9_c_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_04_figtree_map/c_resolve/jonah_act9_c_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_04_figtree_map/c_resolve/jonah_act9_c_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> THE END <small>(fade)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;speaker&quot;: &quot;narrator&quot;,
+  &quot;fx&quot;: &quot;fade&quot;,
+  &quot;svg&quot;: &quot;Act4_08_THE_END&quot;,
+  &quot;id&quot;: &quot;reflection_8&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;reflection_8_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;THE END&quot;,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;delay&quot;: 800
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article></main><script>document.querySelectorAll('[data-review]').forEach(el=>{const key='bible-qa:'+el.dataset.review,s=el.querySelector('select'),t=el.querySelector('textarea');try{const v=JSON.parse(localStorage.getItem(key)||'null');if(v){s.value=v.status;t.value=v.notes}}catch{};for(const field of [s,t])field.addEventListener('input',()=>{try{localStorage.setItem(key,JSON.stringify({status:s.value,notes:t.value}))}catch{}})});document.querySelector('#exportNotes').addEventListener('click',()=>{const reviews=[...document.querySelectorAll('[data-review]')].map(el=>({page:el.dataset.review,status:el.querySelector('select').value,notes:el.querySelector('textarea').value})).filter(r=>r.status!=='Not reviewed'||r.notes);const url=URL.createObjectURL(new Blob([JSON.stringify(reviews,null,2)],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download='story-review-notes.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)})</script></html>

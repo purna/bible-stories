@@ -1,0 +1,1405 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Enoch QA</title><style>*{box-sizing:border-box}body{font:16px/1.55 system-ui,sans-serif;color:#28313c;background:#f3f1eb;margin:0}main{max-width:1320px;margin:auto;padding:24px}a{color:#155d86}h1,h2,h3{line-height:1.2}h1{font-size:2rem}h2{border-bottom:2px solid #c8b99b;padding-bottom:.5rem;margin-top:2rem}article{background:white;border:1px solid #dbd6c9;border-radius:12px;padding:18px;margin:16px 0;break-inside:avoid}header{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}header h3{margin:0}.stats{display:flex;flex-wrap:wrap;gap:10px}.stat{background:#e5e9e3;border-radius:8px;padding:8px 12px}.warn{color:#8a4016;font-weight:650}.ok{color:#286540}figure{margin:0;min-width:0}figcaption{font-size:.8rem;overflow-wrap:anywhere;margin-top:5px}img{width:100%;display:block;aspect-ratio:16/9;object-fit:contain;background:transparent}.layers{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.layer,.composite{background:repeating-conic-gradient(#deddd6 0% 25%,#f5f4ee 0% 50%) 50%/20px 20px;border:1px solid #ddd;border-radius:6px;overflow:hidden}.composite{position:relative;aspect-ratio:16/9;max-width:800px;margin:12px auto}.composite img{position:absolute;inset:0;height:100%;object-fit:contain}.missing{display:grid;place-items:center;aspect-ratio:16/9;color:#8a4016}.panel{display:grid;grid-template-columns:1fr 1fr;gap:20px}.text{font-size:1.08rem}.speaker{font-weight:bold;color:#595044}details{margin:10px 0}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px;background:#f3f4f4;padding:10px}textarea{width:100%;min-height:70px;padding:8px;font:inherit}select,button{padding:8px;font:inherit}table{border-collapse:collapse;width:100%}td,th{padding:8px;text-align:left;border-bottom:1px solid #d9d5ca}audio{width:100%;max-width:350px}nav{display:flex;flex-wrap:wrap;gap:12px}.chapter{font-size:.9rem;color:#545b60}@media(max-width:780px){main{padding:12px}.panel{grid-template-columns:1fr}.layers{grid-template-columns:1fr 1fr 1fr}.table-wrap{overflow:auto}}@media print{textarea,select,button,nav{display:none}body{background:white}article{border:1px solid #bbb}}</style><main><nav><a href="../../__docs/story-qa/index.html">All stories</a><a href="../index.html">Play story</a></nav><h1>Enoch — story QA</h1><p>Live comic data, not the design plan. Review text for ages 6–12 (audience 6–16), Scripture faithfulness, animation and visual composition. A present asset is not necessarily finished artwork. Notes and review status are stored locally in this browser.</p><p><button type="button" id="exportNotes">Export review notes</button></p><p>Story reference: Genesis 5; Hebrews 11:5; Jude 14–15</p><nav><a href="#ch1">Ch. 1</a><a href="#ch2">Ch. 2</a><a href="#ch3">Ch. 3</a><a href="#ch4">Ch. 4</a><a href="#ch5">Ch. 5</a><a href="#ch6">Ch. 6</a><a href="#ch7">Ch. 7</a></nav><h2 id="ch1">1. Ch.1 · A Family Record</h2><p class="chapter">Chapter game: Place Enoch correctly in the generations. · Manifest has no explicit game mapping; check runtime. Export audit: <strong>not-connected</strong> .</p><details><summary>Chapter extras / game plan</summary><pre>{
+  &quot;chapter&quot;: {
+    &quot;number&quot;: 1,
+    &quot;title&quot;: &quot;A Family Record&quot;,
+    &quot;game&quot;: &quot;Place Enoch correctly in the generations.&quot;,
+    &quot;engine&quot;: &quot;fit-pieces&quot;
+  },
+  &quot;planned&quot;: {
+    &quot;chapter&quot;: 1,
+    &quot;id&quot;: &quot;a_family_record&quot;,
+    &quot;chapterTitle&quot;: &quot;A Family Record&quot;,
+    &quot;storyAction&quot;: &quot;Place Enoch correctly in the generations.&quot;,
+    &quot;mechanic&quot;: &quot;memory&quot;,
+    &quot;title&quot;: &quot;A Family Record — Memory cards adaptation&quot;,
+    &quot;rules&quot;: &quot;Reveal pairs of illustrated story objects; matched pairs stay visible.&quot;,
+    &quot;source&quot;: &quot;https://github.com/he-is-talha/html-css-javascript-games/tree/main/22-Memory-Card-Game&quot;,
+    &quot;status&quot;: &quot;planned&quot;,
+    &quot;success&quot;: &quot;Show Well done! and Chapter complete! with comic SFX; show “You can continue the story.” then Continue →.&quot;,
+    &quot;skip&quot;: &quot;Skip → continues the adventure without recording a game win.&quot;
+  },
+  &quot;exported&quot;: {
+    &quot;chapter&quot;: 1,
+    &quot;id&quot;: &quot;a_family_record&quot;,
+    &quot;title&quot;: &quot;Ch.1 · A Family Record&quot;,
+    &quot;status&quot;: &quot;not-connected&quot;,
+    &quot;kind&quot;: null,
+    &quot;source&quot;: &quot;Enoch/data/act1_a_family_record.json&quot;
+  },
+  &quot;act&quot;: {
+    &quot;id&quot;: &quot;a_family_record&quot;,
+    &quot;name&quot;: &quot;Ch.1 · A Family Record&quot;,
+    &quot;file&quot;: &quot;act1_a_family_record.json&quot;,
+    &quot;scene&quot;: &quot;a_family_record&quot;,
+    &quot;foreground&quot;: &quot;fg_a_family_record&quot;,
+    &quot;assetFolder&quot;: &quot;act_01_a_family_record&quot;,
+    &quot;assetStem&quot;: &quot;enoch_act1&quot;,
+    &quot;particle&quot;: &quot;dawn&quot;,
+    &quot;bg&quot;: &quot;radial-gradient(circle at 50% 30%, #1a2a1a, #060402 65%)&quot;,
+    &quot;sceneLayers&quot;: {
+      &quot;a_establish&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_01_a_family_record/a_establish/enoch_act1_a_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_01_a_family_record/a_establish/enoch_act1_a_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_01_a_family_record/a_establish/enoch_act1_a_foreground.svg&quot;
+      },
+      &quot;b_core_action&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_01_a_family_record/b_core_action/enoch_act1_b_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_01_a_family_record/b_core_action/enoch_act1_b_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_01_a_family_record/b_core_action/enoch_act1_b_foreground.svg&quot;
+      },
+      &quot;c_resolve&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_01_a_family_record/c_resolve/enoch_act1_c_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_01_a_family_record/c_resolve/enoch_act1_c_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_01_a_family_record/c_resolve/enoch_act1_c_foreground.svg&quot;
+      }
+    },
+    &quot;materials&quot;: [
+      &quot;assets/materials/wood_oak-planks3.svg&quot;,
+      &quot;assets/materials/fabric_weave-basket.svg&quot;
+    ],
+    &quot;svg&quot;: &quot;placeholder&quot;,
+    &quot;index&quot;: 0,
+    &quot;artFolder&quot;: &quot;assets/svg/act_01_a_family_record&quot;
+  }
+}</pre></details><article data-review="Enoch:a_family_record:a_family_record_0"><header><h3>Page 1 · a_family_record_0</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_01_a_family_record/a_establish/enoch_act1_a_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_01_a_family_record/a_establish/enoch_act1_a_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_01_a_family_record/a_establish/enoch_act1_a_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_01_a_family_record/a_establish/enoch_act1_a_background.svg"></div><figcaption>background<br>assets/svg/act_01_a_family_record/a_establish/enoch_act1_a_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_01_a_family_record/a_establish/enoch_act1_a_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_01_a_family_record/a_establish/enoch_act1_a_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_01_a_family_record/a_establish/enoch_act1_a_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_01_a_family_record/a_establish/enoch_act1_a_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Place Enoch correctly in the generations. <small>(fade)</small></p><p>Reference: Genesis 5; Hebrews 11:5; Jude 14–15</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;a_family_record_0&quot;,
+  &quot;cite&quot;: &quot;Genesis 5; Hebrews 11:5; Jude 14–15&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;a_family_record_0_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Place Enoch correctly in the generations.&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Enoch:a_family_record:a_family_record_1"><header><h3>Page 2 · a_family_record_1</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_01_a_family_record/b_core_action/enoch_act1_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_01_a_family_record/b_core_action/enoch_act1_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_01_a_family_record/b_core_action/enoch_act1_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_01_a_family_record/b_core_action/enoch_act1_b_background.svg"></div><figcaption>background<br>assets/svg/act_01_a_family_record/b_core_action/enoch_act1_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_01_a_family_record/b_core_action/enoch_act1_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_01_a_family_record/b_core_action/enoch_act1_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_01_a_family_record/b_core_action/enoch_act1_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_01_a_family_record/b_core_action/enoch_act1_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> What does it mean to walk faithfully across an ordinary lifetime? — A Family Record is the next step in that question. <small>(fade)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;a_family_record_1&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;a_family_record_1_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;What does it mean to walk faithfully across an ordinary lifetime? — A Family Record is the next step in that question.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Enoch:a_family_record:a_family_record_2"><header><h3>Page 3 · a_family_record_2</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Reuses an earlier layer set in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_01_a_family_record/b_core_action/enoch_act1_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_01_a_family_record/b_core_action/enoch_act1_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_01_a_family_record/b_core_action/enoch_act1_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_01_a_family_record/b_core_action/enoch_act1_b_background.svg"></div><figcaption>background<br>assets/svg/act_01_a_family_record/b_core_action/enoch_act1_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_01_a_family_record/b_core_action/enoch_act1_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_01_a_family_record/b_core_action/enoch_act1_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_01_a_family_record/b_core_action/enoch_act1_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_01_a_family_record/b_core_action/enoch_act1_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">god:</span> The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment. <small>(bounce)</small></p><p class="text"><span class="speaker">god:</span> THE WORD STANDS <small>(bounce)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;a_family_record_2&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;a_family_record_2_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    },
+    {
+      &quot;id&quot;: &quot;a_family_record_2_sfx&quot;,
+      &quot;type&quot;: &quot;sfx&quot;,
+      &quot;sfx&quot;: true,
+      &quot;text&quot;: &quot;THE WORD STANDS&quot;,
+      &quot;position&quot;: &quot;top-middle&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;sfx-impact&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 2
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Enoch:a_family_record:a_family_record_3"><header><h3>Page 4 · a_family_record_3</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_01_a_family_record/c_resolve/enoch_act1_c_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_01_a_family_record/c_resolve/enoch_act1_c_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_01_a_family_record/c_resolve/enoch_act1_c_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_01_a_family_record/c_resolve/enoch_act1_c_background.svg"></div><figcaption>background<br>assets/svg/act_01_a_family_record/c_resolve/enoch_act1_c_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_01_a_family_record/c_resolve/enoch_act1_c_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_01_a_family_record/c_resolve/enoch_act1_c_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_01_a_family_record/c_resolve/enoch_act1_c_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_01_a_family_record/c_resolve/enoch_act1_c_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite. <small>(fade)</small></p><p>Choice: Walk on with the lesson → The story keeps its shape and the player carries the reflection forward.</p><p>Choice: Rest here a moment → A pause does not change the outcome. It only lets the player breathe.</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;a_family_record_3&quot;,
+  &quot;choices&quot;: [
+    {
+      &quot;label&quot;: &quot;Walk on with the lesson&quot;,
+      &quot;note&quot;: &quot;The story keeps its shape and the player carries the reflection forward.&quot;
+    },
+    {
+      &quot;label&quot;: &quot;Rest here a moment&quot;,
+      &quot;note&quot;: &quot;A pause does not change the outcome. It only lets the player breathe.&quot;
+    }
+  ],
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;a_family_record_3_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><h2 id="ch2">2. Ch.2 · The First Walk</h2><p class="chapter">Chapter game: Choose a daily route that serves neighbours. · Manifest has no explicit game mapping; check runtime. Export audit: <strong>not-connected</strong> .</p><details><summary>Chapter extras / game plan</summary><pre>{
+  &quot;chapter&quot;: {
+    &quot;number&quot;: 2,
+    &quot;title&quot;: &quot;The First Walk&quot;,
+    &quot;game&quot;: &quot;Choose a daily route that serves neighbours.&quot;,
+    &quot;engine&quot;: &quot;find-path&quot;
+  },
+  &quot;planned&quot;: {
+    &quot;chapter&quot;: 2,
+    &quot;id&quot;: &quot;the_first_walk&quot;,
+    &quot;chapterTitle&quot;: &quot;The First Walk&quot;,
+    &quot;storyAction&quot;: &quot;Choose a daily route that serves neighbours.&quot;,
+    &quot;mechanic&quot;: &quot;faith-crafting&quot;,
+    &quot;title&quot;: &quot;Enoch: Built by Faith&quot;,
+    &quot;rules&quot;: &quot;Gather materials → select recipe ingredients → combine → use the finished objects in the story scene.&quot;,
+    &quot;source&quot;: &quot;local-crafting-examples&quot;,
+    &quot;status&quot;: &quot;planned&quot;,
+    &quot;success&quot;: &quot;Show Well done! and Chapter complete! with comic SFX; show “You can continue the story.” then Continue →.&quot;,
+    &quot;skip&quot;: &quot;Skip → continues the adventure without recording a game win.&quot;
+  },
+  &quot;exported&quot;: {
+    &quot;chapter&quot;: 2,
+    &quot;id&quot;: &quot;the_first_walk&quot;,
+    &quot;title&quot;: &quot;Ch.2 · The First Walk&quot;,
+    &quot;status&quot;: &quot;not-connected&quot;,
+    &quot;kind&quot;: null,
+    &quot;source&quot;: &quot;Enoch/data/act2_the_first_walk.json&quot;
+  },
+  &quot;act&quot;: {
+    &quot;id&quot;: &quot;the_first_walk&quot;,
+    &quot;name&quot;: &quot;Ch.2 · The First Walk&quot;,
+    &quot;file&quot;: &quot;act2_the_first_walk.json&quot;,
+    &quot;scene&quot;: &quot;the_first_walk&quot;,
+    &quot;foreground&quot;: &quot;fg_the_first_walk&quot;,
+    &quot;assetFolder&quot;: &quot;act_02_the_first_walk&quot;,
+    &quot;assetStem&quot;: &quot;enoch_act2&quot;,
+    &quot;particle&quot;: &quot;dusk&quot;,
+    &quot;bg&quot;: &quot;radial-gradient(circle at 50% 30%, #2d1a0e, #060402 65%)&quot;,
+    &quot;sceneLayers&quot;: {
+      &quot;a_establish&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_02_the_first_walk/a_establish/enoch_act2_a_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_02_the_first_walk/a_establish/enoch_act2_a_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_02_the_first_walk/a_establish/enoch_act2_a_foreground.svg&quot;
+      },
+      &quot;b_core_action&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_02_the_first_walk/b_core_action/enoch_act2_b_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_02_the_first_walk/b_core_action/enoch_act2_b_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_02_the_first_walk/b_core_action/enoch_act2_b_foreground.svg&quot;
+      },
+      &quot;c_resolve&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_02_the_first_walk/c_resolve/enoch_act2_c_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_02_the_first_walk/c_resolve/enoch_act2_c_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_02_the_first_walk/c_resolve/enoch_act2_c_foreground.svg&quot;
+      }
+    },
+    &quot;materials&quot;: [
+      &quot;assets/materials/grass-tufts.svg&quot;,
+      &quot;assets/materials/stone-flagstone.svg&quot;,
+      &quot;assets/materials/leaves-canopy.svg&quot;
+    ],
+    &quot;svg&quot;: &quot;placeholder&quot;,
+    &quot;index&quot;: 1,
+    &quot;artFolder&quot;: &quot;assets/svg/act_02_the_first_walk&quot;
+  }
+}</pre></details><article data-review="Enoch:the_first_walk:the_first_walk_0"><header><h3>Page 1 · the_first_walk_0</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_02_the_first_walk/a_establish/enoch_act2_a_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_02_the_first_walk/a_establish/enoch_act2_a_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_02_the_first_walk/a_establish/enoch_act2_a_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_02_the_first_walk/a_establish/enoch_act2_a_background.svg"></div><figcaption>background<br>assets/svg/act_02_the_first_walk/a_establish/enoch_act2_a_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_02_the_first_walk/a_establish/enoch_act2_a_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_02_the_first_walk/a_establish/enoch_act2_a_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_02_the_first_walk/a_establish/enoch_act2_a_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_02_the_first_walk/a_establish/enoch_act2_a_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Choose a daily route that serves neighbours. <small>(fade)</small></p><p>Reference: Genesis 5; Hebrews 11:5; Jude 14–15</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_first_walk_0&quot;,
+  &quot;cite&quot;: &quot;Genesis 5; Hebrews 11:5; Jude 14–15&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_first_walk_0_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Choose a daily route that serves neighbours.&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Enoch:the_first_walk:the_first_walk_1"><header><h3>Page 2 · the_first_walk_1</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_02_the_first_walk/b_core_action/enoch_act2_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_02_the_first_walk/b_core_action/enoch_act2_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_02_the_first_walk/b_core_action/enoch_act2_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_02_the_first_walk/b_core_action/enoch_act2_b_background.svg"></div><figcaption>background<br>assets/svg/act_02_the_first_walk/b_core_action/enoch_act2_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_02_the_first_walk/b_core_action/enoch_act2_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_02_the_first_walk/b_core_action/enoch_act2_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_02_the_first_walk/b_core_action/enoch_act2_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_02_the_first_walk/b_core_action/enoch_act2_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> What does it mean to walk faithfully across an ordinary lifetime? — The First Walk is the next step in that question. <small>(fade)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_first_walk_1&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_first_walk_1_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;What does it mean to walk faithfully across an ordinary lifetime? — The First Walk is the next step in that question.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Enoch:the_first_walk:the_first_walk_2"><header><h3>Page 3 · the_first_walk_2</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Reuses an earlier layer set in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_02_the_first_walk/b_core_action/enoch_act2_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_02_the_first_walk/b_core_action/enoch_act2_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_02_the_first_walk/b_core_action/enoch_act2_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_02_the_first_walk/b_core_action/enoch_act2_b_background.svg"></div><figcaption>background<br>assets/svg/act_02_the_first_walk/b_core_action/enoch_act2_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_02_the_first_walk/b_core_action/enoch_act2_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_02_the_first_walk/b_core_action/enoch_act2_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_02_the_first_walk/b_core_action/enoch_act2_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_02_the_first_walk/b_core_action/enoch_act2_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">god:</span> The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment. <small>(bounce)</small></p><p class="text"><span class="speaker">god:</span> THE WORD STANDS <small>(bounce)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_first_walk_2&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_first_walk_2_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    },
+    {
+      &quot;id&quot;: &quot;the_first_walk_2_sfx&quot;,
+      &quot;type&quot;: &quot;sfx&quot;,
+      &quot;sfx&quot;: true,
+      &quot;text&quot;: &quot;THE WORD STANDS&quot;,
+      &quot;position&quot;: &quot;top-middle&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;sfx-impact&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 2
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Enoch:the_first_walk:the_first_walk_3"><header><h3>Page 4 · the_first_walk_3</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_02_the_first_walk/c_resolve/enoch_act2_c_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_02_the_first_walk/c_resolve/enoch_act2_c_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_02_the_first_walk/c_resolve/enoch_act2_c_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_02_the_first_walk/c_resolve/enoch_act2_c_background.svg"></div><figcaption>background<br>assets/svg/act_02_the_first_walk/c_resolve/enoch_act2_c_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_02_the_first_walk/c_resolve/enoch_act2_c_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_02_the_first_walk/c_resolve/enoch_act2_c_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_02_the_first_walk/c_resolve/enoch_act2_c_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_02_the_first_walk/c_resolve/enoch_act2_c_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite. <small>(fade)</small></p><p>Choice: Walk on with the lesson → The story keeps its shape and the player carries the reflection forward.</p><p>Choice: Rest here a moment → A pause does not change the outcome. It only lets the player breathe.</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_first_walk_3&quot;,
+  &quot;choices&quot;: [
+    {
+      &quot;label&quot;: &quot;Walk on with the lesson&quot;,
+      &quot;note&quot;: &quot;The story keeps its shape and the player carries the reflection forward.&quot;
+    },
+    {
+      &quot;label&quot;: &quot;Rest here a moment&quot;,
+      &quot;note&quot;: &quot;A pause does not change the outcome. It only lets the player breathe.&quot;
+    }
+  ],
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_first_walk_3_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><h2 id="ch3">3. Ch.3 · A Son Named Methuselah</h2><p class="chapter">Chapter game: Prepare the home for a new child. · Manifest has no explicit game mapping; check runtime. Export audit: <strong>not-connected</strong> .</p><details><summary>Chapter extras / game plan</summary><pre>{
+  &quot;chapter&quot;: {
+    &quot;number&quot;: 3,
+    &quot;title&quot;: &quot;A Son Named Methuselah&quot;,
+    &quot;game&quot;: &quot;Prepare the home for a new child.&quot;,
+    &quot;engine&quot;: &quot;gather-with-care&quot;
+  },
+  &quot;planned&quot;: {
+    &quot;chapter&quot;: 3,
+    &quot;id&quot;: &quot;a_son_named_methuselah&quot;,
+    &quot;chapterTitle&quot;: &quot;A Son Named Methuselah&quot;,
+    &quot;storyAction&quot;: &quot;Prepare the home for a new child.&quot;,
+    &quot;mechanic&quot;: &quot;sequence&quot;,
+    &quot;title&quot;: &quot;A Son Named Methuselah — Simon Says adaptation&quot;,
+    &quot;rules&quot;: &quot;Repeat a short visual signal sequence; add one signal after each round.&quot;,
+    &quot;source&quot;: &quot;https://github.com/he-is-talha/html-css-javascript-games/tree/main/36-Simon-Says-Game&quot;,
+    &quot;status&quot;: &quot;planned&quot;,
+    &quot;success&quot;: &quot;Show Well done! and Chapter complete! with comic SFX; show “You can continue the story.” then Continue →.&quot;,
+    &quot;skip&quot;: &quot;Skip → continues the adventure without recording a game win.&quot;
+  },
+  &quot;exported&quot;: {
+    &quot;chapter&quot;: 3,
+    &quot;id&quot;: &quot;a_son_named_methuselah&quot;,
+    &quot;title&quot;: &quot;Ch.3 · A Son Named Methuselah&quot;,
+    &quot;status&quot;: &quot;not-connected&quot;,
+    &quot;kind&quot;: null,
+    &quot;source&quot;: &quot;Enoch/data/act3_a_son_named_methuselah.json&quot;
+  },
+  &quot;act&quot;: {
+    &quot;id&quot;: &quot;a_son_named_methuselah&quot;,
+    &quot;name&quot;: &quot;Ch.3 · A Son Named Methuselah&quot;,
+    &quot;file&quot;: &quot;act3_a_son_named_methuselah.json&quot;,
+    &quot;scene&quot;: &quot;a_son_named_methuselah&quot;,
+    &quot;foreground&quot;: &quot;fg_a_son_named_methuselah&quot;,
+    &quot;assetFolder&quot;: &quot;act_03_a_son_named_methuselah&quot;,
+    &quot;assetStem&quot;: &quot;enoch_act3&quot;,
+    &quot;particle&quot;: &quot;ember&quot;,
+    &quot;bg&quot;: &quot;radial-gradient(circle at 50% 30%, #2a1a10, #060402 65%)&quot;,
+    &quot;sceneLayers&quot;: {
+      &quot;a_establish&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_03_a_son_named_methuselah/a_establish/enoch_act3_a_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_03_a_son_named_methuselah/a_establish/enoch_act3_a_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_03_a_son_named_methuselah/a_establish/enoch_act3_a_foreground.svg&quot;
+      },
+      &quot;b_core_action&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_03_a_son_named_methuselah/b_core_action/enoch_act3_b_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_03_a_son_named_methuselah/b_core_action/enoch_act3_b_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_03_a_son_named_methuselah/b_core_action/enoch_act3_b_foreground.svg&quot;
+      },
+      &quot;c_resolve&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_03_a_son_named_methuselah/c_resolve/enoch_act3_c_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_03_a_son_named_methuselah/c_resolve/enoch_act3_c_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_03_a_son_named_methuselah/c_resolve/enoch_act3_c_foreground.svg&quot;
+      }
+    },
+    &quot;materials&quot;: [
+      &quot;assets/materials/wood_oak-planks3.svg&quot;,
+      &quot;assets/materials/fabric_weave-basket.svg&quot;
+    ],
+    &quot;svg&quot;: &quot;placeholder&quot;,
+    &quot;index&quot;: 2,
+    &quot;artFolder&quot;: &quot;assets/svg/act_03_a_son_named_methuselah&quot;
+  }
+}</pre></details><article data-review="Enoch:a_son_named_methuselah:a_son_named_methuselah_0"><header><h3>Page 1 · a_son_named_methuselah_0</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_03_a_son_named_methuselah/a_establish/enoch_act3_a_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_03_a_son_named_methuselah/a_establish/enoch_act3_a_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_03_a_son_named_methuselah/a_establish/enoch_act3_a_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_03_a_son_named_methuselah/a_establish/enoch_act3_a_background.svg"></div><figcaption>background<br>assets/svg/act_03_a_son_named_methuselah/a_establish/enoch_act3_a_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_03_a_son_named_methuselah/a_establish/enoch_act3_a_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_03_a_son_named_methuselah/a_establish/enoch_act3_a_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_03_a_son_named_methuselah/a_establish/enoch_act3_a_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_03_a_son_named_methuselah/a_establish/enoch_act3_a_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Prepare the home for a new child. <small>(fade)</small></p><p>Reference: Genesis 5; Hebrews 11:5; Jude 14–15</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;a_son_named_methuselah_0&quot;,
+  &quot;cite&quot;: &quot;Genesis 5; Hebrews 11:5; Jude 14–15&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;a_son_named_methuselah_0_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Prepare the home for a new child.&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Enoch:a_son_named_methuselah:a_son_named_methuselah_1"><header><h3>Page 2 · a_son_named_methuselah_1</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_03_a_son_named_methuselah/b_core_action/enoch_act3_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_03_a_son_named_methuselah/b_core_action/enoch_act3_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_03_a_son_named_methuselah/b_core_action/enoch_act3_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_03_a_son_named_methuselah/b_core_action/enoch_act3_b_background.svg"></div><figcaption>background<br>assets/svg/act_03_a_son_named_methuselah/b_core_action/enoch_act3_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_03_a_son_named_methuselah/b_core_action/enoch_act3_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_03_a_son_named_methuselah/b_core_action/enoch_act3_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_03_a_son_named_methuselah/b_core_action/enoch_act3_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_03_a_son_named_methuselah/b_core_action/enoch_act3_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> What does it mean to walk faithfully across an ordinary lifetime? — A Son Named Methuselah is the next step in that question. <small>(fade)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;a_son_named_methuselah_1&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;a_son_named_methuselah_1_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;What does it mean to walk faithfully across an ordinary lifetime? — A Son Named Methuselah is the next step in that question.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Enoch:a_son_named_methuselah:a_son_named_methuselah_2"><header><h3>Page 3 · a_son_named_methuselah_2</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Reuses an earlier layer set in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_03_a_son_named_methuselah/b_core_action/enoch_act3_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_03_a_son_named_methuselah/b_core_action/enoch_act3_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_03_a_son_named_methuselah/b_core_action/enoch_act3_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_03_a_son_named_methuselah/b_core_action/enoch_act3_b_background.svg"></div><figcaption>background<br>assets/svg/act_03_a_son_named_methuselah/b_core_action/enoch_act3_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_03_a_son_named_methuselah/b_core_action/enoch_act3_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_03_a_son_named_methuselah/b_core_action/enoch_act3_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_03_a_son_named_methuselah/b_core_action/enoch_act3_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_03_a_son_named_methuselah/b_core_action/enoch_act3_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">god:</span> The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment. <small>(bounce)</small></p><p class="text"><span class="speaker">god:</span> THE WORD STANDS <small>(bounce)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;a_son_named_methuselah_2&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;a_son_named_methuselah_2_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    },
+    {
+      &quot;id&quot;: &quot;a_son_named_methuselah_2_sfx&quot;,
+      &quot;type&quot;: &quot;sfx&quot;,
+      &quot;sfx&quot;: true,
+      &quot;text&quot;: &quot;THE WORD STANDS&quot;,
+      &quot;position&quot;: &quot;top-middle&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;sfx-impact&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 2
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Enoch:a_son_named_methuselah:a_son_named_methuselah_3"><header><h3>Page 4 · a_son_named_methuselah_3</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_03_a_son_named_methuselah/c_resolve/enoch_act3_c_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_03_a_son_named_methuselah/c_resolve/enoch_act3_c_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_03_a_son_named_methuselah/c_resolve/enoch_act3_c_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_03_a_son_named_methuselah/c_resolve/enoch_act3_c_background.svg"></div><figcaption>background<br>assets/svg/act_03_a_son_named_methuselah/c_resolve/enoch_act3_c_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_03_a_son_named_methuselah/c_resolve/enoch_act3_c_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_03_a_son_named_methuselah/c_resolve/enoch_act3_c_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_03_a_son_named_methuselah/c_resolve/enoch_act3_c_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_03_a_son_named_methuselah/c_resolve/enoch_act3_c_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite. <small>(fade)</small></p><p>Choice: Walk on with the lesson → The story keeps its shape and the player carries the reflection forward.</p><p>Choice: Rest here a moment → A pause does not change the outcome. It only lets the player breathe.</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;a_son_named_methuselah_3&quot;,
+  &quot;choices&quot;: [
+    {
+      &quot;label&quot;: &quot;Walk on with the lesson&quot;,
+      &quot;note&quot;: &quot;The story keeps its shape and the player carries the reflection forward.&quot;
+    },
+    {
+      &quot;label&quot;: &quot;Rest here a moment&quot;,
+      &quot;note&quot;: &quot;A pause does not change the outcome. It only lets the player breathe.&quot;
+    }
+  ],
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;a_son_named_methuselah_3_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><h2 id="ch4">4. Ch.4 · Years of Faithfulness</h2><p class="chapter">Chapter game: Complete repeated small acts without a fame meter. · Manifest has no explicit game mapping; check runtime. Export audit: <strong>not-connected</strong> .</p><details><summary>Chapter extras / game plan</summary><pre>{
+  &quot;chapter&quot;: {
+    &quot;number&quot;: 4,
+    &quot;title&quot;: &quot;Years of Faithfulness&quot;,
+    &quot;game&quot;: &quot;Complete repeated small acts without a fame meter.&quot;,
+    &quot;engine&quot;: &quot;tap-sequence&quot;
+  },
+  &quot;planned&quot;: {
+    &quot;chapter&quot;: 4,
+    &quot;id&quot;: &quot;years_of_faithfulness&quot;,
+    &quot;chapterTitle&quot;: &quot;Years of Faithfulness&quot;,
+    &quot;storyAction&quot;: &quot;Complete repeated small acts without a fame meter.&quot;,
+    &quot;mechanic&quot;: &quot;route&quot;,
+    &quot;title&quot;: &quot;Years of Faithfulness — Tilting Maze adaptation&quot;,
+    &quot;rules&quot;: &quot;Choose adjacent route cells to guide a marker to the goal; use taps instead of device tilt.&quot;,
+    &quot;source&quot;: &quot;https://github.com/he-is-talha/html-css-javascript-games/tree/main/21-Tilting-Maze-Game&quot;,
+    &quot;status&quot;: &quot;planned&quot;,
+    &quot;success&quot;: &quot;Show Well done! and Chapter complete! with comic SFX; show “You can continue the story.” then Continue →.&quot;,
+    &quot;skip&quot;: &quot;Skip → continues the adventure without recording a game win.&quot;
+  },
+  &quot;exported&quot;: {
+    &quot;chapter&quot;: 4,
+    &quot;id&quot;: &quot;years_of_faithfulness&quot;,
+    &quot;title&quot;: &quot;Ch.4 · Years of Faithfulness&quot;,
+    &quot;status&quot;: &quot;not-connected&quot;,
+    &quot;kind&quot;: null,
+    &quot;source&quot;: &quot;Enoch/data/act4_years_of_faithfulness.json&quot;
+  },
+  &quot;act&quot;: {
+    &quot;id&quot;: &quot;years_of_faithfulness&quot;,
+    &quot;name&quot;: &quot;Ch.4 · Years of Faithfulness&quot;,
+    &quot;file&quot;: &quot;act4_years_of_faithfulness.json&quot;,
+    &quot;scene&quot;: &quot;years_of_faithfulness&quot;,
+    &quot;foreground&quot;: &quot;fg_years_of_faithfulness&quot;,
+    &quot;assetFolder&quot;: &quot;act_04_years_of_faithfulness&quot;,
+    &quot;assetStem&quot;: &quot;enoch_act4&quot;,
+    &quot;particle&quot;: &quot;dawn&quot;,
+    &quot;bg&quot;: &quot;radial-gradient(circle at 50% 30%, #1a1024, #060402 65%)&quot;,
+    &quot;sceneLayers&quot;: {
+      &quot;a_establish&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_04_years_of_faithfulness/a_establish/enoch_act4_a_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_04_years_of_faithfulness/a_establish/enoch_act4_a_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_04_years_of_faithfulness/a_establish/enoch_act4_a_foreground.svg&quot;
+      },
+      &quot;b_core_action&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_04_years_of_faithfulness/b_core_action/enoch_act4_b_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_04_years_of_faithfulness/b_core_action/enoch_act4_b_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_04_years_of_faithfulness/b_core_action/enoch_act4_b_foreground.svg&quot;
+      },
+      &quot;c_resolve&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_04_years_of_faithfulness/c_resolve/enoch_act4_c_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_04_years_of_faithfulness/c_resolve/enoch_act4_c_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_04_years_of_faithfulness/c_resolve/enoch_act4_c_foreground.svg&quot;
+      }
+    },
+    &quot;materials&quot;: [
+      &quot;assets/materials/grass-tufts.svg&quot;,
+      &quot;assets/materials/wood_oak-planks3.svg&quot;,
+      &quot;assets/materials/water_still-eddies.svg&quot;,
+      &quot;assets/materials/leaves-canopy.svg&quot;
+    ],
+    &quot;svg&quot;: &quot;placeholder&quot;,
+    &quot;index&quot;: 3,
+    &quot;artFolder&quot;: &quot;assets/svg/act_04_years_of_faithfulness&quot;
+  }
+}</pre></details><article data-review="Enoch:years_of_faithfulness:years_of_faithfulness_0"><header><h3>Page 1 · years_of_faithfulness_0</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_04_years_of_faithfulness/a_establish/enoch_act4_a_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_04_years_of_faithfulness/a_establish/enoch_act4_a_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_04_years_of_faithfulness/a_establish/enoch_act4_a_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_04_years_of_faithfulness/a_establish/enoch_act4_a_background.svg"></div><figcaption>background<br>assets/svg/act_04_years_of_faithfulness/a_establish/enoch_act4_a_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_04_years_of_faithfulness/a_establish/enoch_act4_a_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_04_years_of_faithfulness/a_establish/enoch_act4_a_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_04_years_of_faithfulness/a_establish/enoch_act4_a_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_04_years_of_faithfulness/a_establish/enoch_act4_a_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Complete repeated small acts without a fame meter. <small>(fade)</small></p><p>Reference: Genesis 5; Hebrews 11:5; Jude 14–15</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;years_of_faithfulness_0&quot;,
+  &quot;cite&quot;: &quot;Genesis 5; Hebrews 11:5; Jude 14–15&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;years_of_faithfulness_0_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Complete repeated small acts without a fame meter.&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Enoch:years_of_faithfulness:years_of_faithfulness_1"><header><h3>Page 2 · years_of_faithfulness_1</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_04_years_of_faithfulness/b_core_action/enoch_act4_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_04_years_of_faithfulness/b_core_action/enoch_act4_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_04_years_of_faithfulness/b_core_action/enoch_act4_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_04_years_of_faithfulness/b_core_action/enoch_act4_b_background.svg"></div><figcaption>background<br>assets/svg/act_04_years_of_faithfulness/b_core_action/enoch_act4_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_04_years_of_faithfulness/b_core_action/enoch_act4_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_04_years_of_faithfulness/b_core_action/enoch_act4_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_04_years_of_faithfulness/b_core_action/enoch_act4_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_04_years_of_faithfulness/b_core_action/enoch_act4_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> What does it mean to walk faithfully across an ordinary lifetime? — Years of Faithfulness is the next step in that question. <small>(fade)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;years_of_faithfulness_1&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;years_of_faithfulness_1_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;What does it mean to walk faithfully across an ordinary lifetime? — Years of Faithfulness is the next step in that question.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Enoch:years_of_faithfulness:years_of_faithfulness_2"><header><h3>Page 3 · years_of_faithfulness_2</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Reuses an earlier layer set in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_04_years_of_faithfulness/b_core_action/enoch_act4_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_04_years_of_faithfulness/b_core_action/enoch_act4_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_04_years_of_faithfulness/b_core_action/enoch_act4_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_04_years_of_faithfulness/b_core_action/enoch_act4_b_background.svg"></div><figcaption>background<br>assets/svg/act_04_years_of_faithfulness/b_core_action/enoch_act4_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_04_years_of_faithfulness/b_core_action/enoch_act4_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_04_years_of_faithfulness/b_core_action/enoch_act4_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_04_years_of_faithfulness/b_core_action/enoch_act4_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_04_years_of_faithfulness/b_core_action/enoch_act4_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">god:</span> The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment. <small>(bounce)</small></p><p class="text"><span class="speaker">god:</span> THE WORD STANDS <small>(bounce)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;years_of_faithfulness_2&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;years_of_faithfulness_2_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    },
+    {
+      &quot;id&quot;: &quot;years_of_faithfulness_2_sfx&quot;,
+      &quot;type&quot;: &quot;sfx&quot;,
+      &quot;sfx&quot;: true,
+      &quot;text&quot;: &quot;THE WORD STANDS&quot;,
+      &quot;position&quot;: &quot;top-middle&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;sfx-impact&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 2
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Enoch:years_of_faithfulness:years_of_faithfulness_3"><header><h3>Page 4 · years_of_faithfulness_3</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_04_years_of_faithfulness/c_resolve/enoch_act4_c_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_04_years_of_faithfulness/c_resolve/enoch_act4_c_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_04_years_of_faithfulness/c_resolve/enoch_act4_c_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_04_years_of_faithfulness/c_resolve/enoch_act4_c_background.svg"></div><figcaption>background<br>assets/svg/act_04_years_of_faithfulness/c_resolve/enoch_act4_c_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_04_years_of_faithfulness/c_resolve/enoch_act4_c_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_04_years_of_faithfulness/c_resolve/enoch_act4_c_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_04_years_of_faithfulness/c_resolve/enoch_act4_c_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_04_years_of_faithfulness/c_resolve/enoch_act4_c_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite. <small>(fade)</small></p><p>Choice: Walk on with the lesson → The story keeps its shape and the player carries the reflection forward.</p><p>Choice: Rest here a moment → A pause does not change the outcome. It only lets the player breathe.</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;years_of_faithfulness_3&quot;,
+  &quot;choices&quot;: [
+    {
+      &quot;label&quot;: &quot;Walk on with the lesson&quot;,
+      &quot;note&quot;: &quot;The story keeps its shape and the player carries the reflection forward.&quot;
+    },
+    {
+      &quot;label&quot;: &quot;Rest here a moment&quot;,
+      &quot;note&quot;: &quot;A pause does not change the outcome. It only lets the player breathe.&quot;
+    }
+  ],
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;years_of_faithfulness_3_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><h2 id="ch5">5. Ch.5 · A Warning</h2><p class="chapter">Chapter game: Deliver a hard truth without cruelty. · Manifest has no explicit game mapping; check runtime. Export audit: <strong>not-connected</strong> .</p><details><summary>Chapter extras / game plan</summary><pre>{
+  &quot;chapter&quot;: {
+    &quot;number&quot;: 5,
+    &quot;title&quot;: &quot;A Warning&quot;,
+    &quot;game&quot;: &quot;Deliver a hard truth without cruelty.&quot;,
+    &quot;engine&quot;: &quot;listen-respond&quot;
+  },
+  &quot;planned&quot;: {
+    &quot;chapter&quot;: 5,
+    &quot;id&quot;: &quot;a_warning&quot;,
+    &quot;chapterTitle&quot;: &quot;A Warning&quot;,
+    &quot;storyAction&quot;: &quot;Deliver a hard truth without cruelty.&quot;,
+    &quot;mechanic&quot;: &quot;crossing&quot;,
+    &quot;title&quot;: &quot;A Warning — Frogger adaptation&quot;,
+    &quot;rules&quot;: &quot;Move one lane at a time when the passage is clear; pause the lanes while reading.&quot;,
+    &quot;source&quot;: &quot;https://github.com/he-is-talha/html-css-javascript-games/tree/main/46-Frogger-Game&quot;,
+    &quot;status&quot;: &quot;planned&quot;,
+    &quot;success&quot;: &quot;Show Well done! and Chapter complete! with comic SFX; show “You can continue the story.” then Continue →.&quot;,
+    &quot;skip&quot;: &quot;Skip → continues the adventure without recording a game win.&quot;
+  },
+  &quot;exported&quot;: {
+    &quot;chapter&quot;: 5,
+    &quot;id&quot;: &quot;a_warning&quot;,
+    &quot;title&quot;: &quot;Ch.5 · A Warning&quot;,
+    &quot;status&quot;: &quot;not-connected&quot;,
+    &quot;kind&quot;: null,
+    &quot;source&quot;: &quot;Enoch/data/act5_a_warning.json&quot;
+  },
+  &quot;act&quot;: {
+    &quot;id&quot;: &quot;a_warning&quot;,
+    &quot;name&quot;: &quot;Ch.5 · A Warning&quot;,
+    &quot;file&quot;: &quot;act5_a_warning.json&quot;,
+    &quot;scene&quot;: &quot;a_warning&quot;,
+    &quot;foreground&quot;: &quot;fg_a_warning&quot;,
+    &quot;assetFolder&quot;: &quot;act_05_a_warning&quot;,
+    &quot;assetStem&quot;: &quot;enoch_act5&quot;,
+    &quot;particle&quot;: &quot;dusk&quot;,
+    &quot;bg&quot;: &quot;radial-gradient(circle at 50% 30%, #241810, #060402 65%)&quot;,
+    &quot;sceneLayers&quot;: {
+      &quot;a_establish&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_05_a_warning/a_establish/enoch_act5_a_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_05_a_warning/a_establish/enoch_act5_a_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_05_a_warning/a_establish/enoch_act5_a_foreground.svg&quot;
+      },
+      &quot;b_core_action&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_05_a_warning/b_core_action/enoch_act5_b_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_05_a_warning/b_core_action/enoch_act5_b_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_05_a_warning/b_core_action/enoch_act5_b_foreground.svg&quot;
+      },
+      &quot;c_resolve&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_05_a_warning/c_resolve/enoch_act5_c_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_05_a_warning/c_resolve/enoch_act5_c_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_05_a_warning/c_resolve/enoch_act5_c_foreground.svg&quot;
+      }
+    },
+    &quot;materials&quot;: [
+      &quot;assets/materials/wood_oak-planks3.svg&quot;
+    ],
+    &quot;svg&quot;: &quot;placeholder&quot;,
+    &quot;index&quot;: 4,
+    &quot;artFolder&quot;: &quot;assets/svg/act_05_a_warning&quot;
+  }
+}</pre></details><article data-review="Enoch:a_warning:a_warning_0"><header><h3>Page 1 · a_warning_0</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_05_a_warning/a_establish/enoch_act5_a_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_05_a_warning/a_establish/enoch_act5_a_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_05_a_warning/a_establish/enoch_act5_a_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_05_a_warning/a_establish/enoch_act5_a_background.svg"></div><figcaption>background<br>assets/svg/act_05_a_warning/a_establish/enoch_act5_a_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_05_a_warning/a_establish/enoch_act5_a_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_05_a_warning/a_establish/enoch_act5_a_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_05_a_warning/a_establish/enoch_act5_a_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_05_a_warning/a_establish/enoch_act5_a_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Deliver a hard truth without cruelty. <small>(fade)</small></p><p>Reference: Genesis 5; Hebrews 11:5; Jude 14–15</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;a_warning_0&quot;,
+  &quot;cite&quot;: &quot;Genesis 5; Hebrews 11:5; Jude 14–15&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;a_warning_0_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Deliver a hard truth without cruelty.&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Enoch:a_warning:a_warning_1"><header><h3>Page 2 · a_warning_1</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_05_a_warning/b_core_action/enoch_act5_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_05_a_warning/b_core_action/enoch_act5_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_05_a_warning/b_core_action/enoch_act5_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_05_a_warning/b_core_action/enoch_act5_b_background.svg"></div><figcaption>background<br>assets/svg/act_05_a_warning/b_core_action/enoch_act5_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_05_a_warning/b_core_action/enoch_act5_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_05_a_warning/b_core_action/enoch_act5_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_05_a_warning/b_core_action/enoch_act5_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_05_a_warning/b_core_action/enoch_act5_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> What does it mean to walk faithfully across an ordinary lifetime? — A Warning is the next step in that question. <small>(fade)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;a_warning_1&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;a_warning_1_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;What does it mean to walk faithfully across an ordinary lifetime? — A Warning is the next step in that question.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Enoch:a_warning:a_warning_2"><header><h3>Page 3 · a_warning_2</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Reuses an earlier layer set in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_05_a_warning/b_core_action/enoch_act5_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_05_a_warning/b_core_action/enoch_act5_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_05_a_warning/b_core_action/enoch_act5_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_05_a_warning/b_core_action/enoch_act5_b_background.svg"></div><figcaption>background<br>assets/svg/act_05_a_warning/b_core_action/enoch_act5_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_05_a_warning/b_core_action/enoch_act5_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_05_a_warning/b_core_action/enoch_act5_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_05_a_warning/b_core_action/enoch_act5_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_05_a_warning/b_core_action/enoch_act5_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">god:</span> The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment. <small>(bounce)</small></p><p class="text"><span class="speaker">god:</span> THE WORD STANDS <small>(bounce)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;a_warning_2&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;a_warning_2_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    },
+    {
+      &quot;id&quot;: &quot;a_warning_2_sfx&quot;,
+      &quot;type&quot;: &quot;sfx&quot;,
+      &quot;sfx&quot;: true,
+      &quot;text&quot;: &quot;THE WORD STANDS&quot;,
+      &quot;position&quot;: &quot;top-middle&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;sfx-impact&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 2
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Enoch:a_warning:a_warning_3"><header><h3>Page 4 · a_warning_3</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_05_a_warning/c_resolve/enoch_act5_c_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_05_a_warning/c_resolve/enoch_act5_c_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_05_a_warning/c_resolve/enoch_act5_c_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_05_a_warning/c_resolve/enoch_act5_c_background.svg"></div><figcaption>background<br>assets/svg/act_05_a_warning/c_resolve/enoch_act5_c_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_05_a_warning/c_resolve/enoch_act5_c_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_05_a_warning/c_resolve/enoch_act5_c_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_05_a_warning/c_resolve/enoch_act5_c_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_05_a_warning/c_resolve/enoch_act5_c_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite. <small>(fade)</small></p><p>Choice: Walk on with the lesson → The story keeps its shape and the player carries the reflection forward.</p><p>Choice: Rest here a moment → A pause does not change the outcome. It only lets the player breathe.</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;a_warning_3&quot;,
+  &quot;choices&quot;: [
+    {
+      &quot;label&quot;: &quot;Walk on with the lesson&quot;,
+      &quot;note&quot;: &quot;The story keeps its shape and the player carries the reflection forward.&quot;
+    },
+    {
+      &quot;label&quot;: &quot;Rest here a moment&quot;,
+      &quot;note&quot;: &quot;A pause does not change the outcome. It only lets the player breathe.&quot;
+    }
+  ],
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;a_warning_3_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><h2 id="ch6">6. Ch.6 · Walking with God</h2><p class="chapter">Chapter game: Follow a quiet path as the landscape changes. · Manifest has no explicit game mapping; check runtime. Export audit: <strong>not-connected</strong> .</p><details><summary>Chapter extras / game plan</summary><pre>{
+  &quot;chapter&quot;: {
+    &quot;number&quot;: 6,
+    &quot;title&quot;: &quot;Walking with God&quot;,
+    &quot;game&quot;: &quot;Follow a quiet path as the landscape changes.&quot;,
+    &quot;engine&quot;: &quot;find-path&quot;
+  },
+  &quot;planned&quot;: {
+    &quot;chapter&quot;: 6,
+    &quot;id&quot;: &quot;walking_with_god&quot;,
+    &quot;chapterTitle&quot;: &quot;Walking with God&quot;,
+    &quot;storyAction&quot;: &quot;Follow a quiet path as the landscape changes.&quot;,
+    &quot;mechanic&quot;: &quot;stack&quot;,
+    &quot;title&quot;: &quot;Walking with God — Tower Blocks adaptation&quot;,
+    &quot;rules&quot;: &quot;Place a moving building piece over a marked foundation; use a wide timing window.&quot;,
+    &quot;source&quot;: &quot;https://github.com/he-is-talha/html-css-javascript-games/tree/main/13-Tower-Blocks&quot;,
+    &quot;status&quot;: &quot;planned&quot;,
+    &quot;success&quot;: &quot;Show Well done! and Chapter complete! with comic SFX; show “You can continue the story.” then Continue →.&quot;,
+    &quot;skip&quot;: &quot;Skip → continues the adventure without recording a game win.&quot;
+  },
+  &quot;exported&quot;: {
+    &quot;chapter&quot;: 6,
+    &quot;id&quot;: &quot;walking_with_god&quot;,
+    &quot;title&quot;: &quot;Ch.6 · Walking with God&quot;,
+    &quot;status&quot;: &quot;not-connected&quot;,
+    &quot;kind&quot;: null,
+    &quot;source&quot;: &quot;Enoch/data/act6_walking_with_god.json&quot;
+  },
+  &quot;act&quot;: {
+    &quot;id&quot;: &quot;walking_with_god&quot;,
+    &quot;name&quot;: &quot;Ch.6 · Walking with God&quot;,
+    &quot;file&quot;: &quot;act6_walking_with_god.json&quot;,
+    &quot;scene&quot;: &quot;walking_with_god&quot;,
+    &quot;foreground&quot;: &quot;fg_walking_with_god&quot;,
+    &quot;assetFolder&quot;: &quot;act_06_walking_with_god&quot;,
+    &quot;assetStem&quot;: &quot;enoch_act6&quot;,
+    &quot;particle&quot;: &quot;ember&quot;,
+    &quot;bg&quot;: &quot;radial-gradient(circle at 50% 30%, #1a2a14, #060402 65%)&quot;,
+    &quot;sceneLayers&quot;: {
+      &quot;a_establish&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_06_walking_with_god/a_establish/enoch_act6_a_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_06_walking_with_god/a_establish/enoch_act6_a_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_06_walking_with_god/a_establish/enoch_act6_a_foreground.svg&quot;
+      },
+      &quot;b_core_action&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_06_walking_with_god/b_core_action/enoch_act6_b_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_06_walking_with_god/b_core_action/enoch_act6_b_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_06_walking_with_god/b_core_action/enoch_act6_b_foreground.svg&quot;
+      },
+      &quot;c_resolve&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_06_walking_with_god/c_resolve/enoch_act6_c_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_06_walking_with_god/c_resolve/enoch_act6_c_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_06_walking_with_god/c_resolve/enoch_act6_c_foreground.svg&quot;
+      }
+    },
+    &quot;materials&quot;: [
+      &quot;assets/materials/wood_oak-planks3.svg&quot;,
+      &quot;assets/materials/water_still-eddies.svg&quot;,
+      &quot;assets/materials/leaves-canopy.svg&quot;
+    ],
+    &quot;svg&quot;: &quot;placeholder&quot;,
+    &quot;index&quot;: 5,
+    &quot;artFolder&quot;: &quot;assets/svg/act_06_walking_with_god&quot;
+  }
+}</pre></details><article data-review="Enoch:walking_with_god:walking_with_god_0"><header><h3>Page 1 · walking_with_god_0</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_06_walking_with_god/a_establish/enoch_act6_a_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_06_walking_with_god/a_establish/enoch_act6_a_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_06_walking_with_god/a_establish/enoch_act6_a_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_06_walking_with_god/a_establish/enoch_act6_a_background.svg"></div><figcaption>background<br>assets/svg/act_06_walking_with_god/a_establish/enoch_act6_a_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_06_walking_with_god/a_establish/enoch_act6_a_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_06_walking_with_god/a_establish/enoch_act6_a_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_06_walking_with_god/a_establish/enoch_act6_a_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_06_walking_with_god/a_establish/enoch_act6_a_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Follow a quiet path as the landscape changes. <small>(fade)</small></p><p>Reference: Genesis 5; Hebrews 11:5; Jude 14–15</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;walking_with_god_0&quot;,
+  &quot;cite&quot;: &quot;Genesis 5; Hebrews 11:5; Jude 14–15&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;walking_with_god_0_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Follow a quiet path as the landscape changes.&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Enoch:walking_with_god:walking_with_god_1"><header><h3>Page 2 · walking_with_god_1</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_06_walking_with_god/b_core_action/enoch_act6_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_06_walking_with_god/b_core_action/enoch_act6_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_06_walking_with_god/b_core_action/enoch_act6_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_06_walking_with_god/b_core_action/enoch_act6_b_background.svg"></div><figcaption>background<br>assets/svg/act_06_walking_with_god/b_core_action/enoch_act6_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_06_walking_with_god/b_core_action/enoch_act6_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_06_walking_with_god/b_core_action/enoch_act6_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_06_walking_with_god/b_core_action/enoch_act6_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_06_walking_with_god/b_core_action/enoch_act6_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> What does it mean to walk faithfully across an ordinary lifetime? — Walking with God is the next step in that question. <small>(fade)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;walking_with_god_1&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;walking_with_god_1_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;What does it mean to walk faithfully across an ordinary lifetime? — Walking with God is the next step in that question.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Enoch:walking_with_god:walking_with_god_2"><header><h3>Page 3 · walking_with_god_2</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Reuses an earlier layer set in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_06_walking_with_god/b_core_action/enoch_act6_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_06_walking_with_god/b_core_action/enoch_act6_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_06_walking_with_god/b_core_action/enoch_act6_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_06_walking_with_god/b_core_action/enoch_act6_b_background.svg"></div><figcaption>background<br>assets/svg/act_06_walking_with_god/b_core_action/enoch_act6_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_06_walking_with_god/b_core_action/enoch_act6_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_06_walking_with_god/b_core_action/enoch_act6_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_06_walking_with_god/b_core_action/enoch_act6_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_06_walking_with_god/b_core_action/enoch_act6_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">god:</span> The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment. <small>(bounce)</small></p><p class="text"><span class="speaker">god:</span> THE WORD STANDS <small>(bounce)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;walking_with_god_2&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;walking_with_god_2_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    },
+    {
+      &quot;id&quot;: &quot;walking_with_god_2_sfx&quot;,
+      &quot;type&quot;: &quot;sfx&quot;,
+      &quot;sfx&quot;: true,
+      &quot;text&quot;: &quot;THE WORD STANDS&quot;,
+      &quot;position&quot;: &quot;top-middle&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;sfx-impact&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 2
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Enoch:walking_with_god:walking_with_god_3"><header><h3>Page 4 · walking_with_god_3</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_06_walking_with_god/c_resolve/enoch_act6_c_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_06_walking_with_god/c_resolve/enoch_act6_c_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_06_walking_with_god/c_resolve/enoch_act6_c_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_06_walking_with_god/c_resolve/enoch_act6_c_background.svg"></div><figcaption>background<br>assets/svg/act_06_walking_with_god/c_resolve/enoch_act6_c_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_06_walking_with_god/c_resolve/enoch_act6_c_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_06_walking_with_god/c_resolve/enoch_act6_c_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_06_walking_with_god/c_resolve/enoch_act6_c_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_06_walking_with_god/c_resolve/enoch_act6_c_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite. <small>(fade)</small></p><p>Choice: Walk on with the lesson → The story keeps its shape and the player carries the reflection forward.</p><p>Choice: Rest here a moment → A pause does not change the outcome. It only lets the player breathe.</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;walking_with_god_3&quot;,
+  &quot;choices&quot;: [
+    {
+      &quot;label&quot;: &quot;Walk on with the lesson&quot;,
+      &quot;note&quot;: &quot;The story keeps its shape and the player carries the reflection forward.&quot;
+    },
+    {
+      &quot;label&quot;: &quot;Rest here a moment&quot;,
+      &quot;note&quot;: &quot;A pause does not change the outcome. It only lets the player breathe.&quot;
+    }
+  ],
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;walking_with_god_3_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><h2 id="ch7">7. Ch.7 · Taken</h2><p class="chapter">Chapter game: Let go of the route and enter the final light. · Manifest has no explicit game mapping; check runtime. Export audit: <strong>not-connected</strong> .</p><details><summary>Chapter extras / game plan</summary><pre>{
+  &quot;chapter&quot;: {
+    &quot;number&quot;: 7,
+    &quot;title&quot;: &quot;Taken&quot;,
+    &quot;game&quot;: &quot;Let go of the route and enter the final light.&quot;,
+    &quot;engine&quot;: &quot;find-path&quot;
+  },
+  &quot;planned&quot;: {
+    &quot;chapter&quot;: 7,
+    &quot;id&quot;: &quot;taken&quot;,
+    &quot;chapterTitle&quot;: &quot;Taken&quot;,
+    &quot;storyAction&quot;: &quot;Let go of the route and enter the final light.&quot;,
+    &quot;mechanic&quot;: &quot;packing&quot;,
+    &quot;title&quot;: &quot;Taken — Tetris adaptation&quot;,
+    &quot;rules&quot;: &quot;Rotate and place a small set of fixed pieces into an outline; no falling timer.&quot;,
+    &quot;source&quot;: &quot;https://github.com/he-is-talha/html-css-javascript-games/tree/main/20-Tetris-Game&quot;,
+    &quot;status&quot;: &quot;planned&quot;,
+    &quot;success&quot;: &quot;Show Well done! and Chapter complete! with comic SFX; show “You can continue the story.” then Continue →.&quot;,
+    &quot;skip&quot;: &quot;Skip → continues the adventure without recording a game win.&quot;
+  },
+  &quot;exported&quot;: {
+    &quot;chapter&quot;: 7,
+    &quot;id&quot;: &quot;taken&quot;,
+    &quot;title&quot;: &quot;Ch.7 · Taken&quot;,
+    &quot;status&quot;: &quot;not-connected&quot;,
+    &quot;kind&quot;: null,
+    &quot;source&quot;: &quot;Enoch/data/act7_taken.json&quot;
+  },
+  &quot;act&quot;: {
+    &quot;id&quot;: &quot;taken&quot;,
+    &quot;name&quot;: &quot;Ch.7 · Taken&quot;,
+    &quot;file&quot;: &quot;act7_taken.json&quot;,
+    &quot;scene&quot;: &quot;taken&quot;,
+    &quot;foreground&quot;: &quot;fg_taken&quot;,
+    &quot;assetFolder&quot;: &quot;act_07_taken&quot;,
+    &quot;assetStem&quot;: &quot;enoch_act7&quot;,
+    &quot;particle&quot;: &quot;dawn&quot;,
+    &quot;bg&quot;: &quot;radial-gradient(circle at 50% 30%, #2a1a10, #060402 65%)&quot;,
+    &quot;sceneLayers&quot;: {
+      &quot;a_establish&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_07_taken/a_establish/enoch_act7_a_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_07_taken/a_establish/enoch_act7_a_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_07_taken/a_establish/enoch_act7_a_foreground.svg&quot;
+      },
+      &quot;b_core_action&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_07_taken/b_core_action/enoch_act7_b_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_07_taken/b_core_action/enoch_act7_b_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_07_taken/b_core_action/enoch_act7_b_foreground.svg&quot;
+      },
+      &quot;c_resolve&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_07_taken/c_resolve/enoch_act7_c_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_07_taken/c_resolve/enoch_act7_c_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_07_taken/c_resolve/enoch_act7_c_foreground.svg&quot;
+      }
+    },
+    &quot;materials&quot;: [
+      &quot;assets/materials/stone-flagstone.svg&quot;,
+      &quot;assets/materials/wood_oak-planks3.svg&quot;,
+      &quot;assets/materials/leaves-canopy.svg&quot;
+    ],
+    &quot;svg&quot;: &quot;placeholder&quot;,
+    &quot;index&quot;: 6,
+    &quot;artFolder&quot;: &quot;assets/svg/act_07_taken&quot;
+  }
+}</pre></details><article data-review="Enoch:taken:taken_0"><header><h3>Page 1 · taken_0</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_07_taken/a_establish/enoch_act7_a_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_07_taken/a_establish/enoch_act7_a_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_07_taken/a_establish/enoch_act7_a_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_07_taken/a_establish/enoch_act7_a_background.svg"></div><figcaption>background<br>assets/svg/act_07_taken/a_establish/enoch_act7_a_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_07_taken/a_establish/enoch_act7_a_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_07_taken/a_establish/enoch_act7_a_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_07_taken/a_establish/enoch_act7_a_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_07_taken/a_establish/enoch_act7_a_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Let go of the route and enter the final light. <small>(fade)</small></p><p>Reference: Genesis 5; Hebrews 11:5; Jude 14–15</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;taken_0&quot;,
+  &quot;cite&quot;: &quot;Genesis 5; Hebrews 11:5; Jude 14–15&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;taken_0_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Let go of the route and enter the final light.&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Enoch:taken:taken_1"><header><h3>Page 2 · taken_1</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_07_taken/b_core_action/enoch_act7_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_07_taken/b_core_action/enoch_act7_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_07_taken/b_core_action/enoch_act7_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_07_taken/b_core_action/enoch_act7_b_background.svg"></div><figcaption>background<br>assets/svg/act_07_taken/b_core_action/enoch_act7_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_07_taken/b_core_action/enoch_act7_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_07_taken/b_core_action/enoch_act7_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_07_taken/b_core_action/enoch_act7_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_07_taken/b_core_action/enoch_act7_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> What does it mean to walk faithfully across an ordinary lifetime? — Taken is the next step in that question. <small>(fade)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;taken_1&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;taken_1_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;What does it mean to walk faithfully across an ordinary lifetime? — Taken is the next step in that question.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Enoch:taken:taken_2"><header><h3>Page 3 · taken_2</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Reuses an earlier layer set in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_07_taken/b_core_action/enoch_act7_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_07_taken/b_core_action/enoch_act7_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_07_taken/b_core_action/enoch_act7_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_07_taken/b_core_action/enoch_act7_b_background.svg"></div><figcaption>background<br>assets/svg/act_07_taken/b_core_action/enoch_act7_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_07_taken/b_core_action/enoch_act7_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_07_taken/b_core_action/enoch_act7_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_07_taken/b_core_action/enoch_act7_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_07_taken/b_core_action/enoch_act7_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">god:</span> The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment. <small>(bounce)</small></p><p class="text"><span class="speaker">god:</span> THE WORD STANDS <small>(bounce)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;taken_2&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;taken_2_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    },
+    {
+      &quot;id&quot;: &quot;taken_2_sfx&quot;,
+      &quot;type&quot;: &quot;sfx&quot;,
+      &quot;sfx&quot;: true,
+      &quot;text&quot;: &quot;THE WORD STANDS&quot;,
+      &quot;position&quot;: &quot;top-middle&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;sfx-impact&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 2
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Enoch:taken:taken_3"><header><h3>Page 4 · taken_3</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_07_taken/c_resolve/enoch_act7_c_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_07_taken/c_resolve/enoch_act7_c_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_07_taken/c_resolve/enoch_act7_c_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_07_taken/c_resolve/enoch_act7_c_background.svg"></div><figcaption>background<br>assets/svg/act_07_taken/c_resolve/enoch_act7_c_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_07_taken/c_resolve/enoch_act7_c_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_07_taken/c_resolve/enoch_act7_c_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_07_taken/c_resolve/enoch_act7_c_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_07_taken/c_resolve/enoch_act7_c_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite. <small>(fade)</small></p><p>Choice: Walk on with the lesson → The story keeps its shape and the player carries the reflection forward.</p><p>Choice: Rest here a moment → A pause does not change the outcome. It only lets the player breathe.</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;taken_3&quot;,
+  &quot;choices&quot;: [
+    {
+      &quot;label&quot;: &quot;Walk on with the lesson&quot;,
+      &quot;note&quot;: &quot;The story keeps its shape and the player carries the reflection forward.&quot;
+    },
+    {
+      &quot;label&quot;: &quot;Rest here a moment&quot;,
+      &quot;note&quot;: &quot;A pause does not change the outcome. It only lets the player breathe.&quot;
+    }
+  ],
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;taken_3_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article></main><script>document.querySelectorAll('[data-review]').forEach(el=>{const key='bible-qa:'+el.dataset.review,s=el.querySelector('select'),t=el.querySelector('textarea');try{const v=JSON.parse(localStorage.getItem(key)||'null');if(v){s.value=v.status;t.value=v.notes}}catch{};for(const field of [s,t])field.addEventListener('input',()=>{try{localStorage.setItem(key,JSON.stringify({status:s.value,notes:t.value}))}catch{}})});document.querySelector('#exportNotes').addEventListener('click',()=>{const reviews=[...document.querySelectorAll('[data-review]')].map(el=>({page:el.dataset.review,status:el.querySelector('select').value,notes:el.querySelector('textarea').value})).filter(r=>r.status!=='Not reviewed'||r.notes);const url=URL.createObjectURL(new Blob([JSON.stringify(reviews,null,2)],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download='story-review-notes.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)})</script></html>

@@ -43,3 +43,7 @@ To configure bonus stories for a template-based story, set a unique `storyId` an
 - [Shared resources](./__shared/)
 - [Build and utility scripts](./scripts/)
 - [Shared story editor tools](./shared-tools/)
+
+## Story completion and quality assurance
+
+Open [the completion audit](__docs/story-qa/index.html) to review all live stories, then open an individual story's QA page to inspect its panels, separately and composited, read the script and hear assigned sound cues. The pages support review notes and JSON export. Regenerate after editing story data with `node scripts/story-completion-audit.mjs`.

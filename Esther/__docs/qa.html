@@ -1,0 +1,2015 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Esther QA</title><style>*{box-sizing:border-box}body{font:16px/1.55 system-ui,sans-serif;color:#28313c;background:#f3f1eb;margin:0}main{max-width:1320px;margin:auto;padding:24px}a{color:#155d86}h1,h2,h3{line-height:1.2}h1{font-size:2rem}h2{border-bottom:2px solid #c8b99b;padding-bottom:.5rem;margin-top:2rem}article{background:white;border:1px solid #dbd6c9;border-radius:12px;padding:18px;margin:16px 0;break-inside:avoid}header{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}header h3{margin:0}.stats{display:flex;flex-wrap:wrap;gap:10px}.stat{background:#e5e9e3;border-radius:8px;padding:8px 12px}.warn{color:#8a4016;font-weight:650}.ok{color:#286540}figure{margin:0;min-width:0}figcaption{font-size:.8rem;overflow-wrap:anywhere;margin-top:5px}img{width:100%;display:block;aspect-ratio:16/9;object-fit:contain;background:transparent}.layers{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.layer,.composite{background:repeating-conic-gradient(#deddd6 0% 25%,#f5f4ee 0% 50%) 50%/20px 20px;border:1px solid #ddd;border-radius:6px;overflow:hidden}.composite{position:relative;aspect-ratio:16/9;max-width:800px;margin:12px auto}.composite img{position:absolute;inset:0;height:100%;object-fit:contain}.missing{display:grid;place-items:center;aspect-ratio:16/9;color:#8a4016}.panel{display:grid;grid-template-columns:1fr 1fr;gap:20px}.text{font-size:1.08rem}.speaker{font-weight:bold;color:#595044}details{margin:10px 0}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px;background:#f3f4f4;padding:10px}textarea{width:100%;min-height:70px;padding:8px;font:inherit}select,button{padding:8px;font:inherit}table{border-collapse:collapse;width:100%}td,th{padding:8px;text-align:left;border-bottom:1px solid #d9d5ca}audio{width:100%;max-width:350px}nav{display:flex;flex-wrap:wrap;gap:12px}.chapter{font-size:.9rem;color:#545b60}@media(max-width:780px){main{padding:12px}.panel{grid-template-columns:1fr}.layers{grid-template-columns:1fr 1fr 1fr}.table-wrap{overflow:auto}}@media print{textarea,select,button,nav{display:none}body{background:white}article{border:1px solid #bbb}}</style><main><nav><a href="../../__docs/story-qa/index.html">All stories</a><a href="../index.html">Play story</a></nav><h1>Esther — story QA</h1><p>Live comic data, not the design plan. Review text for ages 6–12 (audience 6–16), Scripture faithfulness, animation and visual composition. A present asset is not necessarily finished artwork. Notes and review status are stored locally in this browser.</p><p><button type="button" id="exportNotes">Export review notes</button></p><p>Story reference: Esther 1–10</p><nav><a href="#ch1">Ch. 1</a><a href="#ch2">Ch. 2</a><a href="#ch3">Ch. 3</a><a href="#ch4">Ch. 4</a><a href="#ch5">Ch. 5</a><a href="#ch6">Ch. 6</a><a href="#ch7">Ch. 7</a><a href="#ch8">Ch. 8</a><a href="#ch9">Ch. 9</a><a href="#ch10">Ch. 10</a></nav><h2 id="ch1">1. Ch.1 · The Banquet</h2><p class="chapter">Chapter game: Navigate the palace feast and hear Vashti’s refusal. · Manifest has no explicit game mapping; check runtime. Export audit: <strong>not-connected</strong> .</p><details><summary>Chapter extras / game plan</summary><pre>{
+  &quot;chapter&quot;: {
+    &quot;number&quot;: 1,
+    &quot;title&quot;: &quot;The Banquet&quot;,
+    &quot;game&quot;: &quot;Navigate the palace feast and hear Vashti’s refusal.&quot;,
+    &quot;engine&quot;: &quot;find-path&quot;
+  },
+  &quot;planned&quot;: {
+    &quot;chapter&quot;: 1,
+    &quot;id&quot;: &quot;the_banquet&quot;,
+    &quot;chapterTitle&quot;: &quot;The Banquet&quot;,
+    &quot;storyAction&quot;: &quot;Navigate the palace feast and hear Vashti’s refusal.&quot;,
+    &quot;mechanic&quot;: &quot;faith-crafting&quot;,
+    &quot;title&quot;: &quot;Esther: Built by Faith&quot;,
+    &quot;rules&quot;: &quot;Gather materials → select recipe ingredients → combine → use the finished objects in the story scene.&quot;,
+    &quot;source&quot;: &quot;local-crafting-examples&quot;,
+    &quot;status&quot;: &quot;planned&quot;,
+    &quot;success&quot;: &quot;Show Well done! and Chapter complete! with comic SFX; show “You can continue the story.” then Continue →.&quot;,
+    &quot;skip&quot;: &quot;Skip → continues the adventure without recording a game win.&quot;
+  },
+  &quot;exported&quot;: {
+    &quot;chapter&quot;: 1,
+    &quot;id&quot;: &quot;the_banquet&quot;,
+    &quot;title&quot;: &quot;Ch.1 · The Banquet&quot;,
+    &quot;status&quot;: &quot;not-connected&quot;,
+    &quot;kind&quot;: null,
+    &quot;source&quot;: &quot;Esther/data/act1_the_banquet.json&quot;
+  },
+  &quot;act&quot;: {
+    &quot;id&quot;: &quot;the_banquet&quot;,
+    &quot;name&quot;: &quot;Ch.1 · The Banquet&quot;,
+    &quot;file&quot;: &quot;act1_the_banquet.json&quot;,
+    &quot;scene&quot;: &quot;the_banquet&quot;,
+    &quot;foreground&quot;: &quot;fg_the_banquet&quot;,
+    &quot;assetFolder&quot;: &quot;act_01_the_banquet&quot;,
+    &quot;assetStem&quot;: &quot;esther_act1&quot;,
+    &quot;particle&quot;: &quot;dawn&quot;,
+    &quot;bg&quot;: &quot;radial-gradient(circle at 50% 30%, #2a1a10, #060402 65%)&quot;,
+    &quot;sceneLayers&quot;: {
+      &quot;a_establish&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_01_the_banquet/a_establish/esther_act1_a_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_01_the_banquet/a_establish/esther_act1_a_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_01_the_banquet/a_establish/esther_act1_a_foreground.svg&quot;
+      },
+      &quot;b_core_action&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_01_the_banquet/b_core_action/esther_act1_b_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_01_the_banquet/b_core_action/esther_act1_b_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_01_the_banquet/b_core_action/esther_act1_b_foreground.svg&quot;
+      },
+      &quot;c_resolve&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_01_the_banquet/c_resolve/esther_act1_c_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_01_the_banquet/c_resolve/esther_act1_c_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_01_the_banquet/c_resolve/esther_act1_c_foreground.svg&quot;
+      }
+    },
+    &quot;materials&quot;: [
+      &quot;assets/materials/mosaic-chips.svg&quot;,
+      &quot;assets/materials/hammered_gold-hammered.svg&quot;,
+      &quot;assets/materials/stone-flagstone.svg&quot;,
+      &quot;assets/materials/wood_dark-plank.svg&quot;
+    ],
+    &quot;svg&quot;: &quot;placeholder&quot;,
+    &quot;index&quot;: 0,
+    &quot;artFolder&quot;: &quot;assets/svg/act_01_the_banquet&quot;
+  }
+}</pre></details><article data-review="Esther:the_banquet:the_banquet_0"><header><h3>Page 1 · the_banquet_0</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_01_the_banquet/a_establish/esther_act1_a_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_01_the_banquet/a_establish/esther_act1_a_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_01_the_banquet/a_establish/esther_act1_a_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_01_the_banquet/a_establish/esther_act1_a_background.svg"></div><figcaption>background<br>assets/svg/act_01_the_banquet/a_establish/esther_act1_a_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_01_the_banquet/a_establish/esther_act1_a_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_01_the_banquet/a_establish/esther_act1_a_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_01_the_banquet/a_establish/esther_act1_a_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_01_the_banquet/a_establish/esther_act1_a_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Navigate the palace feast and hear Vashti’s refusal. <small>(fade)</small></p><p>Reference: Esther 1–10</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_banquet_0&quot;,
+  &quot;cite&quot;: &quot;Esther 1–10&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_banquet_0_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Navigate the palace feast and hear Vashti’s refusal.&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Esther:the_banquet:the_banquet_1"><header><h3>Page 2 · the_banquet_1</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_01_the_banquet/b_core_action/esther_act1_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_01_the_banquet/b_core_action/esther_act1_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_01_the_banquet/b_core_action/esther_act1_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_01_the_banquet/b_core_action/esther_act1_b_background.svg"></div><figcaption>background<br>assets/svg/act_01_the_banquet/b_core_action/esther_act1_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_01_the_banquet/b_core_action/esther_act1_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_01_the_banquet/b_core_action/esther_act1_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_01_the_banquet/b_core_action/esther_act1_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_01_the_banquet/b_core_action/esther_act1_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Will hidden identity become courageous advocacy at the right moment? — The Banquet is the next step in that question. <small>(fade)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_banquet_1&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_banquet_1_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Will hidden identity become courageous advocacy at the right moment? — The Banquet is the next step in that question.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Esther:the_banquet:the_banquet_2"><header><h3>Page 3 · the_banquet_2</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Reuses an earlier layer set in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_01_the_banquet/b_core_action/esther_act1_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_01_the_banquet/b_core_action/esther_act1_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_01_the_banquet/b_core_action/esther_act1_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_01_the_banquet/b_core_action/esther_act1_b_background.svg"></div><figcaption>background<br>assets/svg/act_01_the_banquet/b_core_action/esther_act1_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_01_the_banquet/b_core_action/esther_act1_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_01_the_banquet/b_core_action/esther_act1_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_01_the_banquet/b_core_action/esther_act1_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_01_the_banquet/b_core_action/esther_act1_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">god:</span> The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment. <small>(bounce)</small></p><p class="text"><span class="speaker">god:</span> THE WORD STANDS <small>(bounce)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_banquet_2&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_banquet_2_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    },
+    {
+      &quot;id&quot;: &quot;the_banquet_2_sfx&quot;,
+      &quot;type&quot;: &quot;sfx&quot;,
+      &quot;sfx&quot;: true,
+      &quot;text&quot;: &quot;THE WORD STANDS&quot;,
+      &quot;position&quot;: &quot;top-middle&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;sfx-impact&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 2
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Esther:the_banquet:the_banquet_3"><header><h3>Page 4 · the_banquet_3</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_01_the_banquet/c_resolve/esther_act1_c_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_01_the_banquet/c_resolve/esther_act1_c_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_01_the_banquet/c_resolve/esther_act1_c_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_01_the_banquet/c_resolve/esther_act1_c_background.svg"></div><figcaption>background<br>assets/svg/act_01_the_banquet/c_resolve/esther_act1_c_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_01_the_banquet/c_resolve/esther_act1_c_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_01_the_banquet/c_resolve/esther_act1_c_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_01_the_banquet/c_resolve/esther_act1_c_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_01_the_banquet/c_resolve/esther_act1_c_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite. <small>(fade)</small></p><p>Choice: Walk on with the lesson → The story keeps its shape and the player carries the reflection forward.</p><p>Choice: Rest here a moment → A pause does not change the outcome. It only lets the player breathe.</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_banquet_3&quot;,
+  &quot;choices&quot;: [
+    {
+      &quot;label&quot;: &quot;Walk on with the lesson&quot;,
+      &quot;note&quot;: &quot;The story keeps its shape and the player carries the reflection forward.&quot;
+    },
+    {
+      &quot;label&quot;: &quot;Rest here a moment&quot;,
+      &quot;note&quot;: &quot;A pause does not change the outcome. It only lets the player breathe.&quot;
+    }
+  ],
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_banquet_3_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><h2 id="ch2">2. Ch.2 · A New Queen</h2><p class="chapter">Chapter game: Prepare Esther while protecting her identity. · Manifest has no explicit game mapping; check runtime. Export audit: <strong>not-connected</strong> .</p><details><summary>Chapter extras / game plan</summary><pre>{
+  &quot;chapter&quot;: {
+    &quot;number&quot;: 2,
+    &quot;title&quot;: &quot;A New Queen&quot;,
+    &quot;game&quot;: &quot;Prepare Esther while protecting her identity.&quot;,
+    &quot;engine&quot;: &quot;gather-with-care&quot;
+  },
+  &quot;planned&quot;: {
+    &quot;chapter&quot;: 2,
+    &quot;id&quot;: &quot;a_new_queen&quot;,
+    &quot;chapterTitle&quot;: &quot;A New Queen&quot;,
+    &quot;storyAction&quot;: &quot;Prepare Esther while protecting her identity.&quot;,
+    &quot;mechanic&quot;: &quot;memory&quot;,
+    &quot;title&quot;: &quot;A New Queen — Memory cards adaptation&quot;,
+    &quot;rules&quot;: &quot;Reveal pairs of illustrated story objects; matched pairs stay visible.&quot;,
+    &quot;source&quot;: &quot;https://github.com/he-is-talha/html-css-javascript-games/tree/main/22-Memory-Card-Game&quot;,
+    &quot;status&quot;: &quot;planned&quot;,
+    &quot;success&quot;: &quot;Show Well done! and Chapter complete! with comic SFX; show “You can continue the story.” then Continue →.&quot;,
+    &quot;skip&quot;: &quot;Skip → continues the adventure without recording a game win.&quot;
+  },
+  &quot;exported&quot;: {
+    &quot;chapter&quot;: 2,
+    &quot;id&quot;: &quot;a_new_queen&quot;,
+    &quot;title&quot;: &quot;Ch.2 · A New Queen&quot;,
+    &quot;status&quot;: &quot;not-connected&quot;,
+    &quot;kind&quot;: null,
+    &quot;source&quot;: &quot;Esther/data/act2_a_new_queen.json&quot;
+  },
+  &quot;act&quot;: {
+    &quot;id&quot;: &quot;a_new_queen&quot;,
+    &quot;name&quot;: &quot;Ch.2 · A New Queen&quot;,
+    &quot;file&quot;: &quot;act2_a_new_queen.json&quot;,
+    &quot;scene&quot;: &quot;a_new_queen&quot;,
+    &quot;foreground&quot;: &quot;fg_a_new_queen&quot;,
+    &quot;assetFolder&quot;: &quot;act_02_a_new_queen&quot;,
+    &quot;assetStem&quot;: &quot;esther_act2&quot;,
+    &quot;particle&quot;: &quot;dusk&quot;,
+    &quot;bg&quot;: &quot;radial-gradient(circle at 50% 30%, #1a0e08, #060402 65%)&quot;,
+    &quot;sceneLayers&quot;: {
+      &quot;a_establish&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_02_a_new_queen/a_establish/esther_act2_a_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_02_a_new_queen/a_establish/esther_act2_a_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_02_a_new_queen/a_establish/esther_act2_a_foreground.svg&quot;
+      },
+      &quot;b_core_action&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_02_a_new_queen/b_core_action/esther_act2_b_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_02_a_new_queen/b_core_action/esther_act2_b_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_02_a_new_queen/b_core_action/esther_act2_b_foreground.svg&quot;
+      },
+      &quot;c_resolve&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_02_a_new_queen/c_resolve/esther_act2_c_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_02_a_new_queen/c_resolve/esther_act2_c_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_02_a_new_queen/c_resolve/esther_act2_c_foreground.svg&quot;
+      }
+    },
+    &quot;materials&quot;: [
+      &quot;assets/materials/hammered_gold-hammered.svg&quot;
+    ],
+    &quot;svg&quot;: &quot;placeholder&quot;,
+    &quot;index&quot;: 1,
+    &quot;artFolder&quot;: &quot;assets/svg/act_02_a_new_queen&quot;
+  }
+}</pre></details><article data-review="Esther:a_new_queen:a_new_queen_0"><header><h3>Page 1 · a_new_queen_0</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_02_a_new_queen/a_establish/esther_act2_a_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_02_a_new_queen/a_establish/esther_act2_a_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_02_a_new_queen/a_establish/esther_act2_a_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_02_a_new_queen/a_establish/esther_act2_a_background.svg"></div><figcaption>background<br>assets/svg/act_02_a_new_queen/a_establish/esther_act2_a_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_02_a_new_queen/a_establish/esther_act2_a_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_02_a_new_queen/a_establish/esther_act2_a_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_02_a_new_queen/a_establish/esther_act2_a_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_02_a_new_queen/a_establish/esther_act2_a_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Prepare Esther while protecting her identity. <small>(fade)</small></p><p>Reference: Esther 1–10</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;a_new_queen_0&quot;,
+  &quot;cite&quot;: &quot;Esther 1–10&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;a_new_queen_0_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Prepare Esther while protecting her identity.&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Esther:a_new_queen:a_new_queen_1"><header><h3>Page 2 · a_new_queen_1</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_02_a_new_queen/b_core_action/esther_act2_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_02_a_new_queen/b_core_action/esther_act2_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_02_a_new_queen/b_core_action/esther_act2_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_02_a_new_queen/b_core_action/esther_act2_b_background.svg"></div><figcaption>background<br>assets/svg/act_02_a_new_queen/b_core_action/esther_act2_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_02_a_new_queen/b_core_action/esther_act2_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_02_a_new_queen/b_core_action/esther_act2_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_02_a_new_queen/b_core_action/esther_act2_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_02_a_new_queen/b_core_action/esther_act2_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Will hidden identity become courageous advocacy at the right moment? — A New Queen is the next step in that question. <small>(fade)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;a_new_queen_1&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;a_new_queen_1_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Will hidden identity become courageous advocacy at the right moment? — A New Queen is the next step in that question.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Esther:a_new_queen:a_new_queen_2"><header><h3>Page 3 · a_new_queen_2</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Reuses an earlier layer set in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_02_a_new_queen/b_core_action/esther_act2_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_02_a_new_queen/b_core_action/esther_act2_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_02_a_new_queen/b_core_action/esther_act2_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_02_a_new_queen/b_core_action/esther_act2_b_background.svg"></div><figcaption>background<br>assets/svg/act_02_a_new_queen/b_core_action/esther_act2_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_02_a_new_queen/b_core_action/esther_act2_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_02_a_new_queen/b_core_action/esther_act2_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_02_a_new_queen/b_core_action/esther_act2_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_02_a_new_queen/b_core_action/esther_act2_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">god:</span> The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment. <small>(bounce)</small></p><p class="text"><span class="speaker">god:</span> THE WORD STANDS <small>(bounce)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;a_new_queen_2&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;a_new_queen_2_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    },
+    {
+      &quot;id&quot;: &quot;a_new_queen_2_sfx&quot;,
+      &quot;type&quot;: &quot;sfx&quot;,
+      &quot;sfx&quot;: true,
+      &quot;text&quot;: &quot;THE WORD STANDS&quot;,
+      &quot;position&quot;: &quot;top-middle&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;sfx-impact&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 2
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Esther:a_new_queen:a_new_queen_3"><header><h3>Page 4 · a_new_queen_3</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_02_a_new_queen/c_resolve/esther_act2_c_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_02_a_new_queen/c_resolve/esther_act2_c_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_02_a_new_queen/c_resolve/esther_act2_c_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_02_a_new_queen/c_resolve/esther_act2_c_background.svg"></div><figcaption>background<br>assets/svg/act_02_a_new_queen/c_resolve/esther_act2_c_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_02_a_new_queen/c_resolve/esther_act2_c_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_02_a_new_queen/c_resolve/esther_act2_c_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_02_a_new_queen/c_resolve/esther_act2_c_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_02_a_new_queen/c_resolve/esther_act2_c_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite. <small>(fade)</small></p><p>Choice: Walk on with the lesson → The story keeps its shape and the player carries the reflection forward.</p><p>Choice: Rest here a moment → A pause does not change the outcome. It only lets the player breathe.</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;a_new_queen_3&quot;,
+  &quot;choices&quot;: [
+    {
+      &quot;label&quot;: &quot;Walk on with the lesson&quot;,
+      &quot;note&quot;: &quot;The story keeps its shape and the player carries the reflection forward.&quot;
+    },
+    {
+      &quot;label&quot;: &quot;Rest here a moment&quot;,
+      &quot;note&quot;: &quot;A pause does not change the outcome. It only lets the player breathe.&quot;
+    }
+  ],
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;a_new_queen_3_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><h2 id="ch3">3. Ch.3 · The Gate Plot</h2><p class="chapter">Chapter game: Carry Mordecai’s warning into the royal record. · Manifest has no explicit game mapping; check runtime. Export audit: <strong>not-connected</strong> .</p><details><summary>Chapter extras / game plan</summary><pre>{
+  &quot;chapter&quot;: {
+    &quot;number&quot;: 3,
+    &quot;title&quot;: &quot;The Gate Plot&quot;,
+    &quot;game&quot;: &quot;Carry Mordecai’s warning into the royal record.&quot;,
+    &quot;engine&quot;: &quot;find-path&quot;
+  },
+  &quot;planned&quot;: {
+    &quot;chapter&quot;: 3,
+    &quot;id&quot;: &quot;the_gate_plot&quot;,
+    &quot;chapterTitle&quot;: &quot;The Gate Plot&quot;,
+    &quot;storyAction&quot;: &quot;Carry Mordecai’s warning into the royal record.&quot;,
+    &quot;mechanic&quot;: &quot;sequence&quot;,
+    &quot;title&quot;: &quot;The Gate Plot — Simon Says adaptation&quot;,
+    &quot;rules&quot;: &quot;Repeat a short visual signal sequence; add one signal after each round.&quot;,
+    &quot;source&quot;: &quot;https://github.com/he-is-talha/html-css-javascript-games/tree/main/36-Simon-Says-Game&quot;,
+    &quot;status&quot;: &quot;planned&quot;,
+    &quot;success&quot;: &quot;Show Well done! and Chapter complete! with comic SFX; show “You can continue the story.” then Continue →.&quot;,
+    &quot;skip&quot;: &quot;Skip → continues the adventure without recording a game win.&quot;
+  },
+  &quot;exported&quot;: {
+    &quot;chapter&quot;: 3,
+    &quot;id&quot;: &quot;the_gate_plot&quot;,
+    &quot;title&quot;: &quot;Ch.3 · The Gate Plot&quot;,
+    &quot;status&quot;: &quot;not-connected&quot;,
+    &quot;kind&quot;: null,
+    &quot;source&quot;: &quot;Esther/data/act3_the_gate_plot.json&quot;
+  },
+  &quot;act&quot;: {
+    &quot;id&quot;: &quot;the_gate_plot&quot;,
+    &quot;name&quot;: &quot;Ch.3 · The Gate Plot&quot;,
+    &quot;file&quot;: &quot;act3_the_gate_plot.json&quot;,
+    &quot;scene&quot;: &quot;the_gate_plot&quot;,
+    &quot;foreground&quot;: &quot;fg_the_gate_plot&quot;,
+    &quot;assetFolder&quot;: &quot;act_03_the_gate_plot&quot;,
+    &quot;assetStem&quot;: &quot;esther_act3&quot;,
+    &quot;particle&quot;: &quot;ember&quot;,
+    &quot;bg&quot;: &quot;radial-gradient(circle at 50% 30%, #241a10, #060402 65%)&quot;,
+    &quot;sceneLayers&quot;: {
+      &quot;a_establish&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_03_the_gate_plot/a_establish/esther_act3_a_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_03_the_gate_plot/a_establish/esther_act3_a_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_03_the_gate_plot/a_establish/esther_act3_a_foreground.svg&quot;
+      },
+      &quot;b_core_action&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_03_the_gate_plot/b_core_action/esther_act3_b_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_03_the_gate_plot/b_core_action/esther_act3_b_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_03_the_gate_plot/b_core_action/esther_act3_b_foreground.svg&quot;
+      },
+      &quot;c_resolve&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_03_the_gate_plot/c_resolve/esther_act3_c_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_03_the_gate_plot/c_resolve/esther_act3_c_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_03_the_gate_plot/c_resolve/esther_act3_c_foreground.svg&quot;
+      }
+    },
+    &quot;materials&quot;: [
+      &quot;assets/materials/mosaic-chips.svg&quot;,
+      &quot;assets/materials/hammered_gold-hammered.svg&quot;,
+      &quot;assets/materials/stone-flagstone.svg&quot;,
+      &quot;assets/materials/wood_dark-plank.svg&quot;
+    ],
+    &quot;svg&quot;: &quot;placeholder&quot;,
+    &quot;index&quot;: 2,
+    &quot;artFolder&quot;: &quot;assets/svg/act_03_the_gate_plot&quot;
+  }
+}</pre></details><article data-review="Esther:the_gate_plot:the_gate_plot_0"><header><h3>Page 1 · the_gate_plot_0</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_03_the_gate_plot/a_establish/esther_act3_a_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_03_the_gate_plot/a_establish/esther_act3_a_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_03_the_gate_plot/a_establish/esther_act3_a_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_03_the_gate_plot/a_establish/esther_act3_a_background.svg"></div><figcaption>background<br>assets/svg/act_03_the_gate_plot/a_establish/esther_act3_a_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_03_the_gate_plot/a_establish/esther_act3_a_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_03_the_gate_plot/a_establish/esther_act3_a_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_03_the_gate_plot/a_establish/esther_act3_a_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_03_the_gate_plot/a_establish/esther_act3_a_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Carry Mordecai’s warning into the royal record. <small>(fade)</small></p><p>Reference: Esther 1–10</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_gate_plot_0&quot;,
+  &quot;cite&quot;: &quot;Esther 1–10&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_gate_plot_0_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Carry Mordecai’s warning into the royal record.&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Esther:the_gate_plot:the_gate_plot_1"><header><h3>Page 2 · the_gate_plot_1</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_03_the_gate_plot/b_core_action/esther_act3_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_03_the_gate_plot/b_core_action/esther_act3_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_03_the_gate_plot/b_core_action/esther_act3_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_03_the_gate_plot/b_core_action/esther_act3_b_background.svg"></div><figcaption>background<br>assets/svg/act_03_the_gate_plot/b_core_action/esther_act3_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_03_the_gate_plot/b_core_action/esther_act3_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_03_the_gate_plot/b_core_action/esther_act3_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_03_the_gate_plot/b_core_action/esther_act3_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_03_the_gate_plot/b_core_action/esther_act3_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Will hidden identity become courageous advocacy at the right moment? — The Gate Plot is the next step in that question. <small>(fade)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_gate_plot_1&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_gate_plot_1_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Will hidden identity become courageous advocacy at the right moment? — The Gate Plot is the next step in that question.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Esther:the_gate_plot:the_gate_plot_2"><header><h3>Page 3 · the_gate_plot_2</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Reuses an earlier layer set in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_03_the_gate_plot/b_core_action/esther_act3_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_03_the_gate_plot/b_core_action/esther_act3_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_03_the_gate_plot/b_core_action/esther_act3_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_03_the_gate_plot/b_core_action/esther_act3_b_background.svg"></div><figcaption>background<br>assets/svg/act_03_the_gate_plot/b_core_action/esther_act3_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_03_the_gate_plot/b_core_action/esther_act3_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_03_the_gate_plot/b_core_action/esther_act3_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_03_the_gate_plot/b_core_action/esther_act3_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_03_the_gate_plot/b_core_action/esther_act3_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">god:</span> The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment. <small>(bounce)</small></p><p class="text"><span class="speaker">god:</span> THE WORD STANDS <small>(bounce)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_gate_plot_2&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_gate_plot_2_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    },
+    {
+      &quot;id&quot;: &quot;the_gate_plot_2_sfx&quot;,
+      &quot;type&quot;: &quot;sfx&quot;,
+      &quot;sfx&quot;: true,
+      &quot;text&quot;: &quot;THE WORD STANDS&quot;,
+      &quot;position&quot;: &quot;top-middle&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;sfx-impact&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 2
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Esther:the_gate_plot:the_gate_plot_3"><header><h3>Page 4 · the_gate_plot_3</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_03_the_gate_plot/c_resolve/esther_act3_c_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_03_the_gate_plot/c_resolve/esther_act3_c_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_03_the_gate_plot/c_resolve/esther_act3_c_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_03_the_gate_plot/c_resolve/esther_act3_c_background.svg"></div><figcaption>background<br>assets/svg/act_03_the_gate_plot/c_resolve/esther_act3_c_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_03_the_gate_plot/c_resolve/esther_act3_c_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_03_the_gate_plot/c_resolve/esther_act3_c_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_03_the_gate_plot/c_resolve/esther_act3_c_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_03_the_gate_plot/c_resolve/esther_act3_c_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite. <small>(fade)</small></p><p>Choice: Walk on with the lesson → The story keeps its shape and the player carries the reflection forward.</p><p>Choice: Rest here a moment → A pause does not change the outcome. It only lets the player breathe.</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_gate_plot_3&quot;,
+  &quot;choices&quot;: [
+    {
+      &quot;label&quot;: &quot;Walk on with the lesson&quot;,
+      &quot;note&quot;: &quot;The story keeps its shape and the player carries the reflection forward.&quot;
+    },
+    {
+      &quot;label&quot;: &quot;Rest here a moment&quot;,
+      &quot;note&quot;: &quot;A pause does not change the outcome. It only lets the player breathe.&quot;
+    }
+  ],
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_gate_plot_3_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><h2 id="ch4">4. Ch.4 · Haman’s Decree</h2><p class="chapter">Chapter game: Trace the decree as it spreads across the empire. · Manifest has no explicit game mapping; check runtime. Export audit: <strong>not-connected</strong> .</p><details><summary>Chapter extras / game plan</summary><pre>{
+  &quot;chapter&quot;: {
+    &quot;number&quot;: 4,
+    &quot;title&quot;: &quot;Haman’s Decree&quot;,
+    &quot;game&quot;: &quot;Trace the decree as it spreads across the empire.&quot;,
+    &quot;engine&quot;: &quot;find-path&quot;
+  },
+  &quot;planned&quot;: {
+    &quot;chapter&quot;: 4,
+    &quot;id&quot;: &quot;haman_s_decree&quot;,
+    &quot;chapterTitle&quot;: &quot;Haman’s Decree&quot;,
+    &quot;storyAction&quot;: &quot;Trace the decree as it spreads across the empire.&quot;,
+    &quot;mechanic&quot;: &quot;route&quot;,
+    &quot;title&quot;: &quot;Haman’s Decree — Tilting Maze adaptation&quot;,
+    &quot;rules&quot;: &quot;Choose adjacent route cells to guide a marker to the goal; use taps instead of device tilt.&quot;,
+    &quot;source&quot;: &quot;https://github.com/he-is-talha/html-css-javascript-games/tree/main/21-Tilting-Maze-Game&quot;,
+    &quot;status&quot;: &quot;planned&quot;,
+    &quot;success&quot;: &quot;Show Well done! and Chapter complete! with comic SFX; show “You can continue the story.” then Continue →.&quot;,
+    &quot;skip&quot;: &quot;Skip → continues the adventure without recording a game win.&quot;
+  },
+  &quot;exported&quot;: {
+    &quot;chapter&quot;: 4,
+    &quot;id&quot;: &quot;haman_s_decree&quot;,
+    &quot;title&quot;: &quot;Ch.4 · Haman’s Decree&quot;,
+    &quot;status&quot;: &quot;not-connected&quot;,
+    &quot;kind&quot;: null,
+    &quot;source&quot;: &quot;Esther/data/act4_haman_s_decree.json&quot;
+  },
+  &quot;act&quot;: {
+    &quot;id&quot;: &quot;haman_s_decree&quot;,
+    &quot;name&quot;: &quot;Ch.4 · Haman’s Decree&quot;,
+    &quot;file&quot;: &quot;act4_haman_s_decree.json&quot;,
+    &quot;scene&quot;: &quot;haman_s_decree&quot;,
+    &quot;foreground&quot;: &quot;fg_haman_s_decree&quot;,
+    &quot;assetFolder&quot;: &quot;act_04_haman_s_decree&quot;,
+    &quot;assetStem&quot;: &quot;esther_act4&quot;,
+    &quot;particle&quot;: &quot;dawn&quot;,
+    &quot;bg&quot;: &quot;radial-gradient(circle at 50% 30%, #1a1420, #060402 65%)&quot;,
+    &quot;sceneLayers&quot;: {
+      &quot;a_establish&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_04_haman_s_decree/a_establish/esther_act4_a_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_04_haman_s_decree/a_establish/esther_act4_a_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_04_haman_s_decree/a_establish/esther_act4_a_foreground.svg&quot;
+      },
+      &quot;b_core_action&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_04_haman_s_decree/b_core_action/esther_act4_b_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_04_haman_s_decree/b_core_action/esther_act4_b_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_04_haman_s_decree/b_core_action/esther_act4_b_foreground.svg&quot;
+      },
+      &quot;c_resolve&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_04_haman_s_decree/c_resolve/esther_act4_c_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_04_haman_s_decree/c_resolve/esther_act4_c_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_04_haman_s_decree/c_resolve/esther_act4_c_foreground.svg&quot;
+      }
+    },
+    &quot;materials&quot;: [
+      &quot;assets/materials/mosaic-chips.svg&quot;,
+      &quot;assets/materials/hammered_gold-hammered.svg&quot;,
+      &quot;assets/materials/fabric_weave-basket.svg&quot;,
+      &quot;assets/materials/fabric_dots-scatterMix.svg&quot;,
+      &quot;assets/materials/stone-flagstone.svg&quot;,
+      &quot;assets/materials/wood_dark-plank.svg&quot;
+    ],
+    &quot;svg&quot;: &quot;placeholder&quot;,
+    &quot;index&quot;: 3,
+    &quot;artFolder&quot;: &quot;assets/svg/act_04_haman_s_decree&quot;
+  }
+}</pre></details><article data-review="Esther:haman_s_decree:haman_s_decree_0"><header><h3>Page 1 · haman_s_decree_0</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_04_haman_s_decree/a_establish/esther_act4_a_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_04_haman_s_decree/a_establish/esther_act4_a_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_04_haman_s_decree/a_establish/esther_act4_a_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_04_haman_s_decree/a_establish/esther_act4_a_background.svg"></div><figcaption>background<br>assets/svg/act_04_haman_s_decree/a_establish/esther_act4_a_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_04_haman_s_decree/a_establish/esther_act4_a_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_04_haman_s_decree/a_establish/esther_act4_a_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_04_haman_s_decree/a_establish/esther_act4_a_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_04_haman_s_decree/a_establish/esther_act4_a_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Trace the decree as it spreads across the empire. <small>(fade)</small></p><p>Reference: Esther 1–10</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;haman_s_decree_0&quot;,
+  &quot;cite&quot;: &quot;Esther 1–10&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;haman_s_decree_0_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Trace the decree as it spreads across the empire.&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Esther:haman_s_decree:haman_s_decree_1"><header><h3>Page 2 · haman_s_decree_1</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_04_haman_s_decree/b_core_action/esther_act4_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_04_haman_s_decree/b_core_action/esther_act4_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_04_haman_s_decree/b_core_action/esther_act4_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_04_haman_s_decree/b_core_action/esther_act4_b_background.svg"></div><figcaption>background<br>assets/svg/act_04_haman_s_decree/b_core_action/esther_act4_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_04_haman_s_decree/b_core_action/esther_act4_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_04_haman_s_decree/b_core_action/esther_act4_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_04_haman_s_decree/b_core_action/esther_act4_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_04_haman_s_decree/b_core_action/esther_act4_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Will hidden identity become courageous advocacy at the right moment? — Haman’s Decree is the next step in that question. <small>(fade)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;haman_s_decree_1&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;haman_s_decree_1_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Will hidden identity become courageous advocacy at the right moment? — Haman’s Decree is the next step in that question.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Esther:haman_s_decree:haman_s_decree_2"><header><h3>Page 3 · haman_s_decree_2</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Reuses an earlier layer set in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_04_haman_s_decree/b_core_action/esther_act4_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_04_haman_s_decree/b_core_action/esther_act4_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_04_haman_s_decree/b_core_action/esther_act4_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_04_haman_s_decree/b_core_action/esther_act4_b_background.svg"></div><figcaption>background<br>assets/svg/act_04_haman_s_decree/b_core_action/esther_act4_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_04_haman_s_decree/b_core_action/esther_act4_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_04_haman_s_decree/b_core_action/esther_act4_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_04_haman_s_decree/b_core_action/esther_act4_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_04_haman_s_decree/b_core_action/esther_act4_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">god:</span> The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment. <small>(bounce)</small></p><p class="text"><span class="speaker">god:</span> THE WORD STANDS <small>(bounce)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;haman_s_decree_2&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;haman_s_decree_2_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    },
+    {
+      &quot;id&quot;: &quot;haman_s_decree_2_sfx&quot;,
+      &quot;type&quot;: &quot;sfx&quot;,
+      &quot;sfx&quot;: true,
+      &quot;text&quot;: &quot;THE WORD STANDS&quot;,
+      &quot;position&quot;: &quot;top-middle&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;sfx-impact&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 2
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Esther:haman_s_decree:haman_s_decree_3"><header><h3>Page 4 · haman_s_decree_3</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_04_haman_s_decree/c_resolve/esther_act4_c_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_04_haman_s_decree/c_resolve/esther_act4_c_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_04_haman_s_decree/c_resolve/esther_act4_c_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_04_haman_s_decree/c_resolve/esther_act4_c_background.svg"></div><figcaption>background<br>assets/svg/act_04_haman_s_decree/c_resolve/esther_act4_c_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_04_haman_s_decree/c_resolve/esther_act4_c_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_04_haman_s_decree/c_resolve/esther_act4_c_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_04_haman_s_decree/c_resolve/esther_act4_c_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_04_haman_s_decree/c_resolve/esther_act4_c_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite. <small>(fade)</small></p><p>Choice: Walk on with the lesson → The story keeps its shape and the player carries the reflection forward.</p><p>Choice: Rest here a moment → A pause does not change the outcome. It only lets the player breathe.</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;haman_s_decree_3&quot;,
+  &quot;choices&quot;: [
+    {
+      &quot;label&quot;: &quot;Walk on with the lesson&quot;,
+      &quot;note&quot;: &quot;The story keeps its shape and the player carries the reflection forward.&quot;
+    },
+    {
+      &quot;label&quot;: &quot;Rest here a moment&quot;,
+      &quot;note&quot;: &quot;A pause does not change the outcome. It only lets the player breathe.&quot;
+    }
+  ],
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;haman_s_decree_3_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><h2 id="ch5">5. Ch.5 · For Such a Time</h2><p class="chapter">Chapter game: Fast, gather courage, and approach the throne. · Manifest has no explicit game mapping; check runtime. Export audit: <strong>not-connected</strong> .</p><details><summary>Chapter extras / game plan</summary><pre>{
+  &quot;chapter&quot;: {
+    &quot;number&quot;: 5,
+    &quot;title&quot;: &quot;For Such a Time&quot;,
+    &quot;game&quot;: &quot;Fast, gather courage, and approach the throne.&quot;,
+    &quot;engine&quot;: &quot;gather-with-care&quot;
+  },
+  &quot;planned&quot;: {
+    &quot;chapter&quot;: 5,
+    &quot;id&quot;: &quot;for_such_a_time&quot;,
+    &quot;chapterTitle&quot;: &quot;For Such a Time&quot;,
+    &quot;storyAction&quot;: &quot;Fast, gather courage, and approach the throne.&quot;,
+    &quot;mechanic&quot;: &quot;catch&quot;,
+    &quot;title&quot;: &quot;For Such a Time — Insect Catch adaptation&quot;,
+    &quot;rules&quot;: &quot;Tap the requested moving story objects; ignore unrelated objects without a penalty.&quot;,
+    &quot;source&quot;: &quot;https://github.com/he-is-talha/html-css-javascript-games/tree/main/26-Insect-Catch-Game&quot;,
+    &quot;status&quot;: &quot;planned&quot;,
+    &quot;success&quot;: &quot;Show Well done! and Chapter complete! with comic SFX; show “You can continue the story.” then Continue →.&quot;,
+    &quot;skip&quot;: &quot;Skip → continues the adventure without recording a game win.&quot;
+  },
+  &quot;exported&quot;: {
+    &quot;chapter&quot;: 5,
+    &quot;id&quot;: &quot;for_such_a_time&quot;,
+    &quot;title&quot;: &quot;Ch.5 · For Such a Time&quot;,
+    &quot;status&quot;: &quot;not-connected&quot;,
+    &quot;kind&quot;: null,
+    &quot;source&quot;: &quot;Esther/data/act5_for_such_a_time.json&quot;
+  },
+  &quot;act&quot;: {
+    &quot;id&quot;: &quot;for_such_a_time&quot;,
+    &quot;name&quot;: &quot;Ch.5 · For Such a Time&quot;,
+    &quot;file&quot;: &quot;act5_for_such_a_time.json&quot;,
+    &quot;scene&quot;: &quot;for_such_a_time&quot;,
+    &quot;foreground&quot;: &quot;fg_for_such_a_time&quot;,
+    &quot;assetFolder&quot;: &quot;act_05_for_such_a_time&quot;,
+    &quot;assetStem&quot;: &quot;esther_act5&quot;,
+    &quot;particle&quot;: &quot;dusk&quot;,
+    &quot;bg&quot;: &quot;radial-gradient(circle at 50% 30%, #1a0e08, #060402 65%)&quot;,
+    &quot;sceneLayers&quot;: {
+      &quot;a_establish&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_05_for_such_a_time/a_establish/esther_act5_a_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_05_for_such_a_time/a_establish/esther_act5_a_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_05_for_such_a_time/a_establish/esther_act5_a_foreground.svg&quot;
+      },
+      &quot;b_core_action&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_05_for_such_a_time/b_core_action/esther_act5_b_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_05_for_such_a_time/b_core_action/esther_act5_b_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_05_for_such_a_time/b_core_action/esther_act5_b_foreground.svg&quot;
+      },
+      &quot;c_resolve&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_05_for_such_a_time/c_resolve/esther_act5_c_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_05_for_such_a_time/c_resolve/esther_act5_c_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_05_for_such_a_time/c_resolve/esther_act5_c_foreground.svg&quot;
+      }
+    },
+    &quot;materials&quot;: [
+      &quot;assets/materials/mosaic-chips.svg&quot;,
+      &quot;assets/materials/fabric_weave-basket.svg&quot;,
+      &quot;assets/materials/fabric_dots-scatterMix.svg&quot;,
+      &quot;assets/materials/stone-flagstone.svg&quot;,
+      &quot;assets/materials/wood_dark-plank.svg&quot;
+    ],
+    &quot;svg&quot;: &quot;placeholder&quot;,
+    &quot;index&quot;: 4,
+    &quot;artFolder&quot;: &quot;assets/svg/act_05_for_such_a_time&quot;
+  }
+}</pre></details><article data-review="Esther:for_such_a_time:for_such_a_time_0"><header><h3>Page 1 · for_such_a_time_0</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_05_for_such_a_time/a_establish/esther_act5_a_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_05_for_such_a_time/a_establish/esther_act5_a_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_05_for_such_a_time/a_establish/esther_act5_a_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_05_for_such_a_time/a_establish/esther_act5_a_background.svg"></div><figcaption>background<br>assets/svg/act_05_for_such_a_time/a_establish/esther_act5_a_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_05_for_such_a_time/a_establish/esther_act5_a_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_05_for_such_a_time/a_establish/esther_act5_a_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_05_for_such_a_time/a_establish/esther_act5_a_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_05_for_such_a_time/a_establish/esther_act5_a_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Fast, gather courage, and approach the throne. <small>(fade)</small></p><p>Reference: Esther 1–10</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;for_such_a_time_0&quot;,
+  &quot;cite&quot;: &quot;Esther 1–10&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;for_such_a_time_0_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Fast, gather courage, and approach the throne.&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Esther:for_such_a_time:for_such_a_time_1"><header><h3>Page 2 · for_such_a_time_1</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_05_for_such_a_time/b_core_action/esther_act5_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_05_for_such_a_time/b_core_action/esther_act5_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_05_for_such_a_time/b_core_action/esther_act5_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_05_for_such_a_time/b_core_action/esther_act5_b_background.svg"></div><figcaption>background<br>assets/svg/act_05_for_such_a_time/b_core_action/esther_act5_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_05_for_such_a_time/b_core_action/esther_act5_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_05_for_such_a_time/b_core_action/esther_act5_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_05_for_such_a_time/b_core_action/esther_act5_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_05_for_such_a_time/b_core_action/esther_act5_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Will hidden identity become courageous advocacy at the right moment? — For Such a Time is the next step in that question. <small>(fade)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;for_such_a_time_1&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;for_such_a_time_1_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Will hidden identity become courageous advocacy at the right moment? — For Such a Time is the next step in that question.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Esther:for_such_a_time:for_such_a_time_2"><header><h3>Page 3 · for_such_a_time_2</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Reuses an earlier layer set in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_05_for_such_a_time/b_core_action/esther_act5_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_05_for_such_a_time/b_core_action/esther_act5_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_05_for_such_a_time/b_core_action/esther_act5_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_05_for_such_a_time/b_core_action/esther_act5_b_background.svg"></div><figcaption>background<br>assets/svg/act_05_for_such_a_time/b_core_action/esther_act5_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_05_for_such_a_time/b_core_action/esther_act5_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_05_for_such_a_time/b_core_action/esther_act5_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_05_for_such_a_time/b_core_action/esther_act5_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_05_for_such_a_time/b_core_action/esther_act5_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">god:</span> The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment. <small>(bounce)</small></p><p class="text"><span class="speaker">god:</span> THE WORD STANDS <small>(bounce)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;for_such_a_time_2&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;for_such_a_time_2_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    },
+    {
+      &quot;id&quot;: &quot;for_such_a_time_2_sfx&quot;,
+      &quot;type&quot;: &quot;sfx&quot;,
+      &quot;sfx&quot;: true,
+      &quot;text&quot;: &quot;THE WORD STANDS&quot;,
+      &quot;position&quot;: &quot;top-middle&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;sfx-impact&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 2
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Esther:for_such_a_time:for_such_a_time_3"><header><h3>Page 4 · for_such_a_time_3</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_05_for_such_a_time/c_resolve/esther_act5_c_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_05_for_such_a_time/c_resolve/esther_act5_c_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_05_for_such_a_time/c_resolve/esther_act5_c_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_05_for_such_a_time/c_resolve/esther_act5_c_background.svg"></div><figcaption>background<br>assets/svg/act_05_for_such_a_time/c_resolve/esther_act5_c_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_05_for_such_a_time/c_resolve/esther_act5_c_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_05_for_such_a_time/c_resolve/esther_act5_c_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_05_for_such_a_time/c_resolve/esther_act5_c_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_05_for_such_a_time/c_resolve/esther_act5_c_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite. <small>(fade)</small></p><p>Choice: Walk on with the lesson → The story keeps its shape and the player carries the reflection forward.</p><p>Choice: Rest here a moment → A pause does not change the outcome. It only lets the player breathe.</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;for_such_a_time_3&quot;,
+  &quot;choices&quot;: [
+    {
+      &quot;label&quot;: &quot;Walk on with the lesson&quot;,
+      &quot;note&quot;: &quot;The story keeps its shape and the player carries the reflection forward.&quot;
+    },
+    {
+      &quot;label&quot;: &quot;Rest here a moment&quot;,
+      &quot;note&quot;: &quot;A pause does not change the outcome. It only lets the player breathe.&quot;
+    }
+  ],
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;for_such_a_time_3_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><h2 id="ch6">6. Ch.6 · The First Banquet</h2><p class="chapter">Chapter game: Invite the king and Haman without revealing too soon. · Manifest has no explicit game mapping; check runtime. Export audit: <strong>not-connected</strong> .</p><details><summary>Chapter extras / game plan</summary><pre>{
+  &quot;chapter&quot;: {
+    &quot;number&quot;: 6,
+    &quot;title&quot;: &quot;The First Banquet&quot;,
+    &quot;game&quot;: &quot;Invite the king and Haman without revealing too soon.&quot;,
+    &quot;engine&quot;: &quot;tap-sequence&quot;
+  },
+  &quot;planned&quot;: {
+    &quot;chapter&quot;: 6,
+    &quot;id&quot;: &quot;the_first_banquet&quot;,
+    &quot;chapterTitle&quot;: &quot;The First Banquet&quot;,
+    &quot;storyAction&quot;: &quot;Invite the king and Haman without revealing too soon.&quot;,
+    &quot;mechanic&quot;: &quot;crossing&quot;,
+    &quot;title&quot;: &quot;The First Banquet — Frogger adaptation&quot;,
+    &quot;rules&quot;: &quot;Move one lane at a time when the passage is clear; pause the lanes while reading.&quot;,
+    &quot;source&quot;: &quot;https://github.com/he-is-talha/html-css-javascript-games/tree/main/46-Frogger-Game&quot;,
+    &quot;status&quot;: &quot;planned&quot;,
+    &quot;success&quot;: &quot;Show Well done! and Chapter complete! with comic SFX; show “You can continue the story.” then Continue →.&quot;,
+    &quot;skip&quot;: &quot;Skip → continues the adventure without recording a game win.&quot;
+  },
+  &quot;exported&quot;: {
+    &quot;chapter&quot;: 6,
+    &quot;id&quot;: &quot;the_first_banquet&quot;,
+    &quot;title&quot;: &quot;Ch.6 · The First Banquet&quot;,
+    &quot;status&quot;: &quot;not-connected&quot;,
+    &quot;kind&quot;: null,
+    &quot;source&quot;: &quot;Esther/data/act6_the_first_banquet.json&quot;
+  },
+  &quot;act&quot;: {
+    &quot;id&quot;: &quot;the_first_banquet&quot;,
+    &quot;name&quot;: &quot;Ch.6 · The First Banquet&quot;,
+    &quot;file&quot;: &quot;act6_the_first_banquet.json&quot;,
+    &quot;scene&quot;: &quot;the_first_banquet&quot;,
+    &quot;foreground&quot;: &quot;fg_the_first_banquet&quot;,
+    &quot;assetFolder&quot;: &quot;act_06_the_first_banquet&quot;,
+    &quot;assetStem&quot;: &quot;esther_act6&quot;,
+    &quot;particle&quot;: &quot;ember&quot;,
+    &quot;bg&quot;: &quot;radial-gradient(circle at 50% 30%, #2a1a10, #060402 65%)&quot;,
+    &quot;sceneLayers&quot;: {
+      &quot;a_establish&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_06_the_first_banquet/a_establish/esther_act6_a_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_06_the_first_banquet/a_establish/esther_act6_a_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_06_the_first_banquet/a_establish/esther_act6_a_foreground.svg&quot;
+      },
+      &quot;b_core_action&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_06_the_first_banquet/b_core_action/esther_act6_b_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_06_the_first_banquet/b_core_action/esther_act6_b_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_06_the_first_banquet/b_core_action/esther_act6_b_foreground.svg&quot;
+      },
+      &quot;c_resolve&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_06_the_first_banquet/c_resolve/esther_act6_c_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_06_the_first_banquet/c_resolve/esther_act6_c_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_06_the_first_banquet/c_resolve/esther_act6_c_foreground.svg&quot;
+      }
+    },
+    &quot;materials&quot;: [
+      &quot;assets/materials/mosaic-chips.svg&quot;,
+      &quot;assets/materials/hammered_gold-hammered.svg&quot;,
+      &quot;assets/materials/fabric_weave-basket.svg&quot;,
+      &quot;assets/materials/fabric_dots-scatterMix.svg&quot;
+    ],
+    &quot;svg&quot;: &quot;placeholder&quot;,
+    &quot;index&quot;: 5,
+    &quot;artFolder&quot;: &quot;assets/svg/act_06_the_first_banquet&quot;
+  }
+}</pre></details><article data-review="Esther:the_first_banquet:the_first_banquet_0"><header><h3>Page 1 · the_first_banquet_0</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_06_the_first_banquet/a_establish/esther_act6_a_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_06_the_first_banquet/a_establish/esther_act6_a_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_06_the_first_banquet/a_establish/esther_act6_a_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_06_the_first_banquet/a_establish/esther_act6_a_background.svg"></div><figcaption>background<br>assets/svg/act_06_the_first_banquet/a_establish/esther_act6_a_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_06_the_first_banquet/a_establish/esther_act6_a_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_06_the_first_banquet/a_establish/esther_act6_a_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_06_the_first_banquet/a_establish/esther_act6_a_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_06_the_first_banquet/a_establish/esther_act6_a_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Invite the king and Haman without revealing too soon. <small>(fade)</small></p><p>Reference: Esther 1–10</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_first_banquet_0&quot;,
+  &quot;cite&quot;: &quot;Esther 1–10&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_first_banquet_0_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Invite the king and Haman without revealing too soon.&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Esther:the_first_banquet:the_first_banquet_1"><header><h3>Page 2 · the_first_banquet_1</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_06_the_first_banquet/b_core_action/esther_act6_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_06_the_first_banquet/b_core_action/esther_act6_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_06_the_first_banquet/b_core_action/esther_act6_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_06_the_first_banquet/b_core_action/esther_act6_b_background.svg"></div><figcaption>background<br>assets/svg/act_06_the_first_banquet/b_core_action/esther_act6_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_06_the_first_banquet/b_core_action/esther_act6_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_06_the_first_banquet/b_core_action/esther_act6_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_06_the_first_banquet/b_core_action/esther_act6_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_06_the_first_banquet/b_core_action/esther_act6_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Will hidden identity become courageous advocacy at the right moment? — The First Banquet is the next step in that question. <small>(fade)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_first_banquet_1&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_first_banquet_1_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Will hidden identity become courageous advocacy at the right moment? — The First Banquet is the next step in that question.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Esther:the_first_banquet:the_first_banquet_2"><header><h3>Page 3 · the_first_banquet_2</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Reuses an earlier layer set in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_06_the_first_banquet/b_core_action/esther_act6_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_06_the_first_banquet/b_core_action/esther_act6_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_06_the_first_banquet/b_core_action/esther_act6_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_06_the_first_banquet/b_core_action/esther_act6_b_background.svg"></div><figcaption>background<br>assets/svg/act_06_the_first_banquet/b_core_action/esther_act6_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_06_the_first_banquet/b_core_action/esther_act6_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_06_the_first_banquet/b_core_action/esther_act6_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_06_the_first_banquet/b_core_action/esther_act6_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_06_the_first_banquet/b_core_action/esther_act6_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">god:</span> The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment. <small>(bounce)</small></p><p class="text"><span class="speaker">god:</span> THE WORD STANDS <small>(bounce)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_first_banquet_2&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_first_banquet_2_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    },
+    {
+      &quot;id&quot;: &quot;the_first_banquet_2_sfx&quot;,
+      &quot;type&quot;: &quot;sfx&quot;,
+      &quot;sfx&quot;: true,
+      &quot;text&quot;: &quot;THE WORD STANDS&quot;,
+      &quot;position&quot;: &quot;top-middle&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;sfx-impact&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 2
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Esther:the_first_banquet:the_first_banquet_3"><header><h3>Page 4 · the_first_banquet_3</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_06_the_first_banquet/c_resolve/esther_act6_c_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_06_the_first_banquet/c_resolve/esther_act6_c_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_06_the_first_banquet/c_resolve/esther_act6_c_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_06_the_first_banquet/c_resolve/esther_act6_c_background.svg"></div><figcaption>background<br>assets/svg/act_06_the_first_banquet/c_resolve/esther_act6_c_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_06_the_first_banquet/c_resolve/esther_act6_c_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_06_the_first_banquet/c_resolve/esther_act6_c_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_06_the_first_banquet/c_resolve/esther_act6_c_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_06_the_first_banquet/c_resolve/esther_act6_c_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite. <small>(fade)</small></p><p>Choice: Walk on with the lesson → The story keeps its shape and the player carries the reflection forward.</p><p>Choice: Rest here a moment → A pause does not change the outcome. It only lets the player breathe.</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_first_banquet_3&quot;,
+  &quot;choices&quot;: [
+    {
+      &quot;label&quot;: &quot;Walk on with the lesson&quot;,
+      &quot;note&quot;: &quot;The story keeps its shape and the player carries the reflection forward.&quot;
+    },
+    {
+      &quot;label&quot;: &quot;Rest here a moment&quot;,
+      &quot;note&quot;: &quot;A pause does not change the outcome. It only lets the player breathe.&quot;
+    }
+  ],
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_first_banquet_3_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><h2 id="ch7">7. Ch.7 · The Sleepless Night</h2><p class="chapter">Chapter game: Find Mordecai’s forgotten service in the chronicles. · Manifest has no explicit game mapping; check runtime. Export audit: <strong>not-connected</strong> .</p><details><summary>Chapter extras / game plan</summary><pre>{
+  &quot;chapter&quot;: {
+    &quot;number&quot;: 7,
+    &quot;title&quot;: &quot;The Sleepless Night&quot;,
+    &quot;game&quot;: &quot;Find Mordecai’s forgotten service in the chronicles.&quot;,
+    &quot;engine&quot;: &quot;tap-sequence&quot;
+  },
+  &quot;planned&quot;: {
+    &quot;chapter&quot;: 7,
+    &quot;id&quot;: &quot;the_sleepless_night&quot;,
+    &quot;chapterTitle&quot;: &quot;The Sleepless Night&quot;,
+    &quot;storyAction&quot;: &quot;Find Mordecai’s forgotten service in the chronicles.&quot;,
+    &quot;mechanic&quot;: &quot;search&quot;,
+    &quot;title&quot;: &quot;The Sleepless Night — Minesweeper adaptation&quot;,
+    &quot;rules&quot;: &quot;Reveal safe locations using adjacent-count clues; a mistaken choice gives a hint, never an explosion.&quot;,
+    &quot;source&quot;: &quot;https://github.com/he-is-talha/html-css-javascript-games/tree/main/16-Minesweeper-Game&quot;,
+    &quot;status&quot;: &quot;planned&quot;,
+    &quot;success&quot;: &quot;Show Well done! and Chapter complete! with comic SFX; show “You can continue the story.” then Continue →.&quot;,
+    &quot;skip&quot;: &quot;Skip → continues the adventure without recording a game win.&quot;
+  },
+  &quot;exported&quot;: {
+    &quot;chapter&quot;: 7,
+    &quot;id&quot;: &quot;the_sleepless_night&quot;,
+    &quot;title&quot;: &quot;Ch.7 · The Sleepless Night&quot;,
+    &quot;status&quot;: &quot;not-connected&quot;,
+    &quot;kind&quot;: null,
+    &quot;source&quot;: &quot;Esther/data/act7_the_sleepless_night.json&quot;
+  },
+  &quot;act&quot;: {
+    &quot;id&quot;: &quot;the_sleepless_night&quot;,
+    &quot;name&quot;: &quot;Ch.7 · The Sleepless Night&quot;,
+    &quot;file&quot;: &quot;act7_the_sleepless_night.json&quot;,
+    &quot;scene&quot;: &quot;the_sleepless_night&quot;,
+    &quot;foreground&quot;: &quot;fg_the_sleepless_night&quot;,
+    &quot;assetFolder&quot;: &quot;act_07_the_sleepless_night&quot;,
+    &quot;assetStem&quot;: &quot;esther_act7&quot;,
+    &quot;particle&quot;: &quot;dawn&quot;,
+    &quot;bg&quot;: &quot;radial-gradient(circle at 50% 30%, #1a1024, #060402 65%)&quot;,
+    &quot;sceneLayers&quot;: {
+      &quot;a_establish&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_07_the_sleepless_night/a_establish/esther_act7_a_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_07_the_sleepless_night/a_establish/esther_act7_a_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_07_the_sleepless_night/a_establish/esther_act7_a_foreground.svg&quot;
+      },
+      &quot;b_core_action&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_07_the_sleepless_night/b_core_action/esther_act7_b_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_07_the_sleepless_night/b_core_action/esther_act7_b_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_07_the_sleepless_night/b_core_action/esther_act7_b_foreground.svg&quot;
+      },
+      &quot;c_resolve&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_07_the_sleepless_night/c_resolve/esther_act7_c_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_07_the_sleepless_night/c_resolve/esther_act7_c_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_07_the_sleepless_night/c_resolve/esther_act7_c_foreground.svg&quot;
+      }
+    },
+    &quot;materials&quot;: [
+      &quot;assets/materials/mosaic-chips.svg&quot;,
+      &quot;assets/materials/hammered_gold-hammered.svg&quot;,
+      &quot;assets/materials/wood_dark-plank.svg&quot;
+    ],
+    &quot;svg&quot;: &quot;placeholder&quot;,
+    &quot;index&quot;: 6,
+    &quot;artFolder&quot;: &quot;assets/svg/act_07_the_sleepless_night&quot;
+  }
+}</pre></details><article data-review="Esther:the_sleepless_night:the_sleepless_night_0"><header><h3>Page 1 · the_sleepless_night_0</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_07_the_sleepless_night/a_establish/esther_act7_a_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_07_the_sleepless_night/a_establish/esther_act7_a_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_07_the_sleepless_night/a_establish/esther_act7_a_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_07_the_sleepless_night/a_establish/esther_act7_a_background.svg"></div><figcaption>background<br>assets/svg/act_07_the_sleepless_night/a_establish/esther_act7_a_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_07_the_sleepless_night/a_establish/esther_act7_a_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_07_the_sleepless_night/a_establish/esther_act7_a_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_07_the_sleepless_night/a_establish/esther_act7_a_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_07_the_sleepless_night/a_establish/esther_act7_a_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Find Mordecai’s forgotten service in the chronicles. <small>(fade)</small></p><p>Reference: Esther 1–10</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_sleepless_night_0&quot;,
+  &quot;cite&quot;: &quot;Esther 1–10&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_sleepless_night_0_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Find Mordecai’s forgotten service in the chronicles.&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Esther:the_sleepless_night:the_sleepless_night_1"><header><h3>Page 2 · the_sleepless_night_1</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_07_the_sleepless_night/b_core_action/esther_act7_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_07_the_sleepless_night/b_core_action/esther_act7_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_07_the_sleepless_night/b_core_action/esther_act7_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_07_the_sleepless_night/b_core_action/esther_act7_b_background.svg"></div><figcaption>background<br>assets/svg/act_07_the_sleepless_night/b_core_action/esther_act7_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_07_the_sleepless_night/b_core_action/esther_act7_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_07_the_sleepless_night/b_core_action/esther_act7_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_07_the_sleepless_night/b_core_action/esther_act7_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_07_the_sleepless_night/b_core_action/esther_act7_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Will hidden identity become courageous advocacy at the right moment? — The Sleepless Night is the next step in that question. <small>(fade)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_sleepless_night_1&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_sleepless_night_1_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Will hidden identity become courageous advocacy at the right moment? — The Sleepless Night is the next step in that question.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Esther:the_sleepless_night:the_sleepless_night_2"><header><h3>Page 3 · the_sleepless_night_2</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Reuses an earlier layer set in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_07_the_sleepless_night/b_core_action/esther_act7_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_07_the_sleepless_night/b_core_action/esther_act7_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_07_the_sleepless_night/b_core_action/esther_act7_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_07_the_sleepless_night/b_core_action/esther_act7_b_background.svg"></div><figcaption>background<br>assets/svg/act_07_the_sleepless_night/b_core_action/esther_act7_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_07_the_sleepless_night/b_core_action/esther_act7_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_07_the_sleepless_night/b_core_action/esther_act7_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_07_the_sleepless_night/b_core_action/esther_act7_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_07_the_sleepless_night/b_core_action/esther_act7_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">god:</span> The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment. <small>(bounce)</small></p><p class="text"><span class="speaker">god:</span> THE WORD STANDS <small>(bounce)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_sleepless_night_2&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_sleepless_night_2_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    },
+    {
+      &quot;id&quot;: &quot;the_sleepless_night_2_sfx&quot;,
+      &quot;type&quot;: &quot;sfx&quot;,
+      &quot;sfx&quot;: true,
+      &quot;text&quot;: &quot;THE WORD STANDS&quot;,
+      &quot;position&quot;: &quot;top-middle&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;sfx-impact&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 2
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Esther:the_sleepless_night:the_sleepless_night_3"><header><h3>Page 4 · the_sleepless_night_3</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_07_the_sleepless_night/c_resolve/esther_act7_c_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_07_the_sleepless_night/c_resolve/esther_act7_c_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_07_the_sleepless_night/c_resolve/esther_act7_c_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_07_the_sleepless_night/c_resolve/esther_act7_c_background.svg"></div><figcaption>background<br>assets/svg/act_07_the_sleepless_night/c_resolve/esther_act7_c_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_07_the_sleepless_night/c_resolve/esther_act7_c_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_07_the_sleepless_night/c_resolve/esther_act7_c_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_07_the_sleepless_night/c_resolve/esther_act7_c_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_07_the_sleepless_night/c_resolve/esther_act7_c_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite. <small>(fade)</small></p><p>Choice: Walk on with the lesson → The story keeps its shape and the player carries the reflection forward.</p><p>Choice: Rest here a moment → A pause does not change the outcome. It only lets the player breathe.</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_sleepless_night_3&quot;,
+  &quot;choices&quot;: [
+    {
+      &quot;label&quot;: &quot;Walk on with the lesson&quot;,
+      &quot;note&quot;: &quot;The story keeps its shape and the player carries the reflection forward.&quot;
+    },
+    {
+      &quot;label&quot;: &quot;Rest here a moment&quot;,
+      &quot;note&quot;: &quot;A pause does not change the outcome. It only lets the player breathe.&quot;
+    }
+  ],
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_sleepless_night_3_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><h2 id="ch8">8. Ch.8 · The Second Banquet</h2><p class="chapter">Chapter game: Name the threat clearly at the decisive moment. · Manifest has no explicit game mapping; check runtime. Export audit: <strong>not-connected</strong> .</p><details><summary>Chapter extras / game plan</summary><pre>{
+  &quot;chapter&quot;: {
+    &quot;number&quot;: 8,
+    &quot;title&quot;: &quot;The Second Banquet&quot;,
+    &quot;game&quot;: &quot;Name the threat clearly at the decisive moment.&quot;,
+    &quot;engine&quot;: &quot;tap-sequence&quot;
+  },
+  &quot;planned&quot;: {
+    &quot;chapter&quot;: 8,
+    &quot;id&quot;: &quot;the_second_banquet&quot;,
+    &quot;chapterTitle&quot;: &quot;The Second Banquet&quot;,
+    &quot;storyAction&quot;: &quot;Name the threat clearly at the decisive moment.&quot;,
+    &quot;mechanic&quot;: &quot;stack&quot;,
+    &quot;title&quot;: &quot;The Second Banquet — Tower Blocks adaptation&quot;,
+    &quot;rules&quot;: &quot;Place a moving building piece over a marked foundation; use a wide timing window.&quot;,
+    &quot;source&quot;: &quot;https://github.com/he-is-talha/html-css-javascript-games/tree/main/13-Tower-Blocks&quot;,
+    &quot;status&quot;: &quot;planned&quot;,
+    &quot;success&quot;: &quot;Show Well done! and Chapter complete! with comic SFX; show “You can continue the story.” then Continue →.&quot;,
+    &quot;skip&quot;: &quot;Skip → continues the adventure without recording a game win.&quot;
+  },
+  &quot;exported&quot;: {
+    &quot;chapter&quot;: 8,
+    &quot;id&quot;: &quot;the_second_banquet&quot;,
+    &quot;title&quot;: &quot;Ch.8 · The Second Banquet&quot;,
+    &quot;status&quot;: &quot;not-connected&quot;,
+    &quot;kind&quot;: null,
+    &quot;source&quot;: &quot;Esther/data/act8_the_second_banquet.json&quot;
+  },
+  &quot;act&quot;: {
+    &quot;id&quot;: &quot;the_second_banquet&quot;,
+    &quot;name&quot;: &quot;Ch.8 · The Second Banquet&quot;,
+    &quot;file&quot;: &quot;act8_the_second_banquet.json&quot;,
+    &quot;scene&quot;: &quot;the_second_banquet&quot;,
+    &quot;foreground&quot;: &quot;fg_the_second_banquet&quot;,
+    &quot;assetFolder&quot;: &quot;act_08_the_second_banquet&quot;,
+    &quot;assetStem&quot;: &quot;esther_act8&quot;,
+    &quot;particle&quot;: &quot;dusk&quot;,
+    &quot;bg&quot;: &quot;radial-gradient(circle at 50% 30%, #241810, #060402 65%)&quot;,
+    &quot;sceneLayers&quot;: {
+      &quot;a_establish&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_08_the_second_banquet/a_establish/esther_act8_a_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_08_the_second_banquet/a_establish/esther_act8_a_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_08_the_second_banquet/a_establish/esther_act8_a_foreground.svg&quot;
+      },
+      &quot;b_core_action&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_08_the_second_banquet/b_core_action/esther_act8_b_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_08_the_second_banquet/b_core_action/esther_act8_b_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_08_the_second_banquet/b_core_action/esther_act8_b_foreground.svg&quot;
+      },
+      &quot;c_resolve&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_08_the_second_banquet/c_resolve/esther_act8_c_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_08_the_second_banquet/c_resolve/esther_act8_c_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_08_the_second_banquet/c_resolve/esther_act8_c_foreground.svg&quot;
+      }
+    },
+    &quot;materials&quot;: [
+      &quot;assets/materials/mosaic-chips.svg&quot;,
+      &quot;assets/materials/wood_dark-plank.svg&quot;
+    ],
+    &quot;svg&quot;: &quot;placeholder&quot;,
+    &quot;index&quot;: 7,
+    &quot;artFolder&quot;: &quot;assets/svg/act_08_the_second_banquet&quot;
+  }
+}</pre></details><article data-review="Esther:the_second_banquet:the_second_banquet_0"><header><h3>Page 1 · the_second_banquet_0</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_08_the_second_banquet/a_establish/esther_act8_a_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_08_the_second_banquet/a_establish/esther_act8_a_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_08_the_second_banquet/a_establish/esther_act8_a_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_08_the_second_banquet/a_establish/esther_act8_a_background.svg"></div><figcaption>background<br>assets/svg/act_08_the_second_banquet/a_establish/esther_act8_a_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_08_the_second_banquet/a_establish/esther_act8_a_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_08_the_second_banquet/a_establish/esther_act8_a_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_08_the_second_banquet/a_establish/esther_act8_a_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_08_the_second_banquet/a_establish/esther_act8_a_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Name the threat clearly at the decisive moment. <small>(fade)</small></p><p>Reference: Esther 1–10</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_second_banquet_0&quot;,
+  &quot;cite&quot;: &quot;Esther 1–10&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_second_banquet_0_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Name the threat clearly at the decisive moment.&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Esther:the_second_banquet:the_second_banquet_1"><header><h3>Page 2 · the_second_banquet_1</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_08_the_second_banquet/b_core_action/esther_act8_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_08_the_second_banquet/b_core_action/esther_act8_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_08_the_second_banquet/b_core_action/esther_act8_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_08_the_second_banquet/b_core_action/esther_act8_b_background.svg"></div><figcaption>background<br>assets/svg/act_08_the_second_banquet/b_core_action/esther_act8_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_08_the_second_banquet/b_core_action/esther_act8_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_08_the_second_banquet/b_core_action/esther_act8_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_08_the_second_banquet/b_core_action/esther_act8_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_08_the_second_banquet/b_core_action/esther_act8_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Will hidden identity become courageous advocacy at the right moment? — The Second Banquet is the next step in that question. <small>(fade)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_second_banquet_1&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_second_banquet_1_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Will hidden identity become courageous advocacy at the right moment? — The Second Banquet is the next step in that question.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Esther:the_second_banquet:the_second_banquet_2"><header><h3>Page 3 · the_second_banquet_2</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Reuses an earlier layer set in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_08_the_second_banquet/b_core_action/esther_act8_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_08_the_second_banquet/b_core_action/esther_act8_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_08_the_second_banquet/b_core_action/esther_act8_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_08_the_second_banquet/b_core_action/esther_act8_b_background.svg"></div><figcaption>background<br>assets/svg/act_08_the_second_banquet/b_core_action/esther_act8_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_08_the_second_banquet/b_core_action/esther_act8_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_08_the_second_banquet/b_core_action/esther_act8_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_08_the_second_banquet/b_core_action/esther_act8_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_08_the_second_banquet/b_core_action/esther_act8_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">god:</span> The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment. <small>(bounce)</small></p><p class="text"><span class="speaker">god:</span> THE WORD STANDS <small>(bounce)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_second_banquet_2&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_second_banquet_2_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    },
+    {
+      &quot;id&quot;: &quot;the_second_banquet_2_sfx&quot;,
+      &quot;type&quot;: &quot;sfx&quot;,
+      &quot;sfx&quot;: true,
+      &quot;text&quot;: &quot;THE WORD STANDS&quot;,
+      &quot;position&quot;: &quot;top-middle&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;sfx-impact&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 2
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Esther:the_second_banquet:the_second_banquet_3"><header><h3>Page 4 · the_second_banquet_3</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_08_the_second_banquet/c_resolve/esther_act8_c_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_08_the_second_banquet/c_resolve/esther_act8_c_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_08_the_second_banquet/c_resolve/esther_act8_c_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_08_the_second_banquet/c_resolve/esther_act8_c_background.svg"></div><figcaption>background<br>assets/svg/act_08_the_second_banquet/c_resolve/esther_act8_c_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_08_the_second_banquet/c_resolve/esther_act8_c_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_08_the_second_banquet/c_resolve/esther_act8_c_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_08_the_second_banquet/c_resolve/esther_act8_c_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_08_the_second_banquet/c_resolve/esther_act8_c_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite. <small>(fade)</small></p><p>Choice: Walk on with the lesson → The story keeps its shape and the player carries the reflection forward.</p><p>Choice: Rest here a moment → A pause does not change the outcome. It only lets the player breathe.</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_second_banquet_3&quot;,
+  &quot;choices&quot;: [
+    {
+      &quot;label&quot;: &quot;Walk on with the lesson&quot;,
+      &quot;note&quot;: &quot;The story keeps its shape and the player carries the reflection forward.&quot;
+    },
+    {
+      &quot;label&quot;: &quot;Rest here a moment&quot;,
+      &quot;note&quot;: &quot;A pause does not change the outcome. It only lets the player breathe.&quot;
+    }
+  ],
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_second_banquet_3_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><h2 id="ch9">9. Ch.9 · A New Decree</h2><p class="chapter">Chapter game: Send defensive orders before the deadline. · Manifest has no explicit game mapping; check runtime. Export audit: <strong>not-connected</strong> .</p><details><summary>Chapter extras / game plan</summary><pre>{
+  &quot;chapter&quot;: {
+    &quot;number&quot;: 9,
+    &quot;title&quot;: &quot;A New Decree&quot;,
+    &quot;game&quot;: &quot;Send defensive orders before the deadline.&quot;,
+    &quot;engine&quot;: &quot;match-it-up&quot;
+  },
+  &quot;planned&quot;: {
+    &quot;chapter&quot;: 9,
+    &quot;id&quot;: &quot;a_new_decree&quot;,
+    &quot;chapterTitle&quot;: &quot;A New Decree&quot;,
+    &quot;storyAction&quot;: &quot;Send defensive orders before the deadline.&quot;,
+    &quot;mechanic&quot;: &quot;order&quot;,
+    &quot;title&quot;: &quot;A New Decree — Sliding Puzzle adaptation&quot;,
+    &quot;rules&quot;: &quot;Slide illustrated tiles into the story order; allow an easy reset and step hint.&quot;,
+    &quot;source&quot;: &quot;https://github.com/he-is-talha/html-css-javascript-games/tree/main/37-Sliding-Puzzle-Game&quot;,
+    &quot;status&quot;: &quot;planned&quot;,
+    &quot;success&quot;: &quot;Show Well done! and Chapter complete! with comic SFX; show “You can continue the story.” then Continue →.&quot;,
+    &quot;skip&quot;: &quot;Skip → continues the adventure without recording a game win.&quot;
+  },
+  &quot;exported&quot;: {
+    &quot;chapter&quot;: 9,
+    &quot;id&quot;: &quot;a_new_decree&quot;,
+    &quot;title&quot;: &quot;Ch.9 · A New Decree&quot;,
+    &quot;status&quot;: &quot;not-connected&quot;,
+    &quot;kind&quot;: null,
+    &quot;source&quot;: &quot;Esther/data/act9_a_new_decree.json&quot;
+  },
+  &quot;act&quot;: {
+    &quot;id&quot;: &quot;a_new_decree&quot;,
+    &quot;name&quot;: &quot;Ch.9 · A New Decree&quot;,
+    &quot;file&quot;: &quot;act9_a_new_decree.json&quot;,
+    &quot;scene&quot;: &quot;a_new_decree&quot;,
+    &quot;foreground&quot;: &quot;fg_a_new_decree&quot;,
+    &quot;assetFolder&quot;: &quot;act_09_a_new_decree&quot;,
+    &quot;assetStem&quot;: &quot;esther_act9&quot;,
+    &quot;particle&quot;: &quot;ember&quot;,
+    &quot;bg&quot;: &quot;radial-gradient(circle at 50% 30%, #1a2a14, #060402 65%)&quot;,
+    &quot;sceneLayers&quot;: {
+      &quot;a_establish&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_09_a_new_decree/a_establish/esther_act9_a_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_09_a_new_decree/a_establish/esther_act9_a_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_09_a_new_decree/a_establish/esther_act9_a_foreground.svg&quot;
+      },
+      &quot;b_core_action&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_09_a_new_decree/b_core_action/esther_act9_b_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_09_a_new_decree/b_core_action/esther_act9_b_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_09_a_new_decree/b_core_action/esther_act9_b_foreground.svg&quot;
+      },
+      &quot;c_resolve&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_09_a_new_decree/c_resolve/esther_act9_c_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_09_a_new_decree/c_resolve/esther_act9_c_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_09_a_new_decree/c_resolve/esther_act9_c_foreground.svg&quot;
+      }
+    },
+    &quot;materials&quot;: [
+      &quot;assets/materials/mosaic-chips.svg&quot;,
+      &quot;assets/materials/hammered_gold-hammered.svg&quot;,
+      &quot;assets/materials/stone-flagstone.svg&quot;
+    ],
+    &quot;svg&quot;: &quot;placeholder&quot;,
+    &quot;index&quot;: 8,
+    &quot;artFolder&quot;: &quot;assets/svg/act_09_a_new_decree&quot;
+  }
+}</pre></details><article data-review="Esther:a_new_decree:a_new_decree_0"><header><h3>Page 1 · a_new_decree_0</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_09_a_new_decree/a_establish/esther_act9_a_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_09_a_new_decree/a_establish/esther_act9_a_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_09_a_new_decree/a_establish/esther_act9_a_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_09_a_new_decree/a_establish/esther_act9_a_background.svg"></div><figcaption>background<br>assets/svg/act_09_a_new_decree/a_establish/esther_act9_a_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_09_a_new_decree/a_establish/esther_act9_a_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_09_a_new_decree/a_establish/esther_act9_a_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_09_a_new_decree/a_establish/esther_act9_a_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_09_a_new_decree/a_establish/esther_act9_a_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Send defensive orders before the deadline. <small>(fade)</small></p><p>Reference: Esther 1–10</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;a_new_decree_0&quot;,
+  &quot;cite&quot;: &quot;Esther 1–10&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;a_new_decree_0_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Send defensive orders before the deadline.&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Esther:a_new_decree:a_new_decree_1"><header><h3>Page 2 · a_new_decree_1</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_09_a_new_decree/b_core_action/esther_act9_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_09_a_new_decree/b_core_action/esther_act9_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_09_a_new_decree/b_core_action/esther_act9_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_09_a_new_decree/b_core_action/esther_act9_b_background.svg"></div><figcaption>background<br>assets/svg/act_09_a_new_decree/b_core_action/esther_act9_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_09_a_new_decree/b_core_action/esther_act9_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_09_a_new_decree/b_core_action/esther_act9_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_09_a_new_decree/b_core_action/esther_act9_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_09_a_new_decree/b_core_action/esther_act9_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Will hidden identity become courageous advocacy at the right moment? — A New Decree is the next step in that question. <small>(fade)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;a_new_decree_1&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;a_new_decree_1_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Will hidden identity become courageous advocacy at the right moment? — A New Decree is the next step in that question.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Esther:a_new_decree:a_new_decree_2"><header><h3>Page 3 · a_new_decree_2</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Reuses an earlier layer set in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_09_a_new_decree/b_core_action/esther_act9_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_09_a_new_decree/b_core_action/esther_act9_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_09_a_new_decree/b_core_action/esther_act9_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_09_a_new_decree/b_core_action/esther_act9_b_background.svg"></div><figcaption>background<br>assets/svg/act_09_a_new_decree/b_core_action/esther_act9_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_09_a_new_decree/b_core_action/esther_act9_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_09_a_new_decree/b_core_action/esther_act9_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_09_a_new_decree/b_core_action/esther_act9_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_09_a_new_decree/b_core_action/esther_act9_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">god:</span> The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment. <small>(bounce)</small></p><p class="text"><span class="speaker">god:</span> THE WORD STANDS <small>(bounce)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;a_new_decree_2&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;a_new_decree_2_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    },
+    {
+      &quot;id&quot;: &quot;a_new_decree_2_sfx&quot;,
+      &quot;type&quot;: &quot;sfx&quot;,
+      &quot;sfx&quot;: true,
+      &quot;text&quot;: &quot;THE WORD STANDS&quot;,
+      &quot;position&quot;: &quot;top-middle&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;sfx-impact&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 2
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Esther:a_new_decree:a_new_decree_3"><header><h3>Page 4 · a_new_decree_3</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_09_a_new_decree/c_resolve/esther_act9_c_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_09_a_new_decree/c_resolve/esther_act9_c_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_09_a_new_decree/c_resolve/esther_act9_c_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_09_a_new_decree/c_resolve/esther_act9_c_background.svg"></div><figcaption>background<br>assets/svg/act_09_a_new_decree/c_resolve/esther_act9_c_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_09_a_new_decree/c_resolve/esther_act9_c_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_09_a_new_decree/c_resolve/esther_act9_c_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_09_a_new_decree/c_resolve/esther_act9_c_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_09_a_new_decree/c_resolve/esther_act9_c_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite. <small>(fade)</small></p><p>Choice: Walk on with the lesson → The story keeps its shape and the player carries the reflection forward.</p><p>Choice: Rest here a moment → A pause does not change the outcome. It only lets the player breathe.</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;a_new_decree_3&quot;,
+  &quot;choices&quot;: [
+    {
+      &quot;label&quot;: &quot;Walk on with the lesson&quot;,
+      &quot;note&quot;: &quot;The story keeps its shape and the player carries the reflection forward.&quot;
+    },
+    {
+      &quot;label&quot;: &quot;Rest here a moment&quot;,
+      &quot;note&quot;: &quot;A pause does not change the outcome. It only lets the player breathe.&quot;
+    }
+  ],
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;a_new_decree_3_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><h2 id="ch10">10. Ch.10 · Purim</h2><p class="chapter">Chapter game: Assemble gifts, food, and remembrance for every district. · Manifest has no explicit game mapping; check runtime. Export audit: <strong>not-connected</strong> .</p><details><summary>Chapter extras / game plan</summary><pre>{
+  &quot;chapter&quot;: {
+    &quot;number&quot;: 10,
+    &quot;title&quot;: &quot;Purim&quot;,
+    &quot;game&quot;: &quot;Assemble gifts, food, and remembrance for every district.&quot;,
+    &quot;engine&quot;: &quot;fit-pieces&quot;
+  },
+  &quot;planned&quot;: {
+    &quot;chapter&quot;: 10,
+    &quot;id&quot;: &quot;purim&quot;,
+    &quot;chapterTitle&quot;: &quot;Purim&quot;,
+    &quot;storyAction&quot;: &quot;Assemble gifts, food, and remembrance for every district.&quot;,
+    &quot;mechanic&quot;: &quot;packing&quot;,
+    &quot;title&quot;: &quot;Purim — Tetris adaptation&quot;,
+    &quot;rules&quot;: &quot;Rotate and place a small set of fixed pieces into an outline; no falling timer.&quot;,
+    &quot;source&quot;: &quot;https://github.com/he-is-talha/html-css-javascript-games/tree/main/20-Tetris-Game&quot;,
+    &quot;status&quot;: &quot;planned&quot;,
+    &quot;success&quot;: &quot;Show Well done! and Chapter complete! with comic SFX; show “You can continue the story.” then Continue →.&quot;,
+    &quot;skip&quot;: &quot;Skip → continues the adventure without recording a game win.&quot;
+  },
+  &quot;exported&quot;: {
+    &quot;chapter&quot;: 10,
+    &quot;id&quot;: &quot;purim&quot;,
+    &quot;title&quot;: &quot;Ch.10 · Purim&quot;,
+    &quot;status&quot;: &quot;not-connected&quot;,
+    &quot;kind&quot;: null,
+    &quot;source&quot;: &quot;Esther/data/act10_purim.json&quot;
+  },
+  &quot;act&quot;: {
+    &quot;id&quot;: &quot;purim&quot;,
+    &quot;name&quot;: &quot;Ch.10 · Purim&quot;,
+    &quot;file&quot;: &quot;act10_purim.json&quot;,
+    &quot;scene&quot;: &quot;purim&quot;,
+    &quot;foreground&quot;: &quot;fg_purim&quot;,
+    &quot;assetFolder&quot;: &quot;act_10_purim&quot;,
+    &quot;assetStem&quot;: &quot;esther_act10&quot;,
+    &quot;particle&quot;: &quot;dawn&quot;,
+    &quot;bg&quot;: &quot;radial-gradient(circle at 50% 30%, #2d1a0e, #060402 65%)&quot;,
+    &quot;sceneLayers&quot;: {
+      &quot;a_establish&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_10_purim/a_establish/esther_act10_a_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_10_purim/a_establish/esther_act10_a_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_10_purim/a_establish/esther_act10_a_foreground.svg&quot;
+      },
+      &quot;b_core_action&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_10_purim/b_core_action/esther_act10_b_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_10_purim/b_core_action/esther_act10_b_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_10_purim/b_core_action/esther_act10_b_foreground.svg&quot;
+      },
+      &quot;c_resolve&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_10_purim/c_resolve/esther_act10_c_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_10_purim/c_resolve/esther_act10_c_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_10_purim/c_resolve/esther_act10_c_foreground.svg&quot;
+      }
+    },
+    &quot;materials&quot;: [
+      &quot;assets/materials/stone-flagstone.svg&quot;,
+      &quot;assets/materials/wood_dark-plank.svg&quot;
+    ],
+    &quot;svg&quot;: &quot;placeholder&quot;,
+    &quot;index&quot;: 9,
+    &quot;artFolder&quot;: &quot;assets/svg/act_10_purim&quot;
+  }
+}</pre></details><article data-review="Esther:purim:purim_0"><header><h3>Page 1 · purim_0</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_10_purim/a_establish/esther_act10_a_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_10_purim/a_establish/esther_act10_a_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_10_purim/a_establish/esther_act10_a_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_10_purim/a_establish/esther_act10_a_background.svg"></div><figcaption>background<br>assets/svg/act_10_purim/a_establish/esther_act10_a_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_10_purim/a_establish/esther_act10_a_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_10_purim/a_establish/esther_act10_a_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_10_purim/a_establish/esther_act10_a_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_10_purim/a_establish/esther_act10_a_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Assemble gifts, food, and remembrance for every district. <small>(fade)</small></p><p>Reference: Esther 1–10</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;purim_0&quot;,
+  &quot;cite&quot;: &quot;Esther 1–10&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;purim_0_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Assemble gifts, food, and remembrance for every district.&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Esther:purim:purim_1"><header><h3>Page 2 · purim_1</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_10_purim/b_core_action/esther_act10_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_10_purim/b_core_action/esther_act10_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_10_purim/b_core_action/esther_act10_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_10_purim/b_core_action/esther_act10_b_background.svg"></div><figcaption>background<br>assets/svg/act_10_purim/b_core_action/esther_act10_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_10_purim/b_core_action/esther_act10_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_10_purim/b_core_action/esther_act10_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_10_purim/b_core_action/esther_act10_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_10_purim/b_core_action/esther_act10_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Will hidden identity become courageous advocacy at the right moment? — Purim is the next step in that question. <small>(fade)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;purim_1&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;purim_1_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Will hidden identity become courageous advocacy at the right moment? — Purim is the next step in that question.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Esther:purim:purim_2"><header><h3>Page 3 · purim_2</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Reuses an earlier layer set in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_10_purim/b_core_action/esther_act10_b_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_10_purim/b_core_action/esther_act10_b_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_10_purim/b_core_action/esther_act10_b_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_10_purim/b_core_action/esther_act10_b_background.svg"></div><figcaption>background<br>assets/svg/act_10_purim/b_core_action/esther_act10_b_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_10_purim/b_core_action/esther_act10_b_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_10_purim/b_core_action/esther_act10_b_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_10_purim/b_core_action/esther_act10_b_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_10_purim/b_core_action/esther_act10_b_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">god:</span> The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment. <small>(bounce)</small></p><p class="text"><span class="speaker">god:</span> THE WORD STANDS <small>(bounce)</small></p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;purim_2&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;purim_2_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The story does not turn on a hero&#39;s strength. It turns on the choice made in the ordinary moment.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    },
+    {
+      &quot;id&quot;: &quot;purim_2_sfx&quot;,
+      &quot;type&quot;: &quot;sfx&quot;,
+      &quot;sfx&quot;: true,
+      &quot;text&quot;: &quot;THE WORD STANDS&quot;,
+      &quot;position&quot;: &quot;top-middle&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;bounce&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;sfx-impact&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 2
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Esther:purim:purim_3"><header><h3>Page 4 · purim_3</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · No SVG motion markup detected; runtime effects may still apply.</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_10_purim/c_resolve/esther_act10_c_background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_10_purim/c_resolve/esther_act10_c_middle_ground.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_10_purim/c_resolve/esther_act10_c_foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_10_purim/c_resolve/esther_act10_c_background.svg"></div><figcaption>background<br>assets/svg/act_10_purim/c_resolve/esther_act10_c_background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_10_purim/c_resolve/esther_act10_c_middle_ground.svg"></div><figcaption>middleGround<br>assets/svg/act_10_purim/c_resolve/esther_act10_c_middle_ground.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_10_purim/c_resolve/esther_act10_c_foreground.svg"></div><figcaption>foreground<br>assets/svg/act_10_purim/c_resolve/esther_act10_c_foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite. <small>(fade)</small></p><p>Choice: Walk on with the lesson → The story keeps its shape and the player carries the reflection forward.</p><p>Choice: Rest here a moment → A pause does not change the outcome. It only lets the player breathe.</p><p><strong>Read aloud:</strong> Not assigned</p><p><strong>Sound effects:</strong> <span class="warn">None assigned</span></p><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;purim_3&quot;,
+  &quot;choices&quot;: [
+    {
+      &quot;label&quot;: &quot;Walk on with the lesson&quot;,
+      &quot;note&quot;: &quot;The story keeps its shape and the player carries the reflection forward.&quot;
+    },
+    {
+      &quot;label&quot;: &quot;Rest here a moment&quot;,
+      &quot;note&quot;: &quot;A pause does not change the outcome. It only lets the player breathe.&quot;
+    }
+  ],
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;purim_3_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ]
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article></main><script>document.querySelectorAll('[data-review]').forEach(el=>{const key='bible-qa:'+el.dataset.review,s=el.querySelector('select'),t=el.querySelector('textarea');try{const v=JSON.parse(localStorage.getItem(key)||'null');if(v){s.value=v.status;t.value=v.notes}}catch{};for(const field of [s,t])field.addEventListener('input',()=>{try{localStorage.setItem(key,JSON.stringify({status:s.value,notes:t.value}))}catch{}})});document.querySelector('#exportNotes').addEventListener('click',()=>{const reviews=[...document.querySelectorAll('[data-review]')].map(el=>({page:el.dataset.review,status:el.querySelector('select').value,notes:el.querySelector('textarea').value})).filter(r=>r.status!=='Not reviewed'||r.notes);const url=URL.createObjectURL(new Blob([JSON.stringify(reviews,null,2)],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download='story-review-notes.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)})</script></html>
