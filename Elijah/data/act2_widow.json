@@ -318,5 +318,37 @@
   },
   "materials": [
     "assets/materials/desert_sand-dunes.svg"
-  ]
+  ],
+  "completionGame": {
+    "version": 1,
+    "mode": "picture",
+    "chapterTitle": "The Widow of Zarephath",
+    "plannedMechanic": "faith-crafting",
+    "scenes": [
+      {
+        "art": [
+          "assets/svg/act_02_widow/a_establish/elijah_act2_a_background.svg",
+          "assets/svg/act_02_widow/a_establish/elijah_act2_a_middle_ground.svg",
+          "assets/svg/act_02_widow/a_establish/elijah_act2_a_foreground.svg"
+        ],
+        "caption": "Go at once to Zarephath in Sidon. I have directed a widow there to provide for you."
+      },
+      {
+        "art": [
+          "assets/svg/act_02_widow/b_core_action/elijah_act2_b_background.svg",
+          "assets/svg/act_02_widow/b_core_action/elijah_act2_b_middle_ground.svg",
+          "assets/svg/act_02_widow/b_core_action/elijah_act2_b_foreground.svg"
+        ],
+        "caption": "Do not be afraid. The LORD says the flour will not run out and the oil will not fail until rain returns to the land."
+      },
+      {
+        "art": [
+          "assets/svg/act_02_widow/c_resolve/elijah_act2_c_background.svg",
+          "assets/svg/act_02_widow/c_resolve/elijah_act2_c_middle_ground.svg",
+          "assets/svg/act_02_widow/c_resolve/elijah_act2_c_foreground.svg"
+        ],
+        "caption": "Now I know that you are a man of God and that the word of the LORD from your mouth is true."
+      }
+    ]
+  }
 }

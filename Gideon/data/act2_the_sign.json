@@ -389,5 +389,37 @@
     "assets/materials/rock_surface-hewn.svg",
     "assets/materials/clay_jar-stretcher.svg",
     "assets/materials/torch_flame-flames.svg"
-  ]
+  ],
+  "completionGame": {
+    "version": 1,
+    "mode": "sequence",
+    "chapterTitle": "Ch.2 · The Sign",
+    "plannedMechanic": "sequence",
+    "scenes": [
+      {
+        "art": [
+          "assets/svg/act_02_the_sign/a_establish/gideon_act2_a_background.svg",
+          "assets/svg/act_02_the_sign/a_establish/gideon_act2_a_middle_ground.svg",
+          "assets/svg/act_02_the_sign/a_establish/gideon_act2_a_foreground.svg"
+        ],
+        "caption": "Gideon asks for a sign: let me know that You will save Israel by my hand."
+      },
+      {
+        "art": [
+          "assets/svg/act_02_the_sign/b_core_action/gideon_act2_b_background.svg",
+          "assets/svg/act_02_the_sign/b_core_action/gideon_act2_b_middle_ground.svg",
+          "assets/svg/act_02_the_sign/b_core_action/gideon_act2_b_foreground.svg"
+        ],
+        "caption": "Alas, O Lord God! I have seen the Angel of the Lord face to face."
+      },
+      {
+        "art": [
+          "assets/svg/act_02_the_sign/c_resolve/gideon_act2_c_background.svg",
+          "assets/svg/act_02_the_sign/c_resolve/gideon_act2_c_middle_ground.svg",
+          "assets/svg/act_02_the_sign/c_resolve/gideon_act2_c_foreground.svg"
+        ],
+        "caption": "The sign settles. The fire was not Gideon's doing. What remains is trust, not a rewrite."
+      }
+    ]
+  }
 }

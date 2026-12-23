@@ -173,5 +173,37 @@
   "materials": [
     "assets/materials/wood_oak-planks3.svg",
     "assets/materials/water_still-eddies.svg"
-  ]
+  ],
+  "completionGame": {
+    "version": 1,
+    "mode": "sequence",
+    "chapterTitle": "Ch.1 · The Journey to Shiloh",
+    "plannedMechanic": "route",
+    "scenes": [
+      {
+        "art": [
+          "assets/svg/act_01_the_journey_to_shiloh/a_establish/hannah_act1_a_background.svg",
+          "assets/svg/act_01_the_journey_to_shiloh/a_establish/hannah_act1_a_middle_ground.svg",
+          "assets/svg/act_01_the_journey_to_shiloh/a_establish/hannah_act1_a_foreground.svg"
+        ],
+        "caption": "Gather the household for the annual worship journey."
+      },
+      {
+        "art": [
+          "assets/svg/act_01_the_journey_to_shiloh/b_core_action/hannah_act1_b_background.svg",
+          "assets/svg/act_01_the_journey_to_shiloh/b_core_action/hannah_act1_b_middle_ground.svg",
+          "assets/svg/act_01_the_journey_to_shiloh/b_core_action/hannah_act1_b_foreground.svg"
+        ],
+        "caption": "Can longing be voiced honestly and a cherished gift released faithfully? — The Journey to Shiloh is the next step in that question."
+      },
+      {
+        "art": [
+          "assets/svg/act_01_the_journey_to_shiloh/c_resolve/hannah_act1_c_background.svg",
+          "assets/svg/act_01_the_journey_to_shiloh/c_resolve/hannah_act1_c_middle_ground.svg",
+          "assets/svg/act_01_the_journey_to_shiloh/c_resolve/hannah_act1_c_foreground.svg"
+        ],
+        "caption": "The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite."
+      }
+    ]
+  }
 }

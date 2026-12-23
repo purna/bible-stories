@@ -398,5 +398,37 @@
   },
   "materials": [
     "assets/materials/stone-flagstone.svg"
-  ]
+  ],
+  "completionGame": {
+    "version": 1,
+    "mode": "sequence",
+    "chapterTitle": "Mount Carmel",
+    "plannedMechanic": "sequence",
+    "scenes": [
+      {
+        "art": [
+          "assets/svg/act_03_carmel/a_establish/elijah_act3_a_background.svg",
+          "assets/svg/act_03_carmel/a_establish/elijah_act3_a_middle_ground.svg",
+          "assets/svg/act_03_carmel/a_establish/elijah_act3_a_foreground.svg"
+        ],
+        "caption": "After a long drought, the LORD told Elijah to show himself to Ahab. The time had come to announce that rain would return."
+      },
+      {
+        "art": [
+          "assets/svg/act_03_carmel/b_core_action/elijah_act3_b_background.svg",
+          "assets/svg/act_03_carmel/b_core_action/elijah_act3_b_middle_ground.svg",
+          "assets/svg/act_03_carmel/b_core_action/elijah_act3_b_foreground.svg"
+        ],
+        "caption": "Cry louder! Perhaps your god is busy, travelling, or asleep and needs to be awakened."
+      },
+      {
+        "art": [
+          "assets/svg/act_03_carmel/c_resolve/elijah_act3_c_background.svg",
+          "assets/svg/act_03_carmel/c_resolve/elijah_act3_c_middle_ground.svg",
+          "assets/svg/act_03_carmel/c_resolve/elijah_act3_c_foreground.svg"
+        ],
+        "caption": "A small cloud appeared. The sky grew dark, the wind rose, and soon the land was filled with rain."
+      }
+    ]
+  }
 }

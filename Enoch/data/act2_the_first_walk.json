@@ -7,13 +7,13 @@
   "lines": [
     {
       "id": "the_first_walk_0",
-      "cite": "Genesis 5; Hebrews 11:5; Jude 14–15",
+      "cite": "Genesis 5:22–24",
       "items": [
         {
           "id": "the_first_walk_0_text",
           "type": "text",
           "sfx": false,
-          "text": "Choose a daily route that serves neighbours.",
+          "text": "The Bible describes Enoch as someone who walked with God. That means his relationship with God shaped his life.",
           "position": "middle-left",
           "margin": "M",
           "delay": 800,
@@ -31,7 +31,14 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_02_the_first_walk/page_01/background.svg",
+        "middleGround": "assets/svg/act_02_the_first_walk/page_01/middleGround.svg",
+        "foreground": "assets/svg/act_02_the_first_walk/page_01/foreground.svg"
+      },
+      "readAloud": true,
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3"
     },
     {
       "id": "the_first_walk_1",
@@ -40,8 +47,8 @@
           "id": "the_first_walk_1_text",
           "type": "text",
           "sfx": false,
-          "text": "What does it mean to walk faithfully across an ordinary lifetime? — The First Walk is the next step in that question.",
-          "position": "center",
+          "text": "The letter to the Hebrews tells us that Enoch pleased God. His life is an example of faith.",
+          "position": "middle-left",
           "margin": "M",
           "delay": 800,
           "visibleDuration": 0,
@@ -54,11 +61,19 @@
           "font": "default",
           "fontSize": 0,
           "speaker": "narrator",
-          "align": "center",
+          "align": "left",
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_02_the_first_walk/page_02/background.svg",
+        "middleGround": "assets/svg/act_02_the_first_walk/page_02/middleGround.svg",
+        "foreground": "assets/svg/act_02_the_first_walk/page_02/foreground.svg"
+      },
+      "cite": "Hebrews 11:5",
+      "readAloud": true,
+      "audioSfx": "../shared/audio/noah/sfx/animal_march.mp3"
     },
     {
       "id": "the_first_walk_2",
@@ -67,67 +82,8 @@
           "id": "the_first_walk_2_text",
           "type": "text",
           "sfx": false,
-          "text": "The story does not turn on a hero's strength. It turns on the choice made in the ordinary moment.",
-          "position": "center",
-          "margin": "M",
-          "delay": 800,
-          "visibleDuration": 0,
-          "entryFx": "bounce",
-          "exitFx": "fade",
-          "style": "comic",
-          "bold": false,
-          "italic": false,
-          "rotation": 0,
-          "font": "default",
-          "fontSize": 0,
-          "speaker": "god",
-          "align": "center",
-          "width": "1/2",
-          "zIndex": 1
-        },
-        {
-          "id": "the_first_walk_2_sfx",
-          "type": "sfx",
-          "sfx": true,
-          "text": "THE WORD STANDS",
-          "position": "top-middle",
-          "margin": "M",
-          "delay": 800,
-          "visibleDuration": 0,
-          "entryFx": "bounce",
-          "exitFx": "fade",
-          "style": "sfx-impact",
-          "bold": false,
-          "italic": false,
-          "rotation": 0,
-          "font": "default",
-          "fontSize": 0,
-          "speaker": "god",
-          "align": "center",
-          "width": "1/2",
-          "zIndex": 2
-        }
-      ]
-    },
-    {
-      "id": "the_first_walk_3",
-      "choices": [
-        {
-          "label": "Walk on with the lesson",
-          "note": "The story keeps its shape and the player carries the reflection forward."
-        },
-        {
-          "label": "Rest here a moment",
-          "note": "A pause does not change the outcome. It only lets the player breathe."
-        }
-      ],
-      "items": [
-        {
-          "id": "the_first_walk_3_text",
-          "type": "text",
-          "sfx": false,
-          "text": "The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite.",
-          "position": "center",
+          "text": "Faith means trusting that God is real and that seeking him matters.",
+          "position": "middle-left",
           "margin": "M",
           "delay": 800,
           "visibleDuration": 0,
@@ -140,11 +96,54 @@
           "font": "default",
           "fontSize": 0,
           "speaker": "narrator",
-          "align": "center",
+          "align": "left",
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_02_the_first_walk/page_03/background.svg",
+        "middleGround": "assets/svg/act_02_the_first_walk/page_03/middleGround.svg",
+        "foreground": "assets/svg/act_02_the_first_walk/page_03/foreground.svg"
+      },
+      "cite": "Hebrews 11:6",
+      "readAloud": true,
+      "audioSfx": "../shared/audio/jonah/sfx/sea_waves.mp3"
+    },
+    {
+      "id": "the_first_walk_3",
+      "items": [
+        {
+          "id": "the_first_walk_3_text",
+          "type": "text",
+          "sfx": false,
+          "text": "We are not told what Enoch did on particular days. Imagine what kindness and trust might look like in an ordinary day.",
+          "position": "middle-left",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "fade",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "narrator",
+          "align": "left",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_02_the_first_walk/page_04/background.svg",
+        "middleGround": "assets/svg/act_02_the_first_walk/page_04/middleGround.svg",
+        "foreground": "assets/svg/act_02_the_first_walk/page_04/foreground.svg"
+      },
+      "cite": "Genesis 5:22",
+      "readAloud": true,
+      "audioSfx": "../shared/audio/transitions/bell_chime_02.webm"
     }
   ],
   "scene": "the_first_walk",
@@ -174,5 +173,37 @@
     "assets/materials/grass-tufts.svg",
     "assets/materials/stone-flagstone.svg",
     "assets/materials/leaves-canopy.svg"
-  ]
+  ],
+  "completionGame": {
+    "version": 1,
+    "mode": "picture",
+    "chapterTitle": "Ch.2 · The First Walk",
+    "plannedMechanic": "faith-crafting",
+    "scenes": [
+      {
+        "art": [
+          "assets/svg/act_02_the_first_walk/page_01/background.svg",
+          "assets/svg/act_02_the_first_walk/page_01/middleGround.svg",
+          "assets/svg/act_02_the_first_walk/page_01/foreground.svg"
+        ],
+        "caption": "The Bible describes Enoch as someone who walked with God. That means his relationship with God shaped his life."
+      },
+      {
+        "art": [
+          "assets/svg/act_02_the_first_walk/page_02/background.svg",
+          "assets/svg/act_02_the_first_walk/page_02/middleGround.svg",
+          "assets/svg/act_02_the_first_walk/page_02/foreground.svg"
+        ],
+        "caption": "The letter to the Hebrews tells us that Enoch pleased God. His life is an example of faith."
+      },
+      {
+        "art": [
+          "assets/svg/act_02_the_first_walk/page_04/background.svg",
+          "assets/svg/act_02_the_first_walk/page_04/middleGround.svg",
+          "assets/svg/act_02_the_first_walk/page_04/foreground.svg"
+        ],
+        "caption": "We are not told what Enoch did on particular days. Imagine what kindness and trust might look like in an ordinary day."
+      }
+    ]
+  }
 }

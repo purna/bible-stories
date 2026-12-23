@@ -172,5 +172,37 @@
   },
   "materials": [
     "assets/materials/stone-flagstone.svg"
-  ]
+  ],
+  "completionGame": {
+    "version": 1,
+    "mode": "sequence",
+    "chapterTitle": "Ch.3 · At the Temple Gate",
+    "plannedMechanic": "route",
+    "scenes": [
+      {
+        "art": [
+          "assets/svg/act_03_at_the_temple_gate/a_establish/jeremiah_act3_a_background.svg",
+          "assets/svg/act_03_at_the_temple_gate/a_establish/jeremiah_act3_a_middle_ground.svg",
+          "assets/svg/act_03_at_the_temple_gate/a_establish/jeremiah_act3_a_foreground.svg"
+        ],
+        "caption": "Separate ritual confidence from justice."
+      },
+      {
+        "art": [
+          "assets/svg/act_03_at_the_temple_gate/b_core_action/jeremiah_act3_b_background.svg",
+          "assets/svg/act_03_at_the_temple_gate/b_core_action/jeremiah_act3_b_middle_ground.svg",
+          "assets/svg/act_03_at_the_temple_gate/b_core_action/jeremiah_act3_b_foreground.svg"
+        ],
+        "caption": "Can truth be spoken and hope planted while a city collapses? — At the Temple Gate is the next step in that question."
+      },
+      {
+        "art": [
+          "assets/svg/act_03_at_the_temple_gate/c_resolve/jeremiah_act3_c_background.svg",
+          "assets/svg/act_03_at_the_temple_gate/c_resolve/jeremiah_act3_c_middle_ground.svg",
+          "assets/svg/act_03_at_the_temple_gate/c_resolve/jeremiah_act3_c_foreground.svg"
+        ],
+        "caption": "The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite."
+      }
+    ]
+  }
 }

@@ -172,5 +172,37 @@
   },
   "materials": [
     "assets/materials/stone-flagstone.svg"
-  ]
+  ],
+  "completionGame": {
+    "version": 1,
+    "mode": "sequence",
+    "chapterTitle": "Ch.6 · A King Demanded",
+    "plannedMechanic": "crossing",
+    "scenes": [
+      {
+        "art": [
+          "assets/svg/act_06_a_king_demanded/a_establish/samuel_act6_a_background.svg",
+          "assets/svg/act_06_a_king_demanded/a_establish/samuel_act6_a_middle_ground.svg",
+          "assets/svg/act_06_a_king_demanded/a_establish/samuel_act6_a_foreground.svg"
+        ],
+        "caption": "Hear the elders and explain the tradeoffs."
+      },
+      {
+        "art": [
+          "assets/svg/act_06_a_king_demanded/b_core_action/samuel_act6_b_background.svg",
+          "assets/svg/act_06_a_king_demanded/b_core_action/samuel_act6_b_middle_ground.svg",
+          "assets/svg/act_06_a_king_demanded/b_core_action/samuel_act6_b_foreground.svg"
+        ],
+        "caption": "Will a listener speak truth when people demand the wrong kind of power? — A King Demanded is the next step in that question."
+      },
+      {
+        "art": [
+          "assets/svg/act_06_a_king_demanded/c_resolve/samuel_act6_c_background.svg",
+          "assets/svg/act_06_a_king_demanded/c_resolve/samuel_act6_c_middle_ground.svg",
+          "assets/svg/act_06_a_king_demanded/c_resolve/samuel_act6_c_foreground.svg"
+        ],
+        "caption": "The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite."
+      }
+    ]
+  }
 }

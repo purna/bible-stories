@@ -7,13 +7,13 @@
   "lines": [
     {
       "id": "walking_with_god_0",
-      "cite": "Genesis 5; Hebrews 11:5; Jude 14–15",
+      "cite": "Genesis 5:22–24",
       "items": [
         {
           "id": "walking_with_god_0_text",
           "type": "text",
           "sfx": false,
-          "text": "Follow a quiet path as the landscape changes.",
+          "text": "Enoch continued to live in faith. The family record says he lived for three hundred and sixty-five years.",
           "position": "middle-left",
           "margin": "M",
           "delay": 800,
@@ -31,7 +31,14 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_06_walking_with_god/page_01/background.svg",
+        "middleGround": "assets/svg/act_06_walking_with_god/page_01/middleGround.svg",
+        "foreground": "assets/svg/act_06_walking_with_god/page_01/foreground.svg"
+      },
+      "readAloud": true,
+      "audioSfx": "../shared/audio/noah/sfx/animal_march.mp3"
     },
     {
       "id": "walking_with_god_1",
@@ -40,8 +47,8 @@
           "id": "walking_with_god_1_text",
           "type": "text",
           "sfx": false,
-          "text": "What does it mean to walk faithfully across an ordinary lifetime? — Walking with God is the next step in that question.",
-          "position": "center",
+          "text": "Enoch’s faith pleased God. The letter to the Hebrews remembers him for that.",
+          "position": "middle-left",
           "margin": "M",
           "delay": 800,
           "visibleDuration": 0,
@@ -54,11 +61,19 @@
           "font": "default",
           "fontSize": 0,
           "speaker": "narrator",
-          "align": "center",
+          "align": "left",
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_06_walking_with_god/page_02/background.svg",
+        "middleGround": "assets/svg/act_06_walking_with_god/page_02/middleGround.svg",
+        "foreground": "assets/svg/act_06_walking_with_god/page_02/foreground.svg"
+      },
+      "cite": "Hebrews 11:5",
+      "readAloud": true,
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3"
     },
     {
       "id": "walking_with_god_2",
@@ -67,67 +82,8 @@
           "id": "walking_with_god_2_text",
           "type": "text",
           "sfx": false,
-          "text": "The story does not turn on a hero's strength. It turns on the choice made in the ordinary moment.",
-          "position": "center",
-          "margin": "M",
-          "delay": 800,
-          "visibleDuration": 0,
-          "entryFx": "bounce",
-          "exitFx": "fade",
-          "style": "comic",
-          "bold": false,
-          "italic": false,
-          "rotation": 0,
-          "font": "default",
-          "fontSize": 0,
-          "speaker": "god",
-          "align": "center",
-          "width": "1/2",
-          "zIndex": 1
-        },
-        {
-          "id": "walking_with_god_2_sfx",
-          "type": "sfx",
-          "sfx": true,
-          "text": "THE WORD STANDS",
-          "position": "top-middle",
-          "margin": "M",
-          "delay": 800,
-          "visibleDuration": 0,
-          "entryFx": "bounce",
-          "exitFx": "fade",
-          "style": "sfx-impact",
-          "bold": false,
-          "italic": false,
-          "rotation": 0,
-          "font": "default",
-          "fontSize": 0,
-          "speaker": "god",
-          "align": "center",
-          "width": "1/2",
-          "zIndex": 2
-        }
-      ]
-    },
-    {
-      "id": "walking_with_god_3",
-      "choices": [
-        {
-          "label": "Walk on with the lesson",
-          "note": "The story keeps its shape and the player carries the reflection forward."
-        },
-        {
-          "label": "Rest here a moment",
-          "note": "A pause does not change the outcome. It only lets the player breathe."
-        }
-      ],
-      "items": [
-        {
-          "id": "walking_with_god_3_text",
-          "type": "text",
-          "sfx": false,
-          "text": "The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite.",
-          "position": "center",
+          "text": "Faith is more than knowing facts about God. It means trusting him and seeking him.",
+          "position": "middle-left",
           "margin": "M",
           "delay": 800,
           "visibleDuration": 0,
@@ -140,11 +96,54 @@
           "font": "default",
           "fontSize": 0,
           "speaker": "narrator",
-          "align": "center",
+          "align": "left",
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_06_walking_with_god/page_03/background.svg",
+        "middleGround": "assets/svg/act_06_walking_with_god/page_03/middleGround.svg",
+        "foreground": "assets/svg/act_06_walking_with_god/page_03/foreground.svg"
+      },
+      "cite": "Hebrews 11:6",
+      "readAloud": true,
+      "audioSfx": "../shared/audio/jonah/sfx/sea_waves.mp3"
+    },
+    {
+      "id": "walking_with_god_3",
+      "items": [
+        {
+          "id": "walking_with_god_3_text",
+          "type": "text",
+          "sfx": false,
+          "text": "Then something happened to Enoch that made his story different from the other entries in the family record.",
+          "position": "middle-left",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "fade",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "narrator",
+          "align": "left",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_06_walking_with_god/page_04/background.svg",
+        "middleGround": "assets/svg/act_06_walking_with_god/page_04/middleGround.svg",
+        "foreground": "assets/svg/act_06_walking_with_god/page_04/foreground.svg"
+      },
+      "cite": "Genesis 5:24",
+      "readAloud": true,
+      "audioSfx": "../shared/audio/moses/sfx/wilderness_wind.mp3"
     }
   ],
   "scene": "walking_with_god",
@@ -174,5 +173,37 @@
     "assets/materials/wood_oak-planks3.svg",
     "assets/materials/water_still-eddies.svg",
     "assets/materials/leaves-canopy.svg"
-  ]
+  ],
+  "completionGame": {
+    "version": 1,
+    "mode": "picture",
+    "chapterTitle": "Ch.6 · Walking with God",
+    "plannedMechanic": "stack",
+    "scenes": [
+      {
+        "art": [
+          "assets/svg/act_06_walking_with_god/page_01/background.svg",
+          "assets/svg/act_06_walking_with_god/page_01/middleGround.svg",
+          "assets/svg/act_06_walking_with_god/page_01/foreground.svg"
+        ],
+        "caption": "Enoch continued to live in faith. The family record says he lived for three hundred and sixty-five years."
+      },
+      {
+        "art": [
+          "assets/svg/act_06_walking_with_god/page_02/background.svg",
+          "assets/svg/act_06_walking_with_god/page_02/middleGround.svg",
+          "assets/svg/act_06_walking_with_god/page_02/foreground.svg"
+        ],
+        "caption": "Enoch’s faith pleased God. The letter to the Hebrews remembers him for that."
+      },
+      {
+        "art": [
+          "assets/svg/act_06_walking_with_god/page_04/background.svg",
+          "assets/svg/act_06_walking_with_god/page_04/middleGround.svg",
+          "assets/svg/act_06_walking_with_god/page_04/foreground.svg"
+        ],
+        "caption": "Then something happened to Enoch that made his story different from the other entries in the family record."
+      }
+    ]
+  }
 }

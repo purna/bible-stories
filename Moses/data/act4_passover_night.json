@@ -7,13 +7,13 @@
   "lines": [
     {
       "id": "passover_night_0",
-      "cite": "Exodus; Numbers; Deuteronomy 31–34",
+      "cite": "Exodus 12:1–13",
       "items": [
         {
           "id": "passover_night_0_text",
           "type": "text",
           "sfx": false,
-          "text": "Prepare the meal and mark the doorway before departure.",
+          "text": "God instructed each Israelite household to prepare a lamb and place its blood on the sides and top of the doorway. This would be a sign for their protection.",
           "position": "middle-left",
           "margin": "M",
           "delay": 800,
@@ -31,7 +31,14 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act04_passover_night/page_01/background.svg",
+        "middleGround": "assets/svg/act04_passover_night/page_01/middleGround.svg",
+        "foreground": "assets/svg/act04_passover_night/page_01/foreground.svg"
+      },
+      "readAloud": true,
+      "audioSfx": "../shared/audio/noah/sfx/animal_march.mp3"
     },
     {
       "id": "passover_night_1",
@@ -40,8 +47,8 @@
           "id": "passover_night_1_text",
           "type": "text",
           "sfx": false,
-          "text": "Will a rescued people learn to trust the God who leads them through uncertainty? — Passover Night is the next step in that question.",
-          "position": "center",
+          "text": "The people ate their meal wearing their walking clothes, ready to leave quickly. They called this meal Passover.",
+          "position": "middle-left",
           "margin": "M",
           "delay": 800,
           "visibleDuration": 0,
@@ -54,11 +61,19 @@
           "font": "default",
           "fontSize": 0,
           "speaker": "narrator",
-          "align": "center",
+          "align": "left",
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "cite": "Exodus 12:8–11",
+      "sceneLayers": {
+        "background": "assets/svg/act04_passover_night/page_02/background.svg",
+        "middleGround": "assets/svg/act04_passover_night/page_02/middleGround.svg",
+        "foreground": "assets/svg/act04_passover_night/page_02/foreground.svg"
+      },
+      "readAloud": true,
+      "audioSfx": "../shared/audio/david/sfx/camp_fire.mp3"
     },
     {
       "id": "passover_night_2",
@@ -67,67 +82,8 @@
           "id": "passover_night_2_text",
           "type": "text",
           "sfx": false,
-          "text": "The story does not turn on a hero's strength. It turns on the choice made in the ordinary moment.",
-          "position": "center",
-          "margin": "M",
-          "delay": 800,
-          "visibleDuration": 0,
-          "entryFx": "bounce",
-          "exitFx": "fade",
-          "style": "comic",
-          "bold": false,
-          "italic": false,
-          "rotation": 0,
-          "font": "default",
-          "fontSize": 0,
-          "speaker": "god",
-          "align": "center",
-          "width": "1/2",
-          "zIndex": 1
-        },
-        {
-          "id": "passover_night_2_sfx",
-          "type": "sfx",
-          "sfx": true,
-          "text": "THE WORD STANDS",
-          "position": "top-middle",
-          "margin": "M",
-          "delay": 800,
-          "visibleDuration": 0,
-          "entryFx": "bounce",
-          "exitFx": "fade",
-          "style": "sfx-impact",
-          "bold": false,
-          "italic": false,
-          "rotation": 0,
-          "font": "default",
-          "fontSize": 0,
-          "speaker": "god",
-          "align": "center",
-          "width": "1/2",
-          "zIndex": 2
-        }
-      ]
-    },
-    {
-      "id": "passover_night_3",
-      "choices": [
-        {
-          "label": "Walk on with the lesson",
-          "note": "The story keeps its shape and the player carries the reflection forward."
-        },
-        {
-          "label": "Rest here a moment",
-          "note": "A pause does not change the outcome. It only lets the player breathe."
-        }
-      ],
-      "items": [
-        {
-          "id": "passover_night_3_text",
-          "type": "text",
-          "sfx": false,
-          "text": "The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite.",
-          "position": "center",
+          "text": "That night Egypt suffered a terrible loss: the firstborn died. Pharaoh sent for Moses and Aaron and told the Israelites to leave.",
+          "position": "middle-left",
           "margin": "M",
           "delay": 800,
           "visibleDuration": 0,
@@ -140,11 +96,54 @@
           "font": "default",
           "fontSize": 0,
           "speaker": "narrator",
-          "align": "center",
+          "align": "left",
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "cite": "Exodus 12:29–32",
+      "sceneLayers": {
+        "background": "assets/svg/act04_passover_night/page_03/background.svg",
+        "middleGround": "assets/svg/act04_passover_night/page_03/middleGround.svg",
+        "foreground": "assets/svg/act04_passover_night/page_03/foreground.svg"
+      },
+      "readAloud": true,
+      "audioSfx": "../shared/audio/moses/sfx/wilderness_wind.mp3"
+    },
+    {
+      "id": "passover_night_3",
+      "items": [
+        {
+          "id": "passover_night_3_text",
+          "type": "text",
+          "sfx": false,
+          "text": "The people hurried out of Egypt. They had no time to let their bread rise. God had freed them from slavery.",
+          "position": "middle-left",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "fade",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "narrator",
+          "align": "left",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ],
+      "cite": "Exodus 12:33–42",
+      "sceneLayers": {
+        "background": "assets/svg/act04_passover_night/page_04/background.svg",
+        "middleGround": "assets/svg/act04_passover_night/page_04/middleGround.svg",
+        "foreground": "assets/svg/act04_passover_night/page_04/foreground.svg"
+      },
+      "readAloud": true,
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3"
     }
   ],
   "scene": "passover_night",
@@ -173,5 +172,37 @@
   "materials": [
     "assets/materials/egypt_mud_brick-stretcher.svg",
     "assets/materials/stone_tablets-hewn.svg"
-  ]
+  ],
+  "completionGame": {
+    "version": 1,
+    "mode": "picture",
+    "chapterTitle": "Ch.4 · Passover Night",
+    "plannedMechanic": "stack",
+    "scenes": [
+      {
+        "art": [
+          "assets/svg/act04_passover_night/page_01/background.svg",
+          "assets/svg/act04_passover_night/page_01/middleGround.svg",
+          "assets/svg/act04_passover_night/page_01/foreground.svg"
+        ],
+        "caption": "God instructed each Israelite household to prepare a lamb and place its blood on the sides and top of the doorway. This would be a sign for their protection."
+      },
+      {
+        "art": [
+          "assets/svg/act04_passover_night/page_02/background.svg",
+          "assets/svg/act04_passover_night/page_02/middleGround.svg",
+          "assets/svg/act04_passover_night/page_02/foreground.svg"
+        ],
+        "caption": "The people ate their meal wearing their walking clothes, ready to leave quickly. They called this meal Passover."
+      },
+      {
+        "art": [
+          "assets/svg/act04_passover_night/page_04/background.svg",
+          "assets/svg/act04_passover_night/page_04/middleGround.svg",
+          "assets/svg/act04_passover_night/page_04/foreground.svg"
+        ],
+        "caption": "The people hurried out of Egypt. They had no time to let their bread rise. God had freed them from slavery."
+      }
+    ]
+  }
 }

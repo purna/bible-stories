@@ -1,0 +1,34 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+import crypto from 'node:crypto';
+const read=p=>JSON.parse(fs.readFileSync(p,'utf8'));
+let total=0;
+for(const [story,expected] of [['Abraham',40],['Abraham/Babel',20],['Enoch',28],['Moses',60]]){
+ const owner=story==='Abraham/Babel'?'Abraham':story, cache=new Set(read(owner+'/precache-manifest.json').urls),unique=new Set(),hashes=new Set();
+ const manifest=read(story+'/data/manifest.json');
+ let count=0;
+ for(const a of manifest.acts){
+  const act=read(story+'/data/'+a.file);
+  for(const line of act.lines){
+   assert.ok(line.cite,line.id+' missing cite');
+   assert.equal(line.readAloud,true);
+   assert.ok(line.items.some(i=>!i.sfx&&i.text&&i.entryFx));
+   assert.ok(fs.existsSync(path.resolve(story,line.audioSfx)));
+   assert.ok(cache.has(path.relative(owner,path.resolve(story,line.audioSfx))));
+   for(const layer of ['background','middleGround','foreground']){
+    const ref=line.sceneLayers[layer];assert.ok(ref&&!unique.has(ref),ref);unique.add(ref);
+    assert.ok(cache.has(path.relative(owner,path.resolve(story,ref))),ref);
+    const svg=fs.readFileSync(path.resolve(story,ref),'utf8');
+    assert.match(svg,/viewBox="0 0 1920 1080"/);
+    assert.match(svg,/aria-label="[^"]+"/);
+    const hash=crypto.createHash('sha256').update(svg.replace(/<title>.*?<\/title>/,'').replace(/aria-label="[^"]*"/,'')).digest('hex');
+    assert.ok(!hashes.has(hash),'Duplicate layer content: '+ref);hashes.add(hash);
+   }
+   count++;
+  }
+ }
+ assert.equal(count,expected);assert.equal(unique.size,count*3);total+=count;
+ console.log(story+': '+count+' referenced individual panels and '+unique.size+' cached SVGs');
+}
+console.log('Passed '+total+' page compositions, '+total*3+' layer links and shared sound references.');

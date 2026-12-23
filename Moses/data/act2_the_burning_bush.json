@@ -7,13 +7,13 @@
   "lines": [
     {
       "id": "the_burning_bush_0",
-      "cite": "Exodus; Numbers; Deuteronomy 31–34",
+      "cite": "Exodus 2:11–22",
       "items": [
         {
           "id": "the_burning_bush_0_text",
           "type": "text",
           "sfx": false,
-          "text": "Herd sheep, approach the fire, and answer the call.",
+          "text": "When Moses grew up, he saw an Egyptian mistreating an Israelite. Moses killed the Egyptian and later fled to Midian, where he started a new life.",
           "position": "middle-left",
           "margin": "M",
           "delay": 800,
@@ -31,7 +31,14 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act02_the_burning_bush/page_01/background.svg",
+        "middleGround": "assets/svg/act02_the_burning_bush/page_01/middleGround.svg",
+        "foreground": "assets/svg/act02_the_burning_bush/page_01/foreground.svg"
+      },
+      "readAloud": true,
+      "audioSfx": "../shared/audio/daniel/sfx/babylon_crowd.mp3"
     },
     {
       "id": "the_burning_bush_1",
@@ -40,8 +47,8 @@
           "id": "the_burning_bush_1_text",
           "type": "text",
           "sfx": false,
-          "text": "Will a rescued people learn to trust the God who leads them through uncertainty? — The Burning Bush is the next step in that question.",
-          "position": "center",
+          "text": "While looking after sheep, Moses saw a bush that was on fire but did not burn away. When he went closer, God called him by name.",
+          "position": "middle-left",
           "margin": "M",
           "delay": 800,
           "visibleDuration": 0,
@@ -54,11 +61,19 @@
           "font": "default",
           "fontSize": 0,
           "speaker": "narrator",
-          "align": "center",
+          "align": "left",
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "cite": "Exodus 3:1–4",
+      "sceneLayers": {
+        "background": "assets/svg/act02_the_burning_bush/page_02/background.svg",
+        "middleGround": "assets/svg/act02_the_burning_bush/page_02/middleGround.svg",
+        "foreground": "assets/svg/act02_the_burning_bush/page_02/foreground.svg"
+      },
+      "readAloud": true,
+      "audioSfx": "../shared/audio/david/sfx/camp_fire.mp3"
     },
     {
       "id": "the_burning_bush_2",
@@ -67,12 +82,12 @@
           "id": "the_burning_bush_2_text",
           "type": "text",
           "sfx": false,
-          "text": "The story does not turn on a hero's strength. It turns on the choice made in the ordinary moment.",
-          "position": "center",
+          "text": "Moses, I have seen how my people are suffering. I am sending you to Pharaoh to bring the Israelites out of Egypt.",
+          "position": "middle-left",
           "margin": "M",
           "delay": 800,
           "visibleDuration": 0,
-          "entryFx": "bounce",
+          "entryFx": "wave",
           "exitFx": "fade",
           "style": "comic",
           "bold": false,
@@ -81,53 +96,29 @@
           "font": "default",
           "fontSize": 0,
           "speaker": "god",
-          "align": "center",
+          "align": "left",
           "width": "1/2",
           "zIndex": 1
-        },
-        {
-          "id": "the_burning_bush_2_sfx",
-          "type": "sfx",
-          "sfx": true,
-          "text": "THE WORD STANDS",
-          "position": "top-middle",
-          "margin": "M",
-          "delay": 800,
-          "visibleDuration": 0,
-          "entryFx": "bounce",
-          "exitFx": "fade",
-          "style": "sfx-impact",
-          "bold": false,
-          "italic": false,
-          "rotation": 0,
-          "font": "default",
-          "fontSize": 0,
-          "speaker": "god",
-          "align": "center",
-          "width": "1/2",
-          "zIndex": 2
         }
-      ]
+      ],
+      "cite": "Exodus 3:5–10",
+      "sceneLayers": {
+        "background": "assets/svg/act02_the_burning_bush/page_03/background.svg",
+        "middleGround": "assets/svg/act02_the_burning_bush/page_03/middleGround.svg",
+        "foreground": "assets/svg/act02_the_burning_bush/page_03/foreground.svg"
+      },
+      "readAloud": true,
+      "audioSfx": "../shared/audio/transitions/bell_chime_02.webm"
     },
     {
       "id": "the_burning_bush_3",
-      "choices": [
-        {
-          "label": "Walk on with the lesson",
-          "note": "The story keeps its shape and the player carries the reflection forward."
-        },
-        {
-          "label": "Rest here a moment",
-          "note": "A pause does not change the outcome. It only lets the player breathe."
-        }
-      ],
       "items": [
         {
           "id": "the_burning_bush_3_text",
           "type": "text",
           "sfx": false,
-          "text": "The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite.",
-          "position": "center",
+          "text": "Moses was worried that he could not do the job. God promised to be with him and gave Aaron, his brother, a part in the work.",
+          "position": "middle-left",
           "margin": "M",
           "delay": 800,
           "visibleDuration": 0,
@@ -140,11 +131,19 @@
           "font": "default",
           "fontSize": 0,
           "speaker": "narrator",
-          "align": "center",
+          "align": "left",
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "cite": "Exodus 3:11–15; 4:10–17",
+      "sceneLayers": {
+        "background": "assets/svg/act02_the_burning_bush/page_04/background.svg",
+        "middleGround": "assets/svg/act02_the_burning_bush/page_04/middleGround.svg",
+        "foreground": "assets/svg/act02_the_burning_bush/page_04/foreground.svg"
+      },
+      "readAloud": true,
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3"
     }
   ],
   "scene": "the_burning_bush",
@@ -173,5 +172,37 @@
   "materials": [
     "assets/materials/nile_reeds-riverbank.svg",
     "assets/materials/desert_sand-dunes.svg"
-  ]
+  ],
+  "completionGame": {
+    "version": 1,
+    "mode": "memory",
+    "chapterTitle": "Ch.2 · The Burning Bush",
+    "plannedMechanic": "memory",
+    "scenes": [
+      {
+        "art": [
+          "assets/svg/act02_the_burning_bush/page_01/background.svg",
+          "assets/svg/act02_the_burning_bush/page_01/middleGround.svg",
+          "assets/svg/act02_the_burning_bush/page_01/foreground.svg"
+        ],
+        "caption": "When Moses grew up, he saw an Egyptian mistreating an Israelite. Moses killed the Egyptian and later fled to Midian, where he started a new life."
+      },
+      {
+        "art": [
+          "assets/svg/act02_the_burning_bush/page_02/background.svg",
+          "assets/svg/act02_the_burning_bush/page_02/middleGround.svg",
+          "assets/svg/act02_the_burning_bush/page_02/foreground.svg"
+        ],
+        "caption": "While looking after sheep, Moses saw a bush that was on fire but did not burn away. When he went closer, God called him by name."
+      },
+      {
+        "art": [
+          "assets/svg/act02_the_burning_bush/page_04/background.svg",
+          "assets/svg/act02_the_burning_bush/page_04/middleGround.svg",
+          "assets/svg/act02_the_burning_bush/page_04/foreground.svg"
+        ],
+        "caption": "Moses was worried that he could not do the job. God promised to be with him and gave Aaron, his brother, a part in the work."
+      }
+    ]
+  }
 }

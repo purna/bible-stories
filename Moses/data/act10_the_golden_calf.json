@@ -7,13 +7,13 @@
   "lines": [
     {
       "id": "the_golden_calf_0",
-      "cite": "Exodus; Numbers; Deuteronomy 31–34",
+      "cite": "Exodus 32:1–4",
       "items": [
         {
           "id": "the_golden_calf_0_text",
           "type": "text",
           "sfx": false,
-          "text": "Confront the idol and intercede for the people.",
+          "text": "While Moses was away, the people grew impatient. They asked Aaron to make something for them to worship. Aaron made a golden calf.",
           "position": "middle-left",
           "margin": "M",
           "delay": 800,
@@ -31,7 +31,14 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act10_the_golden_calf/page_01/background.svg",
+        "middleGround": "assets/svg/act10_the_golden_calf/page_01/middleGround.svg",
+        "foreground": "assets/svg/act10_the_golden_calf/page_01/foreground.svg"
+      },
+      "readAloud": true,
+      "audioSfx": "../shared/audio/daniel/sfx/babylon_crowd.mp3"
     },
     {
       "id": "the_golden_calf_1",
@@ -40,8 +47,8 @@
           "id": "the_golden_calf_1_text",
           "type": "text",
           "sfx": false,
-          "text": "Will a rescued people learn to trust the God who leads them through uncertainty? — The Golden Calf is the next step in that question.",
-          "position": "center",
+          "text": "The people held a celebration around the calf. They had broken their promise to worship God alone. God told Moses what had happened.",
+          "position": "middle-left",
           "margin": "M",
           "delay": 800,
           "visibleDuration": 0,
@@ -54,11 +61,19 @@
           "font": "default",
           "fontSize": 0,
           "speaker": "narrator",
-          "align": "center",
+          "align": "left",
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "cite": "Exodus 32:5–10",
+      "sceneLayers": {
+        "background": "assets/svg/act10_the_golden_calf/page_02/background.svg",
+        "middleGround": "assets/svg/act10_the_golden_calf/page_02/middleGround.svg",
+        "foreground": "assets/svg/act10_the_golden_calf/page_02/foreground.svg"
+      },
+      "readAloud": true,
+      "audioSfx": "../shared/audio/daniel/sfx/babylon_crowd.mp3"
     },
     {
       "id": "the_golden_calf_2",
@@ -67,67 +82,8 @@
           "id": "the_golden_calf_2_text",
           "type": "text",
           "sfx": false,
-          "text": "The story does not turn on a hero's strength. It turns on the choice made in the ordinary moment.",
-          "position": "center",
-          "margin": "M",
-          "delay": 800,
-          "visibleDuration": 0,
-          "entryFx": "bounce",
-          "exitFx": "fade",
-          "style": "comic",
-          "bold": false,
-          "italic": false,
-          "rotation": 0,
-          "font": "default",
-          "fontSize": 0,
-          "speaker": "god",
-          "align": "center",
-          "width": "1/2",
-          "zIndex": 1
-        },
-        {
-          "id": "the_golden_calf_2_sfx",
-          "type": "sfx",
-          "sfx": true,
-          "text": "THE WORD STANDS",
-          "position": "top-middle",
-          "margin": "M",
-          "delay": 800,
-          "visibleDuration": 0,
-          "entryFx": "bounce",
-          "exitFx": "fade",
-          "style": "sfx-impact",
-          "bold": false,
-          "italic": false,
-          "rotation": 0,
-          "font": "default",
-          "fontSize": 0,
-          "speaker": "god",
-          "align": "center",
-          "width": "1/2",
-          "zIndex": 2
-        }
-      ]
-    },
-    {
-      "id": "the_golden_calf_3",
-      "choices": [
-        {
-          "label": "Walk on with the lesson",
-          "note": "The story keeps its shape and the player carries the reflection forward."
-        },
-        {
-          "label": "Rest here a moment",
-          "note": "A pause does not change the outcome. It only lets the player breathe."
-        }
-      ],
-      "items": [
-        {
-          "id": "the_golden_calf_3_text",
-          "type": "text",
-          "sfx": false,
-          "text": "The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite.",
-          "position": "center",
+          "text": "Moses pleaded with God for the people. When he came down and saw the calf and the dancing, he broke the stone tablets in anger.",
+          "position": "middle-left",
           "margin": "M",
           "delay": 800,
           "visibleDuration": 0,
@@ -140,11 +96,54 @@
           "font": "default",
           "fontSize": 0,
           "speaker": "narrator",
-          "align": "center",
+          "align": "left",
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "cite": "Exodus 32:11–20",
+      "sceneLayers": {
+        "background": "assets/svg/act10_the_golden_calf/page_03/background.svg",
+        "middleGround": "assets/svg/act10_the_golden_calf/page_03/middleGround.svg",
+        "foreground": "assets/svg/act10_the_golden_calf/page_03/foreground.svg"
+      },
+      "readAloud": true,
+      "audioSfx": "../shared/audio/daniel/sfx/stone_footsteps.mp3"
+    },
+    {
+      "id": "the_golden_calf_3",
+      "items": [
+        {
+          "id": "the_golden_calf_3_text",
+          "type": "text",
+          "sfx": false,
+          "text": "Moses returned to God and asked for forgiveness for the people’s great wrongdoing. Their choices had serious consequences.",
+          "position": "middle-left",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "fade",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "narrator",
+          "align": "left",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ],
+      "cite": "Exodus 32:30–35",
+      "sceneLayers": {
+        "background": "assets/svg/act10_the_golden_calf/page_04/background.svg",
+        "middleGround": "assets/svg/act10_the_golden_calf/page_04/middleGround.svg",
+        "foreground": "assets/svg/act10_the_golden_calf/page_04/foreground.svg"
+      },
+      "readAloud": true,
+      "audioSfx": "../shared/audio/moses/sfx/wilderness_wind.mp3"
     }
   ],
   "scene": "the_golden_calf",
@@ -175,5 +174,37 @@
     "assets/materials/desert_sand-dunes.svg",
     "assets/materials/hammered_gold-hammered.svg",
     "assets/materials/stone_tablets-hewn.svg"
-  ]
+  ],
+  "completionGame": {
+    "version": 1,
+    "mode": "sequence",
+    "chapterTitle": "Ch.10 · The Golden Calf",
+    "plannedMechanic": "order",
+    "scenes": [
+      {
+        "art": [
+          "assets/svg/act10_the_golden_calf/page_01/background.svg",
+          "assets/svg/act10_the_golden_calf/page_01/middleGround.svg",
+          "assets/svg/act10_the_golden_calf/page_01/foreground.svg"
+        ],
+        "caption": "While Moses was away, the people grew impatient. They asked Aaron to make something for them to worship. Aaron made a golden calf."
+      },
+      {
+        "art": [
+          "assets/svg/act10_the_golden_calf/page_02/background.svg",
+          "assets/svg/act10_the_golden_calf/page_02/middleGround.svg",
+          "assets/svg/act10_the_golden_calf/page_02/foreground.svg"
+        ],
+        "caption": "The people held a celebration around the calf. They had broken their promise to worship God alone. God told Moses what had happened."
+      },
+      {
+        "art": [
+          "assets/svg/act10_the_golden_calf/page_04/background.svg",
+          "assets/svg/act10_the_golden_calf/page_04/middleGround.svg",
+          "assets/svg/act10_the_golden_calf/page_04/foreground.svg"
+        ],
+        "caption": "Moses returned to God and asked for forgiveness for the people’s great wrongdoing. Their choices had serious consequences."
+      }
+    ]
+  }
 }

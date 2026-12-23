@@ -7,13 +7,13 @@
   "lines": [
     {
       "id": "moses_final_words_0",
-      "cite": "Exodus; Numbers; Deuteronomy 31–34",
+      "cite": "Deuteronomy 1:1–5",
       "items": [
         {
           "id": "moses_final_words_0_text",
           "type": "text",
           "sfx": false,
-          "text": "Recall the journey and choose the covenant.",
+          "text": "Near the end of the journey, Moses gathered the Israelites on the other side of the Jordan River. He reminded them of everything God had done.",
           "position": "middle-left",
           "margin": "M",
           "delay": 800,
@@ -31,7 +31,14 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act14_moses_final_words/page_01/background.svg",
+        "middleGround": "assets/svg/act14_moses_final_words/page_01/middleGround.svg",
+        "foreground": "assets/svg/act14_moses_final_words/page_01/foreground.svg"
+      },
+      "readAloud": true,
+      "audioSfx": "../shared/audio/daniel/sfx/babylon_crowd.mp3"
     },
     {
       "id": "moses_final_words_1",
@@ -40,8 +47,8 @@
           "id": "moses_final_words_1_text",
           "type": "text",
           "sfx": false,
-          "text": "Will a rescued people learn to trust the God who leads them through uncertainty? — Moses' Final Words is the next step in that question.",
-          "position": "center",
+          "text": "Moses taught the people to love God with their whole lives and to teach his words to their children, at home and on their journeys.",
+          "position": "middle-left",
           "margin": "M",
           "delay": 800,
           "visibleDuration": 0,
@@ -54,11 +61,19 @@
           "font": "default",
           "fontSize": 0,
           "speaker": "narrator",
-          "align": "center",
+          "align": "left",
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "cite": "Deuteronomy 6:4–9",
+      "sceneLayers": {
+        "background": "assets/svg/act14_moses_final_words/page_02/background.svg",
+        "middleGround": "assets/svg/act14_moses_final_words/page_02/middleGround.svg",
+        "foreground": "assets/svg/act14_moses_final_words/page_02/foreground.svg"
+      },
+      "readAloud": true,
+      "audioSfx": "../shared/audio/transitions/bell_chime_02.webm"
     },
     {
       "id": "moses_final_words_2",
@@ -67,12 +82,12 @@
           "id": "moses_final_words_2_text",
           "type": "text",
           "sfx": false,
-          "text": "The story does not turn on a hero's strength. It turns on the choice made in the ordinary moment.",
-          "position": "center",
+          "text": "Choose life! Love the Lord your God, listen to him and hold firmly to him.",
+          "position": "middle-left",
           "margin": "M",
           "delay": 800,
           "visibleDuration": 0,
-          "entryFx": "bounce",
+          "entryFx": "wave",
           "exitFx": "fade",
           "style": "comic",
           "bold": false,
@@ -80,54 +95,30 @@
           "rotation": 0,
           "font": "default",
           "fontSize": 0,
-          "speaker": "god",
-          "align": "center",
+          "speaker": "moses",
+          "align": "left",
           "width": "1/2",
           "zIndex": 1
-        },
-        {
-          "id": "moses_final_words_2_sfx",
-          "type": "sfx",
-          "sfx": true,
-          "text": "THE WORD STANDS",
-          "position": "top-middle",
-          "margin": "M",
-          "delay": 800,
-          "visibleDuration": 0,
-          "entryFx": "bounce",
-          "exitFx": "fade",
-          "style": "sfx-impact",
-          "bold": false,
-          "italic": false,
-          "rotation": 0,
-          "font": "default",
-          "fontSize": 0,
-          "speaker": "god",
-          "align": "center",
-          "width": "1/2",
-          "zIndex": 2
         }
-      ]
+      ],
+      "cite": "Deuteronomy 30:11–20",
+      "sceneLayers": {
+        "background": "assets/svg/act14_moses_final_words/page_03/background.svg",
+        "middleGround": "assets/svg/act14_moses_final_words/page_03/middleGround.svg",
+        "foreground": "assets/svg/act14_moses_final_words/page_03/foreground.svg"
+      },
+      "readAloud": true,
+      "audioSfx": "../shared/audio/moses/sfx/wilderness_wind.mp3"
     },
     {
       "id": "moses_final_words_3",
-      "choices": [
-        {
-          "label": "Walk on with the lesson",
-          "note": "The story keeps its shape and the player carries the reflection forward."
-        },
-        {
-          "label": "Rest here a moment",
-          "note": "A pause does not change the outcome. It only lets the player breathe."
-        }
-      ],
       "items": [
         {
           "id": "moses_final_words_3_text",
           "type": "text",
           "sfx": false,
-          "text": "The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite.",
-          "position": "center",
+          "text": "Moses told the people that Joshua would lead them across the Jordan. He encouraged Joshua and the people to be strong and not afraid.",
+          "position": "middle-left",
           "margin": "M",
           "delay": 800,
           "visibleDuration": 0,
@@ -140,11 +131,19 @@
           "font": "default",
           "fontSize": 0,
           "speaker": "narrator",
-          "align": "center",
+          "align": "left",
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "cite": "Deuteronomy 31:1–8",
+      "sceneLayers": {
+        "background": "assets/svg/act14_moses_final_words/page_04/background.svg",
+        "middleGround": "assets/svg/act14_moses_final_words/page_04/middleGround.svg",
+        "foreground": "assets/svg/act14_moses_final_words/page_04/foreground.svg"
+      },
+      "readAloud": true,
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3"
     }
   ],
   "scene": "moses_final_words",
@@ -175,5 +174,37 @@
     "assets/materials/desert_sand-dunes.svg",
     "assets/materials/bulrush_basket-woven.svg",
     "assets/materials/stone_tablets-hewn.svg"
-  ]
+  ],
+  "completionGame": {
+    "version": 1,
+    "mode": "picture",
+    "chapterTitle": "Ch.14 · Moses' Final Words",
+    "plannedMechanic": "faith-crafting",
+    "scenes": [
+      {
+        "art": [
+          "assets/svg/act14_moses_final_words/page_01/background.svg",
+          "assets/svg/act14_moses_final_words/page_01/middleGround.svg",
+          "assets/svg/act14_moses_final_words/page_01/foreground.svg"
+        ],
+        "caption": "Near the end of the journey, Moses gathered the Israelites on the other side of the Jordan River. He reminded them of everything God had done."
+      },
+      {
+        "art": [
+          "assets/svg/act14_moses_final_words/page_02/background.svg",
+          "assets/svg/act14_moses_final_words/page_02/middleGround.svg",
+          "assets/svg/act14_moses_final_words/page_02/foreground.svg"
+        ],
+        "caption": "Moses taught the people to love God with their whole lives and to teach his words to their children, at home and on their journeys."
+      },
+      {
+        "art": [
+          "assets/svg/act14_moses_final_words/page_04/background.svg",
+          "assets/svg/act14_moses_final_words/page_04/middleGround.svg",
+          "assets/svg/act14_moses_final_words/page_04/foreground.svg"
+        ],
+        "caption": "Moses told the people that Joshua would lead them across the Jordan. He encouraged Joshua and the people to be strong and not afraid."
+      }
+    ]
+  }
 }

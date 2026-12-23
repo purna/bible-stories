@@ -383,5 +383,37 @@
     "assets/materials/stone-flagstone.svg",
     "assets/materials/fabric_weave-basket.svg",
     "assets/materials/water_still-eddies.svg"
-  ]
+  ],
+  "completionGame": {
+    "version": 1,
+    "mode": "sequence",
+    "chapterTitle": "The Furnace",
+    "plannedMechanic": "sequence",
+    "scenes": [
+      {
+        "art": [
+          "assets/svg/act_03_furnace/a_establish/daniel_act3_a_background.svg",
+          "assets/svg/act_03_furnace/a_establish/daniel_act3_a_middle_ground.svg",
+          "assets/svg/act_03_furnace/a_establish/daniel_act3_a_foreground.svg"
+        ],
+        "caption": "Years later, Nebuchadnezzar built a colossal golden statue on the plain of Dura."
+      },
+      {
+        "art": [
+          "assets/svg/act_03_furnace/b_core_action/daniel_act3_b_background.svg",
+          "assets/svg/act_03_furnace/b_core_action/daniel_act3_b_middle_ground.svg",
+          "assets/svg/act_03_furnace/b_core_action/daniel_act3_b_foreground.svg"
+        ],
+        "caption": "O king — our God is able to save us. But even if he doesn't — we will not bow."
+      },
+      {
+        "art": [
+          "assets/svg/act_03_furnace/c_resolve/daniel_act3_c_background.svg",
+          "assets/svg/act_03_furnace/c_resolve/daniel_act3_c_middle_ground.svg",
+          "assets/svg/act_03_furnace/c_resolve/daniel_act3_c_foreground.svg"
+        ],
+        "caption": "This is the design thesis of the whole story: conviction that doesn't require the rescue to happen."
+      }
+    ]
+  }
 }

@@ -173,5 +173,37 @@
   "materials": [
     "assets/materials/wall_brick-herringbone.svg",
     "assets/materials/stone-flagstone.svg"
-  ]
+  ],
+  "completionGame": {
+    "version": 1,
+    "mode": "memory",
+    "chapterTitle": "Ch.1 · Bad News",
+    "plannedMechanic": "memory",
+    "scenes": [
+      {
+        "art": [
+          "assets/svg/act_01_bad_news/a_establish/nehemiah_act1_a_background.svg",
+          "assets/svg/act_01_bad_news/a_establish/nehemiah_act1_a_middle_ground.svg",
+          "assets/svg/act_01_bad_news/a_establish/nehemiah_act1_a_foreground.svg"
+        ],
+        "caption": "Map Jerusalem’s broken gates while Nehemiah prays."
+      },
+      {
+        "art": [
+          "assets/svg/act_01_bad_news/b_core_action/nehemiah_act1_b_background.svg",
+          "assets/svg/act_01_bad_news/b_core_action/nehemiah_act1_b_middle_ground.svg",
+          "assets/svg/act_01_bad_news/b_core_action/nehemiah_act1_b_foreground.svg"
+        ],
+        "caption": "Can prayerful planning rebuild both walls and communal justice? — Bad News is the next step in that question."
+      },
+      {
+        "art": [
+          "assets/svg/act_01_bad_news/c_resolve/nehemiah_act1_c_background.svg",
+          "assets/svg/act_01_bad_news/c_resolve/nehemiah_act1_c_middle_ground.svg",
+          "assets/svg/act_01_bad_news/c_resolve/nehemiah_act1_c_foreground.svg"
+        ],
+        "caption": "The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite."
+      }
+    ]
+  }
 }

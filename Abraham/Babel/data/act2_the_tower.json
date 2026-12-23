@@ -7,13 +7,13 @@
   "lines": [
     {
       "id": "the_tower_0",
-      "cite": "Genesis 11:1-9",
+      "cite": "Genesis 11:4",
       "items": [
         {
           "id": "the_tower_0_text",
           "type": "text",
           "sfx": false,
-          "text": "Stack bricks toward the sky without a plan.",
+          "text": "The people decided to build a city for themselves. They worked together, carrying bricks to the building site.",
           "position": "middle-left",
           "margin": "M",
           "delay": 800,
@@ -31,7 +31,14 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_02_the_tower/page_01/background.svg",
+        "middleGround": "assets/svg/act_02_the_tower/page_01/middleGround.svg",
+        "foreground": "assets/svg/act_02_the_tower/page_01/foreground.svg"
+      },
+      "readAloud": true,
+      "audioSfx": "../../shared/audio/daniel/sfx/stone_footsteps.mp3"
     },
     {
       "id": "the_tower_1",
@@ -40,8 +47,43 @@
           "id": "the_tower_1_text",
           "type": "text",
           "sfx": false,
-          "text": "Can human ambition be redirected toward shared blessing instead of self-exaltation? — The Tower is the next step in that question.",
-          "position": "center",
+          "text": "Let us build a tower that reaches high into the sky!",
+          "position": "middle-left",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "wave",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "builder",
+          "align": "left",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_02_the_tower/page_02/background.svg",
+        "middleGround": "assets/svg/act_02_the_tower/page_02/middleGround.svg",
+        "foreground": "assets/svg/act_02_the_tower/page_02/foreground.svg"
+      },
+      "cite": "Genesis 11:4",
+      "readAloud": true,
+      "audioSfx": "../../shared/audio/daniel/sfx/stone_footsteps.mp3"
+    },
+    {
+      "id": "the_tower_2",
+      "items": [
+        {
+          "id": "the_tower_2_text",
+          "type": "text",
+          "sfx": false,
+          "text": "The tower grew taller. The people wanted a famous name for themselves.",
+          "position": "middle-left",
           "margin": "M",
           "delay": 800,
           "visibleDuration": 0,
@@ -54,60 +96,19 @@
           "font": "default",
           "fontSize": 0,
           "speaker": "narrator",
-          "align": "center",
+          "align": "left",
           "width": "1/2",
           "zIndex": 1
         }
-      ]
-    },
-    {
-      "id": "the_tower_2",
-      "items": [
-        {
-          "id": "the_tower_2_text",
-          "type": "text",
-          "sfx": false,
-          "text": "The story does not turn on a hero's strength. It turns on the choice made in the ordinary moment.",
-          "position": "center",
-          "margin": "M",
-          "delay": 800,
-          "visibleDuration": 0,
-          "entryFx": "bounce",
-          "exitFx": "fade",
-          "style": "comic",
-          "bold": false,
-          "italic": false,
-          "rotation": 0,
-          "font": "default",
-          "fontSize": 0,
-          "speaker": "god",
-          "align": "center",
-          "width": "1/2",
-          "zIndex": 1
-        },
-        {
-          "id": "the_tower_2_sfx",
-          "type": "sfx",
-          "sfx": true,
-          "text": "THE WORD STANDS",
-          "position": "top-middle",
-          "margin": "M",
-          "delay": 800,
-          "visibleDuration": 0,
-          "entryFx": "bounce",
-          "exitFx": "fade",
-          "style": "sfx-impact",
-          "bold": false,
-          "italic": false,
-          "rotation": 0,
-          "font": "default",
-          "fontSize": 0,
-          "speaker": "god",
-          "align": "center",
-          "width": "1/2",
-          "zIndex": 2
-        }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_02_the_tower/page_03/background.svg",
+        "middleGround": "assets/svg/act_02_the_tower/page_03/middleGround.svg",
+        "foreground": "assets/svg/act_02_the_tower/page_03/foreground.svg"
+      },
+      "cite": "Genesis 11:4",
+      "readAloud": true,
+      "audioSfx": "../../shared/audio/daniel/sfx/babylon_crowd.mp3"
     },
     {
       "id": "the_tower_3",
@@ -126,8 +127,8 @@
           "id": "the_tower_3_text",
           "type": "text",
           "sfx": false,
-          "text": "The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite.",
-          "position": "center",
+          "text": "They hoped their city and tower would keep them together, so they would not be scattered across the earth.",
+          "position": "middle-left",
           "margin": "M",
           "delay": 800,
           "visibleDuration": 0,
@@ -140,14 +141,54 @@
           "font": "default",
           "fontSize": 0,
           "speaker": "narrator",
-          "align": "center",
+          "align": "left",
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_02_the_tower/page_04/background.svg",
+        "middleGround": "assets/svg/act_02_the_tower/page_04/middleGround.svg",
+        "foreground": "assets/svg/act_02_the_tower/page_04/foreground.svg"
+      },
+      "cite": "Genesis 11:4",
+      "readAloud": true,
+      "audioSfx": "../../shared/audio/moses/sfx/wilderness_wind.mp3"
     }
   ],
   "scene": "the_tower",
   "foreground": "fg_the_tower",
-  "index": 1
+  "index": 1,
+  "completionGame": {
+    "version": 1,
+    "mode": "picture",
+    "chapterTitle": "Ch.2 · The Tower",
+    "plannedMechanic": "faith-crafting",
+    "scenes": [
+      {
+        "art": [
+          "assets/svg/act_02_the_tower/page_01/background.svg",
+          "assets/svg/act_02_the_tower/page_01/middleGround.svg",
+          "assets/svg/act_02_the_tower/page_01/foreground.svg"
+        ],
+        "caption": "The people decided to build a city for themselves. They worked together, carrying bricks to the building site."
+      },
+      {
+        "art": [
+          "assets/svg/act_02_the_tower/page_02/background.svg",
+          "assets/svg/act_02_the_tower/page_02/middleGround.svg",
+          "assets/svg/act_02_the_tower/page_02/foreground.svg"
+        ],
+        "caption": "Let us build a tower that reaches high into the sky!"
+      },
+      {
+        "art": [
+          "assets/svg/act_02_the_tower/page_04/background.svg",
+          "assets/svg/act_02_the_tower/page_04/middleGround.svg",
+          "assets/svg/act_02_the_tower/page_04/foreground.svg"
+        ],
+        "caption": "They hoped their city and tower would keep them together, so they would not be scattered across the earth."
+      }
+    ]
+  }
 }

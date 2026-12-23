@@ -7,13 +7,13 @@
   "lines": [
     {
       "id": "the_summit_0",
-      "cite": "Genesis 11:1-9",
+      "cite": "Genesis 11:4–5",
       "items": [
         {
           "id": "the_summit_0_text",
           "type": "text",
           "sfx": false,
-          "text": "Reach the top and name the project after yourself.",
+          "text": "The people wanted their tower to reach the sky. They cared about making themselves great.",
           "position": "middle-left",
           "margin": "M",
           "delay": 800,
@@ -31,7 +31,14 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_03_the_summit/page_01/background.svg",
+        "middleGround": "assets/svg/act_03_the_summit/page_01/middleGround.svg",
+        "foreground": "assets/svg/act_03_the_summit/page_01/foreground.svg"
+      },
+      "readAloud": true,
+      "audioSfx": "../../shared/audio/daniel/sfx/babylon_crowd.mp3"
     },
     {
       "id": "the_summit_1",
@@ -40,8 +47,8 @@
           "id": "the_summit_1_text",
           "type": "text",
           "sfx": false,
-          "text": "Can human ambition be redirected toward shared blessing instead of self-exaltation? — The Summit is the next step in that question.",
-          "position": "center",
+          "text": "The Lord came down to see the city and tower they were building.",
+          "position": "middle-left",
           "margin": "M",
           "delay": 800,
           "visibleDuration": 0,
@@ -54,11 +61,19 @@
           "font": "default",
           "fontSize": 0,
           "speaker": "narrator",
-          "align": "center",
+          "align": "left",
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_03_the_summit/page_02/background.svg",
+        "middleGround": "assets/svg/act_03_the_summit/page_02/middleGround.svg",
+        "foreground": "assets/svg/act_03_the_summit/page_02/foreground.svg"
+      },
+      "cite": "Genesis 11:5",
+      "readAloud": true,
+      "audioSfx": "../../shared/audio/transitions/bell_chime_02.webm"
     },
     {
       "id": "the_summit_2",
@@ -67,12 +82,12 @@
           "id": "the_summit_2_text",
           "type": "text",
           "sfx": false,
-          "text": "The story does not turn on a hero's strength. It turns on the choice made in the ordinary moment.",
-          "position": "center",
+          "text": "God saw that the people were united and spoke one language. They had begun a great project together.",
+          "position": "middle-left",
           "margin": "M",
           "delay": 800,
           "visibleDuration": 0,
-          "entryFx": "bounce",
+          "entryFx": "fade",
           "exitFx": "fade",
           "style": "comic",
           "bold": false,
@@ -80,34 +95,20 @@
           "rotation": 0,
           "font": "default",
           "fontSize": 0,
-          "speaker": "god",
-          "align": "center",
+          "speaker": "narrator",
+          "align": "left",
           "width": "1/2",
           "zIndex": 1
-        },
-        {
-          "id": "the_summit_2_sfx",
-          "type": "sfx",
-          "sfx": true,
-          "text": "THE WORD STANDS",
-          "position": "top-middle",
-          "margin": "M",
-          "delay": 800,
-          "visibleDuration": 0,
-          "entryFx": "bounce",
-          "exitFx": "fade",
-          "style": "sfx-impact",
-          "bold": false,
-          "italic": false,
-          "rotation": 0,
-          "font": "default",
-          "fontSize": 0,
-          "speaker": "god",
-          "align": "center",
-          "width": "1/2",
-          "zIndex": 2
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_03_the_summit/page_03/background.svg",
+        "middleGround": "assets/svg/act_03_the_summit/page_03/middleGround.svg",
+        "foreground": "assets/svg/act_03_the_summit/page_03/foreground.svg"
+      },
+      "cite": "Genesis 11:6",
+      "readAloud": true,
+      "audioSfx": "../../shared/audio/daniel/sfx/stone_footsteps.mp3"
     },
     {
       "id": "the_summit_3",
@@ -126,8 +127,8 @@
           "id": "the_summit_3_text",
           "type": "text",
           "sfx": false,
-          "text": "The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite.",
-          "position": "center",
+          "text": "God decided to mix up their language, so they would no longer understand each other.",
+          "position": "middle-left",
           "margin": "M",
           "delay": 800,
           "visibleDuration": 0,
@@ -140,14 +141,54 @@
           "font": "default",
           "fontSize": 0,
           "speaker": "narrator",
-          "align": "center",
+          "align": "left",
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_03_the_summit/page_04/background.svg",
+        "middleGround": "assets/svg/act_03_the_summit/page_04/middleGround.svg",
+        "foreground": "assets/svg/act_03_the_summit/page_04/foreground.svg"
+      },
+      "cite": "Genesis 11:7",
+      "readAloud": true,
+      "audioSfx": "../../shared/audio/transitions/bell_chime_02.webm"
     }
   ],
   "scene": "the_summit",
   "foreground": "fg_the_summit",
-  "index": 2
+  "index": 2,
+  "completionGame": {
+    "version": 1,
+    "mode": "sequence",
+    "chapterTitle": "Ch.3 · The Summit",
+    "plannedMechanic": "sequence",
+    "scenes": [
+      {
+        "art": [
+          "assets/svg/act_03_the_summit/page_01/background.svg",
+          "assets/svg/act_03_the_summit/page_01/middleGround.svg",
+          "assets/svg/act_03_the_summit/page_01/foreground.svg"
+        ],
+        "caption": "The people wanted their tower to reach the sky. They cared about making themselves great."
+      },
+      {
+        "art": [
+          "assets/svg/act_03_the_summit/page_02/background.svg",
+          "assets/svg/act_03_the_summit/page_02/middleGround.svg",
+          "assets/svg/act_03_the_summit/page_02/foreground.svg"
+        ],
+        "caption": "The Lord came down to see the city and tower they were building."
+      },
+      {
+        "art": [
+          "assets/svg/act_03_the_summit/page_04/background.svg",
+          "assets/svg/act_03_the_summit/page_04/middleGround.svg",
+          "assets/svg/act_03_the_summit/page_04/foreground.svg"
+        ],
+        "caption": "God decided to mix up their language, so they would no longer understand each other."
+      }
+    ]
+  }
 }

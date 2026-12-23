@@ -39,3 +39,27 @@ The new QA dashboard reflects these changes. This is an authoring pilot, not a s
 - The 12 new SVG files parse as XML.
 - `node tests/abraham-completion-browser.mjs` — attempted, blocked by sandbox preventing Chrome startup; local HTTP server binding was also denied. Device, actual audio, animation rendering, game and offline tests remain open.
 - No commit or deployment performed.
+
+## Second completion pass — 23 December 2026
+
+### Authoring and integration
+
+- All 10 Abraham chapters (40 panels), 5 Babel chapters (20 panels), 7 Enoch chapters (28 panels), and 15 Moses chapters (60 panels) now have unique per-page background, middle-ground and foreground SVG paths. This pass created 144 new page compositions, 432 SVG files; 148 pages/444 layers including the original pilot.
+- All 1,075 current panels now have three resolved layer files. Distinct chapter-local layer sets: 662; 413 further panels still reuse a preceding set. Individual authored scenes are provisional vector artwork, not approved final visuals.
+- 148 pages have explicit local read-aloud and SVG motion hints; 172 panels have at least one resolved sound-effect reference. Browser voice is not recorded narration.
+- All 183 previously unconnected live chapter endings are mapped to a native offline-capable shared adaptation: 50 picture swaps, 75 story sequences, 58 memory games. Their art and labels use the actual chapters; the 26 original native exports are undisturbed. The planned specialised mechanics (crafting, route, etc.) are retained in the data as a future design backlog. Historical not-connected export status concerns the standalone game-copy inventory; the runtimeStatus fields reflect the new runtime wiring.
+- Scripture-based original paraphrases were authored for Abraham (Genesis 12–22), Babel (Genesis 11:1–9), Enoch (Genesis 5:18–24, Hebrews 11:5–6, Jude 14–15), and Moses (Exodus, Numbers, Deuteronomy). Enoch's sparse scriptural record is not expanded with invented historical claims. The new dialogue is a paraphrase, not a verbatim published Bible translation. Page references link to the Bible passage on QA pages.
+- Source checks: [Genesis 11–22](https://www.biblegateway.com/passage/?search=Genesis%2011-22), [Enoch's passages](https://www.biblegateway.com/passage/?search=Genesis%205%3A18-24%2CHebrews%2011%3A5-6%2CJude%2014-15), [Exodus 12 and 14–15](https://www.biblegateway.com/passage/?search=Exodus%2012%2C14-15), [Exodus 16–17, 19–20, 24, 32–34](https://www.biblegateway.com/passage/?search=Exodus%2016-17%2C19-20%2C24%2C32-34), [Numbers 13–14](https://www.biblegateway.com/passage/?search=Numbers%2013-14).
+
+### Editorial backlog
+
+The scan covers all 24 stories and 1,075 panels. **108 chapters / 426 panels** are flagged for template wording, including the opening instruction on four-page template chapters; 679 panels lack a page-level Scripture reference. These are prompts for human review, not evidence that unflagged content is accurate. Prioritise the incomplete narrative chapters in Jacob, Joseph, Joshua, Hannah, Samuel, Elisha, Job, Isaiah, Jeremiah, Esther and Nehemiah, then individual repeated-panel artwork across remaining stories. Also address Adam's incomplete final chapter, planned-vs-live chapter gaps, developmental suitability, biblical nuance, and any inaccurate quotation attributions. Continue using the QA notes and explicit approval statuses rather than declaring production readiness on structural counts alone.
+
+### Verified this pass
+
+- node tests/completion-art-data.mjs — passed 148 authored pages, 444 layer paths and shared sound/cache references.
+- XML parsing — all 444 layer SVGs parsed.
+- node tests/chapter-challenge-integration.mjs — passed 183 mappings, 26 untouched native configurations, cached artwork and launcher references; sequence, memory, picture swap and skip logic exercised with a simulated DOM. This is not a browser playtest.
+- node tests/story-completion-audit.mjs, node tests/story-consistency.mjs, node tests/shared-assets-test.mjs — passed.
+- node tests/story-scenes-browser.mjs — attempted; Chrome startup blocked (SIGABRT / EPERM). Desktop, mobile, offline, audio playback and visual approval must still be performed in a working browser. Updated journey and ending tests have not been run in the browser.
+- No commit or deployment performed.

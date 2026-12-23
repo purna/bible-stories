@@ -490,5 +490,37 @@
     "assets/materials/mosaic-chips.svg",
     "assets/materials/hammered_gold-hammered.svg",
     "assets/materials/stone-flagstone.svg"
-  ]
+  ],
+  "completionGame": {
+    "version": 1,
+    "mode": "sequence",
+    "chapterTitle": "The Den",
+    "plannedMechanic": "route",
+    "scenes": [
+      {
+        "art": [
+          "assets/svg/act_05_den/a_establish/daniel_act5_a_background.svg",
+          "assets/svg/act_05_den/a_establish/daniel_act5_a_middle_ground.svg",
+          "assets/svg/act_05_den/a_establish/daniel_act5_a_foreground.svg"
+        ],
+        "caption": "Under King Darius the Mede, Daniel rose again to the highest rank. And the satraps hated him for it."
+      },
+      {
+        "art": [
+          "assets/svg/act_05_den/b_core_action/daniel_act5_b_background.svg",
+          "assets/svg/act_05_den/b_core_action/daniel_act5_b_middle_ground.svg",
+          "assets/svg/act_05_den/b_core_action/daniel_act5_b_foreground.svg"
+        ],
+        "caption": "I cannot reverse my own law. I'm so sorry, Daniel."
+      },
+      {
+        "art": [
+          "assets/svg/act_05_den/c_resolve/daniel_act5_c_background.svg",
+          "assets/svg/act_05_den/c_resolve/daniel_act5_c_middle_ground.svg",
+          "assets/svg/act_05_den/c_resolve/daniel_act5_c_foreground.svg"
+        ],
+        "caption": "THE END"
+      }
+    ]
+  }
 }

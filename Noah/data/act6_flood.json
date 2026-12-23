@@ -233,5 +233,37 @@
     "assets/materials/wood_dark-plank.svg",
     "assets/materials/water_fast-churn.svg",
     "assets/materials/water_still-eddies.svg"
-  ]
+  ],
+  "completionGame": {
+    "version": 1,
+    "mode": "sequence",
+    "chapterTitle": "Ch.6 · Forty Days",
+    "plannedMechanic": "route",
+    "scenes": [
+      {
+        "art": [
+          "assets/svg/act_06_flood/a_establish/noah_act6_a_background.svg",
+          "assets/svg/act_06_flood/a_establish/noah_act6_a_middle_ground.svg",
+          "assets/svg/act_06_flood/a_establish/noah_act6_a_foreground.svg"
+        ],
+        "caption": "For forty days, the rain hammered the hull without stopping."
+      },
+      {
+        "art": [
+          "assets/svg/act_06_flood/b_core_action/noah_act6_b_background.svg",
+          "assets/svg/act_06_flood/b_core_action/noah_act6_b_middle_ground.svg",
+          "assets/svg/act_06_flood/b_core_action/noah_act6_b_foreground.svg"
+        ],
+        "caption": "Every living thing outside was gone. Only the ark floated on the face of the waters."
+      },
+      {
+        "art": [
+          "assets/svg/act_06_flood/c_resolve/noah_act6_c_background.svg",
+          "assets/svg/act_06_flood/c_resolve/noah_act6_c_middle_ground.svg",
+          "assets/svg/act_06_flood/c_resolve/noah_act6_c_foreground.svg"
+        ],
+        "caption": "After forty days, the rain stopped. But the water held its height for another hundred and ten days."
+      }
+    ]
+  }
 }

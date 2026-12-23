@@ -184,7 +184,7 @@ function updateNextBtn() {
   const pal = `palette-act-${actIdx + 1}`;
   nextBtn.className = pal;
   nextBtn.classList.toggle('show', atEnd);
-  nextBtn.textContent = actIdx === STORY.length - 1 ? 'Finish story →' : 'Next Chapter ↴';
+  nextBtn.textContent = currentAct().completionGame ? 'Chapter game →' : (actIdx === STORY.length - 1 ? 'Finish story →' : 'Next Chapter ↴');
   nextBtn.classList.toggle('finale', actIdx === STORY.length - 1);
   nextLineBtn.className = pal;
   nextLineBtn.classList.toggle('show', notAtEnd);
@@ -542,8 +542,10 @@ function fallTransition(mid) {
   });
 }
 
-function goNextChapter() {
+function goNextChapter(skipChallenge = false) {
   if (transitioning) return;
+  if (window.StoryRuntime?.isLocked()) return;
+  if (skipChallenge !== true && window.StoryChapterGames?.open(currentAct(),actIdx,()=>goNextChapter(true))) return;
   if(window.StoryProgress){StoryProgress.markChapter(actIdx,STORY.length);if(actIdx===STORY.length-1&&StoryProgress.allComplete(STORY.length)){StoryProgress.openMap();return;}}
   if (actIdx >= STORY.length - 1) {
     fallTransition(() => { actIdx = 0; lineIdx = 0; populateChapterSelect(); renderLine(); });

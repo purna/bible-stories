@@ -255,5 +255,37 @@
   "materials": [
     "assets/materials/fabric_weave-basket.svg",
     "assets/materials/grass-tufts.svg"
-  ]
+  ],
+  "completionGame": {
+    "version": 1,
+    "mode": "sequence",
+    "chapterTitle": "Ch.4 · Covenant Friends",
+    "plannedMechanic": "route",
+    "scenes": [
+      {
+        "art": [
+          "assets/svg/act_04_friends/a_establish/david_act4_a_background.svg",
+          "assets/svg/act_04_friends/a_establish/david_act4_a_middle_ground.svg",
+          "assets/svg/act_04_friends/a_establish/david_act4_a_foreground.svg"
+        ],
+        "caption": "David fled to the wilderness, first to Gath and then into the caves of Adullam. Men came to him — the dispossessed, the in debt, the discontented — and he became their leader."
+      },
+      {
+        "art": [
+          "assets/svg/act_04_friends/b_core_action/david_act4_b_background.svg",
+          "assets/svg/act_04_friends/b_core_action/david_act4_b_middle_ground.svg",
+          "assets/svg/act_04_friends/b_core_action/david_act4_b_foreground.svg"
+        ],
+        "caption": "I am a man under the shadow of your father's wrath. Your friendship is the only roof I have."
+      },
+      {
+        "art": [
+          "assets/svg/act_04_friends/c_resolve/david_act4_c_background.svg",
+          "assets/svg/act_04_friends/c_resolve/david_act4_c_middle_ground.svg",
+          "assets/svg/act_04_friends/c_resolve/david_act4_c_foreground.svg"
+        ],
+        "caption": "The two parted in the dark, each carrying the other's life in his keeping. A spear could not cut what they had bound together."
+      }
+    ]
+  }
 }

@@ -93,7 +93,7 @@ function initParallax(svgEl, container) {
 
 /* ── Three.js scene loader ───────────────────── */
 function initThree() {
-  if (!window.THREE) { use3D = false; return; }
+  if (config.use3D === false || !window.THREE) { use3D = false; return; }
   try {
     renderer = new THREE.WebGLRenderer({ alpha: true, antialias: true });
     renderer.setPixelRatio(window.devicePixelRatio || 1);
@@ -226,7 +226,7 @@ function updateNextBtn() {
   const pal = `palette-act-${actIdx + 1}`;
   nextBtn.className = pal;
   nextBtn.classList.toggle('show', atEnd);
-  nextBtn.textContent = config.onChapterEnd ? 'Chapter game →' : (actIdx === STORY.length - 1 ? 'Finish story →' : 'Next Chapter ↴');
+  nextBtn.textContent = (config.onChapterEnd || currentAct().completionGame) ? 'Chapter game →' : (actIdx === STORY.length - 1 ? 'Finish story →' : 'Next Chapter ↴');
   nextBtn.classList.toggle('finale', actIdx === STORY.length - 1);
   nextLineBtn.className = pal;
   nextLineBtn.classList.toggle('show', notAtEnd);
@@ -237,7 +237,7 @@ function updateNextBtn() {
 function applyAtmosphere(act) {
   const id = act.id;
   const particle = act.particle || 'dusk';
-  el('#rainLayer')?.classList.toggle('active', true);
+  el('#rainLayer')?.classList.toggle('active', !['babel','enoch','moses'].includes(config.id));
   el('#seaLayer')?.classList.toggle('active', false);
   el('#fireLayer')?.classList.toggle('active', id === 'threshing_floor');
   el('#thunderLayer')?.classList.toggle('active', false);
@@ -461,6 +461,7 @@ function goNextChapter() {
   stopReading();
   audio.stopSfx();
   if (config.onChapterEnd?.({act:currentAct(),actIndex:actIdx,continueStory:advanceChapterInStory})) return;
+  if (window.StoryChapterGames?.open(currentAct(),actIdx,advanceChapterInStory)) return;
   advanceChapterInStory();
 }
 function jumpToChapter(newIdx) {

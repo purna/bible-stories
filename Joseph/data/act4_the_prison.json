@@ -172,5 +172,37 @@
   },
   "materials": [
     "assets/materials/stone-flagstone.svg"
-  ]
+  ],
+  "completionGame": {
+    "version": 1,
+    "mode": "sequence",
+    "chapterTitle": "Ch.4 · The Prison",
+    "plannedMechanic": "route",
+    "scenes": [
+      {
+        "art": [
+          "assets/svg/act_04_the_prison/a_establish/joseph_act4_a_background.svg",
+          "assets/svg/act_04_the_prison/a_establish/joseph_act4_a_middle_ground.svg",
+          "assets/svg/act_04_the_prison/a_establish/joseph_act4_a_foreground.svg"
+        ],
+        "caption": "Care for prisoners and interpret two dreams."
+      },
+      {
+        "art": [
+          "assets/svg/act_04_the_prison/b_core_action/joseph_act4_b_background.svg",
+          "assets/svg/act_04_the_prison/b_core_action/joseph_act4_b_middle_ground.svg",
+          "assets/svg/act_04_the_prison/b_core_action/joseph_act4_b_foreground.svg"
+        ],
+        "caption": "Can betrayal be transformed into wise service and reconciliation? — The Prison is the next step in that question."
+      },
+      {
+        "art": [
+          "assets/svg/act_04_the_prison/c_resolve/joseph_act4_c_background.svg",
+          "assets/svg/act_04_the_prison/c_resolve/joseph_act4_c_middle_ground.svg",
+          "assets/svg/act_04_the_prison/c_resolve/joseph_act4_c_foreground.svg"
+        ],
+        "caption": "The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite."
+      }
+    ]
+  }
 }

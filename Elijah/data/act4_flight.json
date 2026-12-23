@@ -225,5 +225,37 @@
   "materials": [
     "assets/materials/stone-flagstone.svg",
     "assets/materials/water_fast-churn.svg"
-  ]
+  ],
+  "completionGame": {
+    "version": 1,
+    "mode": "sequence",
+    "chapterTitle": "The Flight to Horeb",
+    "plannedMechanic": "route",
+    "scenes": [
+      {
+        "art": [
+          "assets/svg/act_04_flight/a_establish/elijah_act4_a_background.svg",
+          "assets/svg/act_04_flight/a_establish/elijah_act4_a_middle_ground.svg",
+          "assets/svg/act_04_flight/a_establish/elijah_act4_a_foreground.svg"
+        ],
+        "caption": "When Jezebel heard what had happened on Mount Carmel, she sent Elijah a deadly threat."
+      },
+      {
+        "art": [
+          "assets/svg/act_04_flight/b_core_action/elijah_act4_b_background.svg",
+          "assets/svg/act_04_flight/b_core_action/elijah_act4_b_middle_ground.svg",
+          "assets/svg/act_04_flight/b_core_action/elijah_act4_b_foreground.svg"
+        ],
+        "caption": "I have had enough, LORD. Take my life. I am no better than my ancestors."
+      },
+      {
+        "art": [
+          "assets/svg/act_04_flight/c_resolve/elijah_act4_c_background.svg",
+          "assets/svg/act_04_flight/c_resolve/elijah_act4_c_middle_ground.svg",
+          "assets/svg/act_04_flight/c_resolve/elijah_act4_c_foreground.svg"
+        ],
+        "caption": "The angel came again with food and water. Strengthened by it, Elijah travelled forty days and forty nights to Horeb, the mountain of God."
+      }
+    ]
+  }
 }

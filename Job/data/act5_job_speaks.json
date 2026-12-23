@@ -172,5 +172,37 @@
   },
   "materials": [
     "assets/materials/wood_oak-planks3.svg"
-  ]
+  ],
+  "completionGame": {
+    "version": 1,
+    "mode": "picture",
+    "chapterTitle": "Ch.5 · Job Speaks",
+    "plannedMechanic": "stack",
+    "scenes": [
+      {
+        "art": [
+          "assets/svg/act_05_job_speaks/a_establish/job_act5_a_background.svg",
+          "assets/svg/act_05_job_speaks/a_establish/job_act5_a_middle_ground.svg",
+          "assets/svg/act_05_job_speaks/a_establish/job_act5_a_foreground.svg"
+        ],
+        "caption": "Build an honest lament from grief and protest."
+      },
+      {
+        "art": [
+          "assets/svg/act_05_job_speaks/b_core_action/job_act5_b_background.svg",
+          "assets/svg/act_05_job_speaks/b_core_action/job_act5_b_middle_ground.svg",
+          "assets/svg/act_05_job_speaks/b_core_action/job_act5_b_foreground.svg"
+        ],
+        "caption": "Can faith remain honest when suffering refuses a simple explanation? — Job Speaks is the next step in that question."
+      },
+      {
+        "art": [
+          "assets/svg/act_05_job_speaks/c_resolve/job_act5_c_background.svg",
+          "assets/svg/act_05_job_speaks/c_resolve/job_act5_c_middle_ground.svg",
+          "assets/svg/act_05_job_speaks/c_resolve/job_act5_c_foreground.svg"
+        ],
+        "caption": "The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite."
+      }
+    ]
+  }
 }

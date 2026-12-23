@@ -172,5 +172,37 @@
   },
   "materials": [
     "assets/materials/hammered_gold-hammered.svg"
-  ]
+  ],
+  "completionGame": {
+    "version": 1,
+    "mode": "sequence",
+    "chapterTitle": "Ch.3 · A Hard Message",
+    "plannedMechanic": "sequence",
+    "scenes": [
+      {
+        "art": [
+          "assets/svg/act_03_a_hard_message/a_establish/samuel_act3_a_background.svg",
+          "assets/svg/act_03_a_hard_message/a_establish/samuel_act3_a_middle_ground.svg",
+          "assets/svg/act_03_a_hard_message/a_establish/samuel_act3_a_foreground.svg"
+        ],
+        "caption": "Tell Eli the whole message without embellishment."
+      },
+      {
+        "art": [
+          "assets/svg/act_03_a_hard_message/b_core_action/samuel_act3_b_background.svg",
+          "assets/svg/act_03_a_hard_message/b_core_action/samuel_act3_b_middle_ground.svg",
+          "assets/svg/act_03_a_hard_message/b_core_action/samuel_act3_b_foreground.svg"
+        ],
+        "caption": "Will a listener speak truth when people demand the wrong kind of power? — A Hard Message is the next step in that question."
+      },
+      {
+        "art": [
+          "assets/svg/act_03_a_hard_message/c_resolve/samuel_act3_c_background.svg",
+          "assets/svg/act_03_a_hard_message/c_resolve/samuel_act3_c_middle_ground.svg",
+          "assets/svg/act_03_a_hard_message/c_resolve/samuel_act3_c_foreground.svg"
+        ],
+        "caption": "The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite."
+      }
+    ]
+  }
 }

@@ -340,5 +340,37 @@
     "assets/materials/water_still-eddies.svg",
     "assets/materials/stone-flagstone.svg",
     "assets/materials/wood_oak-planks3.svg"
-  ]
+  ],
+  "completionGame": {
+    "version": 1,
+    "mode": "sequence",
+    "chapterTitle": "The Temptation",
+    "plannedMechanic": "route",
+    "scenes": [
+      {
+        "art": [
+          "assets/svg/act_04_temptation/a_establish/adam_act4_a_background.svg",
+          "assets/svg/act_04_temptation/a_establish/adam_act4_a_middle_ground.svg",
+          "assets/svg/act_04_temptation/a_establish/adam_act4_a_foreground.svg"
+        ],
+        "caption": "Did God really say, 'You must not eat from any tree in the garden'?"
+      },
+      {
+        "art": [
+          "assets/svg/act_04_temptation/b_core_action/adam_act4_b_background.svg",
+          "assets/svg/act_04_temptation/b_core_action/adam_act4_b_middle_ground.svg",
+          "assets/svg/act_04_temptation/b_core_action/adam_act4_b_foreground.svg"
+        ],
+        "caption": "The fruit was good for food and pleasing to the eye. It promised wisdom — the one thing God had withheld."
+      },
+      {
+        "art": [
+          "assets/svg/act_04_temptation/c_resolve/adam_act4_c_background.svg",
+          "assets/svg/act_04_temptation/c_resolve/adam_act4_c_middle_ground.svg",
+          "assets/svg/act_04_temptation/c_resolve/adam_act4_c_foreground.svg"
+        ],
+        "caption": "They heard God approaching. And they hid — from each other, and from Him."
+      }
+    ]
+  }
 }

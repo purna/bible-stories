@@ -223,5 +223,37 @@
     "assets/materials/wood_dark-plank.svg",
     "assets/materials/water_fast-churn.svg",
     "assets/materials/water_still-eddies.svg"
-  ]
+  ],
+  "completionGame": {
+    "version": 1,
+    "mode": "sequence",
+    "chapterTitle": "Ch.5 · The Door Shuts",
+    "plannedMechanic": "sequence",
+    "scenes": [
+      {
+        "art": [
+          "assets/svg/act_05_door/a_establish/noah_act5_a_background.svg",
+          "assets/svg/act_05_door/a_establish/noah_act5_a_middle_ground.svg",
+          "assets/svg/act_05_door/a_establish/noah_act5_a_foreground.svg"
+        ],
+        "caption": "On the seventh day, the sky changed. The horizon turned the colour of a bruise."
+      },
+      {
+        "art": [
+          "assets/svg/act_05_door/b_core_action/noah_act5_b_background.svg",
+          "assets/svg/act_05_door/b_core_action/noah_act5_b_middle_ground.svg",
+          "assets/svg/act_05_door/b_core_action/noah_act5_b_foreground.svg"
+        ],
+        "caption": "Great springs burst from the deep. Floodgates of heaven broke open."
+      },
+      {
+        "art": [
+          "assets/svg/act_05_door/c_resolve/noah_act5_c_background.svg",
+          "assets/svg/act_05_door/c_resolve/noah_act5_c_middle_ground.svg",
+          "assets/svg/act_05_door/c_resolve/noah_act5_c_foreground.svg"
+        ],
+        "caption": "No more choices. No more preparation. No more anything to do but endure."
+      }
+    ]
+  }
 }

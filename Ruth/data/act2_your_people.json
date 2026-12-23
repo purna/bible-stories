@@ -178,5 +178,37 @@
   "materials": [
     "assets/materials/grass-tufts.svg",
     "assets/materials/stone-flagstone.svg"
-  ]
+  ],
+  "completionGame": {
+    "version": 1,
+    "mode": "sequence",
+    "chapterTitle": "Ch.2 · Your People",
+    "plannedMechanic": "sequence",
+    "scenes": [
+      {
+        "art": [
+          "assets/svg/act_02_your_people/a_establish/ruth_act2_a_background.svg",
+          "assets/svg/act_02_your_people/a_establish/ruth_act2_a_middle_ground.svg",
+          "assets/svg/act_02_your_people/a_establish/ruth_act2_a_foreground.svg"
+        ],
+        "caption": "Naomi and Ruth walked the long road from Moab toward Bethlehem—dusty, weary, but together. The hills rose and fell like waves of stone and dry grass."
+      },
+      {
+        "art": [
+          "assets/svg/act_02_your_people/b_core_action/ruth_act2_b_background.svg",
+          "assets/svg/act_02_your_people/b_core_action/ruth_act2_b_middle_ground.svg",
+          "assets/svg/act_02_your_people/b_core_action/ruth_act2_b_foreground.svg"
+        ],
+        "caption": "You should not have come. There is nothing for you here. The Almighty has made my life very bitter."
+      },
+      {
+        "art": [
+          "assets/svg/act_02_your_people/c_resolve/ruth_act2_c_background.svg",
+          "assets/svg/act_02_your_people/c_resolve/ruth_act2_c_middle_ground.svg",
+          "assets/svg/act_02_your_people/c_resolve/ruth_act2_c_foreground.svg"
+        ],
+        "caption": "At last, the walls of Bethlehem appeared on the horizon. The whole town was stirred by their arrival."
+      }
+    ]
+  }
 }

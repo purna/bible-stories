@@ -448,5 +448,37 @@
   "materials": [
     "assets/materials/leaves-canopy.svg",
     "assets/materials/wood_oak-planks3.svg"
-  ]
+  ],
+  "completionGame": {
+    "version": 1,
+    "mode": "sequence",
+    "chapterTitle": "Exile",
+    "plannedMechanic": "crossing",
+    "scenes": [
+      {
+        "art": [
+          "assets/svg/act_05_exile/a_establish/adam_act5_a_background.svg",
+          "assets/svg/act_05_exile/a_establish/adam_act5_a_middle_ground.svg",
+          "assets/svg/act_05_exile/a_establish/adam_act5_a_foreground.svg"
+        ],
+        "caption": "Adam, where are you?"
+      },
+      {
+        "art": [
+          "assets/svg/act_05_exile/b_core_action/adam_act5_b_background.svg",
+          "assets/svg/act_05_exile/b_core_action/adam_act5_b_middle_ground.svg",
+          "assets/svg/act_05_exile/b_core_action/adam_act5_b_foreground.svg"
+        ],
+        "caption": "Behold — he has become like one of us. Now he might reach out and take also from the tree of life, and live forever."
+      },
+      {
+        "art": [
+          "assets/svg/act_05_exile/c_resolve/adam_act5_c_background.svg",
+          "assets/svg/act_05_exile/c_resolve/adam_act5_c_middle_ground.svg",
+          "assets/svg/act_05_exile/c_resolve/adam_act5_c_foreground.svg"
+        ],
+        "caption": "But even in exile, the promise remained — the seed of the woman would one day crush the serpent's head."
+      }
+    ]
+  }
 }

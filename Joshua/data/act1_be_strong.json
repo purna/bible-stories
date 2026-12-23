@@ -173,5 +173,37 @@
   "materials": [
     "assets/materials/desert_sand-dunes.svg",
     "assets/materials/water_fast-churn.svg"
-  ]
+  ],
+  "completionGame": {
+    "version": 1,
+    "mode": "sequence",
+    "chapterTitle": "Ch.1 · Be Strong",
+    "plannedMechanic": "route",
+    "scenes": [
+      {
+        "art": [
+          "assets/svg/act_01_be_strong/a_establish/joshua_act1_a_background.svg",
+          "assets/svg/act_01_be_strong/a_establish/joshua_act1_a_middle_ground.svg",
+          "assets/svg/act_01_be_strong/a_establish/joshua_act1_a_foreground.svg"
+        ],
+        "caption": "Meditate on the instruction before crossing."
+      },
+      {
+        "art": [
+          "assets/svg/act_01_be_strong/b_core_action/joshua_act1_b_background.svg",
+          "assets/svg/act_01_be_strong/b_core_action/joshua_act1_b_middle_ground.svg",
+          "assets/svg/act_01_be_strong/b_core_action/joshua_act1_b_foreground.svg"
+        ],
+        "caption": "Will courage remain rooted in instruction rather than conquest for its own sake? — Be Strong is the next step in that question."
+      },
+      {
+        "art": [
+          "assets/svg/act_01_be_strong/c_resolve/joshua_act1_c_background.svg",
+          "assets/svg/act_01_be_strong/c_resolve/joshua_act1_c_middle_ground.svg",
+          "assets/svg/act_01_be_strong/c_resolve/joshua_act1_c_foreground.svg"
+        ],
+        "caption": "The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite."
+      }
+    ]
+  }
 }
