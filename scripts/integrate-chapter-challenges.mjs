@@ -4,7 +4,7 @@ import path from 'node:path';
 const read=p=>JSON.parse(fs.readFileSync(p,'utf8'));
 const write=(p,v)=>fs.writeFileSync(p,JSON.stringify(v,null,2)+'\n');
 const plan=read('__shared/chapter-games/story-game-plan.json');
-const modes={memory:'memory',sequence:'sequence',order:'sequence',route:'sequence',crossing:'sequence',packing:'memory',search:'memory',catch:'memory',code:'sequence',connect:'sequence',lights:'memory',picture:'picture',stack:'picture','faith-crafting':'picture',aim:'picture'};
+const modes={memory:'memory',sequence:'sequence',order:'sequence',route:'route',crossing:'sequence',packing:'memory',search:'search',catch:'memory',code:'sequence',connect:'sequence',lights:'memory',picture:'picture',stack:'picture','faith-crafting':'picture',aim:'picture'};
 let connected=0;
 for(const story of plan.stories){
  const name=story.storyId, dir=name==='Babel'?'Abraham/Babel':name;

@@ -7,13 +7,13 @@
   "lines": [
     {
       "id": "immanuel_sign_0",
-      "cite": "Isaiah 1–66",
+      "cite": "Isaiah 7:1–2",
       "items": [
         {
           "id": "immanuel_sign_0_text",
           "type": "text",
           "sfx": false,
-          "text": "Carry hope to fearful King Ahaz.",
+          "text": "Judah faced threats from the kings of Aram and Israel. King Ahaz and his people were deeply afraid.",
           "position": "middle-left",
           "margin": "M",
           "delay": 800,
@@ -31,7 +31,14 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_04_immanuel_sign/page_01/background.svg",
+        "middleGround": "assets/svg/act_04_immanuel_sign/page_01/middleGround.svg",
+        "foreground": "assets/svg/act_04_immanuel_sign/page_01/foreground.svg"
+      },
+      "audioSfx": "../shared/audio/daniel/sfx/babylon_crowd.mp3",
+      "readAloud": true
     },
     {
       "id": "immanuel_sign_1",
@@ -40,8 +47,8 @@
           "id": "immanuel_sign_1_text",
           "type": "text",
           "sfx": false,
-          "text": "How can holy vision produce truthful warning and durable hope? — Immanuel Sign is the next step in that question.",
-          "position": "center",
+          "text": "God sent Isaiah and his son to meet Ahaz. Isaiah told him to remain calm and not fear the threatening kings.",
+          "position": "middle-left",
           "margin": "M",
           "delay": 800,
           "visibleDuration": 0,
@@ -54,11 +61,19 @@
           "font": "default",
           "fontSize": 0,
           "speaker": "narrator",
-          "align": "center",
+          "align": "left",
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_04_immanuel_sign/page_02/background.svg",
+        "middleGround": "assets/svg/act_04_immanuel_sign/page_02/middleGround.svg",
+        "foreground": "assets/svg/act_04_immanuel_sign/page_02/foreground.svg"
+      },
+      "cite": "Isaiah 7:3–9",
+      "audioSfx": "../shared/audio/daniel/sfx/babylon_crowd.mp3",
+      "readAloud": true
     },
     {
       "id": "immanuel_sign_2",
@@ -67,67 +82,8 @@
           "id": "immanuel_sign_2_text",
           "type": "text",
           "sfx": false,
-          "text": "The story does not turn on a hero's strength. It turns on the choice made in the ordinary moment.",
-          "position": "center",
-          "margin": "M",
-          "delay": 800,
-          "visibleDuration": 0,
-          "entryFx": "bounce",
-          "exitFx": "fade",
-          "style": "comic",
-          "bold": false,
-          "italic": false,
-          "rotation": 0,
-          "font": "default",
-          "fontSize": 0,
-          "speaker": "god",
-          "align": "center",
-          "width": "1/2",
-          "zIndex": 1
-        },
-        {
-          "id": "immanuel_sign_2_sfx",
-          "type": "sfx",
-          "sfx": true,
-          "text": "THE WORD STANDS",
-          "position": "top-middle",
-          "margin": "M",
-          "delay": 800,
-          "visibleDuration": 0,
-          "entryFx": "bounce",
-          "exitFx": "fade",
-          "style": "sfx-impact",
-          "bold": false,
-          "italic": false,
-          "rotation": 0,
-          "font": "default",
-          "fontSize": 0,
-          "speaker": "god",
-          "align": "center",
-          "width": "1/2",
-          "zIndex": 2
-        }
-      ]
-    },
-    {
-      "id": "immanuel_sign_3",
-      "choices": [
-        {
-          "label": "Walk on with the lesson",
-          "note": "The story keeps its shape and the player carries the reflection forward."
-        },
-        {
-          "label": "Rest here a moment",
-          "note": "A pause does not change the outcome. It only lets the player breathe."
-        }
-      ],
-      "items": [
-        {
-          "id": "immanuel_sign_3_text",
-          "type": "text",
-          "sfx": false,
-          "text": "The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite.",
-          "position": "center",
+          "text": "God invited Ahaz to ask for a sign. Ahaz refused, and Isaiah challenged the king's response.",
+          "position": "middle-left",
           "margin": "M",
           "delay": 800,
           "visibleDuration": 0,
@@ -140,11 +96,54 @@
           "font": "default",
           "fontSize": 0,
           "speaker": "narrator",
-          "align": "center",
+          "align": "left",
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_04_immanuel_sign/page_03/background.svg",
+        "middleGround": "assets/svg/act_04_immanuel_sign/page_03/middleGround.svg",
+        "foreground": "assets/svg/act_04_immanuel_sign/page_03/foreground.svg"
+      },
+      "cite": "Isaiah 7:10–13",
+      "audioSfx": "../shared/audio/daniel/sfx/babylon_crowd.mp3",
+      "readAloud": true
+    },
+    {
+      "id": "immanuel_sign_3",
+      "items": [
+        {
+          "id": "immanuel_sign_3_text",
+          "type": "text",
+          "sfx": false,
+          "text": "Isaiah spoke of a child called Immanuel, meaning God with us. Christians later connect this passage with the birth of Jesus.",
+          "position": "middle-left",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "fade",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "narrator",
+          "align": "left",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_04_immanuel_sign/page_04/background.svg",
+        "middleGround": "assets/svg/act_04_immanuel_sign/page_04/middleGround.svg",
+        "foreground": "assets/svg/act_04_immanuel_sign/page_04/foreground.svg"
+      },
+      "cite": "Isaiah 7:14–16",
+      "audioSfx": "../shared/audio/daniel/sfx/babylon_crowd.mp3",
+      "readAloud": true
     }
   ],
   "scene": "immanuel_sign",
@@ -175,33 +174,33 @@
   ],
   "completionGame": {
     "version": 1,
-    "mode": "sequence",
+    "mode": "route",
     "chapterTitle": "Ch.4 · Immanuel Sign",
     "plannedMechanic": "route",
     "scenes": [
       {
         "art": [
-          "assets/svg/act_04_immanuel_sign/a_establish/isaiah_act4_a_background.svg",
-          "assets/svg/act_04_immanuel_sign/a_establish/isaiah_act4_a_middle_ground.svg",
-          "assets/svg/act_04_immanuel_sign/a_establish/isaiah_act4_a_foreground.svg"
+          "assets/svg/act_04_immanuel_sign/page_01/background.svg",
+          "assets/svg/act_04_immanuel_sign/page_01/middleGround.svg",
+          "assets/svg/act_04_immanuel_sign/page_01/foreground.svg"
         ],
-        "caption": "Carry hope to fearful King Ahaz."
+        "caption": "Judah faced threats from the kings of Aram and Israel. King Ahaz and his people were deeply afraid."
       },
       {
         "art": [
-          "assets/svg/act_04_immanuel_sign/b_core_action/isaiah_act4_b_background.svg",
-          "assets/svg/act_04_immanuel_sign/b_core_action/isaiah_act4_b_middle_ground.svg",
-          "assets/svg/act_04_immanuel_sign/b_core_action/isaiah_act4_b_foreground.svg"
+          "assets/svg/act_04_immanuel_sign/page_02/background.svg",
+          "assets/svg/act_04_immanuel_sign/page_02/middleGround.svg",
+          "assets/svg/act_04_immanuel_sign/page_02/foreground.svg"
         ],
-        "caption": "How can holy vision produce truthful warning and durable hope? — Immanuel Sign is the next step in that question."
+        "caption": "God sent Isaiah and his son to meet Ahaz. Isaiah told him to remain calm and not fear the threatening kings."
       },
       {
         "art": [
-          "assets/svg/act_04_immanuel_sign/c_resolve/isaiah_act4_c_background.svg",
-          "assets/svg/act_04_immanuel_sign/c_resolve/isaiah_act4_c_middle_ground.svg",
-          "assets/svg/act_04_immanuel_sign/c_resolve/isaiah_act4_c_foreground.svg"
+          "assets/svg/act_04_immanuel_sign/page_04/background.svg",
+          "assets/svg/act_04_immanuel_sign/page_04/middleGround.svg",
+          "assets/svg/act_04_immanuel_sign/page_04/foreground.svg"
         ],
-        "caption": "The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite."
+        "caption": "Isaiah spoke of a child called Immanuel, meaning God with us. Christians later connect this passage with the birth of Jesus."
       }
     ]
   }

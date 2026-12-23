@@ -61,6 +61,26 @@
     img.className='sc-scene';art(img,s);label.textContent=s.caption;b.append(img,label);
     b.onclick=()=>{if(id!==next){feedback.textContent='Try another moment. What happened next?';return;}b.disabled=true;b.classList.add('matched');label.textContent=(next+1)+'. '+s.caption;next++;feedback.textContent=next+' of '+scenes.length+' moments';if(next===scenes.length)finish();};
    });
+  }else if(game.mode==='route'){
+   q('.sc-instruction').textContent='Guide the traveller to the star. Tap neighbouring squares and avoid the blocked ground.';
+   board.classList.add('sc-route');art(board,scenes[0]);
+   const width=5,last=24;let current=0;
+   // Reserve a random monotone path to guarantee a reachable goal.
+   const protectedCells=new Set([0]);let cursor=0;
+   while(cursor!==last){const canRight=cursor%width!==width-1,canDown=cursor<20;cursor+=canRight&&(!canDown||Math.random()<.5)?1:width;protectedCells.add(cursor);}
+   const blocked=new Set(shuffle(Array.from({length:25},(_,i)=>i).filter(i=>!protectedCells.has(i))).slice(0,7));
+   const buttons=Array.from({length:25},(_,i)=>tile('Square '+(i+1)));
+   function draw(){buttons.forEach((b,i)=>{const wall=blocked.has(i),at=i===current,goal=i===last;b.textContent=wall?'×':at?'●':goal?'★':'';b.classList.toggle('sc-wall',wall);b.classList.toggle('picked',at);b.classList.toggle('sc-goal',goal);b.setAttribute('aria-label','Square '+(i+1)+(wall?' blocked':at?' traveller':goal?' goal':''));b.disabled=wall;});}
+   buttons.forEach((b,i)=>b.onclick=()=>{if(won||blocked.has(i))return;const distance=Math.abs(Math.floor(i/width)-Math.floor(current/width))+Math.abs(i%width-current%width);if(distance!==1){feedback.textContent='Choose a square directly beside the traveller.';return;}current=i;draw();feedback.textContent='Keep going towards the star.';if(i===last)finish();});draw();
+  }else if(game.mode==='search'){
+   q('.sc-instruction').textContent='Look closely at the highlighted picture detail. Find the matching piece in the scene.';
+   board.classList.add('sc-picture','sc-search');
+   const scene=scenes[Math.floor(scenes.length/2)],preview=document.createElement('div');preview.className='sc-preview sc-search-target';preview.setAttribute('role','img');preview.setAttribute('aria-label','Find this detail');board.before(preview);
+   const target=shuffle([0,1,2,3,4,5,6,7,8]).slice(0,3);let round=0;
+   const buttons=Array.from({length:9},(_,i)=>tile('Find detail '+(i+1)));
+   const crop=i=>(i%3)*50+'% '+Math.floor(i/3)*50+'%';
+   buttons.forEach((b,i)=>{art(b,scene,crop(i),'300% 300%');b.onclick=()=>{if(won||b.disabled)return;if(i!==target[round]){feedback.textContent='Look again — compare the shapes and colours.';return;}b.disabled=true;b.classList.add('matched');round++;if(round===target.length){finish();return;}feedback.textContent=round+' of 3 details found';art(preview,scene,crop(target[round]),'300% 300%');};});
+   art(preview,scene,crop(target[0]),'300% 300%');
   }else{
    q('.sc-instruction').textContent='Put the picture back together. Tap one piece, then another to swap them.';
    board.classList.add('sc-picture');

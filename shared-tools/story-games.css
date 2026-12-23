@@ -146,3 +146,9 @@
 .story-challenge .sc-continue{background:#cde6b4}
 .story-challenge [hidden]{display:none!important}
 @media(max-width:480px){.story-challenge .sc-sequence{grid-template-columns:1fr}.story-challenge .sc-sequence .sc-tile{display:grid;grid-template-columns:90px 1fr;align-items:center}}
+
+.story-challenge .sc-route{grid-template-columns:repeat(5,minmax(0,1fr));width:min(100%,420px);margin:auto;padding:8px;border-radius:12px;background-repeat:no-repeat;gap:4px}
+.story-challenge .sc-route .sc-tile{aspect-ratio:1;min-width:0;min-height:42px;padding:0;background:#fff5dbb5;font-size:24px;color:#164d39}
+.story-challenge .sc-route .sc-wall{background:#483b2ae0;color:#fff3cb;opacity:1}
+.story-challenge .sc-route .sc-goal{background:#ffd45d;color:#754b0b}
+.story-challenge .sc-search-target{width:min(33%,132px);outline:3px solid #08759b;outline-offset:2px}

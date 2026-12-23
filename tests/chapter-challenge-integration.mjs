@@ -14,7 +14,7 @@ for(const s of read('__shared/chapter-games/story-game-plan.json').stories){
   const act=read(story+'/data/'+a.file),g=act.completionGame;
   if(entry.status==='live-copy'){assert.ok(!g,'Native game overwritten');native++;continue;}
   assert.ok(g,story+': '+entry.id);mapped++;modes[g.mode]=(modes[g.mode]||0)+1;
-  assert.match(html,/story-challenge\.js\?v=completion66/);
+  assert.match(html,/story-challenge\.js\?v=completion(?:66|68)/);
   assert.ok(cache.has('../shared-tools/story-challenge.js'));
   const player=html.includes('shared-tools/story-player.js')?'shared-tools/story-player.js':story+'/'+html.match(/src="(js\/[^"]+(?:-story|-comic)\.js)\?v=completion(?:66|67)"/)[1];
   assert.match(fs.readFileSync(player,'utf8'),/StoryChapterGames\?\.open/);
@@ -36,7 +36,7 @@ class Element{
  querySelector(k){return this.nodes[k]}
  querySelectorAll(){return this.children.filter(x=>x.tag==='button')}
  append(...items){this.children.push(...items)}
- before(){}
+ before(el){this.previous=el;}
  setAttribute(k,v){this.attrs[k]=v}
  focus(){}
  close(){}
@@ -59,3 +59,11 @@ d=open('memory');board=d.nodes['.sc-board'];for(let i=0;i<board.children.length;
 assert.equal(d.nodes['.sc-continue'].hidden,false);d.nodes['.sc-continue'].onclick();assert.equal(advances,3);stored.clear();
 d=open('picture');d.nodes['.sc-skip'].onclick();assert.equal(advances,4);assert.equal(stored.size,0);
 console.log('Passed sequence, picture swap, memory match and skip logic (simulated DOM).');
+
+stored.clear();d=open('route');board=d.nodes['.sc-board'];
+const seen=new Set([0]),queue=[[0]],walls=new Set(board.children.flatMap((b,i)=>b.attrs['aria-label'].includes('blocked')?[i]:[]));let route;
+while(queue.length){const p=queue.shift(),i=p.at(-1);if(i===24){route=p;break;}for(const j of [i-5,i+5,i-1,i+1])if(j>=0&&j<25&&!walls.has(j)&&!seen.has(j)&&Math.abs(Math.floor(i/5)-Math.floor(j/5))+Math.abs(i%5-j%5)===1){seen.add(j);queue.push([...p,j]);}}
+assert.ok(route);for(const i of route.slice(1))board.children[i].onclick();assert.equal(d.nodes['.sc-continue'].hidden,false);d.nodes['.sc-continue'].onclick();assert.equal(advances,5);
+stored.clear();d=open('search');board=d.nodes['.sc-board'];for(let i=0;i<3;i++){const p=board.previous;board.children.find(b=>!b.disabled&&b.style.backgroundPosition===p.style.backgroundPosition).onclick();}
+assert.equal(d.nodes['.sc-continue'].hidden,false);d.nodes['.sc-continue'].onclick();assert.equal(advances,6);
+console.log('Passed route navigation and picture-detail search logic.');

@@ -1,4 +1,4 @@
-const CACHE_NAME = 'abraham-story-bundle-completion66';
+const CACHE_NAME = 'abraham-story-bundle-completion68';
 const STORY_SCOPE = new URL('./', self.location.href);
 
 self.addEventListener('install', event => {

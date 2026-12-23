@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import {art} from './complete-patriarchs.mjs';
-import {jacob,joseph,joshua,hannah,samuel,elisha,job} from './completion/family-stories.mjs';
+import {jacob,joseph,joshua,hannah,samuel,elisha,job,isaiah,jeremiah,esther,nehemiah} from './completion/family-stories.mjs';
 const read=p=>JSON.parse(fs.readFileSync(p,'utf8')),write=(p,v)=>fs.writeFileSync(p,JSON.stringify(v,null,2)+'\n');
 const sounds={water:'jonah/sfx/sea_waves.mp3',crowd:'daniel/sfx/babylon_crowd.mp3',steps:'david/sfx/shepherd_footsteps.mp3'};
 const adamRefs=[
@@ -37,7 +37,7 @@ for(const [i,refs] of adamRefs.entries()){
  if(d.lines.length!==refs.length)throw Error(p);
  for(const [j,l] of d.lines.entries()){
   l.cite='Genesis '+refs[j];const replacement=adamCorrections[l.id];
-  if(replacement){const item=l.items.find(it=>!it.sfx);if(item){item.text=replacement;if(l.id==='creation_10')item.speaker='narrator';}}
+  if(replacement){const item=l.items.find(it=>!it.sfx);if(item){item.text=replacement;if(['creation_10','temptation_3'].includes(l.id))item.speaker='narrator';}}
  }
  write(p,d);
 }
@@ -53,9 +53,18 @@ for(let i=5;i<7;i++){
 write('Hannah/data/manifest.json',hm);
 let lastData=read('Adam/data/'+last.file);lastData.name=last.name;let prototype=lastData.lines[0];
 lastData.lines=finalPages.map((_,i)=>({...prototype,id:'west_'+i,items:[{...prototype.items[0],id:'west_'+i+'_text'}]}));write('Adam/data/'+last.file,lastData);
-const plan=read('__shared/chapter-games/story-game-plan.json');const p=plan.stories.find(s=>s.storyId==='Adam').chapters.at(-1);p.chapterTitle=last.name;p.title=last.name+' — Tower Blocks adaptation';p.storyAction='Rebuild a scene of life outside Eden.';write('__shared/chapter-games/story-game-plan.json',plan);
+const plan=read('__shared/chapter-games/story-game-plan.json');const p=plan.stories.find(s=>s.storyId==='Adam').chapters.at(-1);p.chapterTitle=last.name;p.title=last.name+' — Tower Blocks adaptation';p.storyAction='Rebuild a scene of life outside Eden.';const hplan=plan.stories.find(s=>s.storyId==='Hannah').chapters;
+if(hplan[5].chapterTitle==='The Little Robe'){
+ const [robe,dedication]=hplan.slice(5,7);
+ hplan[5]={...dedication,id:robe.id,chapter:robe.chapter};
+ hplan[6]={...robe,id:dedication.id,chapter:dedication.chapter};
+}
+write('__shared/chapter-games/story-game-plan.json',plan);
+const hinv=read('__games/games/Hannah/current-games.json');
+for(let i=5;i<7;i++)hinv.chapters[i].title=hm.acts[i].name;
+write('__games/games/Hannah/current-games.json',hinv);
 const inventory=read('__games/games/Adam/current-games.json');const item=inventory.chapters.find(a=>a.id==='west');if(item.title)item.title=last.name;if(item.name)item.name=last.name;write('__games/games/Adam/current-games.json',inventory);
-for(const [story,chapters,start,seed] of [['Adam',[finalPages],5,3000],['Jacob',jacob,0,4000],['Joseph',joseph,0,5000],['Joshua',joshua,0,6000],['Hannah',hannah,0,7000],['Samuel',samuel,0,8000],['Elisha',elisha,0,9000],['Job',job,0,10000]]){
+for(const [story,chapters,start,seed] of [['Adam',[finalPages],5,3000],['Jacob',jacob,0,4000],['Joseph',joseph,0,5000],['Joshua',joshua,0,6000],['Hannah',hannah,0,7000],['Samuel',samuel,0,8000],['Elisha',elisha,0,9000],['Job',job,0,10000],['Isaiah',isaiah,0,11000],['Jeremiah',jeremiah,0,12000],['Esther',esther,0,13000],['Nehemiah',nehemiah,0,14000]]){
  const m=read(story+'/data/manifest.json'),pc=read(story+'/precache-manifest.json'),cached=new Set(pc.urls);
  for(const [index,pages] of chapters.entries()){
   const act=m.acts[index+start],file=story+'/data/'+act.file,data=read(file);if(data.lines.length!==pages.length)throw Error(file);

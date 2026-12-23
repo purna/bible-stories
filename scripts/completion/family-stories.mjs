@@ -344,3 +344,202 @@ export const job=parse('Job',`
 42:12–15|pasture|job,flock,family|Life renewed|Job received large herds again and had more children. His daughters received an inheritance alongside their brothers.
 42:16–17|dawn|job,family,tent|A long life|Job lived to see several more generations. His story does not explain every tragedy, but shows that faith can include honest grief and difficult questions.
 `);
+export const isaiah=parse('Isaiah',`
+1:1–4|city|isaiah,gate,workers|A city in need|Isaiah received messages about Judah and Jerusalem. He warned that God's people had turned away from him.
+1:10–15|city|isaiah,priest,altar|Empty worship|The people brought offerings and observed festivals, but Isaiah warned that worship meant little if their behaviour was unjust.
+1:16–17|city|isaiah,worker,child|Do what is right|Isaiah called the people to stop doing wrong, seek justice and defend those who were vulnerable.
+1:18–20|city|isaiah,workers,gate|A second chance|God invited the people to turn back. Isaiah described forgiveness with the picture of stains becoming white as snow.
+
+6:1–2|palace|isaiah,throne,angel|The vision|In the year King Uzziah died, Isaiah saw a vision of the Lord on a high throne, with heavenly beings nearby.
+6:3–4|palace|throne,angel,smoke|Holy|The heavenly beings praised God's holiness. The doorway shook, and the place filled with smoke.
+6:5–7|palace|isaiah,angel,altar|Isaiah cleansed|Isaiah realised his own wrongdoing. In the vision a heavenly being touched his lips with a coal from the altar, and his guilt was taken away.
+6:8–13|palace|isaiah,throne,lantern|Ready to go|When God asked whom he should send, Isaiah offered to go. His message would not be easy for the people to hear.
+
+5:1–2|pasture|worker,grapes,oak|A careful gardener|Isaiah sang about a vineyard planted with good vines. Its owner cleared stones, built a watchtower and prepared a winepress.
+5:2–4|pasture|grapes,worker,stone|Disappointing fruit|The owner expected good grapes, but the vineyard produced bad fruit. He asked what more he could have done.
+5:5–6|dry|oak,stone,grapes|The neglected vineyard|The owner said he would remove its protection. Thorny plants would grow, and it would become neglected.
+5:7|city|isaiah,workers,gate|What the song means|Isaiah explained that the vineyard represented God's people. God had looked for justice, but instead found violence and suffering.
+
+7:1–2|city|ahaz,messenger,gate|A frightened king|Judah faced threats from the kings of Aram and Israel. King Ahaz and his people were deeply afraid.
+7:3–9|city|isaiah,ahaz,child|A message for Ahaz|God sent Isaiah and his son to meet Ahaz. Isaiah told him to remain calm and not fear the threatening kings.
+7:10–13|palace|ahaz,isaiah,throne|The offered sign|God invited Ahaz to ask for a sign. Ahaz refused, and Isaiah challenged the king's response.
+7:14–16|city|isaiah,baby,door|Immanuel|Isaiah spoke of a child called Immanuel, meaning God with us. Christians later connect this passage with the birth of Jesus.
+
+36:1–2|city|gate,messenger,workers|Assyria approaches|During Hezekiah's reign, the Assyrian king Sennacherib attacked Judah's fortified towns and sent an official to Jerusalem.
+36:3–10|city|messenger,workers,gate|A threatening speech|The Assyrian official questioned Judah's trust in God and warned Jerusalem not to resist.
+36:11–20|city|messenger,gate,hezekiah|Do not listen|The official spoke loudly so people on the wall would hear. He tried to persuade them that their king could not save them.
+36:21–22|palace|hezekiah,messenger,robe|Bad news|The people remained silent, as Hezekiah had instructed. His officials returned to him with their clothes torn in distress.
+
+37:1–4|city|hezekiah,priest,isaiah|Hezekiah seeks help|Hezekiah put on mourning clothes and went to the temple. He sent messengers to ask Isaiah for prayer and advice.
+37:5–7|city|isaiah,messenger,gate|Isaiah's reassurance|Isaiah told the messengers not to be afraid of the Assyrian threats. God would deal with the invading king.
+37:14–20|palace|hezekiah,scroll,altar|Prayer|Hezekiah received a threatening letter. He spread it before the Lord in the temple and asked God to deliver Jerusalem.
+37:21–38|dawn|hezekiah,isaiah,gate|Jerusalem spared|Isaiah brought God's answer. The account says the Assyrian army suffered a terrible loss, and Sennacherib returned home.
+
+40:1–2|city|isaiah,gate,workers|Comfort|The prophet's message offers comfort to Jerusalem. Its people are told that their time of hard service will end.
+40:3–5|hill|isaiah,staff,stone|Prepare the way|The passage pictures a road being prepared through the wilderness, where God's glory will be revealed.
+40:6–11|pasture|isaiah,flock,herder|The gentle shepherd|Human life is compared to grass that fades, while God's word endures. God is pictured as a shepherd who cares gently for his flock.
+40:28–31|mountain|isaiah,oak,workers|Renewed strength|Isaiah reminds people that God does not grow weary. Those who hope in him can find renewed strength.
+
+42:1–4|city|servant,workers,child|The servant|Isaiah describes God's servant carrying justice to the nations with gentleness rather than crushing the weak.
+49:5–6|hill|servant,lantern,workers|A light for nations|The servant's mission includes bringing Israel back and carrying God's salvation beyond Israel to other nations.
+52:13–53:6|dusk|servant,workers,stone|Suffering|Isaiah describes a servant who is rejected and suffers for others. Christians understand this passage as pointing to Jesus.
+53:7–12|dawn|servant,oak,stone|Hope after suffering|The poem describes the servant's suffering and eventual vindication. It offers hope that wrongdoing and suffering do not have the final word.
+
+65:17–19|dawn|isaiah,gate,oak|A new creation|Isaiah describes God making new heavens and a new earth, with Jerusalem becoming a place of joy.
+65:20–23|pasture|family,tent,grapes|Living securely|The passage pictures people building houses, planting vineyards and enjoying their work, instead of losing it to others.
+65:24–25|pasture|flock,oak,family|Peace|Isaiah uses the picture of wolves and lambs feeding together to describe a future where harm no longer rules.
+66:22–23|dawn|isaiah,workers,altar|Hope continues|The book closes with a vision of God's enduring new creation and people coming to worship him.
+`);
+export const jeremiah=parse('Jeremiah',`
+1:1–3|city|jeremiah,gate,workers|A young prophet|Jeremiah belonged to a priestly family near Jerusalem. God's message came to him during a troubled time in Judah.
+1:4–6|hill|jeremiah,oak|The call|God told Jeremiah he had known him before his birth and appointed him as a prophet. Jeremiah worried that he was too young to speak.
+1:7–8|hill|jeremiah,staff|Do not fear|God told Jeremiah not to let his youth stop him. He would go where God sent him and speak what he was given.
+1:9–10|dawn|jeremiah,lantern,oak|Words entrusted|God symbolically touched Jeremiah's mouth and gave him a message involving judgment, rebuilding and hope.
+
+1:11–12|pasture|jeremiah,almond|The almond branch|God asked Jeremiah what he saw. Jeremiah saw an almond branch, and God used it as a sign of watching over his word.
+1:13–16|dusk|jeremiah,jar,smoke|The boiling pot|Jeremiah next saw a boiling pot tilting from the north. God explained that disaster would come upon Judah because of its wrongdoing.
+1:17–18|city|jeremiah,gate,workers|Stand firm|God told Jeremiah to prepare himself to speak the difficult message and not let powerful people frighten him.
+1:19|city|jeremiah,gate,lantern|Not alone|People would oppose Jeremiah, but God promised to stay with him and rescue him.
+
+7:1–3|city|jeremiah,gate,priest|At the temple gate|God told Jeremiah to stand at the temple entrance and speak to the people coming to worship.
+7:4–7|city|jeremiah,workers,child|More than a building|Jeremiah warned them not to rely on the temple while treating others unjustly. They were to change their ways.
+7:8–11|city|jeremiah,altar,workers|A false refuge|People were doing wrong and then standing in the temple as though it made them safe. Jeremiah challenged this behaviour.
+7:12–15|city|jeremiah,gate,stone|Remember Shiloh|Jeremiah reminded them what happened to Shiloh, an earlier place of worship. Jerusalem was not protected from the consequences of injustice.
+
+36:1–4|tent|jeremiah,baruch,scroll|A message written|God instructed Jeremiah to write down his messages. Baruch wrote them on a scroll as Jeremiah dictated.
+36:5–10|city|baruch,scroll,gate|Public reading|Because Jeremiah could not go to the temple, Baruch read the scroll to the worshippers on a day of fasting.
+36:11–26|palace|jehoiakim,scroll,lantern|The king burns the scroll|Officials brought the scroll to King Jehoiakim. As it was read, he cut pieces off and threw them into the fire.
+36:27–32|tent|jeremiah,baruch,scroll|Written again|God told Jeremiah to make another scroll. Baruch wrote the words again, and more messages were added.
+
+18:1–3|city|jeremiah,potter,jar|Watching a potter|God sent Jeremiah to a potter's house. Jeremiah watched the potter working at his wheel.
+18:4|city|potter,jar,jeremiah|Reshaping clay|The pot the man was making became spoiled in his hands. Instead of discarding the clay, he shaped it into another vessel.
+18:5–10|city|jeremiah,potter,jar|God's message|God used the clay as a picture of his relationship with nations. Their choices could change what happened to them.
+18:11–12|city|jeremiah,workers,gate|A call to change|Jeremiah urged Judah to turn away from wrongdoing. The people stubbornly insisted on following their own plans.
+
+27:1–7|city|jeremiah,yoke,gate|A wooden yoke|God told Jeremiah to wear a yoke as a sign. It represented the nations coming under the rule of Babylon.
+27:8–15|palace|jeremiah,zedekiah,yoke|A difficult warning|Jeremiah warned King Zedekiah that resisting Babylon would bring disaster. He challenged prophets who promised quick freedom.
+28:1–4,10–11|city|hananiah,jeremiah,brokenyoke|A broken yoke|Hananiah claimed Babylon's power would end within two years. He broke Jeremiah's wooden yoke as a dramatic sign.
+28:12–17|city|jeremiah,yoke,gate|The warning stands|Jeremiah brought another message: a wooden yoke had been replaced by an iron one. Hananiah's promises were not from God.
+
+38:1–6|city|jeremiah,well,gate|Thrown into a cistern|Officials objected to Jeremiah's message and lowered him into a muddy cistern, where he began to sink.
+38:7–9|palace|ebed,zedekiah,gate|Speaking up|Ebed-Melek heard what happened. He told the king the officials had acted wrongly and Jeremiah could die there.
+38:10–13|city|ebed,jeremiah,rope|A rescue|The king gave permission to rescue Jeremiah. Ebed-Melek used ropes and old cloths to lift him safely out of the cistern.
+38:14–28|city|jeremiah,zedekiah,gate|A private meeting|Zedekiah asked Jeremiah for advice in secret. Jeremiah told him to surrender to Babylon, but the king was afraid.
+
+32:1–5|city|jeremiah,door,gate|A city under siege|Babylon's forces besieged Jerusalem. Jeremiah was held in the court of the guard because of his predictions.
+32:6–9|city|jeremiah,worker,scroll|Buying a field|Jeremiah's cousin Hanamel asked him to buy a family field. Jeremiah paid the silver for the land.
+32:10–15|city|jeremiah,baruch,jar|Preserving the deed|Jeremiah gave Baruch the written deeds and told him to store them in a clay jar, so they would last a long time.
+32:16–27,42–44|hill|jeremiah,scroll,oak|Hope for the future|Buying land during a siege was a sign of hope. God promised that people would again buy fields and houses in the land.
+
+39:1–4|city|gate,workers,zedekiah|Jerusalem falls|After a long siege the Babylonian army broke through Jerusalem's walls. Zedekiah attempted to flee with his soldiers.
+39:5–8|city|zedekiah,gate,smoke|The consequences|Zedekiah was captured and suffered terrible punishment. The Babylonians burned the king's palace and many houses.
+39:9–10|dry|workers,cart,gate|Taken into exile|Many survivors were carried away to Babylon. Some of the poorest people remained in Judah and received land.
+39:11–18|city|jeremiah,ebed,gate|Two lives protected|Jeremiah was released under Babylonian orders. God also promised protection to Ebed-Melek, who had trusted him.
+
+31:15–17|dusk|jeremiah,family,gate|Grief and hope|Jeremiah pictures Rachel weeping for her children. The message also promises hope that the exiles will return.
+31:31–34|hill|jeremiah,scroll,workers|A new covenant|God promised a new covenant with Israel and Judah. His teaching would be written on their hearts, and he would forgive their wrongdoing.
+33:6–9|city|jeremiah,workers,gate|A restored city|Jeremiah spoke of healing, peace and forgiveness for Jerusalem. Ruined places would again know joy.
+33:10–16|dawn|jeremiah,workers,oak|A hopeful ending|The prophet pictured celebration returning to the land and a righteous ruler from David's family. The story ends with hope beyond the disaster.
+`);
+export const esther=parse('Esther',`
+1:1–4|palace|xerxes,throne,workers|A wealthy king|King Xerxes ruled a vast Persian empire. He held a long celebration displaying his wealth and power.
+1:5–9|palace|xerxes,table,vashti|The royal banquet|Afterwards the king gave a seven-day banquet for people in Susa. Queen Vashti held a banquet for the women.
+1:10–12|palace|xerxes,vashti,messenger|Vashti refuses|The king sent for Queen Vashti to show her beauty to his guests. She refused to come, and he became angry.
+1:13–22|palace|xerxes,throne,scroll|A new decree|The king consulted his advisers. They recommended removing Vashti as queen, and a royal decree was sent across the empire.
+
+2:1–4|palace|xerxes,workers,throne|A search|The king's attendants suggested gathering young women to the palace so he could choose a new queen.
+2:5–9|city|esther,mordecai,gate|Esther in Susa|Esther was a young Jewish woman who had been raised by her cousin Mordecai after her parents died. She was taken to the palace.
+2:10–15|palace|esther,robe,door|A hidden identity|Mordecai advised Esther not to reveal her Jewish identity. Esther gained the favour of those caring for her.
+2:16–18|palace|esther,xerxes,throne|A new queen|The king favoured Esther and set the royal crown on her head. He held a banquet in her honour.
+
+2:19–21|city|mordecai,gate,workers|At the king's gate|Mordecai was sitting at the king's gate when he learned that two royal guards were plotting against the king.
+2:22|palace|mordecai,esther,scroll|A warning|Mordecai told Queen Esther. She passed the warning to the king and gave Mordecai credit for discovering it.
+2:23|palace|xerxes,messenger,scroll|The plot investigated|The king investigated the report and found it was true. The two men were punished.
+2:23|palace|worker,scroll,lantern|An important record|Mordecai's service was written in the royal record. This small detail would become important later.
+
+3:1–4|city|haman,mordecai,gate|An offended official|The king promoted Haman to a high position. Others bowed to him, but Mordecai refused.
+3:5–7|palace|haman,scroll,lantern|A terrible plan|Haman became furious. Rather than targeting Mordecai alone, he planned to destroy all Jewish people in the empire and cast lots to choose a day.
+3:8–11|palace|haman,xerxes,scroll|The king agrees|Haman falsely portrayed the Jews as a danger to the king. Xerxes gave him authority to write a decree.
+3:12–15|city|messenger,scroll,gate|The decree spreads|Letters were sent throughout the empire ordering the destruction of the Jewish people on the appointed day. Susa was bewildered and distressed.
+
+4:1–4|city|mordecai,robe,gate|Mordecai mourns|When Mordecai heard the decree, he tore his clothes and mourned. Esther heard about his distress.
+4:5–9|palace|esther,messenger,scroll|Esther learns the truth|Esther sent a messenger to Mordecai. He explained what Haman had done and asked Esther to plead with the king for her people.
+4:10–14|palace|esther,xerxes,throne|A risky request|Esther explained that approaching the king without invitation could cost her life. Mordecai urged her to consider whether she had become queen for this very moment.
+4:15–17|palace|esther,workers,lantern|A brave decision|Esther asked the Jews of Susa to fast for three days. She and her attendants would fast too, then she would approach the king.
+
+5:1–2|palace|esther,xerxes,throne|Esther enters|Esther approached the king in her royal robes. He welcomed her and extended his golden sceptre, so she was safe.
+5:3–4|palace|esther,xerxes,table|An invitation|The king asked what Esther wanted. She invited him and Haman to a banquet she had prepared.
+5:5–8|palace|esther,haman,xerxes,table|The first banquet|At the banquet the king again asked for Esther's request. She invited them both to another banquet the next day.
+5:9–14|city|haman,mordecai,gate|Haman's anger|Haman left pleased by the invitation. But seeing Mordecai still refusing to bow made him angry, and he prepared a plan to have Mordecai killed.
+
+6:1–3|night|xerxes,scroll,lantern|A sleepless king|That night the king could not sleep. He asked for the royal records to be read and discovered that Mordecai had not been rewarded for saving him.
+6:4–6|palace|xerxes,haman,throne|A question for Haman|Haman arrived intending to ask for Mordecai's death. Before he could speak, the king asked how to honour a person who had pleased him.
+6:7–10|palace|haman,xerxes,robe|Unexpected instructions|Haman thought the honour was for himself and suggested royal clothing and a public procession. The king ordered him to carry it out for Mordecai.
+6:11–14|city|mordecai,haman,robe|Mordecai honoured|Haman had to lead Mordecai through the city in royal clothing. Humiliated, he returned home before being summoned to Esther's second banquet.
+
+7:1–3|palace|esther,xerxes,haman,table|Esther's request|At the second banquet the king asked again what Esther wanted. She pleaded for her life and the lives of her people.
+7:4–6|palace|esther,haman,xerxes|Revealing the enemy|Esther explained that her people had been marked for destruction. When the king asked who was responsible, she identified Haman.
+7:7–10|palace|xerxes,haman,door|Haman's downfall|The king became furious. Haman's plot against Mordecai was exposed, and Haman was executed on the very structure he had prepared for Mordecai.
+8:1–2|palace|esther,mordecai,xerxes|A new responsibility|The king gave Esther Haman's estate and entrusted Mordecai with the royal signet ring. Esther put Mordecai in charge of the estate.
+
+8:3–6|palace|esther,xerxes,scroll|Still in danger|Esther pleaded again. Although Haman was gone, the earlier royal decree still threatened her people.
+8:7–10|palace|mordecai,esther,scroll|A new decree|The king allowed Esther and Mordecai to write another decree in his name and seal it with his ring.
+8:11–14|city|messenger,scroll,donkey|The right to defend|The new decree allowed the Jewish people to gather and defend themselves from attackers on the appointed day. Messengers carried it throughout the empire.
+8:15–17|city|mordecai,workers,robe|Hope returns|Mordecai appeared in royal clothing. The Jews celebrated the good news with joy, feasting and a holiday.
+
+9:1–5|city|workers,gate,mordecai|The appointed day|On the day planned for their destruction, the Jewish people defended themselves and overcame those who sought to harm them.
+9:16–19|city|workers,table,gate|Relief and rest|After the danger passed, the Jews rested and celebrated with meals and gifts of food.
+9:20–28|city|mordecai,scroll,table|The festival of Purim|Mordecai wrote letters establishing an annual celebration called Purim, named after the lots Haman had cast. People were to exchange food and give gifts to the poor.
+9:29–32; 10:1–3|palace|esther,mordecai,scroll|Remembering courage|Esther and Mordecai confirmed the festival. Mordecai continued working for his people's welfare, and Purim remembers their rescue.
+`);
+export const nehemiah=parse('Nehemiah',`
+1:1–3|palace|nehemiah,messenger,gate|Bad news|Nehemiah lived in Susa and served the Persian king. Visitors told him that Jerusalem's people were in trouble and its walls and gates were ruined.
+1:4|dusk|nehemiah,lantern,stone|Nehemiah grieves|Nehemiah sat down and wept. For several days he mourned, fasted and prayed.
+1:5–10|palace|nehemiah,scroll,lantern|Confession and hope|He confessed the wrongdoing of Israel and remembered God's promise to gather those who returned to him.
+1:11|palace|nehemiah,throne,cup|A prayer for help|Nehemiah asked God to give him success when he spoke to the king. He served as the king's cupbearer.
+
+2:1–2|palace|nehemiah,artaxerxes,cup|Before the king|Months later, King Artaxerxes noticed Nehemiah looked sad. Nehemiah was frightened when the king asked what troubled him.
+2:3–5|palace|nehemiah,artaxerxes,throne|A bold request|Nehemiah explained that his ancestors' city lay ruined. He prayed silently and asked permission to rebuild it.
+2:6–8|palace|nehemiah,artaxerxes,scroll|Permission and supplies|The king agreed to let Nehemiah go and granted letters for safe travel and timber for the work.
+2:9–10|dry|nehemiah,donkey,cart|Travelling to Judah|Nehemiah travelled with the king's letters. Sanballat and Tobiah were displeased that someone had come to help Israel.
+
+2:11–12|night|nehemiah,donkey,gate|A quiet arrival|Nehemiah arrived in Jerusalem and waited three days. At night he set out with a few men without telling anyone his plans.
+2:13|night|nehemiah,gate,stone|Inspecting the damage|He went out through the Valley Gate and examined the broken walls and burned gates.
+2:14–15|night|nehemiah,donkey,stone|Blocked by rubble|At one place the rubble was too thick for his animal to pass. He continued inspecting the walls before returning.
+2:16|dawn|nehemiah,gate,workers|Keeping the plan private|The city's officials did not yet know where Nehemiah had been or what he intended to do. He had first gathered the facts.
+
+2:17–18|city|nehemiah,workers,gate|Rise and rebuild|Nehemiah showed the people the city's trouble and explained how God and the king had helped him. They agreed to rebuild.
+2:19–20|city|sanballat,tobiah,nehemiah|Opposition|Sanballat and Tobiah mocked the workers and accused them of rebellion. Nehemiah replied that God would help them succeed.
+3:1–5|city|priest,workers,brick|Work begins|Priests and other groups began repairing sections of the wall and its gates.
+3:6–32|city|workers,nehemiah,brick|Everyone has a part|Families, craftspeople and other residents took responsibility for different stretches of wall. Together they made progress.
+
+4:1–5|city|sanballat,workers,brick|Mockery|Sanballat and Tobiah mocked Jerusalem's wall builders. Nehemiah prayed rather than abandoning the work.
+4:6–9|city|nehemiah,workers,gate|Working together|The wall rose to half its height because the people worked wholeheartedly. Their opponents became angry and plotted to attack, so the builders prayed and posted guards.
+4:10–15|city|nehemiah,workers,stone|Strength renewed|The workers became tired, and threatening reports frightened them. Nehemiah organised protection and encouraged the people not to fear.
+4:16–23|city|workers,brick,nehemiah|Work and watch|The builders continued while others guarded them. A trumpet signal would call people together if danger appeared.
+
+5:1–5|city|family,nehemiah,grain|An outcry|Poor families complained that they had borrowed money and lost their land. Some of their children had been forced into service because of debt.
+5:6–8|city|nehemiah,workers,table|Unfair treatment|Nehemiah was angry when he heard this. He confronted the wealthy leaders about their unfair treatment of their own people.
+5:9–12|city|nehemiah,workers,scroll|Making things right|He urged the leaders to return fields, houses and money taken from the poor. They promised to do so.
+5:14–19|city|nehemiah,workers,table|A different kind of leader|As governor, Nehemiah did not demand the usual food allowance from the people. He described serving without adding to their burdens.
+
+6:1–4|city|sanballat,messenger,nehemiah|A suspicious invitation|When the wall was nearly complete, Sanballat and Geshem repeatedly invited Nehemiah to meet outside Jerusalem.
+6:5–9|city|nehemiah,scroll,gate|A false rumour|An open letter accused Nehemiah of planning rebellion. He denied the claims and prayed for strength to finish the work.
+6:10–13|city|nehemiah,worker,door|A trap|A man advised Nehemiah to hide in the temple. Nehemiah realised he had been hired to frighten him into doing wrong.
+6:14|city|nehemiah,lantern,gate|Staying focused|Nehemiah asked God to remember the people who were trying to intimidate him. He continued with the rebuilding.
+
+6:15–16|city|nehemiah,workers,gate|Wall completed|The wall was completed after fifty-two days. The surrounding nations recognised that the work had been accomplished with God's help.
+7:1–3|city|nehemiah,workers,gate|Gates and guards|Nehemiah appointed gatekeepers, singers and Levites. He gave instructions for opening and guarding the city gates.
+7:4–5|city|nehemiah,scroll,gate|A city still growing|The city was large but had few residents. Nehemiah gathered people and began checking family records.
+7:66–73|city|workers,cart,grain|People and gifts|The record lists returning families and gifts for the work. People settled into their towns.
+
+8:1–3|city|ezra,scroll,workers|The book is read|The people gathered in a square and asked Ezra to bring the book of the law. He read it aloud from morning until midday.
+8:4–8|city|ezra,scroll,workers|Understanding the words|Ezra stood on a platform while assistants helped explain the reading. The people listened carefully and understood what was read.
+8:9–12|city|nehemiah,ezra,table|Celebrate together|The people wept, but their leaders told them this was a holy day of joy. They shared food with those who had nothing prepared.
+8:13–18|city|workers,tent,oak|The festival|The people discovered instructions for celebrating the Festival of Booths. They built shelters, celebrated and listened to the law throughout the festival.
+
+13:1–3,10–13|city|nehemiah,scroll,priest|Returning to the law|The people again heard the law. Nehemiah found that the Levites had not received their allotted supplies and arranged for them to be supported.
+13:4–9|city|nehemiah,tobiah,door|The temple storeroom|Nehemiah discovered that a temple room had been given to Tobiah. He removed Tobiah's belongings and restored the room to its intended use.
+13:15–22|city|nehemiah,gate,cart|A day of rest|Nehemiah saw merchants trading on the Sabbath. He ordered the city gates closed during that day to protect the community's rest.
+13:23–31|city|nehemiah,workers,scroll|Remaining faithful|Nehemiah continued making reforms to protect the community's commitments and temple service. His account ends with a prayer asking God to remember him.
+`);

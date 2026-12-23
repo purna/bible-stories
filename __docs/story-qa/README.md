@@ -63,3 +63,15 @@ The scan covers all 24 stories and 1,075 panels. **108 chapters / 426 panels** a
 - node tests/story-completion-audit.mjs, node tests/story-consistency.mjs, node tests/shared-assets-test.mjs — passed.
 - node tests/story-scenes-browser.mjs — attempted; Chrome startup blocked (SIGABRT / EPERM). Desktop, mobile, offline, audio playback and visual approval must still be performed in a working browser. Updated journey and ending tests have not been run in the browser.
 - No commit or deployment performed.
+
+## Third completion pass — 23 December 2026
+
+Adam's incomplete ending and the 106 template chapters in Jacob, Joseph, Joshua, Hannah, Samuel, Elisha, Job, Isaiah, Jeremiah, Esther and Nehemiah have been authored. There are four new Adam ending panels and 424 other scene compositions; art, text, Bible references, audio cues and motion are linked in the live data. The automated scan finds no remaining known template wording. The new illustrations are provisional and need visual review. Local browser speech is not recorded narration. Adam's last chapter does not yet have local speech.
+
+All 209 live chapter endings have native or shared game mappings (26 native and 183 shared). Shared adaptations now include 21 routes and 14 detail searches in addition to 50 picture swaps, 54 sequences and 44 memory games. Mappings and simulated game logic are checked; real browser playtesting remains required.
+
+Remaining priorities:
+- Replace the 307 reused scene sets: David 72, Noah 38, Elijah 37, Gideon 37, Daniel 35, Adam 32, Jonah 27, Ruth 22, Deborah 7.
+- Add 297 missing Scripture references and review all 1,078 panels for accuracy, attribution, age suitability and narrative cohesion. Automated flags are not a theological review. Check intended canon scope against the live chapter count.
+- Add actual recorded narration where desired, refine dialogue and contextual audio, and approve each foreground/middle/background composite visually.
+- Expand remaining specialised planned games, especially crafting, packing, stacking, crossing and catching. Verify desktop, mobile, touch controls, audio, offline and save/skip behaviour in a real browser.

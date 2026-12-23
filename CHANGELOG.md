@@ -11,3 +11,20 @@ Record user-facing changes and important fixes here as implemented.
 - Completed a first authoring pass for the remaining Abraham chapters and all Babel, Enoch and Moses chapters, with 144 new individually staged pages (432 SVG layers), motion markup, shared sound cues, optional read-aloud, and revised referenced narration/dialogue. All Babel middle-ground links are now assigned.
 - Connected the 183 previously unconnected chapter endings to three shared themed game adaptations. Existing native chapter games remain in place. Skip, chapter selector cancellation, and win persistence use the existing progress/runtime conventions.
 - Expanded the QA dashboard with structural game integration counts, reference links and editorial flags; visual, biblical and playtest sign-off remains pending.
+
+## Third completion pass — 23 December 2026
+
+- Finished Adam's incomplete final chapter as Life East of Eden, preserving its chapter ID and the creation interactions. Added four illustrated pages on Cain, Abel and Seth; added Genesis references to all 51 Adam pages and corrected misleading statements.
+- Replaced the template narration in every live chapter of Jacob, Joseph, Joshua, Hannah, Samuel, Elisha, Job, Isaiah, Jeremiah, Esther and Nehemiah: 424 individually composed, referenced reading panels with three SVGs, motion hints, shared sound cues and local read-aloud. Hannah's dedication and annual robe scenes now follow the Biblical order.
+- Added route and detail-search mechanics to 35 endings; retained all 26 native game configurations and all 183 shared chapter mappings. Mode totals: 50 picture, 54 sequence, 44 memory, 21 route, 14 search. Further planned mechanics remain backlog.
+- Corrected targeted inaccuracies in David, Gideon and Jonah; regenerated QA for all 24 stories. Structural results: 1,078 panels, 771 distinct scene sets, 307 reuse, 576 motion, 600 SFX-linked, 572 local read-aloud, 297 missing page references, zero known template wording flags. These are not an editorial or art sign-off.
+- Generated 428 new page compositions and 1,284 new SVG layer files. The art is provisional vector composition, not visually approved. All 1,728 individual layer files across completion passes parsed as XML.
+- No commit or deployment performed.
+
+### Verified third pass
+
+- `node tests/completion-art-data.mjs` — passed 572 shared-reader compositions and the four Adam ending pages; 51 cited Adam pages.
+- `node tests/chapter-challenge-integration.mjs` — passed mappings and simulated logic in all five modes.
+- `node tests/story-completion-audit.mjs`, `node tests/story-consistency.mjs`, `node tests/shared-assets-test.mjs` — passed.
+- `git diff --check` — passed.
+- `node tests/story-scenes-browser.mjs` — attempted; Chrome exited with SIGABRT and process permissions error (EPERM). Browser verification remains blocked.
