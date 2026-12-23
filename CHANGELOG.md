@@ -1,6 +1,13 @@
 # Bible Stories — Changelog
 
 ## Unreleased
+- Every story's Texture Forge gained three new seamless materials — Night Sky, Olive Branch and Clay Pottery — and each story's material list now includes them plus story-fitting extras, selectable per act for the panels.
+- "Time of day" in every story's Scene Designer now takes effect: dawn/day/sunset/night tint the background and add the sun, moon or stars on top of each story's art direction.
+- New per-story tool `tools/asset-checker.html` (link "Create story assets" in every story's tools footer / credits panel): checks every beat's text — captions, SFX, choices, shared positions — and previews each act's scene graphics and materials. Rebuild with `node shared-tools/build-asset-checkers.mjs`.
+- The chapter-game panel now uses the full comic frame on desktop so the "Well done!" celebration fits without scrolling; on small screens the celebration is compact and the panel scrolls vertically.
+- Choice buttons now appear inside the comic scene panel, docked to the bottom of the artwork, instead of floating on the page background below it (all stories, desktop and mobile).
+- Sound-effect lettering no longer overlaps the story caption when a beat pairs both: the shared text renderer stacks the caption below the SFX and shrinks it to fit (e.g. Enoch Ch.1 "THE WORD STANDS").
+- Locked stories now show a padlock on the journey tree (chapters.html): dimmed stops with a lock badge, a "Locked" info panel and no "Read story" link, matching the home page's locked story list.
 - Added baseline AI development guidance, architecture and feature tracking documentation.
 
 Record user-facing changes and important fixes here as implemented.

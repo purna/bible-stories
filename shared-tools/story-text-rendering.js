@@ -192,6 +192,52 @@
     element.animate(frames,{duration:600,easing:'ease-in',fill:'forwards'});
     window.setTimeout(()=>{if(element.isConnected)element.remove();},610);
   }
+  /* When a beat pairs a sound-effect with a text item (caption or balloon), the huge
+     SFX lettering can sit right on top of the text. Resolve it: first tuck the SFX
+     into the free band above or below the text, otherwise stack the text just below
+     the SFX and shrink it until both fit inside the panel. */
+  function resolveSfxTextOverlaps(layer){
+    if(!(layer instanceof Element)||!layer.isConnected)return;
+    const sfxEls=[...layer.querySelectorAll(':scope > .sfx')];
+    const textEls=[...layer.querySelectorAll(':scope > .caption,:scope > .bubble-wrap')];
+    if(!sfxEls.length||!textEls.length)return;
+    const lr=layer.getBoundingClientRect();
+    const overlap=(a,b)=>Math.min(a.right,b.right)>Math.max(a.left,b.left)&&Math.min(a.bottom,b.bottom)>Math.max(a.top,b.top);
+    for(const sfx of sfxEls){
+      for(const text of textEls){
+        if(!text.isConnected)continue;
+        const sr=sfx.getBoundingClientRect(),tr=text.getBoundingClientRect();
+        if(!overlap(sr,tr))continue;
+        const sfxPos=typeof sfx.dataset.storyPosition==='string'?sfx.dataset.storyPosition:'';
+        const above=tr.top-lr.top,below=lr.bottom-tr.bottom;
+        if(sfxPos.startsWith('top')&&sr.height+8<=above){
+          sfx.style.top=`${Math.round(tr.top-lr.top-sr.height-8)}px`;
+        }else if(sfxPos.startsWith('top')&&sr.height+8<=below){
+          sfx.style.top=`${Math.round(tr.bottom-lr.top+8)}px`;
+        }else{
+          // No free band: keep the SFX and stack the text underneath, shrinking to fit.
+          const stackTop=(sr.bottom-lr.top)+8;
+          const avail=Math.max(40,lr.height*0.95-stackTop);
+          const target=text.querySelector('.bubble')||text;
+          let guard=0;
+          const fit=()=>{
+            if(!text.isConnected||guard++>10)return;
+            const current=text.getBoundingClientRect();
+            if(current.height<=avail)return;
+            const fs=parseFloat(getComputedStyle(target).fontSize);
+            if(!(fs>9))return;
+            target.style.fontSize=Math.max(9,fs*Math.max(0.8,avail/current.height)).toFixed(1)+'px';
+            requestAnimationFrame(fit);
+          };
+          text.style.top=`${Math.round(stackTop)}px`;
+          text.style.bottom='auto';
+          const pos=typeof text.dataset.storyPosition==='string'?text.dataset.storyPosition:'';
+          text.style.transform=`${pos==='center'||pos.endsWith('-middle')?'translateX(-50%) ':''}rotate(var(--story-rotation,0deg))`;
+          fit();
+        }
+      }
+    }
+  }
   function renderItems(layer,line){
     if(!(layer instanceof Element) || !layer.isConnected)return;
     if(layer.dataset.storyItemsRendered)return;
@@ -216,6 +262,12 @@
       if(duration>0)window.setTimeout(()=>exit(wrapper,item.exitFx||'fade'),duration);
       },itemOffset(item));
     });
+    if(items.some(item=>item.sfx)&&items.some(item=>!item.sfx)){
+      const lastOffset=items.reduce((max,item)=>Math.max(max,itemOffset(item)),0);
+      const settle=()=>{if(window.__storyItemsSequence===token)resolveSfxTextOverlaps(layer);};
+      window.setTimeout(settle,lastOffset+700);
+      if(document.fonts?.ready)document.fonts.ready.then(settle);
+    }
   }
   function scan(root){
     // Observer records can contain nodes removed by an earlier record in the same batch.

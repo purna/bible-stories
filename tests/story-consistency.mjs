@@ -6,8 +6,8 @@ let beats=0;
 for(const story of stories){
  const html=fs.readFileSync(`${story}/index.html`,'utf8');
  assert.match(html,/class="start-story-icon"/);assert.match(html,/class="start-button-label">Begin the story<\/span>/);
- assert.match(html,/story-responsive.css\?v=start-icon62/);assert.match(fs.readFileSync(`${story==='Abraham/Babel'?'Abraham':story}/js/info-modal.js`,'utf8'),/Copyright 2026.*pixelagent.co.uk/);assert.ok(!html.includes('class="story-footer"')); 
- if(story!=='Abraham')assert.match(html,/story-text-rendering.js\?v=(?:all-stories38|shared43)/);
+ assert.match(html,/story-responsive.css\?v=choices-panel65/);assert.match(fs.readFileSync(`${story==='Abraham/Babel'?'Abraham':story}/js/info-modal.js`,'utf8'),/Copyright 2026.*pixelagent.co.uk/);assert.ok(!html.includes('class="story-footer"')); 
+ if(story!=='Abraham')assert.match(html,/story-text-rendering.js\?v=(?:sfx-stack39|shared43)/);
  for(const folder of ['data','beats']){
   if(!fs.existsSync(`${story}/${folder}`))continue;
   for(const file of fs.readdirSync(`${story}/${folder}`).filter(f=>f.endsWith('.json'))){

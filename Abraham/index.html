@@ -8,13 +8,13 @@
  <link rel="stylesheet" href="css/fonts.css"><link rel="stylesheet" href="css/story-runtime.css">
  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Bangers&family=Nunito:wght@700;900&family=Press+Start+2P&family=Space+Mono:wght@400;700&display=swap">
  <link rel="stylesheet" href="../shared-tools/story-comic.css"><link rel="stylesheet" href="css/info-modal.css">
- <link rel="stylesheet" href="css/story-lettering.css"><link rel="stylesheet" href="../shared-tools/story-responsive.css?v=start-icon62">
+ <link rel="stylesheet" href="css/story-lettering.css"><link rel="stylesheet" href="../shared-tools/story-responsive.css?v=choices-panel65">
  <link rel="stylesheet" href="../__shared/chapter-games/native/abraham.css?v=icons49">
  <style>
  .abraham-game{position:fixed;inset:0;z-index:20020;overflow-y:auto;overscroll-behavior:contain;padding:12px;background:#152534;color:#fffaf0}.abraham-game[hidden]{display:none}.game-shell{max-width:720px;margin:auto}.game-shell header{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}.game-shell h2{font:28px Bangers,sans-serif;margin:0}.game-shell>button,.game-shell>a,.game-shell header button{display:inline-block;min-height:44px;padding:10px 14px;border:2px solid #142534;border-radius:8px;background:#ffcf76;color:#182b37;font:800 15px Nunito,sans-serif;margin:8px 0;cursor:pointer}.game-shell [hidden]{display:none!important}.chapter-game-active #storyControls,.chapter-game-active .story-footer{display:none!important}
  </style>
  <script>window.__localStoryPreview=['localhost','127.0.0.1'].includes(location.hostname);if(window.__localStoryPreview&&'serviceWorker'in navigator)navigator.serviceWorker.getRegistrations().then(rs=>Promise.all(rs.filter(r=>location.href.startsWith(r.scope)).map(r=>r.unregister())));</script>
-  <link rel="stylesheet" href="../shared-tools/story-games.css?v=mobile-parts63">
+  <link rel="stylesheet" href="../shared-tools/story-games.css?v=game-panel66">
 </head>
 <body>
  <div id="startScreen"><div class="comic-cover"><div class="issue">GENESIS 12–22</div><h1>ABRAHAM</h1><div class="subtitle">A Journey of Faith</div><p>Read ten comic chapters. At the end of each chapter, play its story challenge.</p><p class="faith-theme">Follow Abraham’s faith through journeys, promises, and trust in God.</p><button id="startBtn" type="button" title="Begin the story"><svg class="start-story-icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><circle cx="24" cy="24" r="20" fill="#fff4d6" stroke="#17131f" stroke-width="3"/><path d="m19 13 16 11-16 11z" fill="#39a96b" stroke="#17131f" stroke-width="3" stroke-linejoin="round"/></svg><span class="start-button-label">Begin the story</span></button><p><a href="chapters.html">Chapter list and bonus story</a></p></div></div>
@@ -22,9 +22,17 @@
  <section id="abrahamGame" class="abraham-game" role="dialog" aria-modal="true" aria-labelledby="gameChapterTitle" hidden><div class="game-shell"><header><h2 id="gameChapterTitle">Chapter challenge</h2><button id="skipChapterGame" type="button">Skip game →</button></header><div id="abrahamGameHost"></div><button id="continueChapter" type="button" hidden>Continue to next chapter →</button><a id="abrahamBonus" href="Babel/index.html" hidden>Read the Babel bonus →</a></div></section>
  <script src="vendor/three.r128.min.js"></script><script src="../shared-tools/story-progress.js?v=journey64" data-story="Abraham"></script>
 <script src="js/asset-download-manager.js"></script><script src="js/story-runtime.js?v=skip47"></script><script src="js/audio-manager.js"></script><script src="js/info-modal.js?v=credits48"></script><script src="js/story-editor-config.js"></script>
- <script src="../shared-tools/story-text-rendering.js?v=all-stories38" defer></script><script src="../shared-tools/story-editor.js?v=green-pen50" defer></script><script type="module" src="js/abraham-story.js?v=completion65"></script>
+ <script src="../shared-tools/story-text-rendering.js?v=sfx-stack39" defer></script><script src="../shared-tools/story-editor.js?v=green-pen50" defer></script><script type="module" src="js/abraham-story.js?v=completion65"></script>
  <script>if('serviceWorker'in navigator&&!window.__localStoryPreview)window.addEventListener('load',()=>navigator.serviceWorker.register('sw.js'));</script>
 <script src="../shared-tools/story-game-icons.js?v=survey-icons57" defer></script>
 <script src="../shared-tools/story-game-controls.js?v=single-arrow61" defer></script>
+  <footer class="tools-footer" aria-label="Story creation tools">
+    <span>Create assets</span>
+    <a href="tools/character-designer/index.html">Character Generator</a>
+    <a href="tools/shot-designer/index.html">Shot Designer</a>
+    <a href="tools/texture-forge.html">Texture Forge</a>
+    <a href="tools/scene_designer.html">Scene Designer</a>
+    <a href="tools/asset-checker.html">Create story assets</a>
+  </footer>
 </body>
 </html>

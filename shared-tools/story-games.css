@@ -152,3 +152,19 @@
 .story-challenge .sc-route .sc-wall{background:#483b2ae0;color:#fff3cb;opacity:1}
 .story-challenge .sc-route .sc-goal{background:#ffd45d;color:#754b0b}
 .story-challenge .sc-search-target{width:min(33%,132px);outline:3px solid #08759b;outline-offset:2px}
+
+/* Game panels live inside the comic frame: on desktop let the panel use the whole
+   frame so the completion celebration fits without scrolling; on small screens keep
+   the skin compact and let the panel scroll vertically instead. */
+.creation-overlay { padding: 12px; }
+.creation-panel { width: min(100%, 700px); max-height: 100%; }
+@media (max-width:760px),(max-height:820px){
+  .creation-overlay { padding: 8px; }
+  .creation-panel { padding: 12px 10px; overflow-y: auto; touch-action: pan-y; -webkit-overflow-scrolling: touch; overscroll-behavior-y: contain; }
+  .creation-panel .creation-title { font-size: clamp(18px,5.4vw,24px); }
+  .creation-panel .creation-prompt { font-size: 12px; margin-bottom: 8px; }
+  .creation-panel .game-celebration-title, .creation-panel .shared-game-celebration h2 { font-size: clamp(24px,9vw,40px) !important; }
+  .creation-panel .game-complete-label, .creation-panel .shared-game-celebration p { font-size: clamp(18px,6vw,28px) !important; padding: 10px 14px; }
+  .creation-panel .game-win-icon, .creation-panel .shared-game-celebration .game-win-icon { width: clamp(56px,16vw,76px); height: auto; }
+  .creation-panel .game-celebration, .creation-panel .shared-game-celebration { padding: 12px; gap: 8px; margin: 10px auto; }
+}

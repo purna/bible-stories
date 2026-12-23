@@ -294,7 +294,7 @@ function diamondPath(r){
 /* ============================================================
    Texture Library
 ============================================================ */
-const STORY_TEXTURE_CONFIG = {"story":"Elijah","keys":["water_fast","wood_oak","leaves","stone","fabric_weave","desert_sand"],"acts":[{"act":1,"title":"The Drought","assetFolder":"assets/svg/act_01_drought","keys":["water_fast","wood_oak","leaves"]},{"act":2,"title":"The Widow of Zarephath","assetFolder":"assets/svg/act_02_widow","keys":["stone","wood_oak","water_fast"]},{"act":3,"title":"Mount Carmel","assetFolder":"assets/svg/act_03_carmel","keys":["wood_oak","water_fast","leaves"]},{"act":4,"title":"The Flight to Horeb","assetFolder":"assets/svg/act_04_flight","keys":["fabric_weave","stone","desert_sand"]},{"act":5,"title":"The Still, Small Voice","assetFolder":"assets/svg/act_05_voice","keys":["water_fast","wood_oak","leaves"]},{"act":6,"title":"Naboth's Vineyard","assetFolder":"assets/svg/act_06_vineyard","keys":["leaves","fabric_weave","wood_oak"]},{"act":7,"title":"The Chariot of Fire","assetFolder":"assets/svg/act_07_chariot","keys":["stone","desert_sand","wood_oak"]}]};
+const STORY_TEXTURE_CONFIG = {"story":"Elijah","keys":["water_fast","wood_oak","leaves","stone","fabric_weave","desert_sand","night_stars","olive_leaf","clay_pottery"],"acts":[{"act":1,"title":"The Drought","assetFolder":"assets/svg/act_01_drought","keys":["water_fast","wood_oak","leaves","night_stars","olive_leaf","clay_pottery"]},{"act":2,"title":"The Widow of Zarephath","assetFolder":"assets/svg/act_02_widow","keys":["stone","wood_oak","water_fast","night_stars","olive_leaf","clay_pottery"]},{"act":3,"title":"Mount Carmel","assetFolder":"assets/svg/act_03_carmel","keys":["wood_oak","water_fast","leaves","night_stars","olive_leaf","clay_pottery"]},{"act":4,"title":"The Flight to Horeb","assetFolder":"assets/svg/act_04_flight","keys":["fabric_weave","stone","desert_sand","night_stars","olive_leaf","clay_pottery"]},{"act":5,"title":"The Still, Small Voice","assetFolder":"assets/svg/act_05_voice","keys":["water_fast","wood_oak","leaves","night_stars","olive_leaf","clay_pottery"]},{"act":6,"title":"Naboth's Vineyard","assetFolder":"assets/svg/act_06_vineyard","keys":["leaves","fabric_weave","wood_oak","night_stars","olive_leaf","clay_pottery"]},{"act":7,"title":"The Chariot of Fire","assetFolder":"assets/svg/act_07_chariot","keys":["stone","desert_sand","wood_oak","night_stars","olive_leaf","clay_pottery"]}]};
 const FULL_LIB = {
 
   water_still: {
@@ -891,8 +891,75 @@ const FULL_LIB = {
     label:'Stone Tablets', group:'Moses', colors:['#77746b','#44443f','#b8b2a5'], colorNames:['stone','cut','edge'],
     params:{ cracks:{label:'Fine cracks',min:1,max:20,step:1,def:7}, grain:{label:'Stone grain',min:3,max:45,step:1,def:18} },
     shapes:[{key:'hewn',label:'Hewn stone',build(rng,p,c){const w=120,h=90;let body=`<rect width="${w}" height="${h}" fill="${c[0]}"/>`;for(let i=0;i<p.grain;i++)body+=`<circle cx="${fmt(rnd(rng,0,w))}" cy="${fmt(rnd(rng,0,h))}" r="${fmt(rnd(rng,.5,2.2))}" fill="${rng()>.5?c[1]:c[2]}" opacity=".3"/>`;for(let i=0;i<p.cracks;i++){const x=rnd(rng,0,w),y=rnd(rng,0,h);body+=`<path d="M${fmt(x)} ${fmt(y)} l${fmt(rnd(rng,-8,8))} ${fmt(rnd(rng,3,12))} l${fmt(rnd(rng,-5,5))} ${fmt(rnd(rng,2,8))}" stroke="${c[1]}" opacity=".55" fill="none"/>`;}return{w,h,body};}}]
+  },
+  night_stars: {
+    label:'Night Sky', group:'Sky',
+    colors:['#0b1030','#232a5e','#ffe9a8'],
+    colorNames:['deep','mid','star'],
+    params:{ stars:{label:'Star count',min:6,max:80,step:1,def:26},
+             size:{label:'Star size',min:0.5,max:4,step:0.1,def:1.6},
+             opacity:{label:'Star brightness',min:0.2,max:1,step:0.05,def:0.85} },
+    shapes:[
+      { key:'scatter', label:'Scatter', build(rng,p,c){
+        const w=160,h=160; let body=`<rect width="${w}" height="${h}" fill="${c[0]}"/>`;
+        for(let i=0;i<p.stars;i++){
+          const x=rnd(rng,4,w-4), y=rnd(rng,4,h-4), r=rnd(rng,p.size*0.4,p.size);
+          const col=rng()>0.8?c[1]:c[2], op=fmt(p.opacity*rnd(rng,0.5,1));
+          body+=`<circle cx="${fmt(x)}" cy="${fmt(y)}" r="${fmt(r)}" fill="${col}" opacity="${op}"/>`;
+          if(x<p.size*2.5) body+=`<circle cx="${fmt(x+w)}" cy="${fmt(y)}" r="${fmt(r)}" fill="${col}" opacity="${op}"/>`;
+          if(x>w-p.size*2.5) body+=`<circle cx="${fmt(x-w)}" cy="${fmt(y)}" r="${fmt(r)}" fill="${col}" opacity="${op}"/>`;
+          if(y<p.size*2.5) body+=`<circle cx="${fmt(x)}" cy="${fmt(y+h)}" r="${fmt(r)}" fill="${col}" opacity="${op}"/>`;
+          if(y>h-p.size*2.5) body+=`<circle cx="${fmt(x)}" cy="${fmt(y-h)}" r="${fmt(r)}" fill="${col}" opacity="${op}"/>`;
+        }
+        return {w,h,body};
+      }}
+    ]
+  },
+  olive_leaf: {
+    label:'Olive Branch', group:'Foliage',
+    colors:['#4a6b35','#7c9a55','#d9e6b8'],
+    colorNames:['deep','leaf','light'],
+    params:{ leaves:{label:'Leaf count',min:4,max:26,step:1,def:12},
+             size:{label:'Leaf size',min:5,max:22,step:1,def:11},
+             sway:{label:'Angle spread',min:0,max:90,step:5,def:40} },
+    shapes:[
+      { key:'sprigs', label:'Sprigs', build(rng,p,c){
+        const w=140,h=120; let body=`<rect width="${w}" height="${h}" fill="${c[0]}"/>`;
+        const leaf=(x,y,rot,s,col)=>`<g transform="translate(${fmt(x)} ${fmt(y)}) rotate(${fmt(rot)})"><path d="M0 0 Q ${fmt(s*0.5)} ${fmt(-s*0.38)} ${fmt(s)} 0 Q ${fmt(s*0.5)} ${fmt(s*0.38)} 0 0 Z" fill="${col}"/></g>`;
+        for(let i=0;i<p.leaves;i++){
+          const x=rnd(rng,0,w), y=rnd(rng,0,h), rot=rnd(rng,-p.sway,p.sway), s=rnd(rng,p.size*0.6,p.size);
+          const col=rng()>0.5?c[1]:c[2];
+          body+=leaf(x,y,rot,s,col);
+          if(x<p.size) body+=leaf(x+w,y,rot,s,col);
+          if(x>w-p.size) body+=leaf(x-w,y,rot,s,col);
+          if(y<p.size) body+=leaf(x,y+h,rot,s,col);
+          if(y>h-p.size) body+=leaf(x,y-h,rot,s,col);
+        }
+        return {w,h,body};
+      }}
+    ]
+  },
+  clay_pottery: {
+    label:'Clay Pottery', group:'Earth',
+    colors:['#8a4a2b','#b06a3f','#e2b48c'],
+    colorNames:['deep','body','wash'],
+    params:{ pots:{label:'Motif count',min:3,max:18,step:1,def:8},
+             size:{label:'Motif size',min:6,max:26,step:1,def:14},
+             bands:{label:'Band opacity',min:0.05,max:0.6,step:0.05,def:0.25} },
+    shapes:[
+      { key:'vessels', label:'Vessels', build(rng,p,c){
+        const w=150,h=130; let body=`<rect width="${w}" height="${h}" fill="${c[0]}"/>`;
+        body+=`<rect width="${w}" height="${(h/3).toFixed(1)}" fill="${c[1]}" opacity="${fmt(p.bands)}"/>`;
+        body+=`<rect y="${(2*h/3).toFixed(1)}" width="${w}" height="${(h/3).toFixed(1)}" fill="${c[2]}" opacity="${fmt(p.bands*0.7)}"/>`;
+        const pot=(x,y,s,col)=>`<g transform="translate(${fmt(x)} ${fmt(y)})"><rect x="${fmt(-s*0.2)}" y="${fmt(-s*0.66)}" width="${fmt(s*0.4)}" height="${fmt(s*0.1)}" fill="${col}"/><rect x="${fmt(-s*0.12)}" y="${fmt(-s*0.6)}" width="${fmt(s*0.24)}" height="${fmt(s*0.22)}" fill="${col}"/><ellipse cx="0" cy="${fmt(s*0.08)}" rx="${fmt(s*0.38)}" ry="${fmt(s*0.45)}" fill="${col}"/><ellipse cx="${fmt(-s*0.14)}" cy="${fmt(s*0.05)}" rx="${fmt(s*0.1)}" ry="${fmt(s*0.28)}" fill="${c[2]}" opacity=".45"/></g>`;
+        for(let i=0;i<p.pots;i++){
+          const x=rnd(rng,p.size,w-p.size), y=rnd(rng,p.size,h-p.size), s=rnd(rng,p.size*0.6,p.size);
+          body+=pot(x,y,s,rng()>0.5?c[1]:c[2]);
+        }
+        return {w,h,body};
+      }}
+    ]
   }
-
 };
 function addMaterialVariant(key, texture){
   const kind = /water_/.test(key) ? 'water'

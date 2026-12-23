@@ -43,6 +43,13 @@ Seamless SVG material generator. Open `texture-forge.html` in a browser.
 - Textures feed the SVG scene backgrounds and foregrounds in `../assets/svg/`.
 - The story's texture set is configured by `STORY_TEXTURE_CONFIG` at the top of the file.
 
+### Asset Checker — `asset-checker.html`
+
+Offline page to check the story's text and graphics: every act's beats with caption, SFX and choice previews, common text issues (items sharing a position, beats without text, choices without notes), and the scene layer graphics for each act alongside its panel materials.
+
+- Rebuild it from the story's current data with `node shared-tools/build-asset-checkers.mjs <StoryDir>` (or with no arguments for every story).
+- The text data is embedded when the checker is generated; graphics load live from `../assets/svg/`.
+
 ## Characters
 
 These are the character notes from `character-designer/index.html`:

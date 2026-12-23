@@ -23,6 +23,7 @@ const shapes={
 };
 const icon=name=>`<svg viewBox="0 0 48 48" fill="none" stroke="#152b39" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${shapes[name]||shapes.scroll}</svg>`;
 const check='<span class="completion-check" aria-hidden="true"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="3"><path d="m3 10 5 5 9-10"/></svg></span>';
+const lockBadge='<span class="lock-badge" aria-hidden="true"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4"><rect x="4" y="9" width="12" height="8" rx="1.5"/><path d="M7 9V6.5a3 3 0 016 0V9"/></svg></span>';
 const stops=document.querySelector('#storyStops'),route=document.querySelector('#journeyRoute'),panel=document.querySelector('#storyInfo');
 const requested=new URLSearchParams(location.search).get('completed');let selectedButton;
 const stored=id=>{try{return localStorage.getItem(`bible-story:${id}:complete`)==='complete';}catch{return false;}};
@@ -31,8 +32,10 @@ function showInfo(story,button){
  document.querySelector('#selectedIcon').innerHTML=icon(story.icon);
  document.querySelector('#selectedTitle').textContent=story.title;document.querySelector('#selectedReferences').textContent=story.references;
  document.querySelector('#selectedDescription').textContent=story.description;document.querySelector('#selectedChapters').textContent=`${story.chapters} chapters`;
- document.querySelector('#selectedStatus').textContent=story.complete?'Story complete':'Your next adventure';
- const link=document.querySelector('#selectedLink');link.href=story.entry;link.textContent=story.complete?'Read again →':'Read story →';panel.hidden=false;
+ const link=document.querySelector('#selectedLink');const lockedNote=document.querySelector('#selectedLockedNote');
+ if(story.locked&&!story.complete){document.querySelector('#selectedStatus').textContent='Locked';link.hidden=true;lockedNote.hidden=false;}
+ else{document.querySelector('#selectedStatus').textContent=story.complete?'Story complete':'Your next adventure';link.hidden=false;lockedNote.hidden=true;link.href=story.entry;link.textContent=story.complete?'Read again →':'Read story →';}
+ panel.hidden=false;
 }
 const close=()=>{panel.hidden=true;selectedButton?.setAttribute('aria-expanded','false');selectedButton?.focus();};
 document.querySelector('#closeStoryInfo').onclick=close;document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!panel.hidden)close();});
@@ -41,8 +44,9 @@ try{
  const stories=await response.json();stories.forEach(story=>story.complete=stored(story.id)||story.id===requested);
  stories.forEach((story,index)=>{
   if(index){const previous=stories[index-1];const path=document.createElementNS('http://www.w3.org/2000/svg','path');path.setAttribute('d',`M${previous.x} ${previous.y} Q${(previous.x+story.x)/2} ${previous.y} ${story.x} ${story.y}`);path.setAttribute('class',`route-section${story.complete&&previous.complete?' done':''}`);route.appendChild(path);}
-  const button=document.createElement('button');button.type='button';button.className=`story-stop${story.complete?' complete':''}${story.id===requested?' current':''}`;button.dataset.story=story.id;button.style.setProperty('--x',story.x+'%');button.style.setProperty('--y',story.y+'%');button.setAttribute('aria-label',`${story.title}${story.complete?' — complete':''}`);button.setAttribute('aria-controls','storyInfo');button.setAttribute('aria-expanded','false');
-  const circle=document.createElement('span');circle.className='stop-circle';circle.innerHTML=icon(story.icon)+(story.complete?check:'');const name=document.createElement('span');name.className='stop-name';name.textContent=story.title;button.append(circle,name);button.onclick=()=>showInfo(story,button);stops.appendChild(button);
+  const locked=story.locked&&!story.complete;
+  const button=document.createElement('button');button.type='button';button.className=`story-stop${story.complete?' complete':''}${locked?' locked':''}${story.id===requested?' current':''}`;button.dataset.story=story.id;button.style.setProperty('--x',story.x+'%');button.style.setProperty('--y',story.y+'%');button.setAttribute('aria-label',`${story.title}${story.complete?' — complete':locked?' — locked':''}`);button.setAttribute('aria-controls','storyInfo');button.setAttribute('aria-expanded','false');
+  const circle=document.createElement('span');circle.className='stop-circle';circle.innerHTML=icon(story.icon)+(story.complete?check:locked?lockBadge:'');const name=document.createElement('span');name.className='stop-name';name.textContent=story.title;button.append(circle,name);button.onclick=()=>showInfo(story,button);stops.appendChild(button);
  });
  const total=stories.filter(s=>s.complete).length;document.querySelector('#journeyCount').textContent=`${total} of ${stories.length} stories complete`;
  const current=stories.find(s=>s.id===requested);if(current){document.querySelector('#journeyMessage').textContent=`Well done! You completed ${current.title}. Choose your next adventure.`;const b=stops.querySelector(`[data-story="${current.id}"]`);requestAnimationFrame(()=>b.scrollIntoView({block:'center',behavior:'instant'}));if(matchMedia('(min-width:1000px)').matches)showInfo(current,b);}
