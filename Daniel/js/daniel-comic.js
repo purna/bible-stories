@@ -1087,10 +1087,13 @@ async function main() {
         }));
         audio.preloadStory(STORY);
         VISION_SCENES = await loadVisionScenes();
-        window.DanielChapterMigration?.migrate(localStorage);
+        try { window.DanielChapterMigration?.migrate(localStorage); } catch (_) { /* Storage may be unavailable. */ }
         populateChapterSelect();
         init3D();
         loadState();
+        const requested = new URLSearchParams(location.search).get("chapter");
+        const requestedIndex = STORY.findIndex(act => act.id === requested);
+        if (requestedIndex >= 0) { actIdx = requestedIndex; lineIdx = 0; hasChosen = false; }
         loadAct();
     } catch (error) {
         console.error("Failed to load story data:", error);

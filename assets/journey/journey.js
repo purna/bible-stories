@@ -25,7 +25,9 @@ const icon=name=>`<svg viewBox="0 0 48 48" fill="none" stroke="#152b39" stroke-w
 const check='<span class="completion-check" aria-hidden="true"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="3"><path d="m3 10 5 5 9-10"/></svg></span>';
 const lockBadge='<span class="lock-badge" aria-hidden="true"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4"><rect x="4" y="9" width="12" height="8" rx="1.5"/><path d="M7 9V6.5a3 3 0 016 0V9"/></svg></span>';
 const stops=document.querySelector('#storyStops'),route=document.querySelector('#journeyRoute'),panel=document.querySelector('#storyInfo');
-const requested=new URLSearchParams(location.search).get('completed');let selectedButton;
+try{window.DanielChapterMigration?.migrate(localStorage);}catch{}
+const completedParam=new URLSearchParams(location.search).get('completed');
+const requested=completedParam==='Daniel'&&(()=>{try{return localStorage.getItem('bible-story:Daniel:complete')!=='complete';}catch{return false;}})()?null:completedParam;let selectedButton;
 const stored=id=>{try{return localStorage.getItem(`bible-story:${id}:complete`)==='complete';}catch{return false;}};
 function showInfo(story,button){
  if(selectedButton)selectedButton.setAttribute('aria-expanded','false');selectedButton=button;button.setAttribute('aria-expanded','true');

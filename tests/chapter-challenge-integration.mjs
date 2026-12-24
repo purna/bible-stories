@@ -14,20 +14,20 @@ for(const s of read('__shared/chapter-games/story-game-plan.json').stories){
   const act=read(story+'/data/'+a.file),g=act.completionGame;
   if(entry.status==='live-copy'){assert.ok(!g,'Native game overwritten');native++;continue;}
   assert.ok(g,story+': '+entry.id);mapped++;modes[g.mode]=(modes[g.mode]||0)+1;
-  assert.match(html,/story-challenge\.js\?v=completion\d+/);
+  assert.match(html,/story-challenge\.js\?v=(?:completion\d+|daniel21)/);
   assert.ok(cache.has('../shared-tools/story-challenge.js'));
-  const player=html.includes('shared-tools/story-player.js')?'shared-tools/story-player.js':story+'/'+html.match(/src="(js\/[^"]+(?:-story|-comic)\.js)\?v=completion\d+"/)[1];
+  const player=html.includes('shared-tools/story-player.js')?'shared-tools/story-player.js':story+'/'+html.match(/src="(js\/[^"]+(?:-story|-comic)\.js)\?v=(?:completion\d+|daniel21)"/)[1];
   assert.match(fs.readFileSync(player,'utf8'),/StoryChapterGames\?\.open/);
   assert.ok(g.scenes.length>0);
-  if(g.mode==='sequence')assert.equal(g.scenes.length,3);
+  if(g.mode==='sequence')assert.ok(g.scenes.length>=3&&g.scenes.length<=4);
   for(const scene of g.scenes){
    assert.ok(scene.caption&&scene.art.length);
    for(const a of scene.art){assert.ok(fs.existsSync(path.join(story,a)),a);assert.ok(cache.has(path.relative(owner,path.join(story,a))),a);}
   }
  }
 }
-assert.equal(mapped,183);assert.equal(native,26);
-console.log('All 183 shared game configurations and 26 untouched native games verified; offline art and launch paths exist.',modes);
+assert.equal(mapped,188);assert.equal(native,26);
+console.log('All 188 shared game configurations and 26 untouched native games verified; offline art and launch paths exist.',modes);
 // Execute the runtime against a minimal DOM contract to test the three actual game loops.
 // This is a logic test, not a browser rendering or device test.
 class Element{

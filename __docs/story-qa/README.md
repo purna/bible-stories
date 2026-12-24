@@ -106,3 +106,7 @@ See [release-review.md](release-review.md) for the coverage decisions and sign-o
 
 - [Character continuity](character-preview.html): before/after composites for 12 selected scenes and 125 shared cast designs. Review readability at phone size, face/role continuity across chapters, costume silhouettes and contrast. There are 2,282 refined figure instances across 1,037 reading panels.
 - [Shared sound cue timing](audio-timing.html): 27 existing cue files, reuse counts, metadata durations where available, playback controls and 218 panels with cues longer than the estimated reading duration. Reading estimates assume 130 wpm and are not measured speech. The generated story QA pages now display the estimate and show browser audio duration when a cue is opened. Verify actual voice availability and intelligibility; the existing voice lifecycle now ducks other audio during speech.
+
+## Daniel expansion
+
+Daniel now has ten reading chapters. The five added chapters contain 34 individually staged panels with source references, local narration and existing SFX. [Daniel QA](../../Daniel/__docs/qa.html) includes read-and-play links; [game tests](../../__games/games/Daniel/index.html) lists the two historical native exports and eight shared chapter games. These are structurally connected, not browser-approved. The updated overall totals are 214 chapter endings, 1,112 panels and 3,336 individual SVG layer files.

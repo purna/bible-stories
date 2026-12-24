@@ -44,6 +44,8 @@ for(const story of plan.stories){
   const a=manifest.acts.find(a=>a.id===entry.id), design=story.chapters.find(c=>c.id===entry.id);
   if(!a||!design)throw Error(name+': '+entry.id);
   const p=dir+'/data/'+a.file, data=read(p),act={...a,...data};
+  // Expanded chapters come with purpose-built authored game scenes and themes.
+  if(data.expansion&&data.completionGame){entry.runtimeStatus='shared-adaptation';entry.runtimeMode=data.completionGame.mode;entry.runtimeSource=p;continue;}
   const scenes=act.lines.map((line,i)=>{
    const beat=i===0?0:i===act.lines.length-1?2:1, folder=['a_establish','b_core_action','c_resolve'][beat];
    const layer={...act.sceneLayers?.[folder],...line.sceneLayers};

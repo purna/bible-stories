@@ -35,5 +35,5 @@ for(const {story} of stories){
   }
  }
 }
-assert.equal(stories.length,24);assert.equal(layers,panels*3);assert.equal(games,183);
+assert.equal(stories.length,24);assert.equal(layers,panels*3);assert.equal(games,188);
 console.log('Passed '+panels+' distinct animated page mappings, '+layers+' SVG cache references and '+games+' chapter-game art mappings.');

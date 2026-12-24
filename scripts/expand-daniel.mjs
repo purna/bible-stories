@@ -8,7 +8,7 @@ const root='Daniel',manifestPath=root+'/data/manifest.json',manifest=read(manife
 const order=['table','statue','furnace','proud_king','writing','den','four_beasts','ram_and_goat','seventy_weeks','final_vision'];
 const pc=read(root+'/precache-manifest.json'),urls=new Set(pc.urls);
 const cues={crowd:'daniel/sfx/babylon_crowd.mp3',wind:'moses/sfx/wilderness_wind.mp3',vision:'daniel/sfx/vision_reveal.mp3',sea:'jonah/sfx/sea_waves.mp3',water:'adam/sfx/garden_water.mp3',cloth:'ruth/sfx/cloth1.ogg',bell:'elijah/sfx/heavenly_transition.mp3'};
-const instructions={proud_king:'Place the dream, warning and restoration in story order.',four_beasts:'Match pairs of the four symbolic creatures. No fighting or chasing.',ram_and_goat:'Guide the vision marker across the canal route, one safe step at a time.',seventy_weeks:'Arrange the reading of Scripture, confession, prayer and Gabriel’s answer in order.',final_vision:'Find the route to the riverbank with the sealed scroll. This puzzle is an illustration, not an additional Bible event.'};
+const instructions={proud_king:'Tap the story pictures in order: the dream, warning and restoration.',four_beasts:'Turn over two cards at a time to match pairs of the four symbolic creatures.',ram_and_goat:'Guide the vision marker across the canal. Tap a clear tile in the same or neighbouring lane.',seventy_weeks:'Arrange the reading of Scripture, confession, prayer and Gabriel’s answer in order.',final_vision:'Guide the sealed scroll to the star. Tap neighbouring squares and avoid blocked ground. This puzzle is an illustration, not an additional Bible event.'};
 const incoming=new Map();let panels=0;
 for(const ch of danielExpansion){
  const folder='assets/svg/expansion_'+String(ch.number).padStart(2,'0')+'_'+ch.id,file='expanded_'+ch.id+'.json';
@@ -36,7 +36,7 @@ urls.add('js/chapter-migration.js');pc.urls=[...urls].sort();write(root+'/precac
 const planPath='__shared/chapter-games/story-game-plan.json',plan=read(planPath),p=plan.stories.find(s=>s.storyId===root);
 const newPlan=danielExpansion.map(ch=>({chapter:ch.number,id:ch.id,chapterTitle:ch.name,storyAction:instructions[ch.id],mechanic:ch.mechanic,title:ch.gameTitle,rules:instructions[ch.id],source:'local-shared-chapter-art',status:'integrated-shared',success:'Well done! Chapter complete.',skip:'Skip advances reading without recording a win.'}));
 p.chapters=order.map((id,i)=>({...newPlan.find(c=>c.id===id)||p.chapters.find(c=>c.id===id),chapter:i+1}));
-p.liveChapterCount=10;p.chapterMapping='live-manifest-order';write(planPath,plan);
+p.liveChapterCount=10;p.chapterMapping='live-manifest-order';p.status='live-mapped';write(planPath,plan);
 const invPath='__games/games/Daniel/current-games.json',inv=read(invPath);
 inv.chapters=order.map((id,i)=>{
  const prior=inv.chapters.find(c=>c.id===id),ch=danielExpansion.find(c=>c.id===id);
