@@ -410,6 +410,48 @@ async function renderLine() {
       cite.style.cssText = 'font-family:"Space Mono", "Space Mono Local",monospace;font-size:10px;color:rgba(255,255,255,.45);text-align:center;position:absolute;bottom:6px;left:0;right:0;z-index:5;';
       cite.textContent = '— ' + data.cite;
       frame.appendChild(cite);
+      /* Tap the reference to load the verse text in place (bible-api.com, KJV).
+         Falls back to the external Bible Gateway link when offline/unavailable. */
+      cite.style.cursor = 'pointer';
+      const versePanel = document.createElement('div');
+      versePanel.style.cssText = 'position:absolute;left:50%;bottom:28px;transform:translateX(-50%);max-width:min(92%,640px);z-index:6;background:rgba(10,12,16,.88);color:#f0ead8;font-family:Georgia,"Times New Roman",serif;font-size:13px;line-height:1.55;padding:12px 16px;border-radius:10px;border:1px solid rgba(255,255,255,.18);box-shadow:0 6px 24px rgba(0,0,0,.45);display:none;text-align:center;';
+      frame.appendChild(versePanel);
+      let verseState = 'idle'; /* idle | loading | open | failed */
+      const closeVerse = () => { versePanel.style.display = 'none'; verseState = 'idle'; };
+      cite.addEventListener('click', () => {
+        if (verseState === 'open') { closeVerse(); return; }
+        if (verseState === 'loading' || !window.StoryVerseText) return;
+        verseState = 'loading';
+        versePanel.textContent = 'Loading ' + data.cite + '…';
+        versePanel.style.display = 'block';
+        let settled = false;
+        window.StoryVerseText.fetch(data.cite, { timeoutMs: 6000 }).then(entry => {
+          settled = true;
+          if (!versePanel.isConnected) return;
+          if (entry) {
+            verseState = 'open';
+            versePanel.textContent = '';
+            const ref = document.createElement('strong');
+            ref.textContent = entry.reference + ' (' + entry.translation + ')';
+            ref.style.cssText = 'display:block;font-size:10px;font-family:"Space Mono",monospace;letter-spacing:.06em;color:rgba(240,234,216,.6);margin-bottom:6px;text-transform:uppercase;';
+            versePanel.appendChild(ref);
+            versePanel.appendChild(document.createTextNode(entry.text));
+          } else {
+            verseState = 'failed';
+            versePanel.style.display = 'none';
+            const link = document.createElement('a');
+            link.href = 'https://www.biblegateway.com/passage/?search=' + encodeURIComponent(data.cite) + '&version=KJV';
+            link.target = '_blank';
+            link.rel = 'noopener';
+            link.style.cssText = 'color:rgba(255,255,255,.6);text-decoration:underline;';
+            link.textContent = 'Read ' + data.cite + ' on Bible Gateway ↗';
+            cite.appendChild(document.createTextNode(' '));
+            cite.appendChild(link);
+          }
+        });
+        /* hard fallback if the fetch neither resolves nor rejects promptly */
+        setTimeout(() => { if (!settled && verseState === 'loading') { verseState = 'failed'; versePanel.style.display = 'none'; } }, 9000);
+      });
     }
     const wordEls = overlay.querySelectorAll('.word');
     const delays = { bounce: 60, sfx: 60, type: 120, wave: 10, fade: 18 };
