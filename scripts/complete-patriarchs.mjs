@@ -3,6 +3,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
+import {applySceneAtmosphere} from './completion/scene-atmosphere.mjs';
 import {abraham,babel,enoch} from './completion/patriarch-panels.mjs';
 import {moses as mosesText,mosesArt} from './completion/moses-text.mjs';
 const moses=mosesText.map((pages,i)=>pages.map(([cite,text,speaker='narrator'],j)=>[cite,speaker,text,...mosesArt[i][j]]));
@@ -175,7 +176,7 @@ export function art(setting,objects,label,seed){
  let grasses='';for(let i=0;i<8;i++){const x=i<4?40+i*94:1580+(i-4)*92,y=1050+Math.round(r()*35),h=22+r()*43;grasses+='<path d="M'+x+' '+y+'q-10-'+h+' -35-'+(h+10)+'m35 '+(h+10)+'q22-'+h+' 45-'+(h+9)+'m-45 '+(h+9)+'v-'+(h+24)+'" stroke="#677746" stroke-width="6" stroke-linecap="round" fill="none"/>'}
  fg+=motion(id+'grass',grasses,'X',7,6);
  for(let i=0;i<5;i++){const x=520+i*200+Math.round(r()*60),y=1018+Math.round(r()*52);fg+='<ellipse cx="'+x+'" cy="'+y+'" rx="'+(12+r()*22)+'" ry="6" fill="#8b755f" opacity=".56"/>'}
- return {background:svg(label+' — background',bg),middleGround:svg(label+' — middle ground',mid),foreground:svg(label+' — foreground',fg)};
+ return applySceneAtmosphere({background:svg(label+' — background',bg),middleGround:svg(label+' — middle ground',mid),foreground:svg(label+' — foreground',fg)},setting);
 }
 const sounds={wind:'moses/sfx/wilderness_wind.mp3',steps:'david/sfx/shepherd_footsteps.mp3',crowd:'daniel/sfx/babylon_crowd.mp3',bell:'transitions/bell_chime_02.webm',animals:'noah/sfx/animal_march.mp3',water:'jonah/sfx/sea_waves.mp3',fire:'david/sfx/camp_fire.mp3',stone:'daniel/sfx/stone_footsteps.mp3'};
 if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.url)){

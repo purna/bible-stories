@@ -37,3 +37,21 @@ Record user-facing changes and important fixes here as implemented.
 - `node tests/story-completion-audit.mjs`, `node tests/story-consistency.mjs`, `node tests/shared-assets-test.mjs` — passed.
 - `git diff --check` — passed.
 - `node tests/story-scenes-browser.mjs` — attempted; Chrome exited with SIGABRT and process permissions error (EPERM). Browser verification remains blocked.
+
+## Fourth completion pass — 24 December 2026
+
+- Authored 502 individual page compositions (1,506 SVG files) in David, Noah, Elijah, Gideon, Daniel, Adam, Jonah, Ruth and Deborah. The four previously authored Adam ending pages were retained. All 1,078 live reading panels now resolve distinct three-layer scene sets, with motion hints, SFX references, local read-aloud requests and page-level Bible references. Original chapter art remains in place for fallback.
+- Revised 196 narrative panels with original, referenced paraphrases, prioritising David, Noah, Elijah and Gideon. Corrected chronology, counts, attribution, invented detail and meta wording. Updated reflective choices and removed Daniel's alternative historical consequences; native interactions and progression remain. This is not final theological or visual approval.
+- The existing six signal/torch specialists were retained; 7 chapter-specific recipe challenges and 5 packing puzzles were added. All 183 shared mappings and 26 native configurations are preserved; remaining original design-plan mechanics are not all implemented.
+- Added shared on-device read-aloud bridge for seven legacy players. The other two affected readers use the existing shared reader. Audio-linked and speech-request counts do not prove actual playback availability.
+- Refreshed all 24 QA pages and central audit. No deployment initiated in this completion pass.
+
+### Verification
+
+- All 3,234 individual layer SVGs parsed as XML. Tests: completion-art-data, legacy-completion-art, chapter-challenge-integration, specialist-chapter-challenges, craft-and-packing, story-completion-audit, story-consistency, shared-assets-test. Real browser tests story-scenes-browser and shared-player-jonah attempted; Chrome exited with SIGABRT/EPERM. Desktop/mobile visual approval, local speech and true offline device playtests remain required.
+
+## Atmospheric depth pass — 24 December 2026
+
+- Applied selective SVG Gaussian defocus, atmospheric colour and mist, localized flame/sun halos and foreground framing to 1,078 panels (3,234 layer files). The shared authoring pipeline selects one of 23 environment profiles, preserving critical middle-ground action and existing animation. Thirteen star-field panels retain crisp stars and omit sky haze and foreground vignette.
+- Added a ten-scene before/after gallery at `__docs/story-qa/depth-preview.html`, linked from the main QA index; all individual QA pages now identify the atmosphere profile. Story and root service-worker cache versions refreshed; root cleanup no longer deletes story-specific caches.
+- Verification: `node tests/scene-atmosphere.mjs`, `all-page-layers.mjs`, `story-completion-audit.mjs`, `completion-art-data.mjs`, `legacy-completion-art.mjs`, `shared-assets-test.mjs`, `chapter-challenge-integration.mjs`, `specialist-chapter-challenges.mjs`, `craft-and-packing.mjs`, and `story-consistency.mjs` passed. All 3,234 SVGs parsed as XML, 6,965 atmospheric IDs were unique, and a second migration had zero changes. Browser tests attempted: `story-scenes-browser.mjs` failed to launch Chrome (SIGABRT); `browser-smoke.mjs` could not load Puppeteer. Local preview access was blocked, so no visual/device, audio or true offline sign-off is claimed.

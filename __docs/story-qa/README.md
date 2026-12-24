@@ -83,3 +83,17 @@ The imported `qa/index.html` now links to the canonical live audit. Run `node sc
 The refreshed data contains 24 stories, 209 chapters and 1,078 panels: all have three resolved SVG paths, an existing SFX reference, a read-aloud request, text effects and a page-level Bible reference. 771 distinct chapter-local layer sets remain (307 reused); 576 panels have detected SVG motion hints. Game mappings remain 26 native exports plus 183 shared adaptations. These are structural checks, not proof of biblical accuracy, audio quality, speech availability, art quality or gameplay.
 
 Verification: `node tests/story-completion-audit.mjs`, `node tests/story-consistency.mjs`, `node tests/shared-assets-test.mjs` and `node tests/completion-art-data.mjs` passed. Missing cross-story shared audio references in seven precache manifests were repaired. Browser/device tests and package rebuilds were not performed in this pass.
+
+## Fourth completion pass — 24 December 2026
+
+The remaining reused scene paths have been replaced, with 502 page compositions across the nine legacy stories. All 1,078 panels now have distinct sets of three existing layer paths, a motion hint, a valid SFX asset reference, a local speech request and a Bible reference. These are structural measures. Art is provisional original vector staging; visual approval and browser tests remain outstanding.
+
+196 narrative corrections and additional choice-feedback corrections are captured in scripts/completion/legacy-editorial.mjs. Biblical source checks include [1 Samuel 17–24](https://www.biblegateway.com/passage/?search=1+Samuel+17-24), [2 Samuel 24](https://www.biblegateway.com/passage/?search=2+Samuel+24), [Genesis 6–9](https://www.biblegateway.com/passage/?search=Genesis+6-9), [1 Kings 18–19](https://www.biblegateway.com/passage/?search=1+Kings+18-19), [2 Kings 2](https://www.biblegateway.com/passage/?search=2+Kings+2), and [Judges 6–8](https://www.biblegateway.com/passage/?search=Judges+6-8). The narrative uses paraphrase rather than a licensed translation. Final editorial approval requires a verse-by-verse review of all live panels and their choices, not just the corrected examples.
+
+The design plan still lists intended-versus-live chapter-count gaps: Adam 10 vs 6, Babel 8 vs 5, Elijah 9 vs 7, Jonah 9 vs 4, Daniel 10 vs 5. Confirm whether the consolidated chapters cover the intended narrative or whether additional chapters are desired. Gideon's canonical count is unspecified. The current structural ledger covers live chapters only.
+
+Remaining: real browser desktop/mobile and offline tests, visual approval scene-by-scene, actual voice playback (or recorded narration if wanted), full editorial review, and remaining specialised mechanics (e.g. stacking, crossing, catching). All nine shared game modes are covered by logic tests; initial six specialist mappings plus seven recipe and five packing chapters are integrated.
+
+## Atmospheric depth review
+
+Open [depth-preview.html](depth-preview.html) for ten representative before/after composites (city, storm, night, flame, stars, garden, interior, dawn, dusk and sea). Each individual story QA page now shows the environment profile with its separate and overlaid SVGs. Review focal clarity, the halo scale, edge framing, haze depth, character consistency and caption contrast. The filter pass is applied to every live panel, not just the samples. Test actual animation, audio, frame rate and offline loading on a device; SVG/XML and precache checks are not visual or performance approval.
