@@ -1,6 +1,7 @@
 # Bible Stories — Changelog
 
 ## Unreleased
+- Every beat of all 23 stories is now in the shared per-beat format: each beat carries its scripture reference, is read aloud (text-to-speech) in the shared player, plays a fitting sound effect from the shared audio catalog (each story's own collection plus cross-story pool), and references its three scene layers. Newly converted: Adam, Daniel, David, Elijah, Gideon, Jonah, Noah, Ruth (Deborah was completed earlier in this pass).
 - Every story's Texture Forge gained three new seamless materials — Night Sky, Olive Branch and Clay Pottery — and each story's material list now includes them plus story-fitting extras, selectable per act for the panels.
 - "Time of day" in every story's Scene Designer now takes effect: dawn/day/sunset/night tint the background and add the sun, moon or stars on top of each story's art direction.
 - New per-story tool `tools/asset-checker.html` (link "Create story assets" in every story's tools footer / credits panel): checks every beat's text — captions, SFX, choices, shared positions — and previews each act's scene graphics and materials. Rebuild with `node shared-tools/build-asset-checkers.mjs`.
