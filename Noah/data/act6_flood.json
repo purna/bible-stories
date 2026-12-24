@@ -33,7 +33,14 @@
         }
       ],
       "svg": "ch6_water_rising",
-      "sfx": "../shared/audio/noah/sfx/flood_water.mp3"
+      "sfx": "../shared/audio/noah/sfx/flood_water.mp3",
+      "readAloud": true,
+      "audioSfx": "../shared/audio/noah/sfx/flood_water.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_06_flood/a_establish/noah_act6_a_background.svg",
+        "middleGround": "assets/svg/act_06_flood/a_establish/noah_act6_a_middle_ground.svg",
+        "foreground": "assets/svg/act_06_flood/a_establish/noah_act6_a_foreground.svg"
+      }
     },
     {
       "id": "flood_1",
@@ -84,7 +91,14 @@
           "zIndex": 2
         }
       ],
-      "svg": "ch6_storm_peak"
+      "svg": "ch6_storm_peak",
+      "readAloud": true,
+      "audioSfx": "../shared/audio/noah/sfx/flood_water.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_06_flood/b_core_action/noah_act6_b_background.svg",
+        "middleGround": "assets/svg/act_06_flood/b_core_action/noah_act6_b_middle_ground.svg",
+        "foreground": "assets/svg/act_06_flood/b_core_action/noah_act6_b_foreground.svg"
+      }
     },
     {
       "id": "flood_2",
@@ -112,7 +126,15 @@
           "zIndex": 1
         }
       ],
-      "svg": "ch6_ark_floating"
+      "svg": "ch6_ark_floating",
+      "readAloud": true,
+      "cite": "Genesis 7:21",
+      "audioSfx": "../shared/audio/noah/sfx/flood_water.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_06_flood/b_core_action/noah_act6_b_background.svg",
+        "middleGround": "assets/svg/act_06_flood/b_core_action/noah_act6_b_middle_ground.svg",
+        "foreground": "assets/svg/act_06_flood/b_core_action/noah_act6_b_foreground.svg"
+      }
     },
     {
       "id": "flood_3",
@@ -140,7 +162,15 @@
           "zIndex": 1
         }
       ],
-      "svg": "ch6_inside_ark"
+      "svg": "ch6_inside_ark",
+      "readAloud": true,
+      "cite": "Genesis 7:24",
+      "audioSfx": "../shared/audio/noah/sfx/flood_water.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_06_flood/b_core_action/noah_act6_b_background.svg",
+        "middleGround": "assets/svg/act_06_flood/b_core_action/noah_act6_b_middle_ground.svg",
+        "foreground": "assets/svg/act_06_flood/b_core_action/noah_act6_b_foreground.svg"
+      }
     },
     {
       "id": "flood_4",
@@ -178,7 +208,15 @@
           "zIndex": 1
         }
       ],
-      "svg": "ch6_inside_ark"
+      "svg": "ch6_inside_ark",
+      "readAloud": true,
+      "cite": "Genesis 6:21",
+      "audioSfx": "../shared/audio/noah/sfx/flood_water.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_06_flood/b_core_action/noah_act6_b_background.svg",
+        "middleGround": "assets/svg/act_06_flood/b_core_action/noah_act6_b_middle_ground.svg",
+        "foreground": "assets/svg/act_06_flood/b_core_action/noah_act6_b_foreground.svg"
+      }
     },
     {
       "id": "flood_5",
@@ -206,7 +244,15 @@
           "zIndex": 1
         }
       ],
-      "svg": "ch6_water_still"
+      "svg": "ch6_water_still",
+      "readAloud": true,
+      "cite": "Genesis 7:24",
+      "audioSfx": "../shared/audio/noah/sfx/flood_water.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_06_flood/c_resolve/noah_act6_c_background.svg",
+        "middleGround": "assets/svg/act_06_flood/c_resolve/noah_act6_c_middle_ground.svg",
+        "foreground": "assets/svg/act_06_flood/c_resolve/noah_act6_c_foreground.svg"
+      }
     }
   ],
   "assetFolder": "act_06_flood",
