@@ -16,7 +16,7 @@
   dialog.setAttribute('role','dialog');dialog.setAttribute('aria-label','Chapter game: '+game.chapterTitle);
   dialog.innerHTML='<div class="sc-inner"><header><div><small>Chapter game</small><h2></h2></div><button class="sc-skip" type="button">Skip →</button></header><p class="sc-instruction"></p><div class="sc-board"></div><p class="sc-feedback" role="status" aria-live="polite"></p><button type="button" class="sc-continue" hidden>Continue →</button></div>';
   const q=s=>dialog.querySelector(s),board=q('.sc-board'),feedback=q('.sc-feedback');
-  q('h2').textContent=game.chapterTitle;
+  q('h2').textContent=game.theme?.title||game.chapterTitle;
   const scenes=game.scenes;
   let won=false, timer=null;
   const shade=document.createElement('div');shade.className='sc-shade';shade.setAttribute('aria-hidden','true');
@@ -40,7 +40,7 @@
    const b=document.createElement('button');b.type='button';b.className='sc-tile';b.setAttribute('aria-label',label);board.append(b);return b;
   }
   if(game.mode==='memory'){
-   q('.sc-instruction').textContent='Turn over two cards at a time. Find the matching pictures.';
+   q('.sc-instruction').textContent=game.theme?.instruction||'Turn over two cards at a time. Find the matching pictures.';
    board.classList.add('sc-memory');
    let first=null,busy=false,matched=0;
    shuffle(scenes.flatMap((_,i)=>[i,i])).forEach((id,i)=>{
@@ -54,7 +54,7 @@
     };
    });
   }else if(game.mode==='sequence'){
-   q('.sc-instruction').textContent='Choose the story moments in the order they happened, from first to last.';
+   q('.sc-instruction').textContent=game.theme?.instruction||'Choose the story moments in the order they happened, from first to last.';
    board.classList.add('sc-sequence');let next=0;
    shuffle(scenes.map((_,i)=>i)).forEach(id=>{
     const s=scenes[id],b=tile(s.caption),img=document.createElement('span'),label=document.createElement('span');
@@ -146,7 +146,7 @@
    // Watch-and-move river crossing adaptation. Safe connected lanes, no timer.
    const theme=game.theme||{},traveller=theme.traveller||'Traveller',steps=6;
    q('h2').textContent=theme.title||game.chapterTitle;
-   q('.sc-instruction').textContent='Cross the path one row at a time. Choose a clear tile in the same or neighbouring lane. A safe route is always available.';
+   q('.sc-instruction').textContent=theme.instruction||'Cross the path one row at a time. Choose a clear tile in the same or neighbouring lane. A safe route is always available.';
    board.classList.add('sc-crossing');art(board,scenes[0]);
    let row=0,lane=1;const safe=[];let guaranteed=1;
    for(let r=0;r<steps;r++){
@@ -168,7 +168,7 @@
    timing.onclick=()=>{if(won)return;timed=!timed;timing.textContent='Timer: '+(timed?'on':'off');start();};
    lanes.forEach((b,i)=>b.onclick=()=>{if(won)return;if(i!==target){feedback.textContent='Look for the lane with the '+name.toLowerCase()+'.';return;}clearTimeout(timer);caught++;feedback.textContent=caught+' of '+goal+' collected';if(caught===goal){timing.disabled=true;finish();return;}start();});start();
   }else if(game.mode==='route'){
-   q('.sc-instruction').textContent='Guide the traveller to the star. Tap neighbouring squares and avoid the blocked ground.';
+   q('.sc-instruction').textContent=game.theme?.instruction||'Guide the traveller to the star. Tap neighbouring squares and avoid the blocked ground.';
    board.classList.add('sc-route');art(board,scenes[0]);
    const width=5,last=24;let current=0;
    // Reserve a random monotone path to guarantee a reachable goal.

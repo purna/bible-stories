@@ -8,8 +8,9 @@ const read=p=>JSON.parse(fs.readFileSync(p,'utf8')),write=(p,v)=>fs.writeFileSyn
 let generated=0,edited=0;
 for(const [si,story] of ['David','Noah','Elijah','Gideon','Daniel','Adam','Jonah','Ruth','Deborah'].entries()){
  const m=read(story+'/data/manifest.json'),rows=scenes[story.toLowerCase()],pc=read(story+'/precache-manifest.json'),urls=new Set(pc.urls);
- if(rows.length!==m.acts.length)throw Error(story+' chapter count');
- for(const [ai,a] of m.acts.entries()){
+ const legacyActs=m.acts.filter(a=>!a.expansion);
+ if(rows.length!==legacyActs.length)throw Error(story+' chapter count');
+ for(const [ai,a] of legacyActs.entries()){
   const file=story+'/data/'+a.file,d=read(file);
   if(rows[ai].length!==d.lines.length)throw Error(file+' page count');
   for(const [i,l] of d.lines.entries()){

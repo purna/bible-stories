@@ -23,8 +23,13 @@ const StateManager = (function () {
         0: "nebuchadnezzar", // Ch 1: The King's Table
         1: "nebuchadnezzar", // Ch 2: The Dream
         2: null,             // Ch 3: The Furnace (Daniel absent)
-        3: "belshazzar",     // Ch 5: The Writing on the Wall (in story.json)
-        4: "darius",         // Ch 6: The Den
+        3: "nebuchadnezzar", // Ch 4: The Proud King
+        4: "belshazzar",     // Ch 5: The Writing on the Wall
+        5: "darius",         // Ch 6: The Den
+        6: "belshazzar",     // Ch 7: Four Beasts (earlier vision)
+        7: "belshazzar",     // Ch 8: The Ram and Goat
+        8: "darius",         // Ch 9: Seventy Weeks
+        9: null,             // Ch 10: Final Vision (Cyrus)
     };
 
     let log = [];          // append-only: { key, value, chapter, timestamp }

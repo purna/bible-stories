@@ -3560,7 +3560,7 @@
       "status": "planned-not-integrated",
       "chapterMapping": "live-manifest-order",
       "canonicalChapterCount": 10,
-      "liveChapterCount": 5,
+      "liveChapterCount": 10,
       "requiresNarrativeReview": true,
       "crafting": {
         "title": "Daniel: Built by Faith",
@@ -3643,6 +3643,19 @@
         },
         {
           "chapter": 4,
+          "id": "proud_king",
+          "chapterTitle": "The Proud King",
+          "storyAction": "Place the dream, warning and restoration in story order.",
+          "mechanic": "keep-balance",
+          "title": "The Tree and the King",
+          "rules": "Place the dream, warning and restoration in story order.",
+          "source": "local-shared-chapter-art",
+          "status": "integrated-shared",
+          "success": "Well done! Chapter complete.",
+          "skip": "Skip advances reading without recording a win."
+        },
+        {
+          "chapter": 5,
           "id": "writing",
           "chapterTitle": "The Writing on the Wall",
           "storyAction": "Complete a visual task based on the “The Writing on the Wall” comic panels.",
@@ -3655,7 +3668,7 @@
           "skip": "Skip → continues the adventure without recording a game win."
         },
         {
-          "chapter": 5,
+          "chapter": 6,
           "id": "den",
           "chapterTitle": "The Den",
           "storyAction": "Complete a visual task based on the “The Den” comic panels.",
@@ -3666,6 +3679,58 @@
           "status": "planned",
           "success": "Show Well done! and Chapter complete! with comic SFX; show “You can continue the story.” then Continue →.",
           "skip": "Skip → continues the adventure without recording a game win."
+        },
+        {
+          "chapter": 7,
+          "id": "four_beasts",
+          "chapterTitle": "Four Beasts",
+          "storyAction": "Match pairs of the four symbolic creatures. No fighting or chasing.",
+          "mechanic": "match-it-up",
+          "title": "Match the Vision Symbols",
+          "rules": "Match pairs of the four symbolic creatures. No fighting or chasing.",
+          "source": "local-shared-chapter-art",
+          "status": "integrated-shared",
+          "success": "Well done! Chapter complete.",
+          "skip": "Skip advances reading without recording a win."
+        },
+        {
+          "chapter": 8,
+          "id": "ram_and_goat",
+          "chapterTitle": "The Ram and Goat",
+          "storyAction": "Guide the vision marker across the canal route, one safe step at a time.",
+          "mechanic": "watch-and-move",
+          "title": "Follow the Vision by the Canal",
+          "rules": "Guide the vision marker across the canal route, one safe step at a time.",
+          "source": "local-shared-chapter-art",
+          "status": "integrated-shared",
+          "success": "Well done! Chapter complete.",
+          "skip": "Skip advances reading without recording a win."
+        },
+        {
+          "chapter": 9,
+          "id": "seventy_weeks",
+          "chapterTitle": "Seventy Weeks",
+          "storyAction": "Arrange the reading of Scripture, confession, prayer and Gabriel’s answer in order.",
+          "mechanic": "order",
+          "title": "Prayer, Confession and Hope",
+          "rules": "Arrange the reading of Scripture, confession, prayer and Gabriel’s answer in order.",
+          "source": "local-shared-chapter-art",
+          "status": "integrated-shared",
+          "success": "Well done! Chapter complete.",
+          "skip": "Skip advances reading without recording a win."
+        },
+        {
+          "chapter": 10,
+          "id": "final_vision",
+          "chapterTitle": "Final Vision",
+          "storyAction": "Find the route to the riverbank with the sealed scroll. This puzzle is an illustration, not an additional Bible event.",
+          "mechanic": "find-path",
+          "title": "The Riverbank Scroll",
+          "rules": "Find the route to the riverbank with the sealed scroll. This puzzle is an illustration, not an additional Bible event.",
+          "source": "local-shared-chapter-art",
+          "status": "integrated-shared",
+          "success": "Well done! Chapter complete.",
+          "skip": "Skip advances reading without recording a win."
         }
       ]
     },

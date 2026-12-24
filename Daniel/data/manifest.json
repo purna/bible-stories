@@ -1,5 +1,5 @@
 {
-  "version": "2.0.0",
+  "version": "2.1.0",
   "acts": [
     {
       "id": "table",
@@ -113,6 +113,34 @@
       ]
     },
     {
+      "id": "proud_king",
+      "name": "The Proud King",
+      "file": "expanded_proud_king.json",
+      "expansion": true,
+      "assetFolder": "assets/svg/expansion_04_proud_king",
+      "sceneLayers": {
+        "a_establish": {
+          "background": "assets/svg/expansion_04_proud_king/page_01/background.svg",
+          "middleGround": "assets/svg/expansion_04_proud_king/page_01/middleGround.svg",
+          "foreground": "assets/svg/expansion_04_proud_king/page_01/foreground.svg"
+        },
+        "b_core_action": {
+          "background": "assets/svg/expansion_04_proud_king/page_04/background.svg",
+          "middleGround": "assets/svg/expansion_04_proud_king/page_04/middleGround.svg",
+          "foreground": "assets/svg/expansion_04_proud_king/page_04/foreground.svg"
+        },
+        "c_resolve": {
+          "background": "assets/svg/expansion_04_proud_king/page_06/background.svg",
+          "middleGround": "assets/svg/expansion_04_proud_king/page_06/middleGround.svg",
+          "foreground": "assets/svg/expansion_04_proud_king/page_06/foreground.svg"
+        }
+      },
+      "bg": "radial-gradient(circle at 30% 20%, #354766, #151b2e 65%, #100f1c)",
+      "particle": "dusk",
+      "reign": "nebuchadnezzar",
+      "audio": []
+    },
+    {
       "id": "writing",
       "name": "The Writing on the Wall",
       "file": "act4_writing.json",
@@ -185,6 +213,118 @@
         "assets/materials/hammered_gold-hammered.svg",
         "assets/materials/stone-flagstone.svg"
       ]
+    },
+    {
+      "id": "four_beasts",
+      "name": "Four Beasts",
+      "file": "expanded_four_beasts.json",
+      "expansion": true,
+      "assetFolder": "assets/svg/expansion_07_four_beasts",
+      "sceneLayers": {
+        "a_establish": {
+          "background": "assets/svg/expansion_07_four_beasts/page_01/background.svg",
+          "middleGround": "assets/svg/expansion_07_four_beasts/page_01/middleGround.svg",
+          "foreground": "assets/svg/expansion_07_four_beasts/page_01/foreground.svg"
+        },
+        "b_core_action": {
+          "background": "assets/svg/expansion_07_four_beasts/page_05/background.svg",
+          "middleGround": "assets/svg/expansion_07_four_beasts/page_05/middleGround.svg",
+          "foreground": "assets/svg/expansion_07_four_beasts/page_05/foreground.svg"
+        },
+        "c_resolve": {
+          "background": "assets/svg/expansion_07_four_beasts/page_08/background.svg",
+          "middleGround": "assets/svg/expansion_07_four_beasts/page_08/middleGround.svg",
+          "foreground": "assets/svg/expansion_07_four_beasts/page_08/foreground.svg"
+        }
+      },
+      "bg": "radial-gradient(circle at 30% 20%, #354766, #151b2e 65%, #100f1c)",
+      "particle": "dream",
+      "reign": "belshazzar",
+      "audio": []
+    },
+    {
+      "id": "ram_and_goat",
+      "name": "The Ram and Goat",
+      "file": "expanded_ram_and_goat.json",
+      "expansion": true,
+      "assetFolder": "assets/svg/expansion_08_ram_and_goat",
+      "sceneLayers": {
+        "a_establish": {
+          "background": "assets/svg/expansion_08_ram_and_goat/page_01/background.svg",
+          "middleGround": "assets/svg/expansion_08_ram_and_goat/page_01/middleGround.svg",
+          "foreground": "assets/svg/expansion_08_ram_and_goat/page_01/foreground.svg"
+        },
+        "b_core_action": {
+          "background": "assets/svg/expansion_08_ram_and_goat/page_04/background.svg",
+          "middleGround": "assets/svg/expansion_08_ram_and_goat/page_04/middleGround.svg",
+          "foreground": "assets/svg/expansion_08_ram_and_goat/page_04/foreground.svg"
+        },
+        "c_resolve": {
+          "background": "assets/svg/expansion_08_ram_and_goat/page_06/background.svg",
+          "middleGround": "assets/svg/expansion_08_ram_and_goat/page_06/middleGround.svg",
+          "foreground": "assets/svg/expansion_08_ram_and_goat/page_06/foreground.svg"
+        }
+      },
+      "bg": "radial-gradient(circle at 30% 20%, #354766, #151b2e 65%, #100f1c)",
+      "particle": "dream",
+      "reign": "belshazzar",
+      "audio": []
+    },
+    {
+      "id": "seventy_weeks",
+      "name": "Seventy Weeks",
+      "file": "expanded_seventy_weeks.json",
+      "expansion": true,
+      "assetFolder": "assets/svg/expansion_09_seventy_weeks",
+      "sceneLayers": {
+        "a_establish": {
+          "background": "assets/svg/expansion_09_seventy_weeks/page_01/background.svg",
+          "middleGround": "assets/svg/expansion_09_seventy_weeks/page_01/middleGround.svg",
+          "foreground": "assets/svg/expansion_09_seventy_weeks/page_01/foreground.svg"
+        },
+        "b_core_action": {
+          "background": "assets/svg/expansion_09_seventy_weeks/page_04/background.svg",
+          "middleGround": "assets/svg/expansion_09_seventy_weeks/page_04/middleGround.svg",
+          "foreground": "assets/svg/expansion_09_seventy_weeks/page_04/foreground.svg"
+        },
+        "c_resolve": {
+          "background": "assets/svg/expansion_09_seventy_weeks/page_06/background.svg",
+          "middleGround": "assets/svg/expansion_09_seventy_weeks/page_06/middleGround.svg",
+          "foreground": "assets/svg/expansion_09_seventy_weeks/page_06/foreground.svg"
+        }
+      },
+      "bg": "radial-gradient(circle at 30% 20%, #354766, #151b2e 65%, #100f1c)",
+      "particle": "dream",
+      "reign": "darius",
+      "audio": []
+    },
+    {
+      "id": "final_vision",
+      "name": "Final Vision",
+      "file": "expanded_final_vision.json",
+      "expansion": true,
+      "assetFolder": "assets/svg/expansion_10_final_vision",
+      "sceneLayers": {
+        "a_establish": {
+          "background": "assets/svg/expansion_10_final_vision/page_01/background.svg",
+          "middleGround": "assets/svg/expansion_10_final_vision/page_01/middleGround.svg",
+          "foreground": "assets/svg/expansion_10_final_vision/page_01/foreground.svg"
+        },
+        "b_core_action": {
+          "background": "assets/svg/expansion_10_final_vision/page_05/background.svg",
+          "middleGround": "assets/svg/expansion_10_final_vision/page_05/middleGround.svg",
+          "foreground": "assets/svg/expansion_10_final_vision/page_05/foreground.svg"
+        },
+        "c_resolve": {
+          "background": "assets/svg/expansion_10_final_vision/page_08/background.svg",
+          "middleGround": "assets/svg/expansion_10_final_vision/page_08/middleGround.svg",
+          "foreground": "assets/svg/expansion_10_final_vision/page_08/foreground.svg"
+        }
+      },
+      "bg": "radial-gradient(circle at 30% 20%, #354766, #151b2e 65%, #100f1c)",
+      "particle": "dream",
+      "reign": null,
+      "audio": []
     }
   ]
 }

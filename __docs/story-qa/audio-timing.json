@@ -1,10 +1,10 @@
 {
   "stats": {
-    "pages": 1078,
-    "cues": 27,
+    "pages": 1112,
+    "cues": 28,
     "knownDuration": 25,
-    "unknownDuration": 2,
-    "extendedPages": 218,
+    "unknownDuration": 3,
+    "extendedPages": 223,
     "missing": 0
   },
   "cues": [
@@ -42,7 +42,7 @@
       "exists": true,
       "seconds": 4.15,
       "source": "afinfo",
-      "references": 270,
+      "references": 271,
       "stories": [
         "Abraham",
         "Abraham/Babel",
@@ -106,9 +106,10 @@
       "exists": true,
       "seconds": 38.09,
       "source": "afinfo",
-      "references": 45,
+      "references": 46,
       "stories": [
         "Abraham",
+        "Daniel",
         "Elisha",
         "Enoch",
         "Job",
@@ -123,12 +124,23 @@
       "exists": true,
       "seconds": 7.97,
       "source": "afinfo",
-      "references": 33,
+      "references": 39,
       "stories": [
         "Abraham",
         "Abraham/Babel",
+        "Daniel",
         "Enoch",
         "Moses"
+      ]
+    },
+    {
+      "file": "shared/audio/daniel/sfx/vision_reveal.mp3",
+      "exists": true,
+      "seconds": 7.44,
+      "source": "afinfo",
+      "references": 28,
+      "stories": [
+        "Daniel"
       ]
     },
     {
@@ -140,6 +152,17 @@
       "stories": [
         "David",
         "Deborah"
+      ]
+    },
+    {
+      "file": "shared/audio/elijah/sfx/heavenly_transition.mp3",
+      "exists": true,
+      "seconds": 3.06,
+      "source": "afinfo",
+      "references": 24,
+      "stories": [
+        "Daniel",
+        "Elijah"
       ]
     },
     {
@@ -179,33 +202,14 @@
       ]
     },
     {
-      "file": "shared/audio/elijah/sfx/heavenly_transition.mp3",
-      "exists": true,
-      "seconds": 3.06,
-      "source": "afinfo",
-      "references": 18,
-      "stories": [
-        "Elijah"
-      ]
-    },
-    {
-      "file": "shared/audio/daniel/sfx/vision_reveal.mp3",
-      "exists": true,
-      "seconds": 7.44,
-      "source": "afinfo",
-      "references": 17,
-      "stories": [
-        "Daniel"
-      ]
-    },
-    {
       "file": "shared/audio/adam/sfx/garden_water.mp3",
       "exists": true,
       "seconds": 51.04,
       "source": "afinfo",
-      "references": 14,
+      "references": 18,
       "stories": [
-        "Adam"
+        "Adam",
+        "Daniel"
       ]
     },
     {
@@ -297,6 +301,16 @@
       "references": 6,
       "stories": [
         "Jonah"
+      ]
+    },
+    {
+      "file": "shared/audio/ruth/sfx/cloth1.ogg",
+      "exists": true,
+      "seconds": null,
+      "source": "Browser metadata required",
+      "references": 5,
+      "stories": [
+        "Daniel"
       ]
     },
     {
@@ -2258,6 +2272,102 @@
     },
     {
       "story": "Daniel",
+      "chapter": "proud_king",
+      "page": "proud_king_0",
+      "words": 25,
+      "estimatedReadingSeconds": 12,
+      "cues": [
+        {
+          "file": "shared/audio/daniel/sfx/babylon_crowd.mp3",
+          "trigger": "Page entry",
+          "delay": 0,
+          "seconds": 4.15,
+          "extendsReading": false
+        }
+      ]
+    },
+    {
+      "story": "Daniel",
+      "chapter": "proud_king",
+      "page": "proud_king_1",
+      "words": 28,
+      "estimatedReadingSeconds": 13,
+      "cues": [
+        {
+          "file": "shared/audio/moses/sfx/wilderness_wind.mp3",
+          "trigger": "Page entry",
+          "delay": 0,
+          "seconds": 7.97,
+          "extendsReading": false
+        }
+      ]
+    },
+    {
+      "story": "Daniel",
+      "chapter": "proud_king",
+      "page": "proud_king_2",
+      "words": 27,
+      "estimatedReadingSeconds": 13,
+      "cues": [
+        {
+          "file": "shared/audio/daniel/sfx/vision_reveal.mp3",
+          "trigger": "Page entry",
+          "delay": 0,
+          "seconds": 7.44,
+          "extendsReading": false
+        }
+      ]
+    },
+    {
+      "story": "Daniel",
+      "chapter": "proud_king",
+      "page": "proud_king_3",
+      "words": 33,
+      "estimatedReadingSeconds": 16,
+      "cues": [
+        {
+          "file": "shared/audio/ruth/sfx/cloth1.ogg",
+          "trigger": "Page entry",
+          "delay": 0,
+          "seconds": null,
+          "extendsReading": false
+        }
+      ]
+    },
+    {
+      "story": "Daniel",
+      "chapter": "proud_king",
+      "page": "proud_king_4",
+      "words": 28,
+      "estimatedReadingSeconds": 13,
+      "cues": [
+        {
+          "file": "shared/audio/moses/sfx/wilderness_wind.mp3",
+          "trigger": "Page entry",
+          "delay": 0,
+          "seconds": 7.97,
+          "extendsReading": false
+        }
+      ]
+    },
+    {
+      "story": "Daniel",
+      "chapter": "proud_king",
+      "page": "proud_king_5",
+      "words": 31,
+      "estimatedReadingSeconds": 15,
+      "cues": [
+        {
+          "file": "shared/audio/elijah/sfx/heavenly_transition.mp3",
+          "trigger": "Page entry",
+          "delay": 0,
+          "seconds": 3.06,
+          "extendsReading": false
+        }
+      ]
+    },
+    {
+      "story": "Daniel",
       "chapter": "writing",
       "page": "writing_0",
       "words": 19,
@@ -2604,6 +2714,454 @@
           "trigger": "Page entry",
           "delay": 0,
           "seconds": 34.25,
+          "extendsReading": true
+        }
+      ]
+    },
+    {
+      "story": "Daniel",
+      "chapter": "four_beasts",
+      "page": "four_beasts_0",
+      "words": 36,
+      "estimatedReadingSeconds": 17,
+      "cues": [
+        {
+          "file": "shared/audio/jonah/sfx/sea_waves.mp3",
+          "trigger": "Page entry",
+          "delay": 0,
+          "seconds": 38.09,
+          "extendsReading": true
+        }
+      ]
+    },
+    {
+      "story": "Daniel",
+      "chapter": "four_beasts",
+      "page": "four_beasts_1",
+      "words": 25,
+      "estimatedReadingSeconds": 12,
+      "cues": [
+        {
+          "file": "shared/audio/daniel/sfx/vision_reveal.mp3",
+          "trigger": "Page entry",
+          "delay": 0,
+          "seconds": 7.44,
+          "extendsReading": false
+        }
+      ]
+    },
+    {
+      "story": "Daniel",
+      "chapter": "four_beasts",
+      "page": "four_beasts_2",
+      "words": 29,
+      "estimatedReadingSeconds": 14,
+      "cues": [
+        {
+          "file": "shared/audio/daniel/sfx/vision_reveal.mp3",
+          "trigger": "Page entry",
+          "delay": 0,
+          "seconds": 7.44,
+          "extendsReading": false
+        }
+      ]
+    },
+    {
+      "story": "Daniel",
+      "chapter": "four_beasts",
+      "page": "four_beasts_3",
+      "words": 17,
+      "estimatedReadingSeconds": 8,
+      "cues": [
+        {
+          "file": "shared/audio/daniel/sfx/vision_reveal.mp3",
+          "trigger": "Page entry",
+          "delay": 0,
+          "seconds": 7.44,
+          "extendsReading": false
+        }
+      ]
+    },
+    {
+      "story": "Daniel",
+      "chapter": "four_beasts",
+      "page": "four_beasts_4",
+      "words": 21,
+      "estimatedReadingSeconds": 10,
+      "cues": [
+        {
+          "file": "shared/audio/daniel/sfx/vision_reveal.mp3",
+          "trigger": "Page entry",
+          "delay": 0,
+          "seconds": 7.44,
+          "extendsReading": false
+        }
+      ]
+    },
+    {
+      "story": "Daniel",
+      "chapter": "four_beasts",
+      "page": "four_beasts_5",
+      "words": 34,
+      "estimatedReadingSeconds": 16,
+      "cues": [
+        {
+          "file": "shared/audio/elijah/sfx/heavenly_transition.mp3",
+          "trigger": "Page entry",
+          "delay": 0,
+          "seconds": 3.06,
+          "extendsReading": false
+        }
+      ]
+    },
+    {
+      "story": "Daniel",
+      "chapter": "four_beasts",
+      "page": "four_beasts_6",
+      "words": 26,
+      "estimatedReadingSeconds": 12,
+      "cues": [
+        {
+          "file": "shared/audio/ruth/sfx/cloth1.ogg",
+          "trigger": "Page entry",
+          "delay": 0,
+          "seconds": null,
+          "extendsReading": false
+        }
+      ]
+    },
+    {
+      "story": "Daniel",
+      "chapter": "four_beasts",
+      "page": "four_beasts_7",
+      "words": 31,
+      "estimatedReadingSeconds": 15,
+      "cues": [
+        {
+          "file": "shared/audio/moses/sfx/wilderness_wind.mp3",
+          "trigger": "Page entry",
+          "delay": 0,
+          "seconds": 7.97,
+          "extendsReading": false
+        }
+      ]
+    },
+    {
+      "story": "Daniel",
+      "chapter": "ram_and_goat",
+      "page": "ram_and_goat_0",
+      "words": 27,
+      "estimatedReadingSeconds": 13,
+      "cues": [
+        {
+          "file": "shared/audio/adam/sfx/garden_water.mp3",
+          "trigger": "Page entry",
+          "delay": 0,
+          "seconds": 51.04,
+          "extendsReading": true
+        }
+      ]
+    },
+    {
+      "story": "Daniel",
+      "chapter": "ram_and_goat",
+      "page": "ram_and_goat_1",
+      "words": 26,
+      "estimatedReadingSeconds": 12,
+      "cues": [
+        {
+          "file": "shared/audio/daniel/sfx/vision_reveal.mp3",
+          "trigger": "Page entry",
+          "delay": 0,
+          "seconds": 7.44,
+          "extendsReading": false
+        }
+      ]
+    },
+    {
+      "story": "Daniel",
+      "chapter": "ram_and_goat",
+      "page": "ram_and_goat_2",
+      "words": 26,
+      "estimatedReadingSeconds": 12,
+      "cues": [
+        {
+          "file": "shared/audio/daniel/sfx/vision_reveal.mp3",
+          "trigger": "Page entry",
+          "delay": 0,
+          "seconds": 7.44,
+          "extendsReading": false
+        }
+      ]
+    },
+    {
+      "story": "Daniel",
+      "chapter": "ram_and_goat",
+      "page": "ram_and_goat_3",
+      "words": 23,
+      "estimatedReadingSeconds": 11,
+      "cues": [
+        {
+          "file": "shared/audio/daniel/sfx/vision_reveal.mp3",
+          "trigger": "Page entry",
+          "delay": 0,
+          "seconds": 7.44,
+          "extendsReading": false
+        }
+      ]
+    },
+    {
+      "story": "Daniel",
+      "chapter": "ram_and_goat",
+      "page": "ram_and_goat_4",
+      "words": 33,
+      "estimatedReadingSeconds": 16,
+      "cues": [
+        {
+          "file": "shared/audio/elijah/sfx/heavenly_transition.mp3",
+          "trigger": "Page entry",
+          "delay": 0,
+          "seconds": 3.06,
+          "extendsReading": false
+        }
+      ]
+    },
+    {
+      "story": "Daniel",
+      "chapter": "ram_and_goat",
+      "page": "ram_and_goat_5",
+      "words": 38,
+      "estimatedReadingSeconds": 18,
+      "cues": [
+        {
+          "file": "shared/audio/moses/sfx/wilderness_wind.mp3",
+          "trigger": "Page entry",
+          "delay": 0,
+          "seconds": 7.97,
+          "extendsReading": false
+        }
+      ]
+    },
+    {
+      "story": "Daniel",
+      "chapter": "seventy_weeks",
+      "page": "seventy_weeks_0",
+      "words": 22,
+      "estimatedReadingSeconds": 11,
+      "cues": [
+        {
+          "file": "shared/audio/ruth/sfx/cloth1.ogg",
+          "trigger": "Page entry",
+          "delay": 0,
+          "seconds": null,
+          "extendsReading": false
+        }
+      ]
+    },
+    {
+      "story": "Daniel",
+      "chapter": "seventy_weeks",
+      "page": "seventy_weeks_1",
+      "words": 19,
+      "estimatedReadingSeconds": 9,
+      "cues": [
+        {
+          "file": "shared/audio/ruth/sfx/cloth1.ogg",
+          "trigger": "Page entry",
+          "delay": 0,
+          "seconds": null,
+          "extendsReading": false
+        }
+      ]
+    },
+    {
+      "story": "Daniel",
+      "chapter": "seventy_weeks",
+      "page": "seventy_weeks_2",
+      "words": 23,
+      "estimatedReadingSeconds": 11,
+      "cues": [
+        {
+          "file": "shared/audio/moses/sfx/wilderness_wind.mp3",
+          "trigger": "Page entry",
+          "delay": 0,
+          "seconds": 7.97,
+          "extendsReading": false
+        }
+      ]
+    },
+    {
+      "story": "Daniel",
+      "chapter": "seventy_weeks",
+      "page": "seventy_weeks_3",
+      "words": 23,
+      "estimatedReadingSeconds": 11,
+      "cues": [
+        {
+          "file": "shared/audio/ruth/sfx/cloth1.ogg",
+          "trigger": "Page entry",
+          "delay": 0,
+          "seconds": null,
+          "extendsReading": false
+        }
+      ]
+    },
+    {
+      "story": "Daniel",
+      "chapter": "seventy_weeks",
+      "page": "seventy_weeks_4",
+      "words": 27,
+      "estimatedReadingSeconds": 13,
+      "cues": [
+        {
+          "file": "shared/audio/daniel/sfx/vision_reveal.mp3",
+          "trigger": "Page entry",
+          "delay": 0,
+          "seconds": 7.44,
+          "extendsReading": false
+        }
+      ]
+    },
+    {
+      "story": "Daniel",
+      "chapter": "seventy_weeks",
+      "page": "seventy_weeks_5",
+      "words": 36,
+      "estimatedReadingSeconds": 17,
+      "cues": [
+        {
+          "file": "shared/audio/elijah/sfx/heavenly_transition.mp3",
+          "trigger": "Page entry",
+          "delay": 0,
+          "seconds": 3.06,
+          "extendsReading": false
+        }
+      ]
+    },
+    {
+      "story": "Daniel",
+      "chapter": "final_vision",
+      "page": "final_vision_0",
+      "words": 27,
+      "estimatedReadingSeconds": 13,
+      "cues": [
+        {
+          "file": "shared/audio/adam/sfx/garden_water.mp3",
+          "trigger": "Page entry",
+          "delay": 0,
+          "seconds": 51.04,
+          "extendsReading": true
+        }
+      ]
+    },
+    {
+      "story": "Daniel",
+      "chapter": "final_vision",
+      "page": "final_vision_1",
+      "words": 24,
+      "estimatedReadingSeconds": 12,
+      "cues": [
+        {
+          "file": "shared/audio/daniel/sfx/vision_reveal.mp3",
+          "trigger": "Page entry",
+          "delay": 0,
+          "seconds": 7.44,
+          "extendsReading": false
+        }
+      ]
+    },
+    {
+      "story": "Daniel",
+      "chapter": "final_vision",
+      "page": "final_vision_2",
+      "words": 30,
+      "estimatedReadingSeconds": 14,
+      "cues": [
+        {
+          "file": "shared/audio/elijah/sfx/heavenly_transition.mp3",
+          "trigger": "Page entry",
+          "delay": 0,
+          "seconds": 3.06,
+          "extendsReading": false
+        }
+      ]
+    },
+    {
+      "story": "Daniel",
+      "chapter": "final_vision",
+      "page": "final_vision_3",
+      "words": 26,
+      "estimatedReadingSeconds": 12,
+      "cues": [
+        {
+          "file": "shared/audio/adam/sfx/garden_water.mp3",
+          "trigger": "Page entry",
+          "delay": 0,
+          "seconds": 51.04,
+          "extendsReading": true
+        }
+      ]
+    },
+    {
+      "story": "Daniel",
+      "chapter": "final_vision",
+      "page": "final_vision_4",
+      "words": 27,
+      "estimatedReadingSeconds": 13,
+      "cues": [
+        {
+          "file": "shared/audio/moses/sfx/wilderness_wind.mp3",
+          "trigger": "Page entry",
+          "delay": 0,
+          "seconds": 7.97,
+          "extendsReading": false
+        }
+      ]
+    },
+    {
+      "story": "Daniel",
+      "chapter": "final_vision",
+      "page": "final_vision_5",
+      "words": 28,
+      "estimatedReadingSeconds": 13,
+      "cues": [
+        {
+          "file": "shared/audio/daniel/sfx/vision_reveal.mp3",
+          "trigger": "Page entry",
+          "delay": 0,
+          "seconds": 7.44,
+          "extendsReading": false
+        }
+      ]
+    },
+    {
+      "story": "Daniel",
+      "chapter": "final_vision",
+      "page": "final_vision_6",
+      "words": 32,
+      "estimatedReadingSeconds": 15,
+      "cues": [
+        {
+          "file": "shared/audio/elijah/sfx/heavenly_transition.mp3",
+          "trigger": "Page entry",
+          "delay": 0,
+          "seconds": 3.06,
+          "extendsReading": false
+        }
+      ]
+    },
+    {
+      "story": "Daniel",
+      "chapter": "final_vision",
+      "page": "final_vision_7",
+      "words": 33,
+      "estimatedReadingSeconds": 16,
+      "cues": [
+        {
+          "file": "shared/audio/adam/sfx/garden_water.mp3",
+          "trigger": "Page entry",
+          "delay": 0,
+          "seconds": 51.04,
           "extendsReading": true
         }
       ]

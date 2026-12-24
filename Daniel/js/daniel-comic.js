@@ -1020,7 +1020,7 @@ function saveState() {
         const save = {
             state: StateManager.serialize(),
             decisions: DecisionLog.serialize(),
-            actIdx, lineIdx, hasChosen,
+            actIdx, lineIdx, hasChosen, chapterLayout: '2.1',
         };
         localStorage.setItem(SAVE_KEY, JSON.stringify(save));
     } catch (e) {
@@ -1035,8 +1035,8 @@ function loadState() {
         const save = JSON.parse(raw);
         StateManager.deserialize(save.state);
         DecisionLog.deserialize(save.decisions);
-        actIdx = save.actIdx || 0;
-        lineIdx = save.lineIdx || 0;
+        actIdx = Math.max(0, Math.min(STORY.length-1, Number(save.actIdx)||0));
+        lineIdx = Math.max(0, Math.min(STORY[actIdx].lines.length-1, Number(save.lineIdx)||0));
         hasChosen = save.hasChosen || false;
         return true;
     } catch (e) {
@@ -1087,6 +1087,7 @@ async function main() {
         }));
         audio.preloadStory(STORY);
         VISION_SCENES = await loadVisionScenes();
+        window.DanielChapterMigration?.migrate(localStorage);
         populateChapterSelect();
         init3D();
         loadState();

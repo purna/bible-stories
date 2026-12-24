@@ -6,6 +6,7 @@ import {fileURLToPath} from 'node:url';
 import {applySceneAtmosphere} from './completion/scene-atmosphere.mjs';
 import {applyCosmicScene} from './completion/cosmic-scene.mjs';
 import {characterFigure} from './completion/character-art.mjs';
+import {visionProp} from './completion/daniel-vision-props.mjs';
 import {abraham,babel,enoch} from './completion/patriarch-panels.mjs';
 import {moses as mosesText,mosesArt} from './completion/moses-text.mjs';
 const moses=mosesText.map((pages,i)=>pages.map(([cite,text,speaker='narrator'],j)=>[cite,speaker,text,...mosesArt[i][j]]));
@@ -87,6 +88,7 @@ function house(x,y,s,gate=false){return group(x,y,s,outline('<path d="M-101 0V-1
 function tower(x,y,s,n){let body='';for(let i=0;i<n;i++){const w=370-i*70,h=85,yy=-i*h;body+='<path d="M'+(-w/2)+' '+yy+'v-'+h+'h'+w+'v'+h+'Z" fill="'+['#bf8756','#c49161','#d0a070','#d8ac7a','#dfb782'][i]+'"/><path d="M'+(-w/2)+' '+(yy-42)+'h'+w+'" stroke="#9b6949" stroke-width="3"/>';for(let j=-w/2+30;j<w/2;j+=52)body+='<path d="M'+j+' '+yy+'v-41m17-1v-42" stroke="#a07151" stroke-width="2"/>';if(i<n-1)body+='<path d="M'+(-w/2-25)+' '+(yy-h)+'h'+(w+50)+'" stroke="#72513a" stroke-width="9"/>'}return group(x,y,s,outline(body+'<path d="M-29 0V-65Q0-91 29-65V0" fill="#624b3d"/>'))}
 function props(k,x,y,s,seed){
  const g=b=>group(x,y,s,outline(b));
+ const vision=visionProp(k);if(vision)return g(vision);
  if(k==='fish')return g('<g transform="translate(0 -95)"><path d="M-170 0q60-120 220-74Q140-48 138 0Q140 60 32 66Q-88 76-170 0L-235-70v140Z" fill="#6594a0"/><path d="M-36-60l39-56 34 53" fill="#467b87"/><circle cx="98" cy="-20" r="8" fill="#433e38"/><path d="M63 25h62" stroke="#d0c7ae" fill="none"/></g>');
  if(k==='ship')return g('<path d="M-150-32h300l-60 42H-83Z" fill="#9b6a46"/><path d="M0-32v-257" stroke="#6c4a36" stroke-width="10"/><path d="M7-281Q110-185 80-84H7Z" fill="#e7d5af"/><path d="M-143-32v-25m286 25v-25" stroke="#c79a62"/>');
  if(k==='statue')return g('<ellipse cy="-260" rx="39" ry="42" fill="#e7c16e"/><path d="M-58-214h116l26 78H-84Z" fill="#c1c5c9"/><path d="M-76-136H76L53-80H-53Z" fill="#b68b5a"/><path d="M-53-80h43v69h-43m63-69h43v69H10" fill="#797a7b"/><path d="M-60-10h53v16h-53m67-16h53v16H7" fill="#a98c79"/>');
@@ -203,7 +205,7 @@ export function art(setting,objects,label,seed,context={}){
  const slots=tokens.length===1?[1200]:tokens.length===2?[920,1440]:tokens.length===3?[720,1165,1550]:tokens.length===4?[350,850,1190,1615]:[260,650,1000,1350,1690];
  tokens.forEach((k,i)=>{
   const x=slots[i]+Math.round((r()-.5)*70),y=850+Math.round(r()*105),size=1.04+r()*.27;
-  const isLarge=k.startsWith('tower')||['oak','tent','city','gate','house','ark','arkframe','cave','goliath','mountainprop'].includes(k);
+  const isLarge=k.startsWith('tower')||(tokens.length<=2&&k.startsWith('vision'))||['oak','tent','city','gate','house','ark','arkframe','cave','goliath','mountainprop'].includes(k);
   const obj=props(k,x,y,isLarge?size*1.6:size,seed+i);
   mid+= !isLarge&&(human[k]||['workers','visitors','donkey','flock','smoke'].includes(k))?motion(id+'obj'+i,obj,'Y',-4,4+i*.35):obj;
  });
