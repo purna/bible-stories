@@ -168,3 +168,30 @@
   .creation-panel .game-win-icon, .creation-panel .shared-game-celebration .game-win-icon { width: clamp(56px,16vw,76px); height: auto; }
   .creation-panel .game-celebration, .creation-panel .shared-game-celebration { padding: 12px; gap: 8px; margin: 10px auto; }
 }
+
+/* Chapter pattern games: matching the existing lantern and tap-sequence prototypes. */
+.story-challenge .sc-lights{grid-template-columns:repeat(3,minmax(0,1fr));width:min(100%,360px);margin:auto;padding:12px;border-radius:12px;background-repeat:no-repeat}
+.story-challenge .sc-lights .sc-tile{min-height:66px;aspect-ratio:1.25;background:#30283d;color:#e5e0d4;display:grid;place-content:center;gap:4px;font-size:14px}
+.story-challenge .sc-lights .sc-tile::before{content:"";width:22px;height:28px;margin:auto;border:2px solid currentColor;border-radius:9px 9px 4px 4px;background:#71675b}
+.story-challenge .sc-lights .sc-lit{background:#ffe0a0;color:#36240e;border-color:#aa631a}
+.story-challenge .sc-lights .sc-lit::before{background:#ffb235;box-shadow:0 0 12px #ffab32}
+.story-challenge .sc-extra-controls{display:flex;justify-content:center;gap:8px}
+.story-challenge .sc-signal-controls{display:grid;gap:8px;text-align:center}
+.story-challenge .sc-signal-pattern{min-height:2.8em;padding:10px;background:#f1ddb1;border-radius:8px}
+.story-challenge .sc-signals{grid-template-columns:repeat(3,minmax(0,1fr))}
+.story-challenge .sc-signals .sc-tile{display:grid;gap:8px;align-content:start;min-width:0;overflow-wrap:anywhere}
+.story-challenge .sc-signals .sc-tile:disabled{opacity:.7}
+
+/* Two-material recipes and a discrete, touch-friendly 4x3 packing board. */
+.story-challenge .sc-craft{grid-template-columns:repeat(3,minmax(0,1fr));max-width:520px;margin:auto}
+.story-challenge .sc-craft .sc-tile{min-height:60px;aspect-ratio:auto;padding:10px;font-size:clamp(12px,3vw,17px);overflow-wrap:anywhere;background:#f7ead2;color:#503b27}
+.story-challenge .sc-craft .picked{background:#ffd777;border-color:#90641e}
+.story-challenge .sc-craft-prompt{text-align:center;font-weight:bold;padding:12px;background:#f1ddb1;border-radius:8px}
+.story-challenge .sc-packing{grid-template-columns:repeat(4,minmax(0,1fr));max-width:520px;margin:auto}
+.story-challenge .sc-packing .sc-tile{min-height:48px;aspect-ratio:1.45;font-size:clamp(10px,2.8vw,15px);overflow-wrap:anywhere;background:#e8d6b5;color:#38271c}
+.story-challenge .sc-packing [data-piece="0"]{background:#ecc685}
+.story-challenge .sc-packing [data-piece="1"]{background:#aed0bd}
+.story-challenge .sc-packing [data-piece="2"]{background:#b8cbe4}
+.story-challenge .sc-packing [data-piece="3"]{background:#e0b8d1}
+.story-challenge .sc-pack-controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;font-size:14px}
+.story-challenge .sc-pack-controls button[aria-pressed="true"]{outline:3px solid #b67b24}

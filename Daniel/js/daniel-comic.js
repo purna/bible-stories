@@ -69,7 +69,7 @@ function sceneBeat(act) {
 }
 function sceneAssetPath(act, layer) {
     const beat=sceneBeat(act), key=layer==='middle_ground'?'middleGround':layer;
-    const linked=act.sceneLayers && act.sceneLayers[beat.folder] && act.sceneLayers[beat.folder][key];
+    const linked=act.lines[lineIdx]?.sceneLayers?.[key] || act.sceneLayers && act.sceneLayers[beat.folder] && act.sceneLayers[beat.folder][key];
     return linked || `assets/svg/${act.assetFolder}/${beat.folder}/${act.assetStem}_${beat.id}_${layer}.svg`;
 }
 window.__comic = { currentAct };
@@ -141,6 +141,7 @@ async function renderLine() {
 
     const data = resolveLine(currentAct().lines[lineIdx]);
     audio.playLineSfx({ ...data, sfx: data.sceneAudioSfx ?? data.sfx });
+    window.LegacyStoryNarration?.page(data, audio);
     const actAudio = currentAct().audioShift && lineIdx >= currentAct().audioShift.line
         ? currentAct().audioShift
         : currentAct();
@@ -168,7 +169,7 @@ async function renderLine() {
     graphicContainer.appendChild(middleLayer);
 
     // 3D scene path (toon shader) on top of SVG with transparent background
-    if (use3D && threeCanvas && window.SCENE_FACTORIES && SCENE_FACTORIES[targetSvgKey]) {
+    if ((!data.sceneLayers || visionScene) && use3D && threeCanvas && window.SCENE_FACTORIES && SCENE_FACTORIES[targetSvgKey]) {
         graphicContainer.classList.add('canvas-mode');
         if (threeCanvas.parentNode) threeCanvas.parentNode.removeChild(threeCanvas);
         graphicContainer.appendChild(threeCanvas);
@@ -198,7 +199,7 @@ async function renderLine() {
     const lineDelay = data.delay || 800;
     setTimeout(async () => {
         if (data.vision) return;
-        if (data.speaker && CHARACTERS[data.speaker]) {
+        if (!data.sceneLayers && data.speaker && CHARACTERS[data.speaker]) {
             const charBox = document.createElement('div');
             charBox.className = 'char-container';
             charBox.innerHTML = await getAsset(CHARACTERS[data.speaker]);
@@ -604,6 +605,7 @@ async function goLine(delta) {
 }
 
 function goNextChapter(skipChallenge = false) {
+    window.LegacyStoryNarration?.stop();
     if (transitioning || visionMode) return;
   if (window.StoryRuntime?.isLocked()) return;
   if (skipChallenge !== true && window.StoryChapterGames?.open(currentAct(),actIdx,()=>goNextChapter(true))) return;

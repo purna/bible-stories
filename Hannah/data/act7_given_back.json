@@ -175,9 +175,34 @@
   ],
   "completionGame": {
     "version": 1,
-    "mode": "picture",
+    "mode": "craft",
     "chapterTitle": "Ch.7 · The Little Robe",
     "plannedMechanic": "faith-crafting",
+    "theme": {
+      "title": "Hannah’s little robe",
+      "recipes": [
+        {
+          "result": "Make thread",
+          "ingredients": [
+            "Wool",
+            "Spindle"
+          ],
+          "hint": "Spin the wool into thread."
+        },
+        {
+          "result": "Weave cloth",
+          "ingredients": [
+            "Thread",
+            "Loom"
+          ],
+          "hint": "Use thread on the weaving frame."
+        }
+      ],
+      "extras": [
+        "Stone",
+        "Grain"
+      ]
+    },
     "scenes": [
       {
         "art": [

@@ -373,6 +373,7 @@ async function renderLine() {
     }
 
     audio.playLineSfx({ ...data, sfx: data.sceneAudioSfx ?? data.sfx });
+    window.LegacyStoryNarration?.page(data, audio);
 
     const frame = document.createElement('div');
     frame.className = `comic-frame popIn palette-act-${actIdx + 1}`;
@@ -426,7 +427,7 @@ async function renderLine() {
 
     const lineDelay = data.delay || 800;
     setTimeout(async () => {
-        if (data.speaker && CHARACTERS[data.speaker]) {
+        if (!data.sceneLayers && data.speaker && CHARACTERS[data.speaker]) {
             const charBox = document.createElement('div');
             charBox.className = 'char-container';
             charBox.innerHTML = await getAsset(CHARACTERS[data.speaker]);
@@ -557,6 +558,7 @@ async function goLine(delta) {
 }
 
 function goNextChapter(skipChallenge = false) {
+    window.LegacyStoryNarration?.stop();
     if (transitioning) return;
   if (window.StoryRuntime?.isLocked()) return;
   if (skipChallenge !== true && window.StoryChapterGames?.open(currentAct(),actIdx,()=>goNextChapter(true))) return;

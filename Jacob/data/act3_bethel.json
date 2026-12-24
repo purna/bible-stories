@@ -174,9 +174,34 @@
   ],
   "completionGame": {
     "version": 1,
-    "mode": "picture",
+    "mode": "craft",
     "chapterTitle": "Ch.3 · Bethel",
     "plannedMechanic": "faith-crafting",
+    "theme": {
+      "title": "Remember Bethel",
+      "recipes": [
+        {
+          "result": "Set up a memorial",
+          "ingredients": [
+            "Stone",
+            "Firm ground"
+          ],
+          "hint": "Place the stone upright on a stable surface."
+        },
+        {
+          "result": "Anoint the stone",
+          "ingredients": [
+            "Oil",
+            "Stone"
+          ],
+          "hint": "Jacob poured oil on the stone."
+        }
+      ],
+      "extras": [
+        "Grain",
+        "Rope"
+      ]
+    },
     "scenes": [
       {
         "art": [

@@ -7,13 +7,13 @@
   "lines": [
     {
       "id": "wilderness_0",
-      "cite": "1 Samuel 23:25",
+      "cite": "1 Samuel 24:1–2",
       "items": [
         {
           "id": "wilderness_0_text",
           "type": "text",
           "sfx": false,
-          "text": "Saul pursued David through the hills with ten thousand men. The fugitive band moved at night and hid by day, always one step ahead of the king's spear.",
+          "text": "Saul brought three thousand chosen soldiers to search for David near En Gedi.",
           "position": "middle-left",
           "margin": "M",
           "delay": 800,
@@ -35,9 +35,9 @@
       "readAloud": true,
       "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
       "sceneLayers": {
-        "background": "assets/svg/act_05_wilderness/a_establish/david_act5_a_background.svg",
-        "middleGround": "assets/svg/act_05_wilderness/a_establish/david_act5_a_middle_ground.svg",
-        "foreground": "assets/svg/act_05_wilderness/a_establish/david_act5_a_foreground.svg"
+        "background": "assets/svg/act_05_wilderness/page_01/background.svg",
+        "middleGround": "assets/svg/act_05_wilderness/page_01/middleGround.svg",
+        "foreground": "assets/svg/act_05_wilderness/page_01/foreground.svg"
       }
     },
     {
@@ -47,7 +47,7 @@
           "id": "wilderness_1_text",
           "type": "text",
           "sfx": false,
-          "text": "One moonless night Saul's army surrounded the cave of En Gedi. The king stepped inside alone, his spear in hand, and found David crouched in the dark.",
+          "text": "Saul entered a cave without knowing that David and his men were hiding deep inside.",
           "position": "center",
           "margin": "M",
           "delay": 800,
@@ -70,9 +70,9 @@
       "cite": "1 Samuel 24:3",
       "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
       "sceneLayers": {
-        "background": "assets/svg/act_05_wilderness/b_core_action/david_act5_b_background.svg",
-        "middleGround": "assets/svg/act_05_wilderness/b_core_action/david_act5_b_middle_ground.svg",
-        "foreground": "assets/svg/act_05_wilderness/b_core_action/david_act5_b_foreground.svg"
+        "background": "assets/svg/act_05_wilderness/page_02/background.svg",
+        "middleGround": "assets/svg/act_05_wilderness/page_02/middleGround.svg",
+        "foreground": "assets/svg/act_05_wilderness/page_02/foreground.svg"
       }
     },
     {
@@ -82,7 +82,7 @@
           "id": "wilderness_2_text",
           "type": "text",
           "sfx": false,
-          "text": "Here I am, the man who has hunted you across the hills. Cut off this corner of my robe — that is all you need.",
+          "text": "David’s men urged him to use this chance against Saul. David crept forward and cut a piece from Saul’s robe.",
           "position": "middle-right",
           "margin": "M",
           "delay": 800,
@@ -95,7 +95,7 @@
           "rotation": 0,
           "font": "default",
           "fontSize": 0,
-          "speaker": "saul",
+          "speaker": "narrator",
           "align": "right",
           "width": "1/2",
           "zIndex": 1
@@ -106,20 +106,20 @@
       "cite": "1 Samuel 24:4",
       "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
       "sceneLayers": {
-        "background": "assets/svg/act_05_wilderness/b_core_action/david_act5_b_background.svg",
-        "middleGround": "assets/svg/act_05_wilderness/b_core_action/david_act5_b_middle_ground.svg",
-        "foreground": "assets/svg/act_05_wilderness/b_core_action/david_act5_b_foreground.svg"
+        "background": "assets/svg/act_05_wilderness/page_03/background.svg",
+        "middleGround": "assets/svg/act_05_wilderness/page_03/middleGround.svg",
+        "foreground": "assets/svg/act_05_wilderness/page_03/foreground.svg"
       }
     },
     {
       "id": "wilderness_3",
-      "cite": "Psalm 23",
+      "cite": "1 Samuel 24:5–7",
       "items": [
         {
           "id": "wilderness_3_text",
           "type": "text",
           "sfx": false,
-          "text": "The LORD is my shepherd. I shall not want. He leads me beside still waters — even here, even now.",
+          "text": "David felt troubled even about cutting the robe. He refused to let his men hurt Saul.",
           "position": "middle-left",
           "margin": "M",
           "delay": 800,
@@ -132,7 +132,7 @@
           "rotation": 0,
           "font": "default",
           "fontSize": 0,
-          "speaker": "david",
+          "speaker": "narrator",
           "align": "left",
           "width": "1/2",
           "zIndex": 1
@@ -141,20 +141,20 @@
       "readAloud": true,
       "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
       "sceneLayers": {
-        "background": "assets/svg/act_05_wilderness/b_core_action/david_act5_b_background.svg",
-        "middleGround": "assets/svg/act_05_wilderness/b_core_action/david_act5_b_middle_ground.svg",
-        "foreground": "assets/svg/act_05_wilderness/b_core_action/david_act5_b_foreground.svg"
+        "background": "assets/svg/act_05_wilderness/page_04/background.svg",
+        "middleGround": "assets/svg/act_05_wilderness/page_04/middleGround.svg",
+        "foreground": "assets/svg/act_05_wilderness/page_04/foreground.svg"
       }
     },
     {
       "id": "wilderness_4",
-      "cite": "1 Samuel 24:16",
+      "cite": "1 Samuel 24:8–15",
       "items": [
         {
           "id": "wilderness_4_text",
           "type": "text",
           "sfx": false,
-          "text": "David reached out with his knife and cut the corner of Saul's robe. No more. He let the king walk out unharmed, and the cave echoed with the king's own weeping.",
+          "text": "After Saul left the cave, David showed him the piece of cloth. He explained that he had chosen not to harm him.",
           "position": "center",
           "margin": "M",
           "delay": 800,
@@ -176,9 +176,9 @@
       "readAloud": true,
       "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
       "sceneLayers": {
-        "background": "assets/svg/act_05_wilderness/b_core_action/david_act5_b_background.svg",
-        "middleGround": "assets/svg/act_05_wilderness/b_core_action/david_act5_b_middle_ground.svg",
-        "foreground": "assets/svg/act_05_wilderness/b_core_action/david_act5_b_foreground.svg"
+        "background": "assets/svg/act_05_wilderness/page_05/background.svg",
+        "middleGround": "assets/svg/act_05_wilderness/page_05/middleGround.svg",
+        "foreground": "assets/svg/act_05_wilderness/page_05/foreground.svg"
       }
     },
     {
@@ -188,7 +188,7 @@
           "id": "wilderness_5_text",
           "type": "text",
           "sfx": false,
-          "text": "You are a better man than I am. You have shown kindness to me, and I have chased you to your ruin.",
+          "text": "Saul wept. He admitted that David had treated him more kindly than he had treated David.",
           "position": "middle-right",
           "margin": "M",
           "delay": 800,
@@ -201,19 +201,19 @@
           "rotation": 0,
           "font": "default",
           "fontSize": 0,
-          "speaker": "saul",
+          "speaker": "narrator",
           "align": "right",
           "width": "1/2",
           "zIndex": 1
         }
       ],
       "readAloud": true,
-      "cite": "1 Samuel 24:18",
+      "cite": "1 Samuel 24:16–19",
       "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
       "sceneLayers": {
-        "background": "assets/svg/act_05_wilderness/b_core_action/david_act5_b_background.svg",
-        "middleGround": "assets/svg/act_05_wilderness/b_core_action/david_act5_b_middle_ground.svg",
-        "foreground": "assets/svg/act_05_wilderness/b_core_action/david_act5_b_foreground.svg"
+        "background": "assets/svg/act_05_wilderness/page_06/background.svg",
+        "middleGround": "assets/svg/act_05_wilderness/page_06/middleGround.svg",
+        "foreground": "assets/svg/act_05_wilderness/page_06/foreground.svg"
       }
     },
     {
@@ -223,7 +223,7 @@
           "id": "wilderness_6_text",
           "type": "text",
           "sfx": false,
-          "text": "The throne was offered in the dark of a cave, and the man who could have taken it chose not to. That restraint is the shape of the king to come.",
+          "text": "Saul acknowledged that David would become king and asked him to protect his family. David promised.",
           "position": "center",
           "margin": "M",
           "delay": 800,
@@ -236,7 +236,7 @@
           "rotation": 0,
           "font": "default",
           "fontSize": 0,
-          "speaker": "god",
+          "speaker": "narrator",
           "align": "center",
           "width": "1/2",
           "zIndex": 1
@@ -265,12 +265,12 @@
         }
       ],
       "readAloud": true,
-      "cite": "1 Samuel 24:6",
+      "cite": "1 Samuel 24:20–22",
       "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
       "sceneLayers": {
-        "background": "assets/svg/act_05_wilderness/b_core_action/david_act5_b_background.svg",
-        "middleGround": "assets/svg/act_05_wilderness/b_core_action/david_act5_b_middle_ground.svg",
-        "foreground": "assets/svg/act_05_wilderness/b_core_action/david_act5_b_foreground.svg"
+        "background": "assets/svg/act_05_wilderness/page_07/background.svg",
+        "middleGround": "assets/svg/act_05_wilderness/page_07/middleGround.svg",
+        "foreground": "assets/svg/act_05_wilderness/page_07/foreground.svg"
       }
     },
     {
@@ -290,7 +290,7 @@
           "id": "wilderness_7_text",
           "type": "text",
           "sfx": false,
-          "text": "David lifted his voice and sang to the men in the cave. The song rose over the cliffs and Saul's army heard it and went home.",
+          "text": "Saul went home. David and his men returned to their refuge. Psalm 57 expresses trust in God during danger.",
           "position": "center",
           "margin": "M",
           "delay": 800,
@@ -310,12 +310,12 @@
         }
       ],
       "readAloud": true,
-      "cite": "Psalm 57:7",
+      "cite": "1 Samuel 24:22; Psalm 57:1",
       "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
       "sceneLayers": {
-        "background": "assets/svg/act_05_wilderness/c_resolve/david_act5_c_background.svg",
-        "middleGround": "assets/svg/act_05_wilderness/c_resolve/david_act5_c_middle_ground.svg",
-        "foreground": "assets/svg/act_05_wilderness/c_resolve/david_act5_c_foreground.svg"
+        "background": "assets/svg/act_05_wilderness/page_08/background.svg",
+        "middleGround": "assets/svg/act_05_wilderness/page_08/middleGround.svg",
+        "foreground": "assets/svg/act_05_wilderness/page_08/foreground.svg"
       }
     }
   ],
@@ -356,27 +356,27 @@
     "scenes": [
       {
         "art": [
-          "assets/svg/act_05_wilderness/a_establish/david_act5_a_background.svg",
-          "assets/svg/act_05_wilderness/a_establish/david_act5_a_middle_ground.svg",
-          "assets/svg/act_05_wilderness/a_establish/david_act5_a_foreground.svg"
+          "assets/svg/act_05_wilderness/page_01/background.svg",
+          "assets/svg/act_05_wilderness/page_01/middleGround.svg",
+          "assets/svg/act_05_wilderness/page_01/foreground.svg"
         ],
-        "caption": "Saul pursued David through the hills with ten thousand men. The fugitive band moved at night and hid by day, always one step ahead of the king's spear."
+        "caption": "Saul brought three thousand chosen soldiers to search for David near En Gedi."
       },
       {
         "art": [
-          "assets/svg/act_05_wilderness/b_core_action/david_act5_b_background.svg",
-          "assets/svg/act_05_wilderness/b_core_action/david_act5_b_middle_ground.svg",
-          "assets/svg/act_05_wilderness/b_core_action/david_act5_b_foreground.svg"
+          "assets/svg/act_05_wilderness/page_04/background.svg",
+          "assets/svg/act_05_wilderness/page_04/middleGround.svg",
+          "assets/svg/act_05_wilderness/page_04/foreground.svg"
         ],
-        "caption": "The LORD is my shepherd. I shall not want. He leads me beside still waters — even here, even now."
+        "caption": "David felt troubled even about cutting the robe. He refused to let his men hurt Saul."
       },
       {
         "art": [
-          "assets/svg/act_05_wilderness/c_resolve/david_act5_c_background.svg",
-          "assets/svg/act_05_wilderness/c_resolve/david_act5_c_middle_ground.svg",
-          "assets/svg/act_05_wilderness/c_resolve/david_act5_c_foreground.svg"
+          "assets/svg/act_05_wilderness/page_08/background.svg",
+          "assets/svg/act_05_wilderness/page_08/middleGround.svg",
+          "assets/svg/act_05_wilderness/page_08/foreground.svg"
         ],
-        "caption": "David lifted his voice and sang to the men in the cave. The song rose over the cliffs and Saul's army heard it and went home."
+        "caption": "Saul went home. David and his men returned to their refuge. Psalm 57 expresses trust in God during danger."
       }
     ]
   }

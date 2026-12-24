@@ -1,6 +1,7 @@
 # Bible Stories — Changelog
 
 ## Unreleased
+- Six chapter endings now use specialised visual pattern or torch-light puzzles adapted from local game prototypes: David’s court, Noah’s ark checks, Mount Carmel, Gideon’s sign and battle, and Mount Nebo. Includes hints, replay, reset and existing skip/completion handling.
 - Every beat of all 23 stories is now in the shared per-beat format: each beat carries its scripture reference, is read aloud (text-to-speech) in the shared player, plays a fitting sound effect from the shared audio catalog (each story's own collection plus cross-story pool), and references its three scene layers. Newly converted: Adam, Daniel, David, Elijah, Gideon, Jonah, Noah, Ruth (Deborah was completed earlier in this pass).
 - Every story's Texture Forge gained three new seamless materials — Night Sky, Olive Branch and Clay Pottery — and each story's material list now includes them plus story-fitting extras, selectable per act for the panels.
 - "Time of day" in every story's Scene Designer now takes effect: dawn/day/sunset/night tint the background and add the sun, moon or stars on top of each story's art direction.

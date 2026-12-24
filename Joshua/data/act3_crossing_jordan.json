@@ -176,9 +176,34 @@
   ],
   "completionGame": {
     "version": 1,
-    "mode": "picture",
+    "mode": "craft",
     "chapterTitle": "Ch.3 · Crossing Jordan",
     "plannedMechanic": "faith-crafting",
+    "theme": {
+      "title": "Memorial at the Jordan",
+      "recipes": [
+        {
+          "result": "Gather the memorial",
+          "ingredients": [
+            "Stones",
+            "Riverbank"
+          ],
+          "hint": "The people carried stones from the Jordan."
+        },
+        {
+          "result": "Remember the crossing",
+          "ingredients": [
+            "Memorial",
+            "Story"
+          ],
+          "hint": "Tell the next generation what the stones mean."
+        }
+      ],
+      "extras": [
+        "Gold",
+        "Wool"
+      ]
+    },
     "scenes": [
       {
         "art": [

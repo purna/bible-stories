@@ -334,7 +334,7 @@ async function renderLine() {
 
   // Layer 3: 3D scene objects
   // Layer 3: 3D scene (Three.js)
-  if (use3D && renderer && threeCanvas && window.SCENE_FACTORIES && window.SCENE_FACTORIES[sceneKey]) {
+  if (!data.sceneLayers && use3D && renderer && threeCanvas && window.SCENE_FACTORIES && window.SCENE_FACTORIES[sceneKey]) {
     graphicContainer.classList.add('canvas-mode');
     if (threeCanvas.parentNode) threeCanvas.parentNode.removeChild(threeCanvas);
     graphicContainer.appendChild(threeCanvas);
@@ -350,6 +350,7 @@ async function renderLine() {
   graphicContainer.appendChild(fgLayer);
 
   frame.appendChild(graphicContainer);
+  if(data.sceneLayers)graphicContainer.setAttribute("data-authored-panel","");
   config.onSceneMount?.({act,graphicContainer});
 
   setParticleMode(act.particle || 'dusk');
@@ -362,7 +363,7 @@ async function renderLine() {
 
   const lineDelay = data.delay || 800;
     setTimeout(async () => {
-    if (data.speaker && data.speaker !== 'narrator' && data.speaker !== 'god' && CHARACTER_KEYS[data.speaker]) {
+    if (!data.sceneLayers && data.speaker && data.speaker !== 'narrator' && data.speaker !== 'god' && CHARACTER_KEYS[data.speaker]) {
       const charSvg = await loadCharacter(data.speaker);
       if (charSvg) {
         const charBox = document.createElement('div');

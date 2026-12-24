@@ -40,9 +40,9 @@
       "readAloud": true,
       "audioSfx": "../shared/audio/adam/sfx/garden_water.mp3",
       "sceneLayers": {
-        "background": "assets/svg/act_02_garden/a_establish/adam_act2_a_background.svg",
-        "middleGround": "assets/svg/act_02_garden/a_establish/adam_act2_a_middle_ground.svg",
-        "foreground": "assets/svg/act_02_garden/a_establish/adam_act2_a_foreground.svg"
+        "background": "assets/svg/act_02_garden/page_01/background.svg",
+        "middleGround": "assets/svg/act_02_garden/page_01/middleGround.svg",
+        "foreground": "assets/svg/act_02_garden/page_01/foreground.svg"
       }
     },
     {
@@ -76,9 +76,9 @@
       "readAloud": true,
       "audioSfx": "../shared/audio/adam/sfx/garden_water.mp3",
       "sceneLayers": {
-        "background": "assets/svg/act_02_garden/b_core_action/adam_act2_b_background.svg",
-        "middleGround": "assets/svg/act_02_garden/b_core_action/adam_act2_b_middle_ground.svg",
-        "foreground": "assets/svg/act_02_garden/b_core_action/adam_act2_b_foreground.svg"
+        "background": "assets/svg/act_02_garden/page_02/background.svg",
+        "middleGround": "assets/svg/act_02_garden/page_02/middleGround.svg",
+        "foreground": "assets/svg/act_02_garden/page_02/foreground.svg"
       }
     },
     {
@@ -113,9 +113,9 @@
       "readAloud": true,
       "audioSfx": "../shared/audio/adam/sfx/garden_water.mp3",
       "sceneLayers": {
-        "background": "assets/svg/act_02_garden/b_core_action/adam_act2_b_background.svg",
-        "middleGround": "assets/svg/act_02_garden/b_core_action/adam_act2_b_middle_ground.svg",
-        "foreground": "assets/svg/act_02_garden/b_core_action/adam_act2_b_foreground.svg"
+        "background": "assets/svg/act_02_garden/page_03/background.svg",
+        "middleGround": "assets/svg/act_02_garden/page_03/middleGround.svg",
+        "foreground": "assets/svg/act_02_garden/page_03/foreground.svg"
       }
     },
     {
@@ -149,9 +149,9 @@
       "readAloud": true,
       "audioSfx": "../shared/audio/adam/sfx/garden_water.mp3",
       "sceneLayers": {
-        "background": "assets/svg/act_02_garden/b_core_action/adam_act2_b_background.svg",
-        "middleGround": "assets/svg/act_02_garden/b_core_action/adam_act2_b_middle_ground.svg",
-        "foreground": "assets/svg/act_02_garden/b_core_action/adam_act2_b_foreground.svg"
+        "background": "assets/svg/act_02_garden/page_04/background.svg",
+        "middleGround": "assets/svg/act_02_garden/page_04/middleGround.svg",
+        "foreground": "assets/svg/act_02_garden/page_04/foreground.svg"
       }
     },
     {
@@ -195,9 +195,9 @@
       "readAloud": true,
       "audioSfx": "../shared/audio/adam/sfx/garden_water.mp3",
       "sceneLayers": {
-        "background": "assets/svg/act_02_garden/b_core_action/adam_act2_b_background.svg",
-        "middleGround": "assets/svg/act_02_garden/b_core_action/adam_act2_b_middle_ground.svg",
-        "foreground": "assets/svg/act_02_garden/b_core_action/adam_act2_b_foreground.svg"
+        "background": "assets/svg/act_02_garden/page_05/background.svg",
+        "middleGround": "assets/svg/act_02_garden/page_05/middleGround.svg",
+        "foreground": "assets/svg/act_02_garden/page_05/foreground.svg"
       }
     },
     {
@@ -231,9 +231,9 @@
       "readAloud": true,
       "audioSfx": "../shared/audio/adam/sfx/garden_water.mp3",
       "sceneLayers": {
-        "background": "assets/svg/act_02_garden/c_resolve/adam_act2_c_background.svg",
-        "middleGround": "assets/svg/act_02_garden/c_resolve/adam_act2_c_middle_ground.svg",
-        "foreground": "assets/svg/act_02_garden/c_resolve/adam_act2_c_foreground.svg"
+        "background": "assets/svg/act_02_garden/page_06/background.svg",
+        "middleGround": "assets/svg/act_02_garden/page_06/middleGround.svg",
+        "foreground": "assets/svg/act_02_garden/page_06/foreground.svg"
       }
     }
   ],
@@ -264,31 +264,56 @@
   ],
   "completionGame": {
     "version": 1,
-    "mode": "picture",
+    "mode": "craft",
     "chapterTitle": "The Garden",
     "plannedMechanic": "faith-crafting",
+    "theme": {
+      "title": "Care for the Garden",
+      "recipes": [
+        {
+          "result": "Plant a seed",
+          "ingredients": [
+            "Seed",
+            "Soil"
+          ],
+          "hint": "A seed needs a place to grow."
+        },
+        {
+          "result": "Water a plant",
+          "ingredients": [
+            "Water",
+            "Water jar"
+          ],
+          "hint": "Carry water to the growing plants."
+        }
+      ],
+      "extras": [
+        "Stone",
+        "Wool"
+      ]
+    },
     "scenes": [
       {
         "art": [
-          "assets/svg/act_02_garden/a_establish/adam_act2_a_background.svg",
-          "assets/svg/act_02_garden/a_establish/adam_act2_a_middle_ground.svg",
-          "assets/svg/act_02_garden/a_establish/adam_act2_a_foreground.svg"
+          "assets/svg/act_02_garden/page_01/background.svg",
+          "assets/svg/act_02_garden/page_01/middleGround.svg",
+          "assets/svg/act_02_garden/page_01/foreground.svg"
         ],
         "caption": "The Lord God formed a man from the dust of the ground, and breathed into his nostrils the breath of life. And the man became a living being."
       },
       {
         "art": [
-          "assets/svg/act_02_garden/b_core_action/adam_act2_b_background.svg",
-          "assets/svg/act_02_garden/b_core_action/adam_act2_b_middle_ground.svg",
-          "assets/svg/act_02_garden/b_core_action/adam_act2_b_foreground.svg"
+          "assets/svg/act_02_garden/page_03/background.svg",
+          "assets/svg/act_02_garden/page_03/middleGround.svg",
+          "assets/svg/act_02_garden/page_03/foreground.svg"
         ],
         "caption": "The garden was a paradise — every tree was pleasing to the eye, and every fruit was good for food. The tree of life and the tree of the knowledge of good and evil stood in its midst."
       },
       {
         "art": [
-          "assets/svg/act_02_garden/c_resolve/adam_act2_c_background.svg",
-          "assets/svg/act_02_garden/c_resolve/adam_act2_c_middle_ground.svg",
-          "assets/svg/act_02_garden/c_resolve/adam_act2_c_foreground.svg"
+          "assets/svg/act_02_garden/page_06/background.svg",
+          "assets/svg/act_02_garden/page_06/middleGround.svg",
+          "assets/svg/act_02_garden/page_06/foreground.svg"
         ],
         "caption": "Adam cared for the garden and gave names to the animals."
       }

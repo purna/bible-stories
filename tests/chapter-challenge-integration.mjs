@@ -14,9 +14,9 @@ for(const s of read('__shared/chapter-games/story-game-plan.json').stories){
   const act=read(story+'/data/'+a.file),g=act.completionGame;
   if(entry.status==='live-copy'){assert.ok(!g,'Native game overwritten');native++;continue;}
   assert.ok(g,story+': '+entry.id);mapped++;modes[g.mode]=(modes[g.mode]||0)+1;
-  assert.match(html,/story-challenge\.js\?v=completion(?:66|68)/);
+  assert.match(html,/story-challenge\.js\?v=completion\d+/);
   assert.ok(cache.has('../shared-tools/story-challenge.js'));
-  const player=html.includes('shared-tools/story-player.js')?'shared-tools/story-player.js':story+'/'+html.match(/src="(js\/[^"]+(?:-story|-comic)\.js)\?v=completion(?:66|67)"/)[1];
+  const player=html.includes('shared-tools/story-player.js')?'shared-tools/story-player.js':story+'/'+html.match(/src="(js\/[^"]+(?:-story|-comic)\.js)\?v=completion\d+"/)[1];
   assert.match(fs.readFileSync(player,'utf8'),/StoryChapterGames\?\.open/);
   assert.ok(g.scenes.length>0);
   if(g.mode==='sequence')assert.equal(g.scenes.length,3);

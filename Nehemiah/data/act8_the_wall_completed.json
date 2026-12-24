@@ -175,9 +175,34 @@
   ],
   "completionGame": {
     "version": 1,
-    "mode": "picture",
+    "mode": "craft",
     "chapterTitle": "Ch.8 · The Wall Completed",
     "plannedMechanic": "faith-crafting",
+    "theme": {
+      "title": "Finish the Wall",
+      "recipes": [
+        {
+          "result": "Prepare building supplies",
+          "ingredients": [
+            "Stone",
+            "Tools"
+          ],
+          "hint": "Gather what the builders need."
+        },
+        {
+          "result": "Finish a gateway",
+          "ingredients": [
+            "Timber",
+            "Hinges"
+          ],
+          "hint": "Fit the gate so it can open and close."
+        }
+      ],
+      "extras": [
+        "Wine",
+        "Wool"
+      ]
+    },
     "scenes": [
       {
         "art": [

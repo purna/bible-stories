@@ -179,9 +179,34 @@
   ],
   "completionGame": {
     "version": 1,
-    "mode": "picture",
+    "mode": "craft",
     "chapterTitle": "Ch.5 · The Potter",
     "plannedMechanic": "faith-crafting",
+    "theme": {
+      "title": "At the Potter’s House",
+      "recipes": [
+        {
+          "result": "Prepare the clay",
+          "ingredients": [
+            "Clay",
+            "Water"
+          ],
+          "hint": "Clay can be softened with water."
+        },
+        {
+          "result": "Shape a vessel",
+          "ingredients": [
+            "Prepared clay",
+            "Potter’s wheel"
+          ],
+          "hint": "Form the clay on the turning wheel."
+        }
+      ],
+      "extras": [
+        "Grain",
+        "Wool"
+      ]
+    },
     "scenes": [
       {
         "art": [

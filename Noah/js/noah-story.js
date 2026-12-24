@@ -108,7 +108,7 @@ function sceneBeat(act) {
 }
 function sceneAssetPath(act, layer) {
   const beat=sceneBeat(act),key=layer==='middle_ground'?'middleGround':layer;
-  return (act.sceneLayers&&act.sceneLayers[beat.folder]&&act.sceneLayers[beat.folder][key]) || `assets/svg/${act.assetFolder}/${beat.folder}/${act.assetStem}_${beat.id}_${layer}.svg`;
+  return act.lines[lineIdx]?.sceneLayers?.[key] || act.sceneLayers?.[beat.folder]?.[key] || `assets/svg/${act.assetFolder}/${beat.folder}/${act.assetStem}_${beat.id}_${layer}.svg`;
 }
 window.__comic = { currentAct };
 
@@ -213,6 +213,7 @@ async function renderLine() {
     }
 
   audio.playLineSfx({ ...data, sfx: data.sceneAudioSfx ?? data.sfx });
+    window.LegacyStoryNarration?.page(data, audio);
   audio.playAct(act);
 
   bgGradient.style.background = act.bg;
@@ -251,7 +252,7 @@ async function renderLine() {
 
   const lineDelay = data.delay || 800;
   setTimeout(() => {
-    if (data.speaker && CHARACTERS[data.speaker]) {
+    if (!data.sceneLayers && data.speaker && CHARACTERS[data.speaker]) {
       const charBox = document.createElement('div');
       charBox.className = 'char-container';
       charBox.innerHTML = CHARACTERS[data.speaker];
@@ -543,6 +544,7 @@ function fallTransition(mid) {
 }
 
 function goNextChapter(skipChallenge = false) {
+    window.LegacyStoryNarration?.stop();
   if (transitioning) return;
   if (window.StoryRuntime?.isLocked()) return;
   if (skipChallenge !== true && window.StoryChapterGames?.open(currentAct(),actIdx,()=>goNextChapter(true))) return;
