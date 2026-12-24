@@ -3,10 +3,10 @@
 | Feature | Status | Notes |
 | --- | --- | --- |
 | Interactive comic stories (22+) | Implemented | Per-story folders |
-| Chapter games | Connected first pass; playtesting pending | 26 existing native game exports + 183 shared chapter-art adaptations (42 picture, 50 sequence, 38 memory, 21 route, 14 search, 4 signal-pattern, 2 lights, 7 crafting, 5 packing); specialised planned mechanics remain backlog |
+| Chapter games | Connected first pass; playtesting pending | 26 existing native game exports + 183 shared chapter-art adaptations (23 picture, 32 sequence, 32 memory, 21 route, 14 search, 4 signal-pattern, 2 lights, 7 crafting, 5 packing, 19 stacking, 18 crossing, 6 catching); 12 shared modes; remaining literal prototype adaptations and device playtesting are backlog |
 | Bonus comics (Abraham Babel) | Implemented | Unlocked after all acts |
-| Offline support | Implemented | `sw.js` |
-| Mobile touch controls | Implemented | Tested via `tests/*mobile*.mjs` |
+| Offline support | Implemented; mock verified | `sw.js`: cached chapter data for all 209 chapters tested in simulated offline workers; physical device test pending |
+| Mobile touch controls | Implemented | Controls implemented; current browser test launch blocked |
 | Completion pass: per-page SVG, motion, audio, age-appropriate text and chapter games | In progress | 1,078 individually mapped three-layer panels across all 24 stories; 1,078 SVG motion hints; no reused chapter-local layer sets; 1,078 local narration requests, 1,078 SFX-linked panels; playtesting pending |
 | Story QA pages | Implemented (structural audit) | 24 stories, 209 chapters, 1,078 reading panels; local review notes and JSON export; no known template phrases flagged; all 1,078 panels have page-level references; editorial/visual approval pending |
 
@@ -15,3 +15,13 @@ Record affected components, acceptance criteria, tests run, and commit SHA for c
 ### Atmospheric scene depth — 24 December 2026
 
 Implemented a selective filter pass on all 1,078 live panels / 3,234 SVG layers (23 environment profiles). Background scenery recedes into mist and soft focus, local flames and sunlight gain gentle halos, and suitable foreground edges gain darker soft-focus framing. Thirteen star scenes deliberately omit sky haze and foreground vignettes. Character designs, original colour palettes and existing interactions remain intact. Structural verification is complete; visual approval for each composition and performance on real desktop/mobile/offline devices remain pending.
+
+### Cosmic artwork and specialist release review — 24 December 2026
+
+Seven selected space panels refined, including four spiral-galaxy compositions. Original authoring is retained in `scripts/completion/cosmic-scene.mjs`; see the cosmic review gallery. Forty-three additional specialist mappings (19 stacking, 18 crossing, 6 catching) passed simulated game logic. All 209 currently live chapters are connected. Full scope remains unconfirmed: Daniel requires five planned chapters, Elijah omits 2 Kings 1 and the calling of Elisha, Adam and Jonah consolidate earlier plans, and Babel has five live/planned chapters. See `__docs/story-qa/release-review.md` for the acceptance checklist and remaining verification.
+
+### Character continuity and narration mix — 24 December 2026
+
+Refined 2,282 figure instances in 1,037 of the 1,078 live panels. The remaining 41 panels contain scenery/props only. The shared cast has 125 character/role designs; David's kingship and Samuel's childhood have explicit visual variants. Existing art, layer URLs, poses, motion and atmosphere are retained. QA includes 12 scene comparisons and the cast review sheet; artwork remains provisional pending visual approval.
+
+Existing speech playback now ducks music and page SFX while the local voice is active and restores their previous configured levels when narration stops. Audited 27 existing shared cue files (25 measured, 2 browser-metadata checks pending, zero missing), identifying 218 panels whose cue exceeds a 130-word/minute reading estimate. Long atmosphere cues may be intentional; actual dialogue clarity and device playback are still pending. All current chapter mappings remain intact.

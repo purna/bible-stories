@@ -195,3 +195,19 @@
 .story-challenge .sc-packing [data-piece="3"]{background:#e0b8d1}
 .story-challenge .sc-pack-controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;font-size:14px}
 .story-challenge .sc-pack-controls button[aria-pressed="true"]{outline:3px solid #b67b24}
+
+/* Original local-game adaptations: stable stacking, lane crossing, and catching. */
+.story-challenge .sc-stack{grid-template-columns:1fr;justify-items:center;max-width:480px;margin:auto;padding:8px;border-radius:10px}
+.story-challenge .sc-stack .sc-tile,.story-challenge .sc-stack-level{min-height:36px;max-width:100%;padding:6px 8px;background:#e5bd7b;color:#35281d;border:2px solid #92663b;border-radius:5px;text-align:center;font-weight:700}
+.story-challenge .sc-stack-tower{display:flex;flex-direction:column-reverse;align-items:center;min-height:42px;max-width:480px;width:100%;margin:auto;padding:5px;border-bottom:4px solid #957451;gap:2px}
+.story-challenge .sc-stack .sc-tile:disabled{opacity:.38}
+.story-challenge .sc-crossing{grid-template-columns:repeat(3,minmax(0,1fr));max-width:430px;width:100%;margin:auto;padding:8px;border-radius:10px;gap:4px}
+.story-challenge .sc-crossing .sc-tile{min-height:42px;background:#574e43d9;color:#f3ece0;font-size:20px;border-color:#797364}
+.story-challenge .sc-crossing .sc-cross-safe{background:#b1d1a9;color:#244c33;border-color:#4f7e50}
+.story-challenge .sc-crossing .sc-tile:disabled{opacity:.65}
+.story-challenge .sc-catch{grid-template-columns:repeat(3,minmax(0,1fr));max-width:520px;width:100%;min-height:170px;margin:auto;padding:10px;border-radius:10px;gap:8px}
+.story-challenge .sc-catch .sc-tile{min-height:145px;background:#e9dbbcae;color:#31291f;font-size:clamp(12px,3vw,16px);overflow-wrap:anywhere;display:flex;align-items:flex-end;justify-content:center}
+.story-challenge .sc-catch .sc-catch-target{align-items:center;background:#ffe59dee;border-color:#b4823c;font-weight:800}
+.story-challenge .sc-catch .sc-catch-timed{animation:sc-catch-drop 2.4s linear}
+@keyframes sc-catch-drop{from{background:#fff3bfbd;transform:translateY(-7px)}to{background:#ffe2a0;transform:translateY(7px)}}
+@media(prefers-reduced-motion:reduce){.story-challenge .sc-catch .sc-catch-timed{animation:none}}

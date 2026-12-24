@@ -4,6 +4,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {applySceneAtmosphere} from './completion/scene-atmosphere.mjs';
+import {applyCosmicScene} from './completion/cosmic-scene.mjs';
+import {characterFigure} from './completion/character-art.mjs';
 import {abraham,babel,enoch} from './completion/patriarch-panels.mjs';
 import {moses as mosesText,mosesArt} from './completion/moses-text.mjs';
 const moses=mosesText.map((pages,i)=>pages.map(([cite,text,speaker='narrator'],j)=>[cite,speaker,text,...mosesArt[i][j]]));
@@ -43,6 +45,40 @@ Object.assign(human,Object.fromEntries(Object.entries({
  jesse:['#9a8065','#d4c19b'],jonathan:['#698fa7','#c8a36c'],goliath:['#98746a','#aca9a1'],nabal:['#a77c4c','#cfbe97'],abigail:['#708f91','#e6c2a4'],bathsheba:['#9683a6','#e0c4a2'],uriah:['#6b8178','#ad9576'],nathan:['#aaa07d','#e1d5b7'],absalom:['#9d6e5e','#705043'],joab:['#747e98','#baac83'],araunah:['#8a956e','#dbbe99'],solomon:['#7d7399','#e6c174'],prophet:['#a39b80','#e0d3b3'],richman:['#a67152','#dab46e'],poorman:['#877b68','#bba88e'],noah:['#83765b','#ded0b8'],son:['#7b8994','#b4a181'],shem:['#758c78','#c0ac90'],ham:['#a47863','#a38265'],japheth:['#72899f','#d8b68e'],ahab:['#9e7e58','#d0aa5e'],jezebel:['#92677f','#d9ba73'],obadiah:['#818f75','#d0bc9e'],naboth:['#a58c68','#cabc9f'],gideon:['#6d8981','#d4b88b'],purah:['#897799','#d3bc98'],joash:['#887d59','#e0caa7'],soldier:['#8f766b','#ad9b82'],daniel:['#667d9c','#d2bc92'],nebu:['#88749c','#e7c16f'],belshazzar:['#9a6e56','#dfb968'],darius:['#6b839b','#d8b36c'],shadrach:['#8b8463','#c7ad86'],meshach:['#7b9086','#d3c0a2'],abednego:['#ab7767','#dcbd94'],jonah:['#867559','#d8c2a1'],sailor:['#67858f','#bda27a'],ruth:['#83986d','#e0c7a0'],naomi:['#a28b78','#e3d6b9'],orpah:['#a37e91','#e2c19f'],boaz:['#8b795d','#d0b792'],redeemer:['#7c8294','#d1b99b'],deborah:['#747f99','#e4c6a0'],barak:['#8d7963','#d0b18a'],sisera:['#9b6a56','#afa18c'],jael:['#9c7d97','#dbc2a4']
 }).map(([k,v])=>[k,[...v,'#b8815b',!['abigail','bathsheba','jezebel','ruth','naomi','orpah','deborah','jael'].includes(k)]])));
 function person(k,x,y,s,pose=0){return figure(x,y,s,...human[k],pose)}
+// Match only the exact previous figure renderer, never hand-drawn objects.
+// Retain the old template as a migration signature for existing assets.
+const figureSignatures=new Map();
+for(const [key,palette] of Object.entries(human))for(let pose=0;pose<3;pose++){
+ const signature=figure(0,0,1,...palette,pose).replace(/^<g transform="translate\(0 0\) scale\(1\)">/,'').slice(0,-4);
+ if(figureSignatures.has(signature))throw Error('Ambiguous character palette: '+key);
+ figureSignatures.set(signature,{key,palette,pose});
+}
+export function refineCharacterLayer(svg,context={}){
+ const pattern=/<g transform="translate\(([^ ]+) ([^)]+)\) scale\(([^)]+)\)">(<g stroke="#362c29" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"><ellipse cx="0" cy="3" rx="52" ry="11" fill="#453b32" opacity=".23" stroke="none"\/>[\s\S]*?<\/g>)<\/g>/g;
+ let count=0;
+ let refined=svg.replace(pattern,(full,x,y,s,signature)=>{
+  const match=figureSignatures.get(signature);
+  if(!match)throw Error('Unknown legacy character signature');
+  count++;
+  return characterFigure(match.key,x,y,s,match.palette,match.pose,context);
+ });
+ // Abraham's four hand-authored pilot scenes use a separate silhouette.
+ // Restrict replacement to the exact old pilot template and its three known costumes.
+ if(context.story==='Abraham'&&context.chapter===0){
+  const pilot=/<g transform="translate\(([^ ]+) ([^)]+)\) scale\(([^)]+)\)" stroke="#302c29" stroke-width="8" stroke-linejoin="round"><ellipse cx="0" cy="4" rx="58" ry="13" fill="#40332c" opacity=".25" stroke="none"\/>[\s\S]*?<\/g>/g;
+  refined=refined.replace(pilot,(full,x,y,s)=>{
+   const robe=full.match(/M-23-162Q0-180 28-160L55-12Q0 6-53-12Z" fill="([^"]+)"/)?.[1];
+   const key={'#856d48':'abram','#a46854':'sarai','#7b8b67':'lot'}[robe];
+   if(!key)throw Error('Unknown Abraham pilot costume '+robe);
+   count++;return characterFigure(key,x,y,s,human[key],0,context);
+  });
+ }
+ return {svg:refined,count};
+}
+export function characterSamples(){
+ return Object.entries(human).map(([key,palette])=>({key,before:figure(0,0,1,...palette,1),after:characterFigure(key,0,0,1,palette,1)}));
+}
+
 function tent(x,y,s){return group(x,y,s,outline('<path d="M-148 0L-15-173 143 0Z" fill="#b5794e"/><path d="M-15-173L26 0H143Z" fill="#8f5b44"/><path d="M-15-173L-56 0H26Z" fill="#554139"/><path d="M-127-22L-180 8M125-25L174 7M-15-173V-187" fill="none"/><path d="M-110-34L-25-147 32-24" fill="none" stroke="#e0b385" stroke-width="3"/>'))}
 function tree(x,y,s){return group(x,y,s,outline('<path d="M-17 0Q-6-85-16-160L-81-228M0-150L74-233M-4-95L65-157" fill="none" stroke="#765640" stroke-width="22"/><path d="M-150-220Q-170-306-74-324Q-20-373 51-330Q147-339 155-254Q196-194 102-173Q16-119-68-169Q-159-151-150-220Z" fill="#70854d"/><path d="M-100-244Q-49-290 16-280T110-230M-50-206Q15-248 64-207" fill="none" stroke="#9eae66" stroke-width="11" opacity=".8"/>'))}
 function sheep(x,y,s,ram=false){return group(x,y,s,outline('<path d="M-32-16L-34 0M16-16L19 0M-11-15L-9 0M33-17L32 0" fill="none" stroke="#614c3b" stroke-width="5"/><path d="M-49-45Q-44-67-20-62Q4-78 20-59Q53-65 58-36Q53-14 17-14H-28Q-60-21-49-45Z" fill="#f1e1be"/><ellipse cx="53" cy="-43" rx="19" ry="16" fill="#8b684d"/><path d="M69-49l12-5M46-46h1" fill="none"/>'+(ram?'<path d="M50-55q-9-26 17-23q22 5 5 23q-13 9-16-4" fill="none" stroke="#b88748" stroke-width="8"/>':'')))}
@@ -141,7 +177,7 @@ function props(k,x,y,s,seed){
  if(k==='speech')return g('<g fill="#fff2d4"><path d="M-130-250q0-51 68-51t68 51q0 43-60 45l-21 22 1-26q-56-9-56-41Z"/><path d="M28-289q0-45 60-45t62 45q0 38-52 39l-21 22 2-24q-51-7-51-37Z"/></g><path d="M-110-250l14-14 14 14 14-14 14 14 14-14M51-290q12-20 26 0t26 0t26 0" fill="none" stroke="#a46e47"/>');
  throw Error('Unknown scene prop '+k);
 }
-export function art(setting,objects,label,seed){
+export function art(setting,objects,label,seed,context={}){
  const r=rand(seed),[sky,light,mountain,ground]=tones[setting],night=['night','stars'].includes(setting);
  const id='pat'+seed;
  const sunX=450+Math.round(r()*1050);
@@ -176,7 +212,7 @@ export function art(setting,objects,label,seed){
  let grasses='';for(let i=0;i<8;i++){const x=i<4?40+i*94:1580+(i-4)*92,y=1050+Math.round(r()*35),h=22+r()*43;grasses+='<path d="M'+x+' '+y+'q-10-'+h+' -35-'+(h+10)+'m35 '+(h+10)+'q22-'+h+' 45-'+(h+9)+'m-45 '+(h+9)+'v-'+(h+24)+'" stroke="#677746" stroke-width="6" stroke-linecap="round" fill="none"/>'}
  fg+=motion(id+'grass',grasses,'X',7,6);
  for(let i=0;i<5;i++){const x=520+i*200+Math.round(r()*60),y=1018+Math.round(r()*52);fg+='<ellipse cx="'+x+'" cy="'+y+'" rx="'+(12+r()*22)+'" ry="6" fill="#8b755f" opacity=".56"/>'}
- return applySceneAtmosphere({background:svg(label+' — background',bg),middleGround:svg(label+' — middle ground',mid),foreground:svg(label+' — foreground',fg)},setting);
+ return applyCosmicScene(applySceneAtmosphere({background:svg(label+' — background',bg),middleGround:refineCharacterLayer(svg(label+' — middle ground',mid),context).svg,foreground:svg(label+' — foreground',fg)},setting),seed);
 }
 const sounds={wind:'moses/sfx/wilderness_wind.mp3',steps:'david/sfx/shepherd_footsteps.mp3',crowd:'daniel/sfx/babylon_crowd.mp3',bell:'transitions/bell_chime_02.webm',animals:'noah/sfx/animal_march.mp3',water:'jonah/sfx/sea_waves.mp3',fire:'david/sfx/camp_fire.mp3',stone:'daniel/sfx/stone_footsteps.mp3'};
 if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.url)){
@@ -189,7 +225,7 @@ for(const [story,rows,start] of [['Abraham',abraham,1],['Abraham/Babel',babel,0]
   for(const [i,[ref,speaker,text,setting,objects,label,sound]] of pages.entries()){
    const line=data.lines[i],folder='assets/svg/'+(data.assetFolder||act.assetFolder)+'/page_'+String(i+1).padStart(2,'0'),out=story+'/'+folder;
    fs.mkdirSync(out,{recursive:true});
-   const seed=(story==='Abraham'?100:story==='Enoch'?800:story==='Moses'?1000:600)+(index+start)*10+i+1, assets=art(setting,objects,label,seed);
+   const seed=(story==='Abraham'?100:story==='Enoch'?800:story==='Moses'?1000:600)+(index+start)*10+i+1, assets=art(setting,objects,label,seed,{story,chapter:index+start});
    line.sceneLayers={};
    for(const [layer,xml] of Object.entries(assets)){
     const dest=folder+'/'+layer+'.svg';fs.writeFileSync(story+'/'+dest,xml);line.sceneLayers[layer]=dest;cached.add(path.relative(owner,story+'/'+dest));

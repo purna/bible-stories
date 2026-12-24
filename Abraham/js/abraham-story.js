@@ -26,4 +26,4 @@ window.STORY_PLAYER_CONFIG={
   document.querySelector('#skipChapterGame').focus();return true;
  }
 };
-await import('../../shared-tools/story-player.js?v=completion65');
+await import('../../shared-tools/story-player.js?v=completion65-mix1');

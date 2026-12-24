@@ -71,7 +71,7 @@ for(const [story,chapters,start,seed] of [['Adam',[finalPages],5,3000],['Jacob',
   for(const [i,[cite,speaker,text,setting,objects,label,sound]] of pages.entries()){
    const l=data.lines[i],folder='assets/svg/'+(data.assetFolder||act.assetFolder)+'/page_'+String(i+1).padStart(2,'0');
    fs.mkdirSync(story+'/'+folder,{recursive:true});l.sceneLayers={};
-   for(const [layer,xml] of Object.entries(art(setting,objects,label,seed+index*10+i+1))){const dest=folder+'/'+layer+'.svg';fs.writeFileSync(story+'/'+dest,xml);l.sceneLayers[layer]=dest;cached.add(dest);}
+   for(const [layer,xml] of Object.entries(art(setting,objects,label,seed+index*10+i+1,{story,chapter:index}))){const dest=folder+'/'+layer+'.svg';fs.writeFileSync(story+'/'+dest,xml);l.sceneLayers[layer]=dest;cached.add(dest);}
    l.cite=cite;l.audioSfx='../shared/audio/'+sounds[sound];cached.add(l.audioSfx);
    if(story!=='Adam')l.readAloud=true;
    const old=l.items.find(it=>!it.sfx)||l.items[0];l.items=[{...old,text,speaker,type:'text',sfx:false,entryFx:'fade',position:'middle-left',align:'left',width:'1/2'}];

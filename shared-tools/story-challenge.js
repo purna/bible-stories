@@ -128,6 +128,45 @@
    const squares=cells.map((_,i)=>tile('Space '+(i+1)));
    function draw(){squares.forEach((b,i)=>{const id=cells[i];b.textContent=id<0?'·':names[id];b.setAttribute('aria-label','Space '+(i+1)+(id<0?' empty':': '+names[id]));b.setAttribute('data-piece',id);});options.forEach((b,i)=>{const p=pieces[i],w=Math.max(...p.map(v=>v[0]))+1,h=Math.max(...p.map(v=>v[1]))+1;b.textContent=names[i]+' '+Array.from({length:h},(_,y)=>Array.from({length:w},(_,x)=>p.some(v=>v[0]===x&&v[1]===y)?'■':'□').join('')).join(' / ');b.disabled=placed.has(i);b.setAttribute('aria-pressed',String(i===selected&&!placed.has(i)));});feedback.textContent=placed.size+' of 4 pieces placed.';}
    squares.forEach((b,i)=>b.onclick=()=>{if(won)return;if(cells[i]>=0){const id=cells[i];for(let j=0;j<12;j++)if(cells[j]===id)cells[j]=-1;placed.delete(id);selected=id;draw();return;}if(placed.has(selected))return;const x=i%4,y=Math.floor(i/4),anchor=Math.min(...pieces[selected].filter(p=>p[1]===0).map(p=>p[0])),coords=pieces[selected].map(([dx,dy])=>[x+dx-anchor,y+dy]);if(coords.some(([xx,yy])=>xx<0||xx>=4||yy>=3||cells[yy*4+xx]>=0)){feedback.textContent='That piece does not fit here. Try rotating it or another space.';return;}coords.forEach(([xx,yy])=>cells[yy*4+xx]=selected);placed.add(selected);if(placed.size===4){draw();options.forEach(o=>o.disabled=true);rotate.disabled=true;finish();return;}selected=pieces.findIndex((_,n)=>!placed.has(n));draw();});draw();
+  }else if(game.mode==='stack'){
+   // Size-and-balance stacking, inspired by the local tower and balance games.
+   const theme=game.theme||{},name=theme.object||'Block';
+   q('h2').textContent=theme.title||game.chapterTitle;
+   q('.sc-instruction').textContent='Build a stable stack. Start with the widest piece, then place each smaller piece on top. This is a themed puzzle, not a new Bible event.';
+   board.classList.add('sc-stack');art(board,scenes[0]);
+   const tower=document.createElement('div');tower.className='sc-stack-tower';tower.setAttribute('aria-label','Your stack');board.before(tower);
+   const pieces=shuffle([5,4,3,2,1]);let next=5;
+   const buttons=pieces.map(n=>{const b=tile(name+' width '+n);b.textContent=name+' '+n;b.style.width=(37+n*12)+'%';b.onclick=()=>{
+    if(won||b.disabled)return;
+    if(n!==next){feedback.textContent='That size will not make a stable stack yet. Choose the widest remaining piece.';return;}
+    const level=document.createElement('div');level.className='sc-stack-level';level.textContent=name+' '+n;level.style.width=(37+n*12)+'%';tower.append(level);
+    b.disabled=true;b.classList.add('matched');next--;feedback.textContent=(5-next)+' of 5 pieces stacked';if(!next)finish();
+   };return b;});
+  }else if(game.mode==='crossing'){
+   // Watch-and-move river crossing adaptation. Safe connected lanes, no timer.
+   const theme=game.theme||{},traveller=theme.traveller||'Traveller',steps=6;
+   q('h2').textContent=theme.title||game.chapterTitle;
+   q('.sc-instruction').textContent='Cross the path one row at a time. Choose a clear tile in the same or neighbouring lane. A safe route is always available.';
+   board.classList.add('sc-crossing');art(board,scenes[0]);
+   let row=0,lane=1;const safe=[];let guaranteed=1;
+   for(let r=0;r<steps;r++){
+    const lanes=[0,1,2].filter(c=>Math.abs(c-guaranteed)<=1);guaranteed=lanes[Math.floor(Math.random()*lanes.length)];
+    safe.push(new Set([guaranteed]));
+   }
+   const tiles=Array.from({length:steps*3},(_,i)=>tile('Step '+(Math.floor(i/3)+1)+', lane '+(i%3+1)));
+   function draw(){tiles.forEach((b,i)=>{const rr=Math.floor(i/3),c=i%3,clear=safe[rr].has(c),passed=rr<row;b.textContent=passed?(clear?'✓':'·'):(clear?'◈':'×');b.classList.toggle('matched',passed&&clear);b.classList.toggle('sc-cross-safe',clear&&!passed);b.disabled=passed||rr!==row;b.setAttribute('aria-label','Step '+(rr+1)+', lane '+(c+1)+(clear?' clear':' blocked'));});}
+   tiles.forEach((b,i)=>b.onclick=()=>{if(won||b.disabled)return;const c=i%3;if(!safe[row].has(c)||Math.abs(c-lane)>1){feedback.textContent='Look for a clear tile within one lane of '+traveller.toLowerCase()+'.';return;}lane=c;row++;feedback.textContent=row+' of '+steps+' steps crossed';draw();if(row===steps)finish();});draw();
+  }else if(game.mode==='catch'){
+   // Catch-and-collect adaptation of manna_drop; the untimed option is the default.
+   const theme=game.theme||{},name=theme.object||'Token',goal=6;let caught=0,target=-1,timed=false;
+   q('h2').textContent=theme.title||game.chapterTitle;
+   q('.sc-instruction').textContent='Catch the falling '+name.toLowerCase()+' by tapping its lane. Try the timed option for a challenge, or play without a time limit.';
+   board.classList.add('sc-catch');art(board,scenes[0]);
+   const controls=document.createElement('div');controls.className='sc-extra-controls';const timing=document.createElement('button');timing.type='button';timing.textContent='Timer: off';controls.append(timing);board.before(controls);
+   const lanes=[0,1,2].map(i=>{const b=tile('Catch in lane '+(i+1));return b;});
+   function start(){clearTimeout(timer);target=Math.floor(Math.random()*3);lanes.forEach((b,i)=>{b.textContent=i===target?name:'Basket';b.classList.toggle('sc-catch-target',i===target);b.classList.toggle('sc-catch-timed',timed&&i===target);b.setAttribute('aria-label','Lane '+(i+1)+(i===target?' — '+name:' — empty'));});if(timed)timer=setTimeout(()=>{feedback.textContent='Try the next drop — no points lost.';start();},2400);}
+   timing.onclick=()=>{if(won)return;timed=!timed;timing.textContent='Timer: '+(timed?'on':'off');start();};
+   lanes.forEach((b,i)=>b.onclick=()=>{if(won)return;if(i!==target){feedback.textContent='Look for the lane with the '+name.toLowerCase()+'.';return;}clearTimeout(timer);caught++;feedback.textContent=caught+' of '+goal+' collected';if(caught===goal){timing.disabled=true;finish();return;}start();});start();
   }else if(game.mode==='route'){
    q('.sc-instruction').textContent='Guide the traveller to the star. Tap neighbouring squares and avoid the blocked ground.';
    board.classList.add('sc-route');art(board,scenes[0]);

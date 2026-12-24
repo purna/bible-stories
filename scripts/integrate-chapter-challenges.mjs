@@ -4,7 +4,7 @@ import path from 'node:path';
 const read=p=>JSON.parse(fs.readFileSync(p,'utf8'));
 const write=(p,v)=>fs.writeFileSync(p,JSON.stringify(v,null,2)+'\n');
 const plan=read('__shared/chapter-games/story-game-plan.json');
-const modes={memory:'memory',sequence:'sequence',order:'sequence',route:'route',crossing:'sequence',packing:'memory',search:'search',catch:'memory',code:'sequence',connect:'sequence',lights:'memory',picture:'picture',stack:'picture','faith-crafting':'picture',aim:'picture'};
+const modes={memory:'memory',sequence:'sequence',order:'sequence',route:'route',crossing:'crossing',packing:'memory',search:'search',catch:'catch',code:'sequence',connect:'sequence',lights:'memory',picture:'picture',stack:'stack','faith-crafting':'picture',aim:'picture'};
 // Specialist adaptations of local examples; other chapters retain their existing
 // chapter-art games until their own themed mechanics have been reviewed.
 const specialist={
@@ -27,6 +27,11 @@ const specialist={
  'Gideon:the_sign':{mode:'signals',theme:{title:'Gideon — Remember the gifts',labels:['Bread','Meat','Broth'],instruction:'Remember the gifts shown in order, then repeat the pattern.'}},
  'Gideon:the_battle':{mode:'lights',theme:{title:'Gideon’s Torch Pattern',object:'Torch',plural:'torches',instruction:'Light all nine torches. Tap a torch to change it and its neighbours. Use Hint if you get stuck.'}},
  'Moses:mount_nebo':{mode:'lights',theme:{title:'Mount Nebo — Light the horizon',object:'Light',plural:'lights',instruction:'Complete the view by lighting all nine markers. Each tap changes one marker and its neighbours.'}}
+};
+const mechanicsTheme={
+ 'Adam:west':'Brick','Enoch:walking_with_god':'Stone','Noah:warning':'Timber','Jacob:leaving_haran':'Bundle','Joseph:revealed':'Grain sack','Moses:passover_night':'Basket','Joshua:rahab_and_the_spies':'Bundle','Gideon:the_dream':'Barley loaf','Ruth:obed':'Family record','Hannah:remembered':'Cloth bundle','Samuel:the_ark_captured':'Memorial stone','David:abigail':'Food basket','Elijah:vineyard':'Harvest crate','Elisha:the_floating_axe':'Wood piece','Job:job_speaks':'Reflection tile','Isaiah:hezekiah_s_crisis':'Scroll case','Jeremiah:the_scroll':'Scroll roll','Esther:the_second_banquet':'Serving tray','Nehemiah:night_inspection':'Wall stone',
+ 'Adam:exile':'Family','Enoch:a_warning':'Messenger','Noah:waiting':'Dove','Babel:the_scattering':'Traveller','Jacob:the_flocks':'Shepherd','Joseph:storehouses':'Grain carrier','Moses:through_the_sea':'Traveller','Joshua:the_gibeonites':'Messenger','Gideon:the_army_reduced':'Traveller','Hannah:misunderstood':'Traveller','Samuel:a_king_demanded':'Messenger','David:wilderness':'Traveller','Elisha:naaman':'Traveller','Job:elihu':'Listener','Isaiah:the_assyrian_shadow':'Traveller','Jeremiah:the_yoke':'Messenger','Esther:the_first_banquet':'Messenger','Nehemiah:the_outcry':'Traveller',
+ 'Jacob:rachel_at_the_well':'Water drop','Joseph:pharaoh_s_dreams':'Grain','Moses:bread_in_the_wilderness':'Manna','Ruth:boaz_notices':'Water drop','David:solomon':'Scroll token','Esther:for_such_a_time':'Reflection token'
 };
 const requested=process.argv.find(a=>a.startsWith('--stories='))?.slice(10).split(',');
 let connected=0;
@@ -51,7 +56,8 @@ for(const story of plan.stories){
   const distinct=selected.filter((s,i)=>selected.findIndex(t=>t.art.join()===s.art.join())===i);
   const special=specialist[name+':'+entry.id];
   const mode=special?.mode||modes[design.mechanic]||'picture';
-  data.completionGame={version:1,mode:mode==='memory'&&distinct.length<2?'picture':mode==='sequence'&&scenes.length<3?'picture':mode,chapterTitle:a.name,plannedMechanic:design.mechanic,...(special?{theme:special.theme}:{}),scenes: mode==='memory'&&distinct.length>=2?distinct:selected};
+  const chosen=mechanicsTheme[name+':'+entry.id];const theme=special?.theme||(['stack','crossing','catch'].includes(mode)?{title:a.name, ...(mode==='crossing'?{traveller:chosen||'Traveller'}:{object:chosen||'Token'})}:null);
+  data.completionGame={version:1,mode:mode==='memory'&&distinct.length<2?'picture':mode==='sequence'&&scenes.length<3?'picture':mode,chapterTitle:a.name,plannedMechanic:design.mechanic,...(theme?{theme}:{}),scenes: mode==='memory'&&distinct.length>=2?distinct:selected};
   write(p,data);entry.runtimeStatus='shared-adaptation';entry.runtimeMode=data.completionGame.mode;entry.runtimeSource=p;connected++;
  }
  if(inventory.chapters.some(c=>c.runtimeStatus==='shared-adaptation'))write(file,inventory);

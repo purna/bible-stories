@@ -97,3 +97,12 @@ Remaining: real browser desktop/mobile and offline tests, visual approval scene-
 ## Atmospheric depth review
 
 Open [depth-preview.html](depth-preview.html) for ten representative before/after composites (city, storm, night, flame, stars, garden, interior, dawn, dusk and sea). Each individual story QA page now shows the environment profile with its separate and overlaid SVGs. Review focal clarity, the halo scale, edge framing, haze depth, character consistency and caption contrast. The filter pass is applied to every live panel, not just the samples. Test actual animation, audio, frame rate and offline loading on a device; SVG/XML and precache checks are not visual or performance approval.
+
+## Cosmic artwork and release review — 24 December 2026
+
+See [release-review.md](release-review.md) for the coverage decisions and sign-off checklist, and [cosmic-preview.html](cosmic-preview.html) for the seven refined cosmic scenes. The shared engine now offers 12 modes; 43 additional specialist mappings replace generic games. All 1,078 live panels and 209 chapter endings are structurally connected, not visually or editorially approved.
+
+## Character and sound review
+
+- [Character continuity](character-preview.html): before/after composites for 12 selected scenes and 125 shared cast designs. Review readability at phone size, face/role continuity across chapters, costume silhouettes and contrast. There are 2,282 refined figure instances across 1,037 reading panels.
+- [Shared sound cue timing](audio-timing.html): 27 existing cue files, reuse counts, metadata durations where available, playback controls and 218 panels with cues longer than the estimated reading duration. Reading estimates assume 130 wpm and are not measured speech. The generated story QA pages now display the estimate and show browser audio duration when a cue is opened. Verify actual voice availability and intelligibility; the existing voice lifecycle now ducks other audio during speech.

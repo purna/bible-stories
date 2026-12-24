@@ -23,7 +23,7 @@ for(const story of ['David','Noah','Elijah','Gideon','Daniel','Adam','Jonah','Ru
   }
  }
 }
-assert.equal(panels,506);assert.equal(edits,196);
+assert.equal(panels,506);assert.equal(edits,197);
 const totals=read('__docs/story-qa/summary.json').totals;
 for(const field of ['completeLayers','uniquePanels','motion','narration','sfx'])assert.equal(totals[field],totals.panels,field);
 assert.equal(totals.missingCite,0);assert.equal(totals.missingAudio,0);

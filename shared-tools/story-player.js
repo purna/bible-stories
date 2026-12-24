@@ -249,8 +249,10 @@ function applyAtmosphere(act) {
 /* Optional on-device reading: never require a network voice or block navigation. */
 let readingSpeech = null;
 function stopReading() {
-  if (readingSpeech) window.speechSynthesis?.cancel();
+  const previous=readingSpeech;
   readingSpeech = null;
+  if (previous) window.speechSynthesis?.cancel();
+  audio.setNarrationFocus?.(false);
 }
 function readPage(line) {
   stopReading();
@@ -264,8 +266,9 @@ function readPage(line) {
   speech.voice = voice;
   speech.rate = 0.88;
   readingSpeech = speech;
-  speech.onend = speech.onerror = () => { if (readingSpeech === speech) readingSpeech = null; };
-  speechSynthesis.speak(speech);
+  audio.setNarrationFocus?.(true);
+  speech.onend = speech.onerror = () => { if (readingSpeech === speech) { readingSpeech = null; audio.setNarrationFocus?.(false); } };
+  try { speechSynthesis.speak(speech); } catch (_) { stopReading(); }
 }
 el('#audioToggle')?.addEventListener('click', () => {
   if (!audio.enabled) stopReading();

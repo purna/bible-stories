@@ -15,6 +15,8 @@ class AudioManager {
         this.fadeTimer = null;
         this.activeSfx = new Set();
         this.pendingSfx = new Set();
+        this.narrationFocus = false;
+        this.sfxBaseVolumes = new WeakMap();
 
         this.updateToggle();
         if (this.toggleBtn) {
@@ -167,7 +169,8 @@ class AudioManager {
     playSfx(path = this.sfxPath) {
         if (!this.enabled) return;
         const sfx = new Audio(path);
-        sfx.volume = this.sfxVolume;
+        this.sfxBaseVolumes.set(sfx, this.sfxVolume);
+        sfx.volume = this.narrationFocus ? Math.min(this.sfxVolume, 0.18) : this.sfxVolume;
         this.activeSfx.add(sfx);
         const release = () => this.activeSfx.delete(sfx);
         sfx.addEventListener('ended', release, { once: true });
@@ -199,10 +202,25 @@ class AudioManager {
         if (!this.enabled) return null;
         const sfx = new Audio(path);
         sfx.loop = true;
-        sfx.volume = Math.min(this.sfxVolume, volume);
+        const normalVolume = Math.min(this.sfxVolume, volume);
+        this.sfxBaseVolumes.set(sfx, normalVolume);
+        sfx.volume = this.narrationFocus ? Math.min(normalVolume, 0.18) : normalVolume;
         this.activeSfx.add(sfx);
         sfx.play().catch(() => this.activeSfx.delete(sfx));
         return sfx;
+    }
+
+    // Keep speech intelligible without modifying existing audio files or mute preference.
+    // A focus change during an act fade preserves its completion callback.
+    setNarrationFocus(active) {
+        active = Boolean(active);
+        if (this.narrationFocus === active) return;
+        this.narrationFocus = active;
+        for (const sfx of this.activeSfx) {
+            const normal = this.sfxBaseVolumes.get(sfx) ?? this.sfxVolume;
+            sfx.volume = active ? Math.min(normal, 0.18) : normal;
+        }
+        if (this.enabled && !this.bgm.paused && !this.fadeTimer) this.fadeTo(this.musicVolume);
     }
 
     stopSfx() {
@@ -240,7 +258,8 @@ class AudioManager {
         const startedAt = performance.now();
         this.fadeTimer = setInterval(() => {
             const progress = Math.min(1, (performance.now() - startedAt) / this.fadeDuration);
-            this.bgm.volume = start + (target - start) * progress;
+            const destination = target === this.musicVolume && this.narrationFocus ? Math.min(target, 0.09) : target;
+            this.bgm.volume = start + (destination - start) * progress;
             if (progress === 1) {
                 clearInterval(this.fadeTimer);
                 this.fadeTimer = null;

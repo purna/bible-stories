@@ -35,7 +35,7 @@ for(const [si,story] of ['David','Noah','Elijah','Gideon','Daniel','Adam','Jonah
    fs.mkdirSync(story+'/'+folder,{recursive:true});
    l.sceneLayers={};
    const label=a.name+' — page '+(i+1)+': '+objects.replaceAll(',',' / '),seed=20000+si*1000+ai*50+i;
-   for(const [key,svg] of Object.entries(art(setting,objects,label,seed))){
+   for(const [key,svg] of Object.entries(art(setting,objects,label,seed,{story,chapter:ai}))){
     const p=folder+'/'+key+'.svg';fs.writeFileSync(story+'/'+p,svg);l.sceneLayers[key]=p;urls.add(p);
    }
    l.readAloud=true;generated++;
