@@ -1,0 +1,238 @@
+{
+  "id": "new_line",
+  "name": "A New Line",
+  "bg": "radial-gradient(circle at 50% 30%, #2c3a54, #101a2a 65%, #060b14)",
+  "particle": "stars",
+  "svg": "new_line_river",
+  "lines": [
+    {
+      "id": "new_line_0",
+      "items": [
+        {
+          "id": "new_line_0_text",
+          "type": "text",
+          "sfx": false,
+          "text": "Adam and Eve grieved — and God gave them another son. Eve named him Seth: 'God has granted me another child in the place of Abel.'",
+          "position": "center",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "fade",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "narrator",
+          "align": "center",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ],
+      "svg": "new_line_river"
+    },
+    {
+      "id": "new_line_1",
+      "items": [
+        {
+          "id": "new_line_1_text",
+          "type": "text",
+          "sfx": false,
+          "text": "The line of promise did not end in the field. Seth is given, and hope with him.",
+          "position": "middle-right",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "fade",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "eve",
+          "align": "right",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ],
+      "svg": "new_line_river"
+    },
+    {
+      "id": "new_line_2",
+      "items": [
+        {
+          "id": "new_line_2_text",
+          "type": "text",
+          "sfx": false,
+          "text": "When our son Enosh was born, people began to call on the name of the Lord.",
+          "position": "center",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "fade",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "seth",
+          "align": "left",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ],
+      "svg": "new_line_river"
+    },
+    {
+      "id": "new_line_3",
+      "items": [
+        {
+          "id": "new_line_3_text",
+          "type": "text",
+          "sfx": false,
+          "text": "Seth's line grew — Enosh, Kenan, Mahalalel, Jared, Enoch, Methuselah, Lamech — and then Noah, who would carry the seed of the woman through the flood.",
+          "position": "center",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "type",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "narrator",
+          "align": "center",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "new_line_4",
+      "items": [
+        {
+          "id": "new_line_4_text",
+          "type": "text",
+          "sfx": false,
+          "text": "Teach them the mornings in the garden and the mercy at the gate. The story is not finished.",
+          "position": "center",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "bounce",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "adam",
+          "align": "center",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "new_line_5",
+      "items": [
+        {
+          "id": "new_line_5_text",
+          "type": "text",
+          "sfx": false,
+          "text": "A new line carries the promise east of Eden. From Seth, a people; from that people, the one who will crush the serpent's head.",
+          "position": "center",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "fade",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "god",
+          "align": "center",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ],
+      "svg": "new_line_river"
+    },
+    {
+      "id": "new_line_6",
+      "items": [
+        {
+          "id": "new_line_6_text",
+          "type": "text",
+          "sfx": false,
+          "text": "The tale of Adam and Eve closes here — but the promise walks on into every story that follows.",
+          "position": "center",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "fade",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "narrator",
+          "align": "center",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ],
+      "choices": [
+        {
+          "label": "Carry the promise forward",
+          "note": "The seed of the woman continues in the stories yet to come."
+        },
+        {
+          "label": "Rest beneath the family tree",
+          "note": "A pause before the next chapter of the promise. Nothing is lost by resting."
+        }
+      ]
+    }
+  ],
+  "assetFolder": "act_09_new_line",
+  "artFolder": "assets/svg/act_09_new_line",
+  "assetStem": "adam_act9",
+  "sceneLayers": {
+    "a_establish": {
+      "background": "assets/svg/act_09_new_line/a_establish/adam_act9_a_background.svg",
+      "middleGround": "assets/svg/act_09_new_line/a_establish/adam_act9_a_middle_ground.svg",
+      "foreground": "assets/svg/act_09_new_line/a_establish/adam_act9_a_foreground.svg"
+    },
+    "b_core_action": {
+      "background": "assets/svg/act_09_new_line/b_core_action/adam_act9_b_background.svg",
+      "middleGround": "assets/svg/act_09_new_line/b_core_action/adam_act9_b_middle_ground.svg",
+      "foreground": "assets/svg/act_09_new_line/b_core_action/adam_act9_b_foreground.svg"
+    },
+    "c_resolve": {
+      "background": "assets/svg/act_09_new_line/c_resolve/adam_act9_c_background.svg",
+      "middleGround": "assets/svg/act_09_new_line/c_resolve/adam_act9_c_middle_ground.svg",
+      "foreground": "assets/svg/act_09_new_line/c_resolve/adam_act9_c_foreground.svg"
+    }
+  },
+  "materials": [
+    "assets/materials/leaves-canopy.svg",
+    "assets/materials/grass-tufts.svg",
+    "assets/materials/water_still-eddies.svg",
+    "assets/materials/wood_oak-planks3.svg"
+  ]
+}

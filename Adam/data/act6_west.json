@@ -1,13 +1,9 @@
 {
   "id": "west",
-  "name": "West of the Divide",
-  "bg": "radial-gradient(circle at 50% 50%, #0d1b2a, #061224 65%, #030b18)",
-  "particle": "stars",
+  "name": "East of Eden",
+  "bg": "radial-gradient(circle at 30% 25%, #33465e, #16222e 65%, #0a1018)",
+  "particle": "dusk",
   "svg": "exile_dawn",
-  "audio": [
-    "assets/music/Act6_West_of_the_Divide.ogg",
-    "assets/music/Act6_West_of_the_Divide.mp3"
-  ],
   "lines": [
     {
       "id": "west_0",
@@ -16,7 +12,7 @@
           "id": "west_0_text",
           "type": "text",
           "sfx": false,
-          "text": "The story continues west of the divide — where the seed of the woman journeys through promise and peril, toward the dawn of redemption.",
+          "text": "The gate of Eden closed behind them — and the way back was guarded by fire. But east of the garden, the ground was still good.",
           "position": "center",
           "margin": "M",
           "delay": 800,
@@ -36,6 +32,206 @@
         }
       ],
       "svg": "exile_dawn"
+    },
+    {
+      "id": "west_1",
+      "items": [
+        {
+          "id": "west_1_text",
+          "type": "text",
+          "sfx": false,
+          "text": "Adam gathered what the garden could still give: seed grain, a fig cutting, and the memory of cool mornings spent walking with God.",
+          "position": "center",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "type",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "narrator",
+          "align": "center",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "west_2",
+      "items": [
+        {
+          "id": "west_2_text",
+          "type": "text",
+          "sfx": false,
+          "text": "We will work the ground east of Eden. Our hands will remember what our hearts must not forget.",
+          "position": "center",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "fade",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "adam",
+          "align": "center",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "west_3",
+      "items": [
+        {
+          "id": "west_3_text",
+          "type": "text",
+          "sfx": false,
+          "text": "Look back only long enough to teach the children. The east is where we grow now.",
+          "position": "middle-right",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "fade",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "eve",
+          "align": "right",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "west_4",
+      "items": [
+        {
+          "id": "west_4_text",
+          "type": "text",
+          "sfx": false,
+          "text": "They cleared thorn and stone, broke the hard soil, and cut the first furrows — sweat now, bread later.",
+          "position": "center",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "type",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "narrator",
+          "align": "center",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "west_5",
+      "items": [
+        {
+          "id": "west_5_text",
+          "type": "text",
+          "sfx": false,
+          "text": "East of Eden the ground will yield to your tending. Keep the way I showed you, and teach it to your children.",
+          "position": "center",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "fade",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "god",
+          "align": "center",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ],
+      "svg": "exile_dawn"
+    },
+    {
+      "id": "west_6",
+      "items": [
+        {
+          "id": "west_6_text",
+          "type": "text",
+          "sfx": false,
+          "text": "Seasons turned. The first harvest was small, and it was theirs.",
+          "position": "center",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "bounce",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "narrator",
+          "align": "center",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "west_7",
+      "items": [
+        {
+          "id": "west_7_text",
+          "type": "text",
+          "sfx": false,
+          "text": "Two sons were born — Cain, who tilled the ground, and Abel, who kept the flocks. The field would soon test what the family had learned.",
+          "position": "center",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "fade",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "narrator",
+          "align": "center",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ],
+      "choices": [
+        {
+          "label": "Walk on with the lesson",
+          "note": "The promise carries east of Eden, and the story continues with Cain and Abel."
+        },
+        {
+          "label": "Rest here a moment",
+          "note": "A pause does not change the outcome. It only lets the player breathe."
+        }
+      ]
     }
   ],
   "assetFolder": "act_06_west",

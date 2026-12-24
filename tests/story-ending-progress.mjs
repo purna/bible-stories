@@ -1,6 +1,6 @@
 import assert from'node:assert/strict';import{createRequire}from'node:module';const{chromium}=createRequire(import.meta.url)('playwright');const b=await chromium.launch({channel:'chrome',headless:true,args:['--enable-unsafe-swiftshader']});
 try{
- for(const [story,total]of[['Adam',6],['Moses',15],['Abraham',10]]){
+ for(const [story,total]of[['Adam',9],['Moses',15],['Abraham',10]]){
   const context=await b.newContext({viewport:{width:390,height:844},serviceWorkers:'block'}),p=await context.newPage();p.on('pageerror',e=>console.log(story,e.stack));
   await p.addInitScript(({story,total})=>{for(let i=1;i<total;i++)localStorage.setItem(`bible-chapter:${story}:${i}`,'complete');},{story,total});
   await p.goto(`http://127.0.0.1:8123/${story}/`);await p.locator('#startBtn').evaluate(e=>e.click());

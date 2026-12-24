@@ -32,7 +32,7 @@ const CHARACTERS = {
 };
 
 /* =========================================================================
-   STORY DATA — 6 CHAPTERS
+   STORY DATA — loaded from data/manifest.json
    ========================================================================= */
 let STORY = [];
 let VISION_SCENES = null;

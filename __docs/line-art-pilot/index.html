@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Line-art pilot — A Pilgrim East of Eden</title>
+<style>
+  html,body{margin:0;height:100%;background:#111;color:#cfc6b4;font-family:Georgia,serif}
+  main{max-width:1100px;margin:0 auto;padding:18px}
+  h1{font-size:20px;font-weight:600;margin:.2em 0 .1em}
+  p.note{font-size:13px;margin:.2em 0 12px;opacity:.75}
+  .frame{border:1px solid #3a352b;border-radius:8px;overflow:hidden;box-shadow:0 8px 30px rgba(0,0,0,.5)}
+  svg{display:block;width:100%;height:auto;cursor:pointer}
+  .pp{fill:var(--paper)}
+  .credits{font-size:11.5px;opacity:.6;margin-top:10px}
+  .credits a{color:#cfc6b4}
+  .modes{margin:4px 0 12px}
+  .modes button{font:600 12px/1 Georgia,serif;letter-spacing:.04em;color:#cfc6b4;background:#1d1a14;border:1px solid #3a352b;border-radius:5px;padding:8px 14px;margin-right:8px;cursor:pointer}
+  .modes button.on{background:#4a3f22;border-color:#8a6a3a;color:#fff}
+</style>
+</head>
+<body>
+<main>
+  <h1>Line-art pilot — “A Pilgrim East of Eden” (Adam, between acts)</h1>
+  <p class="note">Evaluation of <em>line-art-animation</em> (JDhruv14, MIT) ported to plain JS — no build step.
+     A silhouetted traveller walks the plain east of Eden through one full day/night cycle; the LIMBO fog toggle
+     drops the scene into monochrome haze. Click the traveller and he stops to bow. The scene is drawn live as
+     SVG strokes; the walker is a solid ink silhouette.</p>
+  <p class="modes"><button id="modeDay" class="on">Day cycle</button><button id="modeLimbo">LIMBO fog</button></p>
+  <div class="frame"><svg id="scene" viewBox="0 0 960 540" role="img" aria-label="A robed traveller with a staff walks past a tent and grazing sheep on the plain east of Eden, from dawn to night"></svg></div>
+  <p class="credits">Port of <a href="https://github.com/JDhruv14/line-art-animation">github.com/JDhruv14/line-art-animation</a>
+     (<code>ink.ts</code>, <code>motion.ts</code>, <code>gait.ts</code>, <code>daynight.ts</code> — MIT) to a single-file vanilla-JS pilot. Not wired into any story yet.</p>
+</main>
+<script>
+'use strict';
+/* ═══════════ ported library: ink.ts / motion.ts / gait.ts / daynight.ts (MIT) ═══════════ */
+const NS='http://www.w3.org/2000/svg', PEN=1.35;
+const el=(tag,attrs={},parent)=>{const n=document.createElementNS(NS,tag);for(const k in attrs)n.setAttribute(k,String(attrs[k]));if(parent)parent.appendChild(n);return n;};
+const f2=n=>n.toFixed(2);
+const pen=(parent,w=PEN)=>el('path',{fill:'none',stroke:'currentColor','stroke-width':w,'stroke-linecap':'round','stroke-linejoin':'round'},parent);
+const shape=(parent,w=PEN)=>el('path',{fill:'var(--paper)',stroke:'currentColor','stroke-width':w,'stroke-linecap':'round','stroke-linejoin':'round'},parent);
+const blot=(parent)=>el('path',{fill:'currentColor'},parent);
+const paint=(parent,colour,w=PEN)=>el('path',{fill:colour,stroke:'currentColor','stroke-width':w,'stroke-linecap':'round','stroke-linejoin':'round'},parent);
+
+const clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
+const smooth=(e0,e1,x)=>{const t=clamp((x-e0)/(e1-e0),0,1);return t*t*(3-2*t);};
+const minJerk=s=>s*s*s*(10-15*s+6*s*s);
+const seeded=(seed=11)=>{let s=seed;return(a=0,b=1)=>{s=(s*16807)%2147483647;return a+((s-1)/2147483646)*(b-a);};};
+const wobble=(t,k=1)=>Math.sin(t*1.3*k)*.6+Math.sin(t*2.7*k+1.7)*.3+Math.sin(t*5.1*k+4.1)*.1;
+const spring=(stiffness=40,damping=6,x=0)=>({x,v:0,step(target,dt){this.v+=(stiffness*(target-this.x)-damping*this.v)*dt;this.x+=this.v*dt;return this.x;},kick(v){this.v+=v;}});
+const pendulum=(stiffness=10,damping=1.1,a=0)=>({a,v:0,step(force,dt){this.v+=(force-stiffness*this.a)*dt-damping*this.v*dt;this.a+=this.v*dt;return this.a;},kick(v){this.v+=v;}});
+
+/* limb: open double stroke with paper between (the signature line-art trait); sil=true → solid ink */
+function limb(parent,width,w=PEN,sil=false){
+  const g=el('g',{},parent), fill=el('path',{fill:sil?'currentColor':'var(--paper)'},g), a=pen(g,w), b=pen(g,w), half=(width-w)/2;
+  return{g,draw(joints,endGap=[.4,.9]){
+    const s=joints[0],e=joints[joints.length-1];let c=[(s[0]+e[0])/2,(s[1]+e[1])/2];
+    if(joints.length===3){const m=joints[1];c=[m[0]+.55*(m[0]-c[0]),m[1]+.55*(m[1]-c[1])];}
+    const P=[];for(let i=0;i<=16;i++){const t=i/16,u=1-t;P.push([u*u*s[0]+2*u*t*c[0]+t*t*e[0],u*u*s[1]+2*u*t*c[1]+t*t*e[1]]);}
+    const gap=(i)=>endGap[i===0?0:1]*Math.hypot(P[1][0]-P[0][0],P[1][1]-P[0][1]);
+    const side=(sgn)=>P.map((p,i)=>{const q=P[Math.min(P.length-1,i+1)],o=P[Math.max(0,i-1)];const dx=q[0]-o[0],dy=q[1]-o[1],l=Math.hypot(dx,dy)||1;return[p[0]-(dy/l)*half*sgn,p[1]+(dx/l)*half*sgn];});
+    const A=side(1),B=side(-1);
+    const n=17, gi=Math.max(1,Math.round(endGap[0])), ge=Math.max(1,Math.round(endGap[1]));
+    const d=(pts)=>'M'+pts.map(p=>f2(p[0])+' '+f2(p[1])).join(' L ');
+    fill.setAttribute('d','M'+A.map(p=>f2(p[0])+' '+f2(p[1])).join(' L ')+' L '+B.slice().reverse().map(p=>f2(p[0])+' '+f2(p[1])).join(' L ')+' Z');
+    a.setAttribute('d','M'+A.slice(ge,17-gi).map(p=>f2(p[0])+' '+f2(p[1])).join(' L '));
+    b.setAttribute('d','M'+B.slice(ge,17-gi).map(p=>f2(p[0])+' '+f2(p[1])).join(' L '));
+  }};
+}
+
+/* walk solver (gait.ts, walk preset) — figure space: feet on y=120, hip above x=40, facing +x */
+function makeGait(kind='walk'){
+  const P={walk:{period:1.0,duty:.62,stride:24,lift:3.4,heelOff:15,heelKick:0,thigh:23,shin:23,ankleY:118.4,ground:120,toe:4.2},
+           run:{period:.5,duty:.36,stride:16,lift:12,heelOff:10,heelKick:3.5,thigh:13,shin:13,ankleY:118,ground:120,toe:3}}[kind];
+  const reach=(P.thigh+P.shin)*.983, restHip=P.ankleY-reach, speed=P.stride/(P.duty*P.period);
+  const knee=(hip,ankle,l1,l2)=>{
+    const dx=ankle[0]-hip[0],dy=ankle[1]-hip[1],d=Math.min(Math.hypot(dx,dy),l1+l2-.01),th=Math.atan2(dy,dx);
+    const al=Math.acos(clamp((l1*l1+d*d-l2*l2)/(2*l1*d),-1,1));
+    const c1=[hip[0]+l1*Math.cos(th-al),hip[1]+l1*Math.sin(th-al)],c2=[hip[0]+l1*Math.cos(th+al),hip[1]+l1*Math.sin(th+al)];
+    return c1[0]>c2[0]?c1:c2;};
+  const foot=(u)=>{u=((u%1)+1)%1;
+    if(u<P.duty){const x=40+P.stride/2-(P.stride*u)/P.duty,peel=smooth(P.duty-.14,P.duty,u),th=(P.heelOff*peel*Math.PI)/180;
+      const px=x+P.toe,py=P.ground,ox=-P.toe,oy=P.ankleY-P.ground;
+      return{ankle:[px+ox*Math.cos(th)-oy*Math.sin(th),py+ox*Math.sin(th)+oy*Math.cos(th)],pitch:P.heelOff*peel,stance:true};}
+    const s=(u-P.duty)/(1-P.duty),x=40-P.stride/2+P.stride*minJerk(s)-P.heelKick*Math.sin(Math.PI*Math.min(1,s*1.6));
+    const y=P.ankleY-P.lift*Math.pow(Math.sin(Math.PI*Math.pow(s,P.heelKick?.7:1)),1.2);
+    return{ankle:[x,y],pitch:P.heelOff*Math.pow(1-smooth(0,.55,s),1.4),stance:false};};
+  return{...P,speed,pose(phase,go=1){
+    const raw=[foot(phase),foot(phase+.5)];
+    if(go<1)raw.forEach((fo,i)=>{const rest=40+(i?-2:2);fo.ankle=[rest+(fo.ankle[0]-rest)*go,P.ankleY+(fo.ankle[1]-P.ankleY)*go];fo.pitch*=go;fo.stance=true;});
+    let hipY=restHip;
+    for(const fo of raw)if(fo.stance){const dx=fo.ankle[0]-40;hipY=Math.max(hipY,fo.ankle[1]-Math.sqrt(Math.max(1,reach*reach-dx*dx)));}
+    const hip=[40,hipY],feet=raw.map(fo=>({...fo,knee:knee(hip,fo.ankle,P.thigh,P.shin)}));
+    const front=feet[0].ankle[0]>=feet[1].ankle[0]?0:1;
+    return{hip,feet,front,bob:hipY-restHip};}};
+}
+
+/* day/night palette (daynight.ts) — τ ∈ [0,1): 0 midnight · .25 dawn · .5 noon · .75 dusk */
+const toRGB=h=>h.startsWith('#')?[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)):(h.match(/\d+(\.\d+)?/g)||[0,0,0]).slice(0,3).map(Number);
+const rgb=c=>`rgb(${c.map(v=>Math.round(v)).join(',')})`;
+const mix=(a,b,t)=>a.map((v,i)=>v+(b[i]-v)*t);
+const lum=c=>(0.2126*c[0]+0.7152*c[1]+0.0722*c[2])/255;
+function ramp(keys,u){u=((u%1)+1)%1;let i=keys.length-1;
+  for(let j=0;j<keys.length;j++)if(keys[j][0]<=u)i=j;
+  const[p0,c0]=keys[i],[p1,c1]=keys[(i+1)%keys.length];const span=(i+1<keys.length?p1:p1+1)-p0;
+  let x=u-p0;if(x<0)x+=1;return mix(toRGB(c0),toRGB(c1),smooth(0,1,x/span));}
+const SKY_TOP=[[0,'#0d1222'],[.19,'#131a30'],[.235,'#3d4066'],[.27,'#cfd8e2'],[.33,'#f3f2ee'],[.5,'#f6f5f1'],[.68,'#f3eee4'],[.735,'#e3c6a6'],[.762,'#5a5279'],[.8,'#1b2140'],[.86,'#0d1222']];
+const SKY_BOT=[[0,'#1a2240'],[.19,'#283050'],[.235,'#d49884'],[.27,'#f3d0b3'],[.33,'#faf6ee'],[.5,'#fcfbf7'],[.68,'#f9efdc'],[.735,'#f0a379'],[.762,'#d47f68'],[.8,'#383a60'],[.86,'#1a2240']];
+const PAPERS=[[0,'#1a2036'],[.19,'#1f263e'],[.235,'#4a4561'],[.27,'#ede4d8'],[.33,'#fbf8f1'],[.5,'#fdfcf8'],[.68,'#faf4e8'],[.735,'#f0dbc4'],[.756,'#5d5571'],[.8,'#262c48'],[.86,'#1a2036']];
+const INK_DARK=toRGB('#1c1c1c'),INK_LIGHT=toRGB('#efe6cf');
+function paletteRamped(tau,R){const top=ramp(R.top,tau),bottom=ramp(R.bottom,tau),paper=ramp(R.paper,tau);
+  const L=lum(paper),inkT=smooth(.56,.36,L);
+  return{top,bottom,paper,inkT,ink:mix(INK_DARK,INK_LIGHT,inkT),
+    lamp:smooth(.78,.4,L),night:smooth(.42,.1,lum(top)),sunset:Math.max(smooth(.67,.735,tau)*smooth(.79,.745,tau),smooth(.215,.245,tau)*smooth(.3,.26,tau))};}
+const nightTint=(colour,P,amount=.55)=>rgb(mix(toRGB(colour),mix(toRGB(colour),[12,16,30],.6),P.inkT*amount));
+
+/* monochrome (LIMBO) ramps — same τ keys, desaturated with heavy contrast */
+const GRAYRAMPS={
+  top:[[0,'#0a0a0a'],[.19,'#0e0e0e'],[.235,'#2c2c2c'],[.27,'#6a6a6a'],[.33,'#8e8e8e'],[.5,'#969696'],[.68,'#7e7e7e'],[.735,'#5e5e5e'],[.762,'#262626'],[.8,'#0e0e0e'],[.86,'#0a0a0a']],
+  bottom:[[0,'#101010'],[.19,'#141414'],[.235,'#4e4e4e'],[.27,'#a0a0a0'],[.33,'#c2c2c2'],[.5,'#cacaca'],[.68,'#b4b4b4'],[.735,'#8a8a8a'],[.762,'#3c3c3c'],[.8,'#141414'],[.86,'#101010']],
+  paper:[[0,'#121212'],[.19,'#161616'],[.235,'#585858'],[.27,'#b2b2b2'],[.33,'#d2d2d2'],[.5,'#dadada'],[.68,'#c2c2c2'],[.735,'#969696'],[.762,'#4a4a4a'],[.8,'#181818'],[.86,'#121212']]
+};
+const DAYRAMPS={top:SKY_TOP,bottom:SKY_BOT,paper:PAPERS};
+const mixPal=(a,b,t)=>({top:mix(a.top,b.top,t),bottom:mix(a.bottom,b.bottom,t),paper:mix(a.paper,b.paper,t),
+  inkT:a.inkT+(b.inkT-a.inkT)*t,ink:mix(a.ink,b.ink,t),lamp:a.lamp+(b.lamp-a.lamp)*t,
+  night:a.night+(b.night-a.night)*t,sunset:a.sunset+(b.sunset-a.sunset)*t});
+
+/* ═══════════ pilot scene: A Pilgrim East of Eden ═══════════ */
+const svg=document.getElementById('scene');
+const defs=el('defs',{},svg);
+/* atmosphere filters: soft fog blur, grain noise, vignette */
+const blurF=(id,dev)=>{const f=el('filter',{id,x:'-70%',y:'-70%',width:'240%',height:'240%'},defs);el('feGaussianBlur',{stdDeviation:dev},f);return 'url(#'+id+')';};
+const FOG_FAR=blurF('fogFarB',30),FOG_NEAR=blurF('fogNearB',24),SHAFT=blurF('shaftB',60);
+const grainF=el('filter',{id:'grainF',x:0,y:0,width:'100%',height:'100%'},defs);
+el('feTurbulence',{type:'fractalNoise',baseFrequency:'.8',numOctaves:'2',seed:'11',stitchTiles:'stitch'},grainF);
+el('feColorMatrix',{type:'saturate',values:'0'},grainF);
+const vigG=el('radialGradient',{id:'vigG',cx:'.5',cy:'.42',r:'.85'},defs);
+el('stop',{offset:'0','stop-color':'#000','stop-opacity':'0'},vigG);
+el('stop',{offset:'.55','stop-color':'#000','stop-opacity':'0'},vigG);
+el('stop',{offset:'1','stop-color':'#000','stop-opacity':'1'},vigG);
+const skyG=el('linearGradient',{id:'sky',x1:0,y1:0,x2:0,y2:1},defs);
+el('stop',{offset:'0%'},skyG);el('stop',{offset:'100%'},skyG);
+el('rect',{width:960,height:540,fill:'url(#sky)'},svg);
+const sunDisc=el('circle',{r:26,fill:'#f6d98a'},svg);
+const moonDisc=el('circle',{r:18,fill:'#e8e4d2'},svg);
+const starsG=el('g',{},svg);
+{const r=seeded(7);for(let i=0;i<46;i++)el('circle',{cx:f2(r()*960),cy:f2(r()*300),r:f2(r()*1.4+.5),fill:'#efe6cf'},starsG);}
+const hillsG=el('g',{},svg), groundG=el('g',{},svg), propsG=el('g',{},svg), flockG=el('g',{},svg), figureG=el('g',{},svg), fireG=el('g',{},svg);
+
+/* hills + ground — soft distant ridges, open ink strokes */
+const hillPaths=[pen(hillsG,2),pen(hillsG,2),pen(hillsG,2)];
+hillPaths[0].setAttribute('stroke-opacity','.35');hillPaths[1].setAttribute('stroke-opacity','.55');hillPaths[2].setAttribute('stroke-opacity','.8');
+const groundPath=pen(groundG,2.6);
+{const r=seeded(21);hillPaths.forEach((p,i)=>{let d='M0 '+(330+i*36+r()*14);for(let x=0;x<=960;x+=240)d+=' Q'+(x+120)+' '+(300+i*36+r()*44-20)+' '+(x+240)+' '+(330+i*36+r()*14);p.setAttribute('d',d);});}
+groundPath.setAttribute('d','M0 432 Q240 424 480 430 T960 428');
+for(let i=0;i<9;i++){const x=30+i*108;el('path',{d:`M${x} ${448+((i*37)%20)} q30 -4 62 0`,stroke:'currentColor','stroke-width':1.6,fill:'none',opacity:'.5'},groundG);}
+{const r=seeded(31);for(let i=0;i<7;i++){const x=60+r()*840,y=452+r()*46,s=.7+r()*.7;
+  el('path',{d:`M${x} ${y} v-${16*s} M${x} ${y-10*s} q${-8*s} ${-6*s} ${-13*s} ${-2*s} M${x} ${y-10*s} q${8*s} ${-6*s} ${13*s} ${-2*s}`,stroke:'currentColor','stroke-width':1.8,fill:'none','stroke-linecap':'round'},groundG);}}
+
+/* tent — open strokes, lamp-lit opening at night */
+const tentG=el('g',{},propsG);
+pen(tentG,2.4).setAttribute('d','M690 430 L760 322 L832 430');
+pen(tentG,2).setAttribute('d','M742 430 L762 352 L800 430');
+pen(tentG,1.6).setAttribute('d','M762 352 L776 430');
+const tentGlow=el('ellipse',{cx:782,cy:414,rx:26,ry:16,fill:'#ffb04a',opacity:0},propsG);
+const tentDoor=shape(tentG,1.8);tentDoor.setAttribute('d','M768 430 L778 392 L792 430 Z');
+/* distant Eden gate glow on the horizon, behind the walker */
+const edenGlow=el('ellipse',{cx:120,cy:430,rx:70,ry:16,fill:'#e8a54b',opacity:0},propsG);
+
+/* campfire — flickering flame + glow that owns the night */
+const fireGlow=el('circle',{cx:190,cy:440,r:42,fill:'#e8842a',opacity:0},fireG);
+const flame1=pen(fireG,2.2),flame2=pen(fireG,1.8),flame3=pen(fireG,1.6);
+const log1=pen(fireG,3),log2=pen(fireG,3);
+log1.setAttribute('d','M168 442 L214 448');log2.setAttribute('d','M170 450 L212 442');
+const sparks=[];for(let i=0;i<7;i++)sparks.push({c:el('circle',{r:1.6,fill:'#ffb04a'},fireG),t:Math.random(),x:0});
+const sparkPend=pendulum(14,1.2);
+
+/* ── LIMBO atmosphere: fog banks, light shaft, vignette, grain (drawn last, on top) ── */
+const fogFarG=el('g',{},svg),fogMidG=el('g',{},svg),fogNearG=el('g',{},svg);
+const shaft=el('ellipse',{cx:250,cy:150,rx:300,ry:190,fill:'#ffffff',filter:SHAFT,opacity:0},svg);
+const fogLayers=[];
+{const r=seeded(99);
+ [[fogFarG,'255,255,255',8,[100,300],[130,250],[30,70],[.08,.16],[4,9]],
+  [fogMidG,'235,235,235',7,[280,420],[180,320],[46,90],[.09,.17],[10,19]],
+  [fogNearG,'16,16,16',6,[420,560],[280,480],[80,150],[.40,.6],[24,38]]
+ ].forEach(([g,col,n,yR,rxR,ryR,oR,sR])=>{
+  for(let i=0;i<n;i++){
+    const e=el('ellipse',{fill:`rgb(${col})`,filter:g===fogNearG?FOG_NEAR:FOG_FAR},g);
+    fogLayers.push({e,g,x:r()*960-200,y:yR[0]+r()*(yR[1]-yR[0]),rx:rxR[0]+r()*(rxR[1]-rxR[0]),ry:ryR[0]+r()*(ryR[1]-ryR[0]),
+      o:oR[0]+r()*(oR[1]-oR[0]),sp:sR[0]+r()*(sR[1]-sR[0])});
+  }
+ });}
+const vigRect=el('rect',{width:960,height:540,fill:'url(#vigG)'},svg);
+const grainRect=el('rect',{width:960,height:540,filter:'url(#grainF)',opacity:0},svg);
+/* the whole line-art scene reads over the fog backdrop; dark near-ground wisps,
+   vignette and grain stay in front for depth */
+[fogFarG,fogMidG,shaft,hillsG,groundG,propsG,flockG,figureG,fireG,fogNearG,vigRect,grainRect].forEach(g=>svg.appendChild(g));
+let limbo=0,limboT=0;
+document.getElementById('modeDay').addEventListener('click',()=>setMode(0));
+document.getElementById('modeLimbo').addEventListener('click',()=>setMode(1));
+function setMode(v){limboT=v;
+ document.getElementById('modeDay').classList.toggle('on',!v);
+ document.getElementById('modeLimbo').classList.toggle('on',!!v);}
+
+/* flock — three sheep grazing, idle head-bobs */
+const sheep=[];
+[[420,470],[520,486],[330,492]].forEach(([x,y],i)=>{
+  const g=el('g',{},flockG),body=shape(g,2.2),head=shape(g,1.8),legs=[];
+  for(let l=0;l<3;l++)legs.push(pen(g,2));
+  sheep.push({g,x,y,body,head,legs,phase:i*1.9,up:0,upT:0});
+});
+function drawSheep(s,t){
+  const lift=s.up;
+  const bx=s.x,by=s.y-10+lift*8;
+  s.body.setAttribute('d',`M${bx-22} ${by+6} q-4 -14 8 -17 q6 -9 20 -7 q16 -2 18 10 q8 4 4 14 q-22 6 -50 0 z`);
+  s.head.setAttribute('d',`M${bx+22} ${by-8-lift*10} q10 -4 12 6 q1 8 -8 7 q-9 -1 -4 -13 z`);
+  s.legs.forEach((leg,l)=>{const lx=bx-14+l*14;
+    leg.setAttribute('d',`M${lx} ${by+6} L${lx+(l===1?2:0)} ${s.y-2} M${lx} ${s.y-2} L${lx} ${s.y}`);});
+}
+
+/* the pilgrim — solid black silhouette (figure space ≈95 tall, placed via scale/translate) */
+const SCALE=2.05;
+const walk=makeGait('walk');
+const fig=el('g',{},figureG);
+const legFar=limb(fig,5.4,PEN,true),legNear=limb(fig,5.4,PEN,true);
+const robe=blot(fig);
+const armFar=limb(fig,4.4,PEN,true),armNear=limb(fig,4.4,PEN,true);
+const head=blot(fig),hood=pen(fig,2),beard=blot(fig);
+const staff=pen(fig,4.2),staffTop=el('circle',{r:3.4,fill:'currentColor'},fig);
+const staffPend=pendulum(9,1.0);
+const bowSpring=spring(30,5,0);
+let go=1,phase=0,px=140,bowing=false;
+
+function drawPilgrim(t,dt,P){
+  if(go>=1&&!bowing){phase+=dt/walk.period;px+=walk.speed*SCALE*dt*0.55;if(px>1010)px=-70;}
+  const target=bowing?0:1;go+=(target-go)*Math.min(1,dt*4);
+  const pose=walk.pose(phase,go);
+  const sway=wobble(t,.8)*1.6*(1-bowSpring.x);
+  const GROUND=506;
+  const ty=GROUND-118.4*SCALE+(pose.hip[1]-118.4)*0; // feet (y≈118.4) land on the plain
+  const hipx=px;
+  fig.setAttribute('transform',`translate(${f2(hipx-40*SCALE)} ${f2(ty)}) scale(${SCALE})`);
+  /* legs from the gait solver */
+  const legs=[pose.feet[1],pose.feet[0]];
+  legFar.draw([[pose.hip[0],pose.hip[1]],legs[0].knee,legs[0].ankle]);
+  legNear.draw([[pose.hip[0],pose.hip[1]],legs[1].knee,legs[1].ankle]);
+  /* robe: from the shoulders to mid-shin, swinging with the stride */
+  const hipA=pose.hip[1]+8,sh=Math.sin(phase*Math.PI*2);
+  robe.setAttribute('d',`M22 ${hipA-52} q-9 44 -6 72 q25 8 52 0 q4 -38 -6 -72 q-20 7 -40 0 z`);
+  /* head + hood + beard, slight sway */
+  head.setAttribute('d','M28 '+(-14+hipA-52)+' a13 13 0 1 1 26 0 a13 13 0 1 1 -26 0');
+  hood.setAttribute('d',`M${26+sway*.3} ${hipA-58} q15 -12 30 0`);
+  beard.setAttribute('d',`M${34+sway*.3} ${hipA-56} q7 10 14 0 q-2 8 -7 8 q-5 0 -7 -8 z`);
+  /* staff — pendulum from the walking cadence */
+  const force=(go>0.2&&!bowing)?-Math.sin(phase*Math.PI*2)*2.2:0;
+  const ang=staffPend.step(force,dt)+sway*.02;
+  const sx=68,sy=hipA-58,sl=92;
+  staff.setAttribute('d',`M${sx} ${sy} L${f2(sx+Math.sin(ang)*sl)} ${f2(sy+Math.cos(ang)*sl)}`);
+  staffTop.setAttribute('cx',f2(sx+Math.sin(ang)*sl));staffTop.setAttribute('cy',f2(sy+Math.cos(ang)*sl));
+  /* arms — far arm swings, near arm holds the staff */
+  const swing=Math.sin(phase*Math.PI*2)*(go>.5?7:0);
+  armFar.draw([[36,hipA-44],[20,hipA-24+swing],[18,hipA-6+swing*.6]],[0.3,0.6]);
+  armNear.draw([[46,hipA-44],[62,hipA-30],[sx+Math.sin(ang)*20,sy+Math.cos(ang)*20]],[0.3,0.6]);
+  /* bow: tip the whole figure from the hips */
+  bowSpring.step(bowing?1:0,dt);
+  const tilt=bowSpring.x*16;
+  fig.setAttribute('transform',`translate(${f2(hipx-40*SCALE)} ${f2(ty)}) rotate(${f2(-tilt)} 40 ${f2(pose.hip[1])}) scale(${SCALE})`);
+}
+
+/* pointer interaction: click the pilgrim → he stops and bows, then walks on */
+svg.addEventListener('click',e=>{
+  const r=svg.getBoundingClientRect(),mx=(e.clientX-r.left)/r.width*960;
+  if(Math.abs(mx-px)<90)bowing=true,setTimeout(()=>bowing=false,2600),sparkPend.kick(1.5);
+});
+
+/* day/night driver: one full cycle ≈ 100 s */
+let tau,tauBase=0.32;
+const skyStops=[skyG.children[0],skyG.children[1]];
+function apply(t,dt){
+  limbo+=(limboT-limbo)*Math.min(1,dt*1.6);
+  tau=(tauBase+t/100)%1;
+  const P=mixPal(paletteRamped(tau,DAYRAMPS),paletteRamped(tau,GRAYRAMPS),limbo);
+  skyStops[0].setAttribute('stop-color',rgb(P.top));skyStops[1].setAttribute('stop-color',rgb(P.bottom));
+  svg.style.color=rgb(P.ink);svg.style.setProperty('--paper',rgb(P.paper));
+  starsG.setAttribute('opacity',f2(P.night));
+  /* sun/moon on an arc: dawn east → noon top → dusk west */
+  const arc=a=>({x:480-Math.cos(a)*430,y:470-Math.sin(a)*400});
+  const sOn=tau>=.25&&tau<.75;
+  const sp=sOn?arc(((tau-.25)/.5)*Math.PI):arc(0),np=arc((((tau+.5)%1-.25)/.5)*Math.PI);
+  sunDisc.setAttribute('cx',f2(sp.x));sunDisc.setAttribute('cy',f2(sp.y));
+  sunDisc.setAttribute('opacity',sOn?f2(.9*(1-limbo)):'0');sunDisc.setAttribute('fill',tau>.62?'#e8934a':'#f6d98a');
+  moonDisc.setAttribute('cx',f2(np.x));moonDisc.setAttribute('cy',f2(np.y));
+  moonDisc.setAttribute('opacity',(!sOn)?f2(.85*(1-limbo*.6)):'0');
+  /* fire */
+  const flick=wobble(t*3,1.6);
+  fireGlow.setAttribute('opacity',f2(.10+P.night*.3+flick*.04));
+  fireGlow.setAttribute('fill',limbo>.02?rgb(mix(toRGB('#e8842a'),toRGB('#cfcfcf'),limbo)):'#e8842a');
+  flame1.setAttribute('d',`M182 442 q${f2(flick*4)} -14 ${f2(flick*6)} -22 q${f2(6+flick*3)} 10 6 22`);
+  flame2.setAttribute('d',`M192 442 q${f2(-flick*3)} -9 ${f2(flick*4)} -15 q4 8 3 15`);
+  flame3.setAttribute('d',`M187 442 q${f2(flick*2)} -6 ${f2(-flick*3)} -10`);
+  sparkPend.step(Math.sin(t*7)*1.2,dt);
+  const sparkCol=limbo>.02?rgb(mix(toRGB('#ffb04a'),toRGB('#d6d6d6'),limbo)):'#ffb04a';
+  sparks.forEach((sp,i)=>{sp.t+=dt*(1.1+i*.13);if(sp.t>1){sp.t=0;sp.x=182+Math.random()*14;}
+    sp.c.setAttribute('cx',f2(sp.x+Math.sin(sp.t*9+i)*4+sparkPend.a*4));
+    sp.c.setAttribute('cy',f2(438-sp.t*54));sp.c.setAttribute('opacity',f2((1-sp.t)*(.5+P.night*.5)));
+    sp.c.setAttribute('fill',sparkCol);});
+  /* tent lamp + Eden glow on the horizon */
+  tentGlow.setAttribute('opacity',f2(P.lamp*.8));
+  tentDoor.setAttribute('fill',limbo>.02?rgb(mix(toRGB('#ffb04a'),toRGB('#cfcfcf'),limbo)):'#ffb04a');
+  tentDoor.setAttribute('opacity',f2(P.lamp));
+  tentGlow.setAttribute('fill',limbo>.02?rgb(mix(toRGB('#ffb04a'),toRGB('#cfcfcf'),limbo)):'#ffb04a');
+  edenGlow.setAttribute('opacity',f2((.06+P.sunset*.4)*(1-limbo*.5)));
+  /* the walker is a solid silhouette in every mode — ink fills, no paper, no paint */
+  /* flock */
+  sheep.forEach((s,i)=>{const want=(Math.sin(t*.13+i*2.4)>.86)?1:0;s.up+=(want-s.up)*Math.min(1,dt*3);drawSheep(s,t);});
+  drawPilgrim(t,dt,P);
+  /* ── LIMBO atmosphere: drifting fog, shaft, vignette, grain ── */
+  shaft.setAttribute('opacity',f2(limbo*(.40+.10*Math.sin(t*.7))));
+  shaft.setAttribute('rx',f2(300+20*Math.sin(t*.23)));
+  vigRect.setAttribute('opacity',f2(.25+limbo*.65));
+  grainRect.setAttribute('opacity',f2(limbo*.08));
+  fogLayers.forEach(p=>{
+    p.x+=p.sp*dt*(0.35+limbo*.65);if(p.x-p.rx>960)p.x=-p.rx-r()*120;
+    p.e.setAttribute('cx',f2(p.x));p.e.setAttribute('cy',f2(p.y+Math.sin(t*.4+p.sp)*6));
+    p.e.setAttribute('rx',f2(p.rx));p.e.setAttribute('ry',f2(p.ry));
+    p.e.setAttribute('opacity',f2(p.o*limbo));
+  });
+}
+let last=performance.now(),T=0;
+function frame(now){const dt=Math.min(.05,(now-last)/1000);last=now;T+=dt;apply(T,dt);requestAnimationFrame(frame);}
+/* seeded stars already placed; start the loop */
+requestAnimationFrame(frame);
+/* expose for automated checks: freeze the day at a given τ */
+window.__setTau=(v)=>{tauBase=v;T=0;};
+window.__bow=()=>{bowing=true;setTimeout(()=>{bowing=false;},2600);};
+window.__dbg=()=>{const p=walk.pose(phase,go);return{phase,px,go,period:walk.period,hip:p.hip,k0:p.feet[0].knee,a0:p.feet[0].ankle,ang:staffPend.a,bow:bowSpring.x};};
+</script>
+</body>
+</html>

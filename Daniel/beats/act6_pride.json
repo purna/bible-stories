@@ -1,0 +1,272 @@
+{
+  "story": "Daniel",
+  "act": {
+    "id": "pride",
+    "name": "The Proud King",
+    "source": "../data/act6_pride.json",
+    "svg": "babylon_roof",
+    "bg": "radial-gradient(circle at 50% 25%, #3a2450, #1a0e24 65%, #0a0612)",
+    "particle": "dusk"
+  },
+  "beats": [
+    {
+      "id": "pride_0",
+      "items": [
+        {
+          "id": "pride_0_text",
+          "type": "text",
+          "sfx": false,
+          "text": "Nebuchadnezzar had another dream — a great tree at the centre of the world, feeding every creature, until a holy watcher cut it down and left a bound stump in the ground.",
+          "position": "center",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "fade",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "narrator",
+          "align": "center",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ],
+      "svg": "babylon_roof"
+    },
+    {
+      "id": "pride_1",
+      "items": [
+        {
+          "id": "pride_1_text",
+          "type": "text",
+          "sfx": false,
+          "text": "The tree is you, O king. You will be driven away from people and live like an ox in the grass, until you look to heaven and acknowledge that the Most High rules.",
+          "position": "center",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "type",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "daniel",
+          "align": "center",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ],
+      "svg": "babylon_roof"
+    },
+    {
+      "id": "pride_2",
+      "items": [
+        {
+          "id": "pride_2_text",
+          "type": "text",
+          "sfx": false,
+          "text": "Daniel urged the king to renounce his sin and show mercy to the oppressed — perhaps the days of prosperity would continue.",
+          "position": "center",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "fade",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "narrator",
+          "align": "center",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "pride_3",
+      "items": [
+        {
+          "id": "pride_3_text",
+          "type": "text",
+          "sfx": false,
+          "text": "A year passed, and I was at ease on the roof of my palace.",
+          "position": "middle-right",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "fade",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "nebuchadnezzar",
+          "align": "right",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ],
+      "svg": "babylon_roof"
+    },
+    {
+      "id": "pride_4",
+      "items": [
+        {
+          "id": "pride_4_text",
+          "type": "text",
+          "sfx": false,
+          "text": "Is this not great Babylon, which I have built by my mighty power, for the glory of my majesty?",
+          "position": "middle-right",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "bounce",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "nebuchadnezzar",
+          "align": "right",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ],
+      "svg": "babylon_roof"
+    },
+    {
+      "id": "pride_5",
+      "items": [
+        {
+          "id": "pride_5_text",
+          "type": "text",
+          "sfx": false,
+          "text": "The words were still in the king's mouth when a voice from heaven spoke: the sovereignty had departed from him.",
+          "position": "center",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "shake",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "narrator",
+          "align": "center",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ],
+      "svg": "babylon_roof"
+    },
+    {
+      "id": "pride_6",
+      "items": [
+        {
+          "id": "pride_6_text",
+          "type": "text",
+          "sfx": false,
+          "text": "He ate grass like an ox; his hair grew like eagle feathers, his nails like bird claws. The proud reason left him under the open sky.",
+          "position": "center",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "fade",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "narrator",
+          "align": "center",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "pride_7",
+      "items": [
+        {
+          "id": "pride_7_text",
+          "type": "text",
+          "sfx": false,
+          "text": "At the end of the days I lifted my eyes to heaven, and my reason returned. I blessed the Most High — His dominion is everlasting.",
+          "position": "middle-right",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "type",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "nebuchadnezzar",
+          "align": "right",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ],
+      "svg": "babylon_roof"
+    },
+    {
+      "id": "pride_8",
+      "items": [
+        {
+          "id": "pride_8_text",
+          "type": "text",
+          "sfx": false,
+          "text": "Now I praise and honour the King of heaven, for all His works are true and His ways just — and those who walk in pride He is able to humble.",
+          "position": "center",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "fade",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "narrator",
+          "align": "center",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ],
+      "choices": [
+        {
+          "label": "Humble your heart",
+          "note": "The Most High gives the kingdom to whomever He chooses — even to the humbled king restored."
+        },
+        {
+          "label": "Rest in the grass a moment",
+          "note": "A pause does not rewrite the humbling. It only lets the mercy be seen."
+        }
+      ]
+    }
+  ]
+}

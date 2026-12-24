@@ -185,15 +185,11 @@
     },
     {
       "id": "west",
-      "name": "West of the Divide",
+      "name": "East of Eden",
       "file": "act6_west.json",
       "svg": "exile_dawn",
-      "particle": "stars",
-      "bg": "radial-gradient(circle at 50% 50%, #0d1b2a, #061224 65%, #030b18)",
-      "audio": [
-        "assets/music/Act6_West_of_the_Divide.ogg",
-        "assets/music/Act6_West_of_the_Divide.mp3"
-      ],
+      "particle": "dusk",
+      "bg": "radial-gradient(circle at 30% 25%, #33465e, #16222e 65%, #0a1018)",
       "sceneLayers": {
         "a_establish": {
           "background": "assets/svg/act_06_west/a_establish/adam_act6_a_background.svg",
@@ -213,6 +209,105 @@
       },
       "assetFolder": "act_06_west",
       "assetStem": "adam_act6",
+      "materials": [
+        "assets/materials/leaves-canopy.svg",
+        "assets/materials/grass-tufts.svg",
+        "assets/materials/water_still-eddies.svg",
+        "assets/materials/wood_oak-planks3.svg"
+      ]
+    },
+    {
+      "id": "cain_abel",
+      "name": "Cain and Abel",
+      "file": "act7_cain_abel.json",
+      "svg": "cain_abel_altars",
+      "particle": "dusk",
+      "bg": "radial-gradient(circle at 50% 30%, #5e4a2c, #2a1a10 65%, #0a0812)",
+      "sceneLayers": {
+        "a_establish": {
+          "background": "assets/svg/act_07_cain_abel/a_establish/adam_act7_a_background.svg",
+          "middleGround": "assets/svg/act_07_cain_abel/a_establish/adam_act7_a_middle_ground.svg",
+          "foreground": "assets/svg/act_07_cain_abel/a_establish/adam_act7_a_foreground.svg"
+        },
+        "b_core_action": {
+          "background": "assets/svg/act_07_cain_abel/b_core_action/adam_act7_b_background.svg",
+          "middleGround": "assets/svg/act_07_cain_abel/b_core_action/adam_act7_b_middle_ground.svg",
+          "foreground": "assets/svg/act_07_cain_abel/b_core_action/adam_act7_b_foreground.svg"
+        },
+        "c_resolve": {
+          "background": "assets/svg/act_07_cain_abel/c_resolve/adam_act7_c_background.svg",
+          "middleGround": "assets/svg/act_07_cain_abel/c_resolve/adam_act7_c_middle_ground.svg",
+          "foreground": "assets/svg/act_07_cain_abel/c_resolve/adam_act7_c_foreground.svg"
+        }
+      },
+      "assetFolder": "act_07_cain_abel",
+      "assetStem": "adam_act7",
+      "materials": [
+        "assets/materials/leaves-canopy.svg",
+        "assets/materials/grass-tufts.svg",
+        "assets/materials/water_still-eddies.svg",
+        "assets/materials/wood_oak-planks3.svg"
+      ]
+    },
+    {
+      "id": "field",
+      "name": "The Field",
+      "file": "act8_field.json",
+      "svg": "field_refuge",
+      "particle": "dusk",
+      "bg": "radial-gradient(circle at 50% 30%, #4a3a20, #1c1208 65%, #0a0604)",
+      "sceneLayers": {
+        "a_establish": {
+          "background": "assets/svg/act_08_field/a_establish/adam_act8_a_background.svg",
+          "middleGround": "assets/svg/act_08_field/a_establish/adam_act8_a_middle_ground.svg",
+          "foreground": "assets/svg/act_08_field/a_establish/adam_act8_a_foreground.svg"
+        },
+        "b_core_action": {
+          "background": "assets/svg/act_08_field/b_core_action/adam_act8_b_background.svg",
+          "middleGround": "assets/svg/act_08_field/b_core_action/adam_act8_b_middle_ground.svg",
+          "foreground": "assets/svg/act_08_field/b_core_action/adam_act8_b_foreground.svg"
+        },
+        "c_resolve": {
+          "background": "assets/svg/act_08_field/c_resolve/adam_act8_c_background.svg",
+          "middleGround": "assets/svg/act_08_field/c_resolve/adam_act8_c_middle_ground.svg",
+          "foreground": "assets/svg/act_08_field/c_resolve/adam_act8_c_foreground.svg"
+        }
+      },
+      "assetFolder": "act_08_field",
+      "assetStem": "adam_act8",
+      "materials": [
+        "assets/materials/leaves-canopy.svg",
+        "assets/materials/grass-tufts.svg",
+        "assets/materials/water_still-eddies.svg",
+        "assets/materials/wood_oak-planks3.svg"
+      ]
+    },
+    {
+      "id": "new_line",
+      "name": "A New Line",
+      "file": "act9_new_line.json",
+      "svg": "new_line_river",
+      "particle": "stars",
+      "bg": "radial-gradient(circle at 50% 30%, #2c3a54, #101a2a 65%, #060b14)",
+      "sceneLayers": {
+        "a_establish": {
+          "background": "assets/svg/act_09_new_line/a_establish/adam_act9_a_background.svg",
+          "middleGround": "assets/svg/act_09_new_line/a_establish/adam_act9_a_middle_ground.svg",
+          "foreground": "assets/svg/act_09_new_line/a_establish/adam_act9_a_foreground.svg"
+        },
+        "b_core_action": {
+          "background": "assets/svg/act_09_new_line/b_core_action/adam_act9_b_background.svg",
+          "middleGround": "assets/svg/act_09_new_line/b_core_action/adam_act9_b_middle_ground.svg",
+          "foreground": "assets/svg/act_09_new_line/b_core_action/adam_act9_b_foreground.svg"
+        },
+        "c_resolve": {
+          "background": "assets/svg/act_09_new_line/c_resolve/adam_act9_c_background.svg",
+          "middleGround": "assets/svg/act_09_new_line/c_resolve/adam_act9_c_middle_ground.svg",
+          "foreground": "assets/svg/act_09_new_line/c_resolve/adam_act9_c_foreground.svg"
+        }
+      },
+      "assetFolder": "act_09_new_line",
+      "assetStem": "adam_act9",
       "materials": [
         "assets/materials/leaves-canopy.svg",
         "assets/materials/grass-tufts.svg",

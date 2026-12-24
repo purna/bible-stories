@@ -1,0 +1,189 @@
+{
+  "story": "Daniel",
+  "act": {
+    "id": "final_vision",
+    "name": "Final Vision",
+    "source": "../data/act10_final_vision.json",
+    "svg": "tigris_riverbank",
+    "bg": "radial-gradient(circle at 50% 25%, #2c3a54, #101628 65%, #060a14)",
+    "particle": "stars"
+  },
+  "beats": [
+    {
+      "id": "final_vision_0",
+      "items": [
+        {
+          "id": "final_vision_0_text",
+          "type": "text",
+          "sfx": false,
+          "text": "In the third year of Cyrus, a message of true war came to Daniel by the Tigris river. He mourned three weeks, eating no choice food.",
+          "position": "center",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "fade",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "narrator",
+          "align": "center",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ],
+      "svg": "tigris_riverbank"
+    },
+    {
+      "id": "final_vision_1",
+      "items": [
+        {
+          "id": "final_vision_1_text",
+          "type": "text",
+          "sfx": false,
+          "text": "On the riverbank a figure appeared — clothed in linen, face like lightning, eyes like flaming torches. His words were like the roar of a multitude.",
+          "position": "center",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "type",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "narrator",
+          "align": "center",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ],
+      "svg": "tigris_riverbank"
+    },
+    {
+      "id": "final_vision_2",
+      "items": [
+        {
+          "id": "final_vision_2_text",
+          "type": "text",
+          "sfx": false,
+          "text": "Daniel alone saw the vision; the men with him fled and hid. His strength left him, and he fell facedown.",
+          "position": "center",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "fade",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "narrator",
+          "align": "center",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "final_vision_3",
+      "items": [
+        {
+          "id": "final_vision_3_text",
+          "type": "text",
+          "sfx": false,
+          "text": "A hand touched me and set me trembling on my hands and knees. 'O Daniel, greatly loved, stand up. I have been sent to you.'",
+          "position": "middle-right",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "shake",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "daniel",
+          "align": "right",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ],
+      "svg": "tigris_riverbank"
+    },
+    {
+      "id": "final_vision_4",
+      "items": [
+        {
+          "id": "final_vision_4_text",
+          "type": "text",
+          "sfx": false,
+          "text": "The message is true, though it concerns days still far away. Seal the book, Daniel, and go your way till the end. You will rest, and at the end of the days you will stand in your allotted place.",
+          "position": "center",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "fade",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "god",
+          "align": "center",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ],
+      "svg": "tigris_riverbank"
+    },
+    {
+      "id": "final_vision_5",
+      "items": [
+        {
+          "id": "final_vision_5_text",
+          "type": "text",
+          "sfx": false,
+          "text": "Daniel heard and did not understand — but he kept the words and rested. The exiles' story ends with a promise still sealed, and a people still kept.",
+          "position": "center",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "fade",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "narrator",
+          "align": "center",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ],
+      "choices": [
+        {
+          "label": "Carry the sealed message on",
+          "note": "The wise will shine. The words are kept for the time of the end."
+        },
+        {
+          "label": "Rest on the riverbank",
+          "note": "A pause does not open the seal. Rest is also obedience."
+        }
+      ]
+    }
+  ]
+}

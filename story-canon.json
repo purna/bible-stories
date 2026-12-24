@@ -1332,59 +1332,73 @@
       {
         "number": 1,
         "title": "The Child in the River",
-        "game": "Guide the basket through reeds while Miriam keeps watch."},
+        "game": "Guide the basket through reeds while Miriam keeps watch."
+      },
       {
         "number": 2,
         "title": "The Burning Bush",
-        "game": "Herd sheep, approach the fire, and answer the call."},
+        "game": "Herd sheep, approach the fire, and answer the call."
+      },
       {
         "number": 3,
         "title": "Before the Throne",
-        "game": "Match signs and warnings to each audience."},
+        "game": "Match signs and warnings to each audience."
+      },
       {
         "number": 4,
         "title": "Passover Night",
-        "game": "Prepare the meal and mark the doorway before departure."},
+        "game": "Prepare the meal and mark the doorway before departure."
+      },
       {
         "number": 5,
         "title": "Through the Sea",
-        "game": "Keep the people moving along the opened path."},
+        "game": "Keep the people moving along the opened path."
+      },
       {
         "number": 6,
         "title": "Bread in the Wilderness",
-        "game": "Gather only enough manna for the day."},
+        "game": "Gather only enough manna for the day."
+      },
       {
         "number": 7,
         "title": "Water from Rock and Victory",
-        "game": "Find water in the desert and prevail over attackers."},
+        "game": "Find water in the desert and prevail over attackers."
+      },
       {
         "number": 8,
         "title": "Jethro's Advice and Sinai Arrival",
-        "game": "Receive wisdom from Midian and reach the holy mountain."},
+        "game": "Receive wisdom from Midian and reach the holy mountain."
+      },
       {
         "number": 9,
         "title": "Sinai: The Covenant Given",
-        "game": "Navigate a provision-and-trust journey map."},
+        "game": "Navigate a provision-and-trust journey map."
+      },
       {
         "number": 10,
         "title": "The Golden Calf",
-        "game": "Appoint Joshua and identify the land from afar."},
+        "game": "Appoint Joshua and identify the land from afar."
+      },
       {
         "number": 11,
         "title": "Second Tablets and Tabernacle",
-        "game": "Renew the covenant and begin building God's dwelling."},
+        "game": "Renew the covenant and begin building God's dwelling."
+      },
       {
         "number": 12,
         "title": "The Spies and Rebellion",
-        "game": "Explore Canaan and face the consequences of unbelief."},
+        "game": "Explore Canaan and face the consequences of unbelief."
+      },
       {
         "number": 13,
         "title": "Wilderness Trials: Water, Serpents, and Balak",
-        "game": "Journey through hardship and see God's provision."},
+        "game": "Journey through hardship and see God's provision."
+      },
       {
         "number": 14,
         "title": "Moses' Final Reviews and Instructions",
-        "game": "Prepare the next generation for the promised land."},
+        "game": "Prepare the next generation for the promised land."
+      },
       {
         "number": 15,
         "title": "Mount Nebo: Viewing the Promised Land",
@@ -1684,6 +1698,77 @@
         "number": 10,
         "title": "David Anointed",
         "game": "Look past height and choose the shepherd son."
+      }
+    ]
+  },
+  "Gideon": {
+    "title": "Gideon",
+    "references": "Judges 6–8",
+    "question": "When God calls the unlikely, will we trust His strength over our own?",
+    "characters": [
+      "gideon",
+      "angel",
+      "joash",
+      "midianite_soldier",
+      "midianite_king",
+      "purah",
+      "ephraimite",
+      "israelite_warrior"
+    ],
+    "materials": [
+      "wheat_stalks",
+      "rock_surface",
+      "wool_fleece",
+      "water_ripple",
+      "clay_jar",
+      "trumpet_horn",
+      "torch_flame",
+      "camel_hair",
+      "tent_fabric",
+      "sword_iron"
+    ],
+    "chapters": [
+      {
+        "number": 1,
+        "title": "The Winepress",
+        "game": "Thresh wheat in hiding, hear the Angel's call.",
+        "engine": "listen-respond"
+      },
+      {
+        "number": 2,
+        "title": "The Sign",
+        "game": "Prepare the offering, witness fire from the rock.",
+        "engine": "tap-sequence"
+      },
+      {
+        "number": 3,
+        "title": "The Fleece",
+        "game": "Lay out the fleece, check for dew at dawn.",
+        "engine": "watch-and-move"
+      },
+      {
+        "number": 4,
+        "title": "The Army Reduced",
+        "game": "Watch men drink, identify the 300 who lap.",
+        "engine": "gather-with-care"
+      },
+      {
+        "number": 5,
+        "title": "The Dream",
+        "game": "Creep to the camp, overhear the barley cake dream.",
+        "engine": "find-path"
+      },
+      {
+        "number": 6,
+        "title": "The Battle",
+        "game": "Shatter jars, blow trumpets, hold torches high.",
+        "engine": "tap-sequence"
+      },
+      {
+        "number": 7,
+        "title": "The Victory",
+        "game": "Pursue the kings, declare the Lord's rule.",
+        "engine": "fit-pieces"
       }
     ]
   }

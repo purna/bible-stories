@@ -38,11 +38,14 @@ const CHARACTERS = {
     adam: 'assets/characters/adam.svg',
     eve: 'assets/characters/eve.svg',
     serpent: 'assets/characters/serpent.svg',
+    cain: 'assets/characters/cain.svg',
+    abel: 'assets/characters/abel.svg',
+    seth: 'assets/characters/seth.svg',
     narrator: null
 };
 
 /* =========================================================================
-   STORY DATA — 6 CHAPTERS
+   STORY DATA — loaded from data/manifest.json
    ========================================================================= */
 let STORY = [];
 

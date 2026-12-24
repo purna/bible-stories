@@ -1,0 +1,190 @@
+{
+  "story": "Daniel",
+  "act": {
+    "id": "ram_goat",
+    "name": "The Ram and the Goat",
+    "source": "../data/act8_ram_goat.json",
+    "svg": "ulai_canal",
+    "bg": "radial-gradient(circle at 50% 30%, #3a2450, #180e20 65%, #0a0612)",
+    "particle": "dusk"
+  },
+  "beats": [
+    {
+      "id": "ram_goat_0",
+      "items": [
+        {
+          "id": "ram_goat_0_text",
+          "type": "text",
+          "sfx": false,
+          "text": "In the third year of Belshazzar, Daniel stood at the Ulai canal in the citadel of Susa and saw a ram with two horns, butting westward, northward, and southward.",
+          "position": "center",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "fade",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "narrator",
+          "align": "center",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ],
+      "svg": "ulai_canal"
+    },
+    {
+      "id": "ram_goat_1",
+      "items": [
+        {
+          "id": "ram_goat_1_text",
+          "type": "text",
+          "sfx": false,
+          "text": "The two-horned ram is the kings of Media and Persia — strong until the day its horn is checked.",
+          "position": "center",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "fade",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "daniel",
+          "align": "center",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ],
+      "svg": "ulai_canal"
+    },
+    {
+      "id": "ram_goat_2",
+      "items": [
+        {
+          "id": "ram_goat_2_text",
+          "type": "text",
+          "sfx": false,
+          "text": "A goat came from the west, crossing the whole earth without touching the ground. It struck the ram and broke its two horns, and the goat grew very great.",
+          "position": "center",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "type",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "narrator",
+          "align": "center",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ],
+      "svg": "ulai_canal"
+    },
+    {
+      "id": "ram_goat_3",
+      "items": [
+        {
+          "id": "ram_goat_3_text",
+          "type": "text",
+          "sfx": false,
+          "text": "The shaggy goat is the king of Greece — and its great horn is broken at the height of its power.",
+          "position": "center",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "fade",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "daniel",
+          "align": "center",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ],
+      "svg": "ulai_canal"
+    },
+    {
+      "id": "ram_goat_4",
+      "items": [
+        {
+          "id": "ram_goat_4_text",
+          "type": "text",
+          "sfx": false,
+          "text": "The vision of the evenings and the mornings is true. Seal up the vision, for it refers to many days from now.",
+          "position": "center",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "fade",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "god",
+          "align": "center",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ],
+      "svg": "ulai_canal"
+    },
+    {
+      "id": "ram_goat_5",
+      "items": [
+        {
+          "id": "ram_goat_5_text",
+          "type": "text",
+          "sfx": false,
+          "text": "Empires trample and are trampled — every horn meets its breaking. I, Daniel, was exhausted and lay ill for some days. Then I rose and went about the king's business.",
+          "position": "center",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "fade",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "narrator",
+          "align": "center",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ],
+      "choices": [
+        {
+          "label": "Mark how the vision ends",
+          "note": "God's timeline runs through every empire to its appointed end."
+        },
+        {
+          "label": "Rest by the Ulai canal",
+          "note": "A pause does not change what was sealed."
+        }
+      ]
+    }
+  ]
+}

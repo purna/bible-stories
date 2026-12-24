@@ -1,0 +1,189 @@
+{
+  "story": "Daniel",
+  "act": {
+    "id": "seventy_weeks",
+    "name": "Seventy Weeks",
+    "source": "../data/act9_seventy_weeks.json",
+    "svg": "jerusalem_ruins",
+    "bg": "radial-gradient(circle at 50% 30%, #4a2c3a, #180e1c 65%, #0a060e)",
+    "particle": "dusk"
+  },
+  "beats": [
+    {
+      "id": "seventy_weeks_0",
+      "items": [
+        {
+          "id": "seventy_weeks_0_text",
+          "type": "text",
+          "sfx": false,
+          "text": "Daniel read the scrolls of Jeremiah: seventy years of desolation for Jerusalem. Then he set his face to the Lord God, seeking Him with prayer and fasting.",
+          "position": "center",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "fade",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "narrator",
+          "align": "center",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ],
+      "svg": "jerusalem_ruins"
+    },
+    {
+      "id": "seventy_weeks_1",
+      "items": [
+        {
+          "id": "seventy_weeks_1_text",
+          "type": "text",
+          "sfx": false,
+          "text": "We have sinned and done wrong. To the Lord our God belong mercy and forgiveness, though we have rebelled against Him.",
+          "position": "center",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "type",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "daniel",
+          "align": "center",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ],
+      "svg": "jerusalem_ruins"
+    },
+    {
+      "id": "seventy_weeks_2",
+      "items": [
+        {
+          "id": "seventy_weeks_2_text",
+          "type": "text",
+          "sfx": false,
+          "text": "While he was still praying, Gabriel — the one seen in the earlier vision — came to him in swift flight at the time of the evening sacrifice.",
+          "position": "center",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "fade",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "narrator",
+          "align": "center",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ],
+      "svg": "jerusalem_ruins"
+    },
+    {
+      "id": "seventy_weeks_3",
+      "items": [
+        {
+          "id": "seventy_weeks_3_text",
+          "type": "text",
+          "sfx": false,
+          "text": "Daniel, I have come to give you insight. Seventy weeks are decreed for your people and your holy city: to finish transgression, to put away sin, and to bring in everlasting righteousness.",
+          "position": "center",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "fade",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "god",
+          "align": "center",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ],
+      "svg": "jerusalem_ruins"
+    },
+    {
+      "id": "seventy_weeks_4",
+      "items": [
+        {
+          "id": "seventy_weeks_4_text",
+          "type": "text",
+          "sfx": false,
+          "text": "The word went out to rebuild Jerusalem — the countdown of the promise began while the walls were still in ruins.",
+          "position": "center",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "bounce",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "daniel",
+          "align": "center",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "seventy_weeks_5",
+      "items": [
+        {
+          "id": "seventy_weeks_5_text",
+          "type": "text",
+          "sfx": false,
+          "text": "Confession opened heaven's answer. The promise is measured, and mercy leads it.",
+          "position": "center",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "fade",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "narrator",
+          "align": "center",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ],
+      "choices": [
+        {
+          "label": "Pray the confession again",
+          "note": "Mercy and forgiveness belong to the Lord, even in exile."
+        },
+        {
+          "label": "Rest in the ruins",
+          "note": "A pause does not change the decree. The weeks are set."
+        }
+      ]
+    }
+  ]
+}

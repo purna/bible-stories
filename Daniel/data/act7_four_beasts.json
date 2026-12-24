@@ -1,0 +1,210 @@
+{
+  "id": "four_beasts",
+  "name": "Four Beasts",
+  "bg": "radial-gradient(circle at 50% 25%, #1c2a4a, #0e1220 65%, #060810)",
+  "particle": "dream",
+  "svg": "sea_of_beasts",
+  "lines": [
+    {
+      "id": "four_beasts_0",
+      "items": [
+        {
+          "id": "four_beasts_0_text",
+          "type": "text",
+          "sfx": false,
+          "text": "In the first year of Belshazzar, Daniel dreamed of four winds churning a great sea.",
+          "position": "center",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "fade",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "narrator",
+          "align": "center",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ],
+      "svg": "sea_of_beasts"
+    },
+    {
+      "id": "four_beasts_1",
+      "items": [
+        {
+          "id": "four_beasts_1_text",
+          "type": "text",
+          "sfx": false,
+          "text": "Four beasts rose from the waves: a lion with eagle's wings, a bear raised on one side, a leopard with four wings and four heads — and a beast of iron with ten horns.",
+          "position": "center",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "type",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "narrator",
+          "align": "center",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ],
+      "svg": "sea_of_beasts"
+    },
+    {
+      "id": "four_beasts_2",
+      "items": [
+        {
+          "id": "four_beasts_2_text",
+          "type": "text",
+          "sfx": false,
+          "text": "The four great beasts are four kingdoms that will rise from the earth. But the saints of the Most High will receive the kingdom and possess it forever.",
+          "position": "center",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "fade",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "daniel",
+          "align": "center",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "four_beasts_3",
+      "items": [
+        {
+          "id": "four_beasts_3_text",
+          "type": "text",
+          "sfx": false,
+          "text": "The beasts lose their dominion. One like a son of man comes with the clouds of heaven and is given an everlasting kingdom that will not pass away.",
+          "position": "center",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "fade",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "god",
+          "align": "center",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ],
+      "svg": "sea_of_beasts"
+    },
+    {
+      "id": "four_beasts_4",
+      "items": [
+        {
+          "id": "four_beasts_4_text",
+          "type": "text",
+          "sfx": false,
+          "text": "My thoughts alarmed me, and my face changed — but I kept the matter in my heart.",
+          "position": "center",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "fade",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "daniel",
+          "align": "center",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "four_beasts_5",
+      "items": [
+        {
+          "id": "four_beasts_5_text",
+          "type": "text",
+          "sfx": false,
+          "text": "Kingdoms rise like beasts from the sea. The kingdom given by the Most High outlasts them all.",
+          "position": "center",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "fade",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "narrator",
+          "align": "center",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ],
+      "choices": [
+        {
+          "label": "See the four, then the Kingdom",
+          "note": "Empires are beasts; the saints inherit what no beast can keep."
+        },
+        {
+          "label": "Watch the sea a while",
+          "note": "A pause does not change the vision. The winds still churn."
+        }
+      ]
+    }
+  ],
+  "assetFolder": "act_07_four_beasts",
+  "artFolder": "assets/svg/act_07_four_beasts",
+  "assetStem": "daniel_act7",
+  "sceneLayers": {
+    "a_establish": {
+      "background": "assets/svg/act_07_four_beasts/a_establish/daniel_act7_a_background.svg",
+      "middleGround": "assets/svg/act_07_four_beasts/a_establish/daniel_act7_a_middle_ground.svg",
+      "foreground": "assets/svg/act_07_four_beasts/a_establish/daniel_act7_a_foreground.svg"
+    },
+    "b_core_action": {
+      "background": "assets/svg/act_07_four_beasts/b_core_action/daniel_act7_b_background.svg",
+      "middleGround": "assets/svg/act_07_four_beasts/b_core_action/daniel_act7_b_middle_ground.svg",
+      "foreground": "assets/svg/act_07_four_beasts/b_core_action/daniel_act7_b_foreground.svg"
+    },
+    "c_resolve": {
+      "background": "assets/svg/act_07_four_beasts/c_resolve/daniel_act7_c_background.svg",
+      "middleGround": "assets/svg/act_07_four_beasts/c_resolve/daniel_act7_c_middle_ground.svg",
+      "foreground": "assets/svg/act_07_four_beasts/c_resolve/daniel_act7_c_foreground.svg"
+    }
+  },
+  "materials": [
+    "assets/materials/hammered_gold-hammered.svg",
+    "assets/materials/broken-tile-mosaic.svg",
+    "assets/materials/desert-shrub-canopy.svg",
+    "assets/materials/dry-hillside-grass.svg"
+  ]
+}

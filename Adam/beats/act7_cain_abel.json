@@ -1,0 +1,243 @@
+{
+  "story": "Adam",
+  "act": {
+    "id": "cain_abel",
+    "name": "Cain and Abel",
+    "source": "../data/act7_cain_abel.json",
+    "svg": "cain_abel_altars",
+    "bg": "radial-gradient(circle at 50% 30%, #5e4a2c, #2a1a10 65%, #0a0812)",
+    "particle": "dusk"
+  },
+  "beats": [
+    {
+      "id": "cain_abel_0",
+      "items": [
+        {
+          "id": "cain_abel_0_text",
+          "type": "text",
+          "sfx": false,
+          "text": "Cain worked the soil; Abel kept the flocks. Both brought the first of what they had to the Lord.",
+          "position": "center",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "fade",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "narrator",
+          "align": "center",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ],
+      "svg": "cain_abel_altars"
+    },
+    {
+      "id": "cain_abel_1",
+      "items": [
+        {
+          "id": "cain_abel_1_text",
+          "type": "text",
+          "sfx": false,
+          "text": "They built altars on the high ridge above the fields and laid their offerings in the smoke.",
+          "position": "center",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "type",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "narrator",
+          "align": "center",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "cain_abel_2",
+      "items": [
+        {
+          "id": "cain_abel_2_text",
+          "type": "text",
+          "sfx": false,
+          "text": "The firstborn of my flock — the best I have. It is the Lord who gave them.",
+          "position": "middle-right",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "fade",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "abel",
+          "align": "right",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "cain_abel_3",
+      "items": [
+        {
+          "id": "cain_abel_3_text",
+          "type": "text",
+          "sfx": false,
+          "text": "Fruit of the ground, the work of my own hands. Surely this is enough.",
+          "position": "center",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "fade",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "cain",
+          "align": "center",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ],
+      "svg": "cain_abel_altars"
+    },
+    {
+      "id": "cain_abel_4",
+      "items": [
+        {
+          "id": "cain_abel_4_text",
+          "type": "text",
+          "sfx": false,
+          "text": "God looked with favor on Abel and his offering. Cain's offering lay cold — and his face fell.",
+          "position": "center",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "type",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "narrator",
+          "align": "center",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ],
+      "svg": "cain_abel_altars"
+    },
+    {
+      "id": "cain_abel_5",
+      "items": [
+        {
+          "id": "cain_abel_5_text",
+          "type": "text",
+          "sfx": false,
+          "text": "Why is his accepted and mine refused?",
+          "position": "middle-right",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "shake",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "cain",
+          "align": "right",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "cain_abel_6",
+      "items": [
+        {
+          "id": "cain_abel_6_text",
+          "type": "text",
+          "sfx": false,
+          "text": "Why are you angry? Do what is right and it will be accepted. Master the sin that waits at your door — it wants you, but you must rule over it.",
+          "position": "center",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "fade",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "god",
+          "align": "center",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ],
+      "svg": "cain_abel_altars"
+    },
+    {
+      "id": "cain_abel_7",
+      "items": [
+        {
+          "id": "cain_abel_7_text",
+          "type": "text",
+          "sfx": false,
+          "text": "Cain stood at the edge of the ridge, anger burning. The choice before him is the choice before every heart.",
+          "position": "center",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "fade",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "narrator",
+          "align": "center",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ],
+      "choices": [
+        {
+          "label": "Master the sin at the door",
+          "note": "Grace was offered: rule over it. The warning went out before any harm was done."
+        },
+        {
+          "label": "Let the anger grow",
+          "note": "The story keeps its shape — the warning went unheeded, and sorrow followed."
+        }
+      ]
+    }
+  ]
+}
