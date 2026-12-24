@@ -7,13 +7,13 @@
   "lines": [
     {
       "id": "saul_chosen_0",
-      "cite": "1 Samuel 1–16; 25",
+      "cite": "1 Samuel 9:1–5",
       "items": [
         {
           "id": "saul_chosen_0_text",
           "type": "text",
           "sfx": false,
-          "text": "Find Saul among the baggage.",
+          "text": "Saul, a young man from the tribe of Benjamin, went looking for his father's lost donkeys with a servant.",
           "position": "middle-left",
           "margin": "M",
           "delay": 800,
@@ -31,7 +31,14 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_07_saul_chosen/page_01/background.svg",
+        "middleGround": "assets/svg/act_07_saul_chosen/page_01/middleGround.svg",
+        "foreground": "assets/svg/act_07_saul_chosen/page_01/foreground.svg"
+      },
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "readAloud": true
     },
     {
       "id": "saul_chosen_1",
@@ -40,8 +47,8 @@
           "id": "saul_chosen_1_text",
           "type": "text",
           "sfx": false,
-          "text": "Will a listener speak truth when people demand the wrong kind of power? — Saul Chosen is the next step in that question.",
-          "position": "center",
+          "text": "The servant suggested asking a man of God for help. They went to the town where Samuel was staying.",
+          "position": "middle-left",
           "margin": "M",
           "delay": 800,
           "visibleDuration": 0,
@@ -54,11 +61,19 @@
           "font": "default",
           "fontSize": 0,
           "speaker": "narrator",
-          "align": "center",
+          "align": "left",
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_07_saul_chosen/page_02/background.svg",
+        "middleGround": "assets/svg/act_07_saul_chosen/page_02/middleGround.svg",
+        "foreground": "assets/svg/act_07_saul_chosen/page_02/foreground.svg"
+      },
+      "cite": "1 Samuel 9:6–14",
+      "audioSfx": "../shared/audio/daniel/sfx/babylon_crowd.mp3",
+      "readAloud": true
     },
     {
       "id": "saul_chosen_2",
@@ -67,67 +82,8 @@
           "id": "saul_chosen_2_text",
           "type": "text",
           "sfx": false,
-          "text": "The story does not turn on a hero's strength. It turns on the choice made in the ordinary moment.",
-          "position": "center",
-          "margin": "M",
-          "delay": 800,
-          "visibleDuration": 0,
-          "entryFx": "bounce",
-          "exitFx": "fade",
-          "style": "comic",
-          "bold": false,
-          "italic": false,
-          "rotation": 0,
-          "font": "default",
-          "fontSize": 0,
-          "speaker": "god",
-          "align": "center",
-          "width": "1/2",
-          "zIndex": 1
-        },
-        {
-          "id": "saul_chosen_2_sfx",
-          "type": "sfx",
-          "sfx": true,
-          "text": "THE WORD STANDS",
-          "position": "top-middle",
-          "margin": "M",
-          "delay": 800,
-          "visibleDuration": 0,
-          "entryFx": "bounce",
-          "exitFx": "fade",
-          "style": "sfx-impact",
-          "bold": false,
-          "italic": false,
-          "rotation": 0,
-          "font": "default",
-          "fontSize": 0,
-          "speaker": "god",
-          "align": "center",
-          "width": "1/2",
-          "zIndex": 2
-        }
-      ]
-    },
-    {
-      "id": "saul_chosen_3",
-      "choices": [
-        {
-          "label": "Walk on with the lesson",
-          "note": "The story keeps its shape and the player carries the reflection forward."
-        },
-        {
-          "label": "Rest here a moment",
-          "note": "A pause does not change the outcome. It only lets the player breathe."
-        }
-      ],
-      "items": [
-        {
-          "id": "saul_chosen_3_text",
-          "type": "text",
-          "sfx": false,
-          "text": "The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite.",
-          "position": "center",
+          "text": "God had told Samuel that Saul would arrive. Samuel welcomed him and gave him an honoured place at a meal.",
+          "position": "middle-left",
           "margin": "M",
           "delay": 800,
           "visibleDuration": 0,
@@ -140,11 +96,54 @@
           "font": "default",
           "fontSize": 0,
           "speaker": "narrator",
-          "align": "center",
+          "align": "left",
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_07_saul_chosen/page_03/background.svg",
+        "middleGround": "assets/svg/act_07_saul_chosen/page_03/middleGround.svg",
+        "foreground": "assets/svg/act_07_saul_chosen/page_03/foreground.svg"
+      },
+      "cite": "1 Samuel 9:15–27",
+      "audioSfx": "../shared/audio/daniel/sfx/babylon_crowd.mp3",
+      "readAloud": true
+    },
+    {
+      "id": "saul_chosen_3",
+      "items": [
+        {
+          "id": "saul_chosen_3_text",
+          "type": "text",
+          "sfx": false,
+          "text": "Samuel anointed Saul with oil. Later the tribes gathered, and Saul was publicly chosen as Israel's king.",
+          "position": "middle-left",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "fade",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "narrator",
+          "align": "left",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_07_saul_chosen/page_04/background.svg",
+        "middleGround": "assets/svg/act_07_saul_chosen/page_04/middleGround.svg",
+        "foreground": "assets/svg/act_07_saul_chosen/page_04/foreground.svg"
+      },
+      "cite": "1 Samuel 10:1–24",
+      "audioSfx": "../shared/audio/daniel/sfx/babylon_crowd.mp3",
+      "readAloud": true
     }
   ],
   "scene": "saul_chosen",
@@ -172,5 +171,37 @@
   },
   "materials": [
     "assets/materials/hammered_gold-hammered.svg"
-  ]
+  ],
+  "completionGame": {
+    "version": 1,
+    "mode": "search",
+    "chapterTitle": "Ch.7 · Saul Chosen",
+    "plannedMechanic": "search",
+    "scenes": [
+      {
+        "art": [
+          "assets/svg/act_07_saul_chosen/page_01/background.svg",
+          "assets/svg/act_07_saul_chosen/page_01/middleGround.svg",
+          "assets/svg/act_07_saul_chosen/page_01/foreground.svg"
+        ],
+        "caption": "Saul, a young man from the tribe of Benjamin, went looking for his father's lost donkeys with a servant."
+      },
+      {
+        "art": [
+          "assets/svg/act_07_saul_chosen/page_02/background.svg",
+          "assets/svg/act_07_saul_chosen/page_02/middleGround.svg",
+          "assets/svg/act_07_saul_chosen/page_02/foreground.svg"
+        ],
+        "caption": "The servant suggested asking a man of God for help. They went to the town where Samuel was staying."
+      },
+      {
+        "art": [
+          "assets/svg/act_07_saul_chosen/page_04/background.svg",
+          "assets/svg/act_07_saul_chosen/page_04/middleGround.svg",
+          "assets/svg/act_07_saul_chosen/page_04/foreground.svg"
+        ],
+        "caption": "Samuel anointed Saul with oil. Later the tribes gathered, and Saul was publicly chosen as Israel's king."
+      }
+    ]
+  }
 }

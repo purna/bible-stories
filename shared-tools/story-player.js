@@ -93,7 +93,7 @@ function initParallax(svgEl, container) {
 
 /* ── Three.js scene loader ───────────────────── */
 function initThree() {
-  if (!window.THREE) { use3D = false; return; }
+  if (config.use3D === false || !window.THREE) { use3D = false; return; }
   try {
     renderer = new THREE.WebGLRenderer({ alpha: true, antialias: true });
     renderer.setPixelRatio(window.devicePixelRatio || 1);
@@ -152,7 +152,7 @@ function sceneBeat(act) {
 function sceneAssetPath(act, layer) {
   const beat = sceneBeat(act);
   const layerKey = layer === 'middle_ground' ? 'middleGround' : layer;
-  const linked = act.sceneLayers && act.sceneLayers[beat.folder] && act.sceneLayers[beat.folder][layerKey];
+  const linked = act.lines[lineIdx]?.sceneLayers?.[layerKey] || act.sceneLayers?.[beat.folder]?.[layerKey];
   return linked || `assets/svg/${act.assetFolder}/${beat.folder}/${act.assetStem}_${beat.id}_${layer}.svg`;
 }
 
@@ -226,7 +226,7 @@ function updateNextBtn() {
   const pal = `palette-act-${actIdx + 1}`;
   nextBtn.className = pal;
   nextBtn.classList.toggle('show', atEnd);
-  nextBtn.textContent = config.onChapterEnd ? 'Chapter game →' : (actIdx === STORY.length - 1 ? 'Finish story →' : 'Next Chapter ↴');
+  nextBtn.textContent = (config.onChapterEnd || currentAct().completionGame) ? 'Chapter game →' : (actIdx === STORY.length - 1 ? 'Finish story →' : 'Next Chapter ↴');
   nextBtn.classList.toggle('finale', actIdx === STORY.length - 1);
   nextLineBtn.className = pal;
   nextLineBtn.classList.toggle('show', notAtEnd);
@@ -237,7 +237,7 @@ function updateNextBtn() {
 function applyAtmosphere(act) {
   const id = act.id;
   const particle = act.particle || 'dusk';
-  el('#rainLayer')?.classList.toggle('active', true);
+  el('#rainLayer')?.classList.toggle('active', !['babel','enoch','moses'].includes(config.id));
   el('#seaLayer')?.classList.toggle('active', false);
   el('#fireLayer')?.classList.toggle('active', id === 'threshing_floor');
   el('#thunderLayer')?.classList.toggle('active', false);
@@ -245,6 +245,36 @@ function applyAtmosphere(act) {
   el('#ambientLayer')?.classList.toggle('active', isDawn);
   el('#ambientLayer')?.classList.toggle('land', id === 'your_people');
 }
+
+/* Optional on-device reading: never require a network voice or block navigation. */
+let readingSpeech = null;
+function stopReading() {
+  const previous=readingSpeech;
+  readingSpeech = null;
+  if (previous) window.speechSynthesis?.cancel();
+  audio.setNarrationFocus?.(false);
+}
+function readPage(line) {
+  stopReading();
+  if (!line?.readAloud || !audio.enabled || !window.speechSynthesis || !window.SpeechSynthesisUtterance) return;
+  const voices = speechSynthesis.getVoices().filter(v => v.localService && /^en[-_]/i.test(v.lang));
+  const voice = voices.find(v => /^en[-_]GB$/i.test(v.lang)) || voices[0];
+  if (!voice) return; // No local voice: the visible story is always available.
+  const text = (line.items || [line]).filter(i => !i.sfx && i.type !== 'sfx').map(i => i.text).filter(Boolean).join(' ');
+  if (!text) return;
+  const speech = new SpeechSynthesisUtterance(text);
+  speech.voice = voice;
+  speech.rate = 0.88;
+  readingSpeech = speech;
+  audio.setNarrationFocus?.(true);
+  speech.onend = speech.onerror = () => { if (readingSpeech === speech) { readingSpeech = null; audio.setNarrationFocus?.(false); } };
+  try { speechSynthesis.speak(speech); } catch (_) { stopReading(); }
+}
+el('#audioToggle')?.addEventListener('click', () => {
+  if (!audio.enabled) stopReading();
+  else if (!el('#startScreen') && !window.StoryRuntime?.isLocked()) readPage(currentAct()?.lines[lineIdx]);
+});
+window.addEventListener('pagehide', stopReading);
 
 /* ── Main render (layered: SVG bg → 3D → SVG fg → overlay) ──── */
 async function renderLine() {
@@ -268,7 +298,11 @@ async function renderLine() {
         data.align = primary.align || 'center'; data.width = primary.width || '1/2'
     }
 
-  audio.playLineSfx({ ...data, sfx: data.sceneAudioSfx ?? data.sfx });
+  stopReading();
+  if (!data.readAloud || !el('#startScreen')) {
+    audio.playLineSfx({ ...data, sfx: data.sceneAudioSfx ?? data.sfx });
+    readPage(data);
+  }
   audio.playAct(act);
 
   bgGradient.style.background = act.bg;
@@ -303,7 +337,7 @@ async function renderLine() {
 
   // Layer 3: 3D scene objects
   // Layer 3: 3D scene (Three.js)
-  if (use3D && renderer && threeCanvas && window.SCENE_FACTORIES && window.SCENE_FACTORIES[sceneKey]) {
+  if (!data.sceneLayers && use3D && renderer && threeCanvas && window.SCENE_FACTORIES && window.SCENE_FACTORIES[sceneKey]) {
     graphicContainer.classList.add('canvas-mode');
     if (threeCanvas.parentNode) threeCanvas.parentNode.removeChild(threeCanvas);
     graphicContainer.appendChild(threeCanvas);
@@ -319,6 +353,7 @@ async function renderLine() {
   graphicContainer.appendChild(fgLayer);
 
   frame.appendChild(graphicContainer);
+  if(data.sceneLayers)graphicContainer.setAttribute("data-authored-panel","");
   config.onSceneMount?.({act,graphicContainer});
 
   setParticleMode(act.particle || 'dusk');
@@ -331,7 +366,7 @@ async function renderLine() {
 
   const lineDelay = data.delay || 800;
     setTimeout(async () => {
-    if (data.speaker && data.speaker !== 'narrator' && data.speaker !== 'god' && CHARACTER_KEYS[data.speaker]) {
+    if (!data.sceneLayers && data.speaker && data.speaker !== 'narrator' && data.speaker !== 'god' && CHARACTER_KEYS[data.speaker]) {
       const charSvg = await loadCharacter(data.speaker);
       if (charSvg) {
         const charBox = document.createElement('div');
@@ -398,6 +433,8 @@ async function goLine(delta) {
   const nl = lineIdx + delta;
   if (nl < 0 || nl >= currentAct().lines.length) return;
   transitioning = true;
+  stopReading();
+  audio.stopSfx();
   const currentFrame = stage.querySelector('.comic-frame');
   if (currentFrame) {
     currentFrame.classList.replace('popIn', 'popOut');
@@ -425,11 +462,16 @@ function advanceChapterInStory() {
 }
 function goNextChapter() {
   if (transitioning || choicePending || window.StoryRuntime?.isLocked()) return;
+  stopReading();
+  audio.stopSfx();
   if (config.onChapterEnd?.({act:currentAct(),actIndex:actIdx,continueStory:advanceChapterInStory})) return;
+  if (window.StoryChapterGames?.open(currentAct(),actIdx,advanceChapterInStory)) return;
   advanceChapterInStory();
 }
 function jumpToChapter(newIdx) {
   if (newIdx === actIdx || transitioning) return;
+  stopReading();
+  audio.stopSfx();
   fallTransition(() => { actIdx = newIdx; lineIdx = 0; choicePending = false; renderLine(); });
 }
 
@@ -507,6 +549,11 @@ el('#startBtn').addEventListener('click', async () => {
   await ready;
   const screen = el('#startScreen');
   screen.classList.add('hide');
+  const line = currentAct()?.lines[lineIdx];
+  if (line?.readAloud) {
+    audio.playLineSfx({ ...line, sfx: line.sceneAudioSfx ?? line.sfx });
+    readPage(line);
+  }
   setTimeout(() => screen.remove(), 500);
 });
 

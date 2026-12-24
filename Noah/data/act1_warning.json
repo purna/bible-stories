@@ -31,7 +31,15 @@
           "zIndex": 1
         }
       ],
-      "svg": "ch1_corrupt_world"
+      "svg": "ch1_corrupt_world",
+      "readAloud": true,
+      "cite": "Genesis 6:11",
+      "audioSfx": "../shared/audio/daniel/sfx/babylon_crowd.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_01_warning/page_01/background.svg",
+        "middleGround": "assets/svg/act_01_warning/page_01/middleGround.svg",
+        "foreground": "assets/svg/act_01_warning/page_01/foreground.svg"
+      }
     },
     {
       "id": "warning_1",
@@ -60,7 +68,14 @@
           "zIndex": 1
         }
       ],
-      "svg": "ch1_corrupt_world"
+      "svg": "ch1_corrupt_world",
+      "readAloud": true,
+      "audioSfx": "../shared/audio/daniel/sfx/babylon_crowd.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_01_warning/page_02/background.svg",
+        "middleGround": "assets/svg/act_01_warning/page_02/middleGround.svg",
+        "foreground": "assets/svg/act_01_warning/page_02/foreground.svg"
+      }
     },
     {
       "id": "warning_2",
@@ -89,7 +104,14 @@
           "zIndex": 1
         }
       ],
-      "svg": "ch1_god_grieves"
+      "svg": "ch1_god_grieves",
+      "readAloud": true,
+      "audioSfx": "../shared/audio/daniel/sfx/babylon_crowd.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_01_warning/page_03/background.svg",
+        "middleGround": "assets/svg/act_01_warning/page_03/middleGround.svg",
+        "foreground": "assets/svg/act_01_warning/page_03/foreground.svg"
+      }
     },
     {
       "id": "warning_3",
@@ -117,7 +139,15 @@
           "zIndex": 1
         }
       ],
-      "svg": "ch1_noah_walks"
+      "svg": "ch1_noah_walks",
+      "readAloud": true,
+      "cite": "Genesis 6:9",
+      "audioSfx": "../shared/audio/daniel/sfx/babylon_crowd.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_01_warning/page_04/background.svg",
+        "middleGround": "assets/svg/act_01_warning/page_04/middleGround.svg",
+        "foreground": "assets/svg/act_01_warning/page_04/foreground.svg"
+      }
     },
     {
       "id": "warning_4",
@@ -146,7 +176,14 @@
           "zIndex": 1
         }
       ],
-      "svg": "ch1_noah_walks"
+      "svg": "ch1_noah_walks",
+      "readAloud": true,
+      "audioSfx": "../shared/audio/daniel/sfx/babylon_crowd.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_01_warning/page_05/background.svg",
+        "middleGround": "assets/svg/act_01_warning/page_05/middleGround.svg",
+        "foreground": "assets/svg/act_01_warning/page_05/foreground.svg"
+      }
     },
     {
       "id": "warning_5",
@@ -174,7 +211,15 @@
           "zIndex": 1
         }
       ],
-      "svg": "ch1_god_speaks"
+      "svg": "ch1_god_speaks",
+      "readAloud": true,
+      "cite": "Genesis 6:13",
+      "audioSfx": "../shared/audio/transitions/bell_chime_02.webm",
+      "sceneLayers": {
+        "background": "assets/svg/act_01_warning/page_06/background.svg",
+        "middleGround": "assets/svg/act_01_warning/page_06/middleGround.svg",
+        "foreground": "assets/svg/act_01_warning/page_06/foreground.svg"
+      }
     },
     {
       "id": "warning_6",
@@ -203,7 +248,14 @@
           "zIndex": 1
         }
       ],
-      "svg": "ch1_god_speaks"
+      "svg": "ch1_god_speaks",
+      "readAloud": true,
+      "audioSfx": "../shared/audio/transitions/bell_chime_02.webm",
+      "sceneLayers": {
+        "background": "assets/svg/act_01_warning/page_07/background.svg",
+        "middleGround": "assets/svg/act_01_warning/page_07/middleGround.svg",
+        "foreground": "assets/svg/act_01_warning/page_07/foreground.svg"
+      }
     },
     {
       "id": "warning_7",
@@ -212,7 +264,7 @@
           "id": "warning_7_text",
           "type": "text",
           "sfx": false,
-          "text": "An... ark. Here. In the middle of dry land. Where it has never rained like this.",
+          "text": "God gave Noah instructions for a large wooden ark, with rooms and a covering.",
           "position": "middle-left",
           "margin": "M",
           "delay": 800,
@@ -225,24 +277,32 @@
           "rotation": 0,
           "font": "default",
           "fontSize": 0,
-          "speaker": "noah",
+          "speaker": "narrator",
           "align": "left",
           "width": "1/2",
           "zIndex": 1
         }
       ],
-      "svg": "ch1_noah_listens"
+      "svg": "ch1_noah_listens",
+      "readAloud": true,
+      "cite": "Genesis 6:14–16",
+      "audioSfx": "../shared/audio/daniel/sfx/babylon_crowd.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_01_warning/page_08/background.svg",
+        "middleGround": "assets/svg/act_01_warning/page_08/middleGround.svg",
+        "foreground": "assets/svg/act_01_warning/page_08/foreground.svg"
+      }
     },
     {
       "id": "warning_8",
       "choices": [
         {
-          "label": "Trust the voice — pick up the axe",
-          "note": "\"Noah did everything just as God commanded him.\" — Gen 6:22"
+          "label": "Listen to God’s instructions",
+          "note": "Genesis says Noah obeyed God’s instructions."
         },
         {
-          "label": "Ask for a sign first...",
-          "note": "Noah waits. The silence is the sign. He picks up the axe anyway."
+          "label": "Wonder about the task",
+          "note": "The Bible does not describe Noah asking for a sign or his neighbours mocking him."
         }
       ],
       "items": [
@@ -250,7 +310,7 @@
           "id": "warning_8_text",
           "type": "text",
           "sfx": false,
-          "text": "No flood had ever come. No one would believe him. He had every reason to walk away.",
+          "text": "The Bible does not tell us what the neighbours thought or how long the construction took. It tells us that Noah obeyed God.",
           "position": "center",
           "margin": "M",
           "delay": 800,
@@ -269,7 +329,15 @@
           "zIndex": 1
         }
       ],
-      "svg": "ch1_noah_listens"
+      "svg": "ch1_noah_listens",
+      "readAloud": true,
+      "cite": "Genesis 6:22",
+      "audioSfx": "../shared/audio/daniel/sfx/babylon_crowd.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_01_warning/page_09/background.svg",
+        "middleGround": "assets/svg/act_01_warning/page_09/middleGround.svg",
+        "foreground": "assets/svg/act_01_warning/page_09/foreground.svg"
+      }
     },
     {
       "id": "warning_9",
@@ -278,7 +346,7 @@
           "id": "warning_9_text",
           "type": "text",
           "sfx": false,
-          "text": "So Noah picked up his axe, and began.",
+          "text": "Noah followed the instructions God had given him.",
           "position": "center",
           "margin": "M",
           "delay": 800,
@@ -297,7 +365,15 @@
           "zIndex": 1
         }
       ],
-      "svg": "ch1_noah_axe"
+      "svg": "ch1_noah_axe",
+      "readAloud": true,
+      "cite": "Genesis 6:22",
+      "audioSfx": "../shared/audio/daniel/sfx/babylon_crowd.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_01_warning/page_10/background.svg",
+        "middleGround": "assets/svg/act_01_warning/page_10/middleGround.svg",
+        "foreground": "assets/svg/act_01_warning/page_10/foreground.svg"
+      }
     }
   ],
   "assetFolder": "act_01_warning",
@@ -325,5 +401,41 @@
     "assets/materials/water_fast-churn.svg",
     "assets/materials/water_still-eddies.svg",
     "assets/materials/leaves-canopy.svg"
-  ]
+  ],
+  "completionGame": {
+    "version": 1,
+    "mode": "stack",
+    "chapterTitle": "Ch.1 · The Warning",
+    "plannedMechanic": "stack",
+    "theme": {
+      "title": "Ch.1 · The Warning",
+      "object": "Timber"
+    },
+    "scenes": [
+      {
+        "art": [
+          "assets/svg/act_01_warning/page_01/background.svg",
+          "assets/svg/act_01_warning/page_01/middleGround.svg",
+          "assets/svg/act_01_warning/page_01/foreground.svg"
+        ],
+        "caption": "Long ago, the earth was full of people — but their hearts had gone wrong."
+      },
+      {
+        "art": [
+          "assets/svg/act_01_warning/page_05/background.svg",
+          "assets/svg/act_01_warning/page_05/middleGround.svg",
+          "assets/svg/act_01_warning/page_05/foreground.svg"
+        ],
+        "caption": "Righteous. Blameless. A man who actually listened."
+      },
+      {
+        "art": [
+          "assets/svg/act_01_warning/page_10/background.svg",
+          "assets/svg/act_01_warning/page_10/middleGround.svg",
+          "assets/svg/act_01_warning/page_10/foreground.svg"
+        ],
+        "caption": "Noah followed the instructions God had given him."
+      }
+    ]
+  }
 }

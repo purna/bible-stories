@@ -3,7 +3,7 @@
  const selector='#abrahamGame:not([hidden]),#jonahGame:not([hidden]),.creation-overlay,.gathering-overlay,.hearing-overlay:not([aria-hidden="true"]),#gamePanel.open,#visionOverlay.show,#actGame:not([hidden])';
  function sync(){
   const hud=document.querySelector('#hud');if(hud&&hud.parentElement!==document.body)document.body.appendChild(hud);
-  const games=[...document.querySelectorAll(selector)];const active=String(games.length>0);
+  const games=[...document.querySelectorAll(selector)];const active=String(games.length>0||Boolean(document.querySelector('.story-challenge[open]')));
   if(document.body.dataset.chapterGameActive!==active)document.body.dataset.chapterGameActive=active;
   if(hud){const height=`${Math.ceil(hud.getBoundingClientRect().height)}px`;if(document.documentElement.style.getPropertyValue('--story-hud-height')!==height)document.documentElement.style.setProperty('--story-hud-height',height);}
   for(const game of games){
@@ -43,7 +43,7 @@
   }
  }
  let scheduled=false;const schedule=()=>{if(scheduled)return;scheduled=true;requestAnimationFrame(()=>{scheduled=false;sync();});};
- new MutationObserver(schedule).observe(document.body,{subtree:true,childList:true,attributes:true,attributeFilter:['class','hidden','aria-hidden']});
+ new MutationObserver(schedule).observe(document.body,{subtree:true,childList:true,attributes:true,attributeFilter:['class','hidden','aria-hidden','open']});
  document.addEventListener('change',event=>{
   if(event.target.id!=='chapterSelect')return;
   window.dispatchEvent(new CustomEvent('story:chapterchanging'));

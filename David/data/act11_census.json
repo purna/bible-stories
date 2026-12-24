@@ -7,13 +7,13 @@
   "lines": [
     {
       "id": "census_0",
-      "cite": "2 Samuel 24:1",
+      "cite": "2 Samuel 24:1–8",
       "items": [
         {
           "id": "census_0_text",
           "type": "text",
           "sfx": false,
-          "text": "Again the anger of the LORD was kindled against Israel, and He stirred up David to say, 'Go, count the people.' Joab the commander went out through all Israel and came back to David.",
+          "text": "David ordered Joab to count Israel’s fighting men. Joab questioned the order but carried it out.",
           "position": "middle-left",
           "margin": "M",
           "delay": 800,
@@ -31,7 +31,14 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "audioSfx": "../shared/audio/david/sfx/army_crowd.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_11_census/page_01/background.svg",
+        "middleGround": "assets/svg/act_11_census/page_01/middleGround.svg",
+        "foreground": "assets/svg/act_11_census/page_01/foreground.svg"
+      }
     },
     {
       "id": "census_1",
@@ -40,7 +47,7 @@
           "id": "census_1_text",
           "type": "text",
           "sfx": false,
-          "text": "The number came in: eight hundred thousand men able to draw the sword in Judah alone. David felt the weight of every name on his own shoulders.",
+          "text": "In the account in Samuel, Joab reported eight hundred thousand fighting men in Israel and five hundred thousand in Judah.",
           "position": "center",
           "margin": "M",
           "delay": 800,
@@ -58,7 +65,15 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "cite": "2 Samuel 24:9",
+      "audioSfx": "../shared/audio/david/sfx/army_crowd.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_11_census/page_02/background.svg",
+        "middleGround": "assets/svg/act_11_census/page_02/middleGround.svg",
+        "foreground": "assets/svg/act_11_census/page_02/foreground.svg"
+      }
     },
     {
       "id": "census_2",
@@ -68,7 +83,7 @@
           "id": "census_2_text",
           "type": "text",
           "sfx": false,
-          "text": "I have sinned greatly, for I have walked in folly. Now, I pray Thee, take away the iniquity of Thy servant, for I have done very foolishly.",
+          "text": "I have done wrong. Lord, please forgive my foolish choice.",
           "position": "middle-left",
           "margin": "M",
           "delay": 800,
@@ -86,7 +101,14 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "audioSfx": "../shared/audio/david/sfx/army_crowd.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_11_census/page_03/background.svg",
+        "middleGround": "assets/svg/act_11_census/page_03/middleGround.svg",
+        "foreground": "assets/svg/act_11_census/page_03/foreground.svg"
+      }
     },
     {
       "id": "census_3",
@@ -95,7 +117,7 @@
           "id": "census_3_text",
           "type": "text",
           "sfx": false,
-          "text": "The king's own hand had numbered the people. The king's own hand must now choose the punishment, and the king's own hand must build the altar.",
+          "text": "The prophet Gad gave David three possible punishments. David chose to trust himself to God’s mercy.",
           "position": "center",
           "margin": "M",
           "delay": 800,
@@ -108,7 +130,7 @@
           "rotation": 0,
           "font": "default",
           "fontSize": 0,
-          "speaker": "god",
+          "speaker": "narrator",
           "align": "center",
           "width": "1/2",
           "zIndex": 1
@@ -135,17 +157,25 @@
           "width": "1/2",
           "zIndex": 2
         }
-      ]
+      ],
+      "readAloud": true,
+      "cite": "2 Samuel 24:11–14",
+      "audioSfx": "../shared/audio/david/sfx/army_crowd.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_11_census/page_04/background.svg",
+        "middleGround": "assets/svg/act_11_census/page_04/middleGround.svg",
+        "foreground": "assets/svg/act_11_census/page_04/foreground.svg"
+      }
     },
     {
       "id": "census_4",
-      "cite": "2 Samuel 24:16",
+      "cite": "2 Samuel 24:15–16",
       "items": [
         {
           "id": "census_4_text",
           "type": "text",
           "sfx": false,
-          "text": "David chose the plague. Seventy days of death fell on the land, and the angel of the LORD reached out his hand to destroy Jerusalem.",
+          "text": "A plague came upon the land. When the angel reached Jerusalem, God commanded that the destruction stop.",
           "position": "center",
           "margin": "M",
           "delay": 800,
@@ -163,7 +193,14 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "audioSfx": "../shared/audio/david/sfx/army_crowd.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_11_census/page_05/background.svg",
+        "middleGround": "assets/svg/act_11_census/page_05/middleGround.svg",
+        "foreground": "assets/svg/act_11_census/page_05/foreground.svg"
+      }
     },
     {
       "id": "census_5",
@@ -172,7 +209,7 @@
           "id": "census_5_text",
           "type": "text",
           "sfx": false,
-          "text": "I am the one who has sinned. These sheep have done nothing. Let Thine hand fall on me and my father's house, not on the people.",
+          "text": "I am the one who has done wrong. These people are like sheep. Please hold me responsible.",
           "position": "middle-left",
           "margin": "M",
           "delay": 800,
@@ -190,17 +227,25 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "cite": "2 Samuel 24:17",
+      "audioSfx": "../shared/audio/david/sfx/army_crowd.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_11_census/page_06/background.svg",
+        "middleGround": "assets/svg/act_11_census/page_06/middleGround.svg",
+        "foreground": "assets/svg/act_11_census/page_06/foreground.svg"
+      }
     },
     {
       "id": "census_6",
-      "cite": "2 Samuel 24:25",
+      "cite": "2 Samuel 24:18–24",
       "items": [
         {
           "id": "census_6_text",
           "type": "text",
           "sfx": false,
-          "text": "The angel stayed his hand at the threshing floor of Araunah the Jebusite. David bought that ground for sixty shekels of silver and built an altar upon it.",
+          "text": "At Gad’s direction, David bought Araunah’s threshing floor and oxen for fifty shekels of silver. He would not offer God something that had cost him nothing.",
           "position": "center",
           "margin": "M",
           "delay": 800,
@@ -218,7 +263,14 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "audioSfx": "../shared/audio/david/sfx/army_crowd.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_11_census/page_07/background.svg",
+        "middleGround": "assets/svg/act_11_census/page_07/middleGround.svg",
+        "foreground": "assets/svg/act_11_census/page_07/foreground.svg"
+      }
     },
     {
       "id": "census_7",
@@ -227,7 +279,7 @@
           "id": "census_7_text",
           "type": "text",
           "sfx": false,
-          "text": "The king took the plague on his own name and the land was spared. That hill became the place where the temple would one day rise, on the ground a king bought with his own repentance.",
+          "text": "David built an altar and offered sacrifices. The site later became the place where Solomon built the temple.",
           "position": "center",
           "margin": "M",
           "delay": 800,
@@ -240,7 +292,7 @@
           "rotation": 0,
           "font": "default",
           "fontSize": 0,
-          "speaker": "god",
+          "speaker": "narrator",
           "align": "center",
           "width": "1/2",
           "zIndex": 1
@@ -267,7 +319,15 @@
           "width": "1/2",
           "zIndex": 2
         }
-      ]
+      ],
+      "readAloud": true,
+      "cite": "2 Samuel 24:25; 2 Chronicles 3:1",
+      "audioSfx": "../shared/audio/david/sfx/army_crowd.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_11_census/page_08/background.svg",
+        "middleGround": "assets/svg/act_11_census/page_08/middleGround.svg",
+        "foreground": "assets/svg/act_11_census/page_08/foreground.svg"
+      }
     },
     {
       "id": "census_8",
@@ -286,7 +346,7 @@
           "id": "census_8_text",
           "type": "text",
           "sfx": false,
-          "text": "David lay on the ground before the altar, and the plague ceased. The king had learned that a crown cannot count the people without counting the cost.",
+          "text": "God answered David’s prayer for the land, and the plague ended.",
           "position": "center",
           "margin": "M",
           "delay": 800,
@@ -304,7 +364,15 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "cite": "2 Samuel 24:25",
+      "audioSfx": "../shared/audio/david/sfx/army_crowd.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_11_census/page_09/background.svg",
+        "middleGround": "assets/svg/act_11_census/page_09/middleGround.svg",
+        "foreground": "assets/svg/act_11_census/page_09/foreground.svg"
+      }
     }
   ],
   "scene": "census",
@@ -334,5 +402,37 @@
     "assets/materials/stone-flagstone.svg",
     "assets/materials/wood_oak-planks3.svg",
     "assets/materials/fabric_weave-basket.svg"
-  ]
+  ],
+  "completionGame": {
+    "version": 1,
+    "mode": "sequence",
+    "chapterTitle": "Ch.11 · The Census",
+    "plannedMechanic": "code",
+    "scenes": [
+      {
+        "art": [
+          "assets/svg/act_11_census/page_01/background.svg",
+          "assets/svg/act_11_census/page_01/middleGround.svg",
+          "assets/svg/act_11_census/page_01/foreground.svg"
+        ],
+        "caption": "David ordered Joab to count Israel’s fighting men. Joab questioned the order but carried it out."
+      },
+      {
+        "art": [
+          "assets/svg/act_11_census/page_05/background.svg",
+          "assets/svg/act_11_census/page_05/middleGround.svg",
+          "assets/svg/act_11_census/page_05/foreground.svg"
+        ],
+        "caption": "A plague came upon the land. When the angel reached Jerusalem, God commanded that the destruction stop."
+      },
+      {
+        "art": [
+          "assets/svg/act_11_census/page_09/background.svg",
+          "assets/svg/act_11_census/page_09/middleGround.svg",
+          "assets/svg/act_11_census/page_09/foreground.svg"
+        ],
+        "caption": "God answered David’s prayer for the land, and the plague ended."
+      }
+    ]
+  }
 }

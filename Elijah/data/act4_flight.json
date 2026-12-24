@@ -31,7 +31,15 @@
           "zIndex": 1
         }
       ],
-      "svg": "samaria_court"
+      "svg": "samaria_court",
+      "readAloud": true,
+      "cite": "1 Kings 19:2",
+      "audioSfx": "../shared/audio/elijah/sfx/desert_wind.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_04_flight/page_01/background.svg",
+        "middleGround": "assets/svg/act_04_flight/page_01/middleGround.svg",
+        "foreground": "assets/svg/act_04_flight/page_01/foreground.svg"
+      }
     },
     {
       "id": "flight_1",
@@ -40,7 +48,7 @@
           "id": "flight_1_text",
           "type": "text",
           "sfx": false,
-          "text": "By tomorrow, I will make your life like the lives of the prophets you have defeated!",
+          "text": "Jezebel threatened to kill Elijah because of what had happened to the prophets of Baal.",
           "position": "center",
           "margin": "M",
           "delay": 800,
@@ -53,13 +61,21 @@
           "rotation": 0,
           "font": "default",
           "fontSize": 0,
-          "speaker": "jezebel",
+          "speaker": "narrator",
           "align": "center",
           "width": "1/2",
           "zIndex": 1
         }
       ],
-      "svg": "samaria_court"
+      "svg": "samaria_court",
+      "readAloud": true,
+      "cite": "1 Kings 19:1–2",
+      "audioSfx": "../shared/audio/elijah/sfx/desert_wind.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_04_flight/page_02/background.svg",
+        "middleGround": "assets/svg/act_04_flight/page_02/middleGround.svg",
+        "foreground": "assets/svg/act_04_flight/page_02/foreground.svg"
+      }
     },
     {
       "id": "flight_2",
@@ -87,7 +103,15 @@
           "zIndex": 1
         }
       ],
-      "svg": "wilderness_tree"
+      "svg": "wilderness_tree",
+      "readAloud": true,
+      "cite": "1 Kings 19:3",
+      "audioSfx": "../shared/audio/elijah/sfx/desert_wind.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_04_flight/page_03/background.svg",
+        "middleGround": "assets/svg/act_04_flight/page_03/middleGround.svg",
+        "foreground": "assets/svg/act_04_flight/page_03/foreground.svg"
+      }
     },
     {
       "id": "flight_3",
@@ -96,35 +120,7 @@
           "id": "flight_3_text",
           "type": "text",
           "sfx": false,
-          "text": "I have had enough, LORD. Take my life. I am no better than my ancestors.",
-          "position": "center",
-          "margin": "M",
-          "delay": 800,
-          "visibleDuration": 0,
-          "entryFx": "fade",
-          "exitFx": "fade",
-          "style": "comic",
-          "bold": false,
-          "italic": false,
-          "rotation": 0,
-          "font": "default",
-          "fontSize": 0,
-          "speaker": "elijah",
-          "align": "center",
-          "width": "1/2",
-          "zIndex": 1
-        }
-      ],
-      "svg": "wilderness_tree"
-    },
-    {
-      "id": "flight_4",
-      "items": [
-        {
-          "id": "flight_4_text",
-          "type": "text",
-          "sfx": false,
-          "text": "Exhausted, Elijah lay down beneath a broom bush and fell asleep. An angel touched him and told him to eat.",
+          "text": "Elijah felt overwhelmed and prayed in his distress beneath a bush.",
           "position": "center",
           "margin": "M",
           "delay": 800,
@@ -143,7 +139,51 @@
           "zIndex": 1
         }
       ],
-      "svg": "wilderness_tree"
+      "svg": "wilderness_tree",
+      "readAloud": true,
+      "cite": "1 Kings 19:4",
+      "audioSfx": "../shared/audio/elijah/sfx/desert_wind.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_04_flight/page_04/background.svg",
+        "middleGround": "assets/svg/act_04_flight/page_04/middleGround.svg",
+        "foreground": "assets/svg/act_04_flight/page_04/foreground.svg"
+      }
+    },
+    {
+      "id": "flight_4",
+      "items": [
+        {
+          "id": "flight_4_text",
+          "type": "text",
+          "sfx": false,
+          "text": "An angel woke Elijah and gave him bread and water. He ate, drank and rested again.",
+          "position": "center",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "fade",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "narrator",
+          "align": "center",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ],
+      "svg": "wilderness_tree",
+      "readAloud": true,
+      "cite": "1 Kings 19:5–6",
+      "audioSfx": "../shared/audio/elijah/sfx/desert_wind.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_04_flight/page_05/background.svg",
+        "middleGround": "assets/svg/act_04_flight/page_05/middleGround.svg",
+        "foreground": "assets/svg/act_04_flight/page_05/foreground.svg"
+      }
     },
     {
       "id": "flight_5",
@@ -171,7 +211,15 @@
           "zIndex": 1
         }
       ],
-      "svg": "wilderness_tree"
+      "svg": "wilderness_tree",
+      "readAloud": true,
+      "cite": "1 Kings 19:7",
+      "audioSfx": "../shared/audio/elijah/sfx/desert_wind.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_04_flight/page_06/background.svg",
+        "middleGround": "assets/svg/act_04_flight/page_06/middleGround.svg",
+        "foreground": "assets/svg/act_04_flight/page_06/foreground.svg"
+      }
     },
     {
       "id": "flight_6",
@@ -199,7 +247,15 @@
           "zIndex": 1
         }
       ],
-      "svg": "horeb_cave"
+      "svg": "horeb_cave",
+      "readAloud": true,
+      "cite": "1 Kings 19:8",
+      "audioSfx": "../shared/audio/elijah/sfx/desert_wind.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_04_flight/page_07/background.svg",
+        "middleGround": "assets/svg/act_04_flight/page_07/middleGround.svg",
+        "foreground": "assets/svg/act_04_flight/page_07/foreground.svg"
+      }
     }
   ],
   "assetFolder": "act_04_flight",
@@ -225,5 +281,37 @@
   "materials": [
     "assets/materials/stone-flagstone.svg",
     "assets/materials/water_fast-churn.svg"
-  ]
+  ],
+  "completionGame": {
+    "version": 1,
+    "mode": "route",
+    "chapterTitle": "The Flight to Horeb",
+    "plannedMechanic": "route",
+    "scenes": [
+      {
+        "art": [
+          "assets/svg/act_04_flight/page_01/background.svg",
+          "assets/svg/act_04_flight/page_01/middleGround.svg",
+          "assets/svg/act_04_flight/page_01/foreground.svg"
+        ],
+        "caption": "When Jezebel heard what had happened on Mount Carmel, she sent Elijah a deadly threat."
+      },
+      {
+        "art": [
+          "assets/svg/act_04_flight/page_04/background.svg",
+          "assets/svg/act_04_flight/page_04/middleGround.svg",
+          "assets/svg/act_04_flight/page_04/foreground.svg"
+        ],
+        "caption": "Elijah felt overwhelmed and prayed in his distress beneath a bush."
+      },
+      {
+        "art": [
+          "assets/svg/act_04_flight/page_07/background.svg",
+          "assets/svg/act_04_flight/page_07/middleGround.svg",
+          "assets/svg/act_04_flight/page_07/foreground.svg"
+        ],
+        "caption": "The angel came again with food and water. Strengthened by it, Elijah travelled forty days and forty nights to Horeb, the mountain of God."
+      }
+    ]
+  }
 }

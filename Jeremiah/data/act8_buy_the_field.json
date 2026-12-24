@@ -7,13 +7,13 @@
   "lines": [
     {
       "id": "buy_the_field_0",
-      "cite": "Jeremiah 1–52; Lamentations",
+      "cite": "Jeremiah 32:1–5",
       "items": [
         {
           "id": "buy_the_field_0_text",
           "type": "text",
           "sfx": false,
-          "text": "Complete a land purchase while siege closes in.",
+          "text": "Babylon's forces besieged Jerusalem. Jeremiah was held in the court of the guard because of his predictions.",
           "position": "middle-left",
           "margin": "M",
           "delay": 800,
@@ -31,7 +31,14 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_08_buy_the_field/page_01/background.svg",
+        "middleGround": "assets/svg/act_08_buy_the_field/page_01/middleGround.svg",
+        "foreground": "assets/svg/act_08_buy_the_field/page_01/foreground.svg"
+      },
+      "audioSfx": "../shared/audio/daniel/sfx/babylon_crowd.mp3",
+      "readAloud": true
     },
     {
       "id": "buy_the_field_1",
@@ -40,8 +47,8 @@
           "id": "buy_the_field_1_text",
           "type": "text",
           "sfx": false,
-          "text": "Can truth be spoken and hope planted while a city collapses? — Buy the Field is the next step in that question.",
-          "position": "center",
+          "text": "Jeremiah's cousin Hanamel asked him to buy a family field. Jeremiah paid the silver for the land.",
+          "position": "middle-left",
           "margin": "M",
           "delay": 800,
           "visibleDuration": 0,
@@ -54,11 +61,19 @@
           "font": "default",
           "fontSize": 0,
           "speaker": "narrator",
-          "align": "center",
+          "align": "left",
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_08_buy_the_field/page_02/background.svg",
+        "middleGround": "assets/svg/act_08_buy_the_field/page_02/middleGround.svg",
+        "foreground": "assets/svg/act_08_buy_the_field/page_02/foreground.svg"
+      },
+      "cite": "Jeremiah 32:6–9",
+      "audioSfx": "../shared/audio/daniel/sfx/babylon_crowd.mp3",
+      "readAloud": true
     },
     {
       "id": "buy_the_field_2",
@@ -67,67 +82,8 @@
           "id": "buy_the_field_2_text",
           "type": "text",
           "sfx": false,
-          "text": "The story does not turn on a hero's strength. It turns on the choice made in the ordinary moment.",
-          "position": "center",
-          "margin": "M",
-          "delay": 800,
-          "visibleDuration": 0,
-          "entryFx": "bounce",
-          "exitFx": "fade",
-          "style": "comic",
-          "bold": false,
-          "italic": false,
-          "rotation": 0,
-          "font": "default",
-          "fontSize": 0,
-          "speaker": "god",
-          "align": "center",
-          "width": "1/2",
-          "zIndex": 1
-        },
-        {
-          "id": "buy_the_field_2_sfx",
-          "type": "sfx",
-          "sfx": true,
-          "text": "THE WORD STANDS",
-          "position": "top-middle",
-          "margin": "M",
-          "delay": 800,
-          "visibleDuration": 0,
-          "entryFx": "bounce",
-          "exitFx": "fade",
-          "style": "sfx-impact",
-          "bold": false,
-          "italic": false,
-          "rotation": 0,
-          "font": "default",
-          "fontSize": 0,
-          "speaker": "god",
-          "align": "center",
-          "width": "1/2",
-          "zIndex": 2
-        }
-      ]
-    },
-    {
-      "id": "buy_the_field_3",
-      "choices": [
-        {
-          "label": "Walk on with the lesson",
-          "note": "The story keeps its shape and the player carries the reflection forward."
-        },
-        {
-          "label": "Rest here a moment",
-          "note": "A pause does not change the outcome. It only lets the player breathe."
-        }
-      ],
-      "items": [
-        {
-          "id": "buy_the_field_3_text",
-          "type": "text",
-          "sfx": false,
-          "text": "The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite.",
-          "position": "center",
+          "text": "Jeremiah gave Baruch the written deeds and told him to store them in a clay jar, so they would last a long time.",
+          "position": "middle-left",
           "margin": "M",
           "delay": 800,
           "visibleDuration": 0,
@@ -140,11 +96,54 @@
           "font": "default",
           "fontSize": 0,
           "speaker": "narrator",
-          "align": "center",
+          "align": "left",
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_08_buy_the_field/page_03/background.svg",
+        "middleGround": "assets/svg/act_08_buy_the_field/page_03/middleGround.svg",
+        "foreground": "assets/svg/act_08_buy_the_field/page_03/foreground.svg"
+      },
+      "cite": "Jeremiah 32:10–15",
+      "audioSfx": "../shared/audio/daniel/sfx/babylon_crowd.mp3",
+      "readAloud": true
+    },
+    {
+      "id": "buy_the_field_3",
+      "items": [
+        {
+          "id": "buy_the_field_3_text",
+          "type": "text",
+          "sfx": false,
+          "text": "Buying land during a siege was a sign of hope. God promised that people would again buy fields and houses in the land.",
+          "position": "middle-left",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "fade",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "narrator",
+          "align": "left",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_08_buy_the_field/page_04/background.svg",
+        "middleGround": "assets/svg/act_08_buy_the_field/page_04/middleGround.svg",
+        "foreground": "assets/svg/act_08_buy_the_field/page_04/foreground.svg"
+      },
+      "cite": "Jeremiah 32:16–27,42–44",
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "readAloud": true
     }
   ],
   "scene": "buy_the_field",
@@ -174,5 +173,37 @@
     "assets/materials/wall_brick-herringbone.svg",
     "assets/materials/stone-flagstone.svg",
     "assets/materials/water_still-eddies.svg"
-  ]
+  ],
+  "completionGame": {
+    "version": 1,
+    "mode": "search",
+    "chapterTitle": "Ch.8 · Buy the Field",
+    "plannedMechanic": "search",
+    "scenes": [
+      {
+        "art": [
+          "assets/svg/act_08_buy_the_field/page_01/background.svg",
+          "assets/svg/act_08_buy_the_field/page_01/middleGround.svg",
+          "assets/svg/act_08_buy_the_field/page_01/foreground.svg"
+        ],
+        "caption": "Babylon's forces besieged Jerusalem. Jeremiah was held in the court of the guard because of his predictions."
+      },
+      {
+        "art": [
+          "assets/svg/act_08_buy_the_field/page_02/background.svg",
+          "assets/svg/act_08_buy_the_field/page_02/middleGround.svg",
+          "assets/svg/act_08_buy_the_field/page_02/foreground.svg"
+        ],
+        "caption": "Jeremiah's cousin Hanamel asked him to buy a family field. Jeremiah paid the silver for the land."
+      },
+      {
+        "art": [
+          "assets/svg/act_08_buy_the_field/page_04/background.svg",
+          "assets/svg/act_08_buy_the_field/page_04/middleGround.svg",
+          "assets/svg/act_08_buy_the_field/page_04/foreground.svg"
+        ],
+        "caption": "Buying land during a siege was a sign of hope. God promised that people would again buy fields and houses in the land."
+      }
+    ]
+  }
 }

@@ -17,7 +17,10 @@
       "title": "The Garden",
       "status": "not-connected",
       "kind": null,
-      "source": "Adam/data/act2_garden.json"
+      "source": "Adam/data/act2_garden.json",
+      "runtimeStatus": "shared-adaptation",
+      "runtimeMode": "craft",
+      "runtimeSource": "Adam/data/act2_garden.json"
     },
     {
       "chapter": 3,
@@ -25,7 +28,10 @@
       "title": "Helper Suitable",
       "status": "not-connected",
       "kind": null,
-      "source": "Adam/data/act3_helper.json"
+      "source": "Adam/data/act3_helper.json",
+      "runtimeStatus": "shared-adaptation",
+      "runtimeMode": "sequence",
+      "runtimeSource": "Adam/data/act3_helper.json"
     },
     {
       "chapter": 4,
@@ -33,7 +39,10 @@
       "title": "The Temptation",
       "status": "not-connected",
       "kind": null,
-      "source": "Adam/data/act4_temptation.json"
+      "source": "Adam/data/act4_temptation.json",
+      "runtimeStatus": "shared-adaptation",
+      "runtimeMode": "route",
+      "runtimeSource": "Adam/data/act4_temptation.json"
     },
     {
       "chapter": 5,
@@ -41,15 +50,21 @@
       "title": "Exile",
       "status": "not-connected",
       "kind": null,
-      "source": "Adam/data/act5_exile.json"
+      "source": "Adam/data/act5_exile.json",
+      "runtimeStatus": "shared-adaptation",
+      "runtimeMode": "crossing",
+      "runtimeSource": "Adam/data/act5_exile.json"
     },
     {
       "chapter": 6,
       "id": "west",
-      "title": "West of the Divide",
+      "title": "Life East of Eden",
       "status": "not-connected",
       "kind": null,
-      "source": "Adam/data/act6_west.json"
+      "source": "Adam/data/act6_west.json",
+      "runtimeStatus": "shared-adaptation",
+      "runtimeMode": "stack",
+      "runtimeSource": "Adam/data/act6_west.json"
     }
   ],
   "snapshotSources": [

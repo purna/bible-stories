@@ -57,7 +57,15 @@
           "zIndex": 2
         }
       ],
-      "svg": "serpent_tree"
+      "svg": "serpent_tree",
+      "cite": "Genesis 3:1",
+      "readAloud": true,
+      "audioSfx": "../shared/audio/adam/sfx/fall_crack.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_04_temptation/page_01/background.svg",
+        "middleGround": "assets/svg/act_04_temptation/page_01/middleGround.svg",
+        "foreground": "assets/svg/act_04_temptation/page_01/foreground.svg"
+      }
     },
     {
       "id": "temptation_1",
@@ -66,7 +74,7 @@
           "id": "temptation_1_text",
           "type": "text",
           "sfx": false,
-          "text": "We may eat fruit from the trees in the garden. But as for the fruit of the tree that is in the middle of the garden...",
+          "text": "We may eat fruit from the trees, except the tree in the middle of the garden. God warned us not to eat from it.",
           "position": "middle-right",
           "margin": "M",
           "delay": 800,
@@ -84,7 +92,15 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "cite": "Genesis 3:2–3",
+      "readAloud": true,
+      "audioSfx": "../shared/audio/adam/sfx/fall_crack.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_04_temptation/page_02/background.svg",
+        "middleGround": "assets/svg/act_04_temptation/page_02/middleGround.svg",
+        "foreground": "assets/svg/act_04_temptation/page_02/foreground.svg"
+      }
     },
     {
       "id": "temptation_2",
@@ -112,7 +128,15 @@
           "zIndex": 1
         }
       ],
-      "svg": "serpent_deceive"
+      "svg": "serpent_deceive",
+      "cite": "Genesis 3:4–5",
+      "readAloud": true,
+      "audioSfx": "../shared/audio/adam/sfx/fall_crack.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_04_temptation/page_03/background.svg",
+        "middleGround": "assets/svg/act_04_temptation/page_03/middleGround.svg",
+        "foreground": "assets/svg/act_04_temptation/page_03/foreground.svg"
+      }
     },
     {
       "id": "temptation_3",
@@ -121,7 +145,7 @@
           "id": "temptation_3_text",
           "type": "text",
           "sfx": false,
-          "text": "Are you sure? He said we would die if we eat. But you say we will be like God...",
+          "text": "The serpent’s words challenged the warning God had given. The woman considered what she had heard.",
           "position": "middle-right",
           "margin": "M",
           "delay": 800,
@@ -134,12 +158,20 @@
           "rotation": 0,
           "font": "default",
           "fontSize": 0,
-          "speaker": "eve",
+          "speaker": "narrator",
           "align": "right",
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "cite": "Genesis 3:2–5",
+      "readAloud": true,
+      "audioSfx": "../shared/audio/adam/sfx/fall_crack.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_04_temptation/page_04/background.svg",
+        "middleGround": "assets/svg/act_04_temptation/page_04/middleGround.svg",
+        "foreground": "assets/svg/act_04_temptation/page_04/foreground.svg"
+      }
     },
     {
       "id": "temptation_4",
@@ -148,7 +180,7 @@
           "id": "temptation_4_text",
           "type": "text",
           "sfx": false,
-          "text": "The fruit was good for food and pleasing to the eye. It promised wisdom — the one thing God had withheld.",
+          "text": "The woman saw that the fruit looked good to eat and desired the wisdom it seemed to offer.",
           "position": "center",
           "margin": "M",
           "delay": 800,
@@ -167,18 +199,26 @@
           "zIndex": 1
         }
       ],
-      "svg": "forbidden_fruit"
+      "svg": "forbidden_fruit",
+      "cite": "Genesis 3:6",
+      "readAloud": true,
+      "audioSfx": "../shared/audio/adam/sfx/fall_crack.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_04_temptation/page_05/background.svg",
+        "middleGround": "assets/svg/act_04_temptation/page_05/middleGround.svg",
+        "foreground": "assets/svg/act_04_temptation/page_05/foreground.svg"
+      }
     },
     {
       "id": "temptation_5",
       "choices": [
         {
-          "label": "Resist the serpent",
-          "note": "The moment passes. Temptation without action is just a whisper."
+          "label": "Think about saying no",
+          "note": "This is a reflection choice. Genesis records that Eve ate the fruit and shared it with Adam."
         },
         {
-          "label": "Taste the fruit",
-          "note": "The first bite changes everything. Knowledge comes at the price of innocence."
+          "label": "Remember the choice in Genesis",
+          "note": "Adam and Eve both ate the forbidden fruit."
         }
       ],
       "items": [
@@ -205,7 +245,15 @@
           "zIndex": 1
         }
       ],
-      "svg": "forbidden_taken"
+      "svg": "forbidden_taken",
+      "cite": "Genesis 3:6",
+      "readAloud": true,
+      "audioSfx": "../shared/audio/adam/sfx/fall_crack.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_04_temptation/page_06/background.svg",
+        "middleGround": "assets/svg/act_04_temptation/page_06/middleGround.svg",
+        "foreground": "assets/svg/act_04_temptation/page_06/foreground.svg"
+      }
     },
     {
       "id": "temptation_6",
@@ -233,7 +281,15 @@
           "zIndex": 1
         }
       ],
-      "svg": "serpent_taken"
+      "svg": "serpent_taken",
+      "cite": "Genesis 3:6",
+      "readAloud": true,
+      "audioSfx": "../shared/audio/adam/sfx/fall_crack.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_04_temptation/page_07/background.svg",
+        "middleGround": "assets/svg/act_04_temptation/page_07/middleGround.svg",
+        "foreground": "assets/svg/act_04_temptation/page_07/foreground.svg"
+      }
     },
     {
       "id": "temptation_7",
@@ -242,7 +298,7 @@
           "id": "temptation_7_text",
           "type": "text",
           "sfx": false,
-          "text": "The moment the fruit touched their lips, something tore. Shame flooded in. Their eyes were opened.",
+          "text": "Their eyes were opened. They realised they were naked and made coverings from fig leaves.",
           "position": "center",
           "margin": "M",
           "delay": 800,
@@ -284,7 +340,15 @@
         }
       ],
       "svg": "the_fall",
-      "sfx": "../shared/audio/adam/sfx/fall_crack.mp3"
+      "sfx": "../shared/audio/adam/sfx/fall_crack.mp3",
+      "cite": "Genesis 3:7",
+      "readAloud": true,
+      "audioSfx": "../shared/audio/adam/sfx/fall_crack.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_04_temptation/page_08/background.svg",
+        "middleGround": "assets/svg/act_04_temptation/page_08/middleGround.svg",
+        "foreground": "assets/svg/act_04_temptation/page_08/foreground.svg"
+      }
     },
     {
       "id": "temptation_8",
@@ -293,7 +357,7 @@
           "id": "temptation_8_text",
           "type": "text",
           "sfx": false,
-          "text": "They heard God approaching. And they hid — from each other, and from Him.",
+          "text": "Adam and Eve heard God walking in the garden and hid among the trees.",
           "position": "center",
           "margin": "M",
           "delay": 800,
@@ -312,7 +376,15 @@
           "zIndex": 1
         }
       ],
-      "svg": "the_hiding"
+      "svg": "the_hiding",
+      "cite": "Genesis 3:8",
+      "readAloud": true,
+      "audioSfx": "../shared/audio/adam/sfx/fall_crack.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_04_temptation/page_09/background.svg",
+        "middleGround": "assets/svg/act_04_temptation/page_09/middleGround.svg",
+        "foreground": "assets/svg/act_04_temptation/page_09/foreground.svg"
+      }
     }
   ],
   "assetFolder": "act_04_temptation",
@@ -340,5 +412,37 @@
     "assets/materials/water_still-eddies.svg",
     "assets/materials/stone-flagstone.svg",
     "assets/materials/wood_oak-planks3.svg"
-  ]
+  ],
+  "completionGame": {
+    "version": 1,
+    "mode": "route",
+    "chapterTitle": "The Temptation",
+    "plannedMechanic": "route",
+    "scenes": [
+      {
+        "art": [
+          "assets/svg/act_04_temptation/page_01/background.svg",
+          "assets/svg/act_04_temptation/page_01/middleGround.svg",
+          "assets/svg/act_04_temptation/page_01/foreground.svg"
+        ],
+        "caption": "Did God really say, 'You must not eat from any tree in the garden'?"
+      },
+      {
+        "art": [
+          "assets/svg/act_04_temptation/page_05/background.svg",
+          "assets/svg/act_04_temptation/page_05/middleGround.svg",
+          "assets/svg/act_04_temptation/page_05/foreground.svg"
+        ],
+        "caption": "The woman saw that the fruit looked good to eat and desired the wisdom it seemed to offer."
+      },
+      {
+        "art": [
+          "assets/svg/act_04_temptation/page_09/background.svg",
+          "assets/svg/act_04_temptation/page_09/middleGround.svg",
+          "assets/svg/act_04_temptation/page_09/foreground.svg"
+        ],
+        "caption": "Adam and Eve heard God walking in the garden and hid among the trees."
+      }
+    ]
+  }
 }

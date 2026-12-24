@@ -7,13 +7,13 @@
   "lines": [
     {
       "id": "the_child_0",
-      "cite": "1 Kings 19; 2 Kings 2–13",
+      "cite": "2 Kings 4:18–20",
       "items": [
         {
           "id": "the_child_0_text",
           "type": "text",
           "sfx": false,
-          "text": "Climb to the room and persist in care.",
+          "text": "When the child was older, he went out to his father in the fields. He became very ill and died in his mother's arms.",
           "position": "middle-left",
           "margin": "M",
           "delay": 800,
@@ -31,7 +31,14 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_05_the_child/page_01/background.svg",
+        "middleGround": "assets/svg/act_05_the_child/page_01/middleGround.svg",
+        "foreground": "assets/svg/act_05_the_child/page_01/foreground.svg"
+      },
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "readAloud": true
     },
     {
       "id": "the_child_1",
@@ -40,8 +47,8 @@
           "id": "the_child_1_text",
           "type": "text",
           "sfx": false,
-          "text": "How can everyday acts of mercy reveal faithful power? — The Child is the next step in that question.",
-          "position": "center",
+          "text": "She laid her son on Elisha's bed and travelled to Mount Carmel to find him. She told him of her distress.",
+          "position": "middle-left",
           "margin": "M",
           "delay": 800,
           "visibleDuration": 0,
@@ -54,11 +61,19 @@
           "font": "default",
           "fontSize": 0,
           "speaker": "narrator",
-          "align": "center",
+          "align": "left",
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_05_the_child/page_02/background.svg",
+        "middleGround": "assets/svg/act_05_the_child/page_02/middleGround.svg",
+        "foreground": "assets/svg/act_05_the_child/page_02/foreground.svg"
+      },
+      "cite": "2 Kings 4:21–28",
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "readAloud": true
     },
     {
       "id": "the_child_2",
@@ -67,67 +82,8 @@
           "id": "the_child_2_text",
           "type": "text",
           "sfx": false,
-          "text": "The story does not turn on a hero's strength. It turns on the choice made in the ordinary moment.",
-          "position": "center",
-          "margin": "M",
-          "delay": 800,
-          "visibleDuration": 0,
-          "entryFx": "bounce",
-          "exitFx": "fade",
-          "style": "comic",
-          "bold": false,
-          "italic": false,
-          "rotation": 0,
-          "font": "default",
-          "fontSize": 0,
-          "speaker": "god",
-          "align": "center",
-          "width": "1/2",
-          "zIndex": 1
-        },
-        {
-          "id": "the_child_2_sfx",
-          "type": "sfx",
-          "sfx": true,
-          "text": "THE WORD STANDS",
-          "position": "top-middle",
-          "margin": "M",
-          "delay": 800,
-          "visibleDuration": 0,
-          "entryFx": "bounce",
-          "exitFx": "fade",
-          "style": "sfx-impact",
-          "bold": false,
-          "italic": false,
-          "rotation": 0,
-          "font": "default",
-          "fontSize": 0,
-          "speaker": "god",
-          "align": "center",
-          "width": "1/2",
-          "zIndex": 2
-        }
-      ]
-    },
-    {
-      "id": "the_child_3",
-      "choices": [
-        {
-          "label": "Walk on with the lesson",
-          "note": "The story keeps its shape and the player carries the reflection forward."
-        },
-        {
-          "label": "Rest here a moment",
-          "note": "A pause does not change the outcome. It only lets the player breathe."
-        }
-      ],
-      "items": [
-        {
-          "id": "the_child_3_text",
-          "type": "text",
-          "sfx": false,
-          "text": "The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite.",
-          "position": "center",
+          "text": "Elisha came to the house and prayed to God. The boy's life was restored.",
+          "position": "middle-left",
           "margin": "M",
           "delay": 800,
           "visibleDuration": 0,
@@ -140,11 +96,54 @@
           "font": "default",
           "fontSize": 0,
           "speaker": "narrator",
-          "align": "center",
+          "align": "left",
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_05_the_child/page_03/background.svg",
+        "middleGround": "assets/svg/act_05_the_child/page_03/middleGround.svg",
+        "foreground": "assets/svg/act_05_the_child/page_03/foreground.svg"
+      },
+      "cite": "2 Kings 4:29–35",
+      "audioSfx": "../shared/audio/daniel/sfx/babylon_crowd.mp3",
+      "readAloud": true
+    },
+    {
+      "id": "the_child_3",
+      "items": [
+        {
+          "id": "the_child_3_text",
+          "type": "text",
+          "sfx": false,
+          "text": "Elisha called the mother. She bowed down in gratitude and took her living son home.",
+          "position": "middle-left",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "fade",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "narrator",
+          "align": "left",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_05_the_child/page_04/background.svg",
+        "middleGround": "assets/svg/act_05_the_child/page_04/middleGround.svg",
+        "foreground": "assets/svg/act_05_the_child/page_04/foreground.svg"
+      },
+      "cite": "2 Kings 4:36–37",
+      "audioSfx": "../shared/audio/daniel/sfx/babylon_crowd.mp3",
+      "readAloud": true
     }
   ],
   "scene": "the_child",
@@ -177,5 +176,37 @@
     "assets/materials/stone-flagstone.svg",
     "assets/materials/fabric_weave-basket.svg",
     "assets/materials/leaves-canopy.svg"
-  ]
+  ],
+  "completionGame": {
+    "version": 1,
+    "mode": "sequence",
+    "chapterTitle": "Ch.5 · The Child",
+    "plannedMechanic": "sequence",
+    "scenes": [
+      {
+        "art": [
+          "assets/svg/act_05_the_child/page_01/background.svg",
+          "assets/svg/act_05_the_child/page_01/middleGround.svg",
+          "assets/svg/act_05_the_child/page_01/foreground.svg"
+        ],
+        "caption": "When the child was older, he went out to his father in the fields. He became very ill and died in his mother's arms."
+      },
+      {
+        "art": [
+          "assets/svg/act_05_the_child/page_02/background.svg",
+          "assets/svg/act_05_the_child/page_02/middleGround.svg",
+          "assets/svg/act_05_the_child/page_02/foreground.svg"
+        ],
+        "caption": "She laid her son on Elisha's bed and travelled to Mount Carmel to find him. She told him of her distress."
+      },
+      {
+        "art": [
+          "assets/svg/act_05_the_child/page_04/background.svg",
+          "assets/svg/act_05_the_child/page_04/middleGround.svg",
+          "assets/svg/act_05_the_child/page_04/foreground.svg"
+        ],
+        "caption": "Elisha called the mother. She bowed down in gratitude and took her living son home."
+      }
+    ]
+  }
 }

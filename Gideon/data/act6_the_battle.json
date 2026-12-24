@@ -31,7 +31,14 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_06_the_battle/page_01/background.svg",
+        "middleGround": "assets/svg/act_06_the_battle/page_01/middleGround.svg",
+        "foreground": "assets/svg/act_06_the_battle/page_01/foreground.svg"
+      }
     },
     {
       "id": "the_battle_1",
@@ -59,7 +66,14 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_06_the_battle/page_02/background.svg",
+        "middleGround": "assets/svg/act_06_the_battle/page_02/middleGround.svg",
+        "foreground": "assets/svg/act_06_the_battle/page_02/foreground.svg"
+      }
     },
     {
       "id": "the_battle_2",
@@ -109,7 +123,14 @@
           "width": "1/2",
           "zIndex": 2
         }
-      ]
+      ],
+      "readAloud": true,
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_06_the_battle/page_03/background.svg",
+        "middleGround": "assets/svg/act_06_the_battle/page_03/middleGround.svg",
+        "foreground": "assets/svg/act_06_the_battle/page_03/foreground.svg"
+      }
     },
     {
       "id": "the_battle_3",
@@ -159,7 +180,14 @@
           "width": "1/2",
           "zIndex": 2
         }
-      ]
+      ],
+      "readAloud": true,
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_06_the_battle/page_04/background.svg",
+        "middleGround": "assets/svg/act_06_the_battle/page_04/middleGround.svg",
+        "foreground": "assets/svg/act_06_the_battle/page_04/foreground.svg"
+      }
     },
     {
       "id": "the_battle_4",
@@ -187,7 +215,14 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_06_the_battle/page_05/background.svg",
+        "middleGround": "assets/svg/act_06_the_battle/page_05/middleGround.svg",
+        "foreground": "assets/svg/act_06_the_battle/page_05/foreground.svg"
+      }
     },
     {
       "id": "the_battle_5",
@@ -197,7 +232,7 @@
           "id": "the_battle_5_text",
           "type": "text",
           "sfx": false,
-          "text": "The flight is captioned, not shown in injury. Israelites from the hill country join the pursuit. Ephraim captures Oreb and Zeeb — leaders, not kings.",
+          "text": "Other Israelites joined the pursuit. Ephraim captured Oreb and Zeeb, two Midianite leaders.",
           "position": "center",
           "margin": "M",
           "delay": 800,
@@ -215,18 +250,25 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_06_the_battle/page_06/background.svg",
+        "middleGround": "assets/svg/act_06_the_battle/page_06/middleGround.svg",
+        "foreground": "assets/svg/act_06_the_battle/page_06/foreground.svg"
+      }
     },
     {
       "id": "the_battle_6",
       "choices": [
         {
-          "label": "Hold the torch high",
-          "note": "The story keeps its shape; the cry carries the victory forward."
+          "label": "Remember the jars",
+          "note": "The jars hid the torches until the signal."
         },
         {
-          "label": "Rest in the camp",
-          "note": "A pause does not change the outcome. It only lets the player breathe."
+          "label": "Remember the trumpets",
+          "note": "The soldiers sounded their trumpets together."
         }
       ],
       "items": [
@@ -234,7 +276,7 @@
           "id": "the_battle_6_text",
           "type": "text",
           "sfx": false,
-          "text": "The sequence settles. One coordinated action, staged in readable steps. The victory belonged to the Lord, not the three hundred.",
+          "text": "Gideon’s small army had obeyed the instructions. The victory belonged to God.",
           "position": "center",
           "margin": "M",
           "delay": 800,
@@ -252,7 +294,15 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_06_the_battle/page_07/background.svg",
+        "middleGround": "assets/svg/act_06_the_battle/page_07/middleGround.svg",
+        "foreground": "assets/svg/act_06_the_battle/page_07/foreground.svg"
+      },
+      "cite": "Judges 7:16–22"
     }
   ],
   "scene": "the_battle",
@@ -283,5 +333,43 @@
     "assets/materials/torch_flame-flames.svg",
     "assets/materials/tent_fabric-basket.svg",
     "assets/materials/sword_iron-blade.svg"
-  ]
+  ],
+  "completionGame": {
+    "version": 1,
+    "mode": "lights",
+    "chapterTitle": "Ch.6 · The Battle",
+    "plannedMechanic": "faith-crafting",
+    "theme": {
+      "title": "Gideon’s Torch Pattern",
+      "object": "Torch",
+      "plural": "torches",
+      "instruction": "Light all nine torches. Tap a torch to change it and its neighbours. Use Hint if you get stuck."
+    },
+    "scenes": [
+      {
+        "art": [
+          "assets/svg/act_06_the_battle/page_01/background.svg",
+          "assets/svg/act_06_the_battle/page_01/middleGround.svg",
+          "assets/svg/act_06_the_battle/page_01/foreground.svg"
+        ],
+        "caption": "Gideon divides the three hundred into three companies. Each man carries a trumpet, an empty jar, and a torch inside."
+      },
+      {
+        "art": [
+          "assets/svg/act_06_the_battle/page_04/background.svg",
+          "assets/svg/act_06_the_battle/page_04/middleGround.svg",
+          "assets/svg/act_06_the_battle/page_04/foreground.svg"
+        ],
+        "caption": "A sword for the Lord and for Gideon!"
+      },
+      {
+        "art": [
+          "assets/svg/act_06_the_battle/page_07/background.svg",
+          "assets/svg/act_06_the_battle/page_07/middleGround.svg",
+          "assets/svg/act_06_the_battle/page_07/foreground.svg"
+        ],
+        "caption": "Gideon’s small army had obeyed the instructions. The victory belonged to God."
+      }
+    ]
+  }
 }

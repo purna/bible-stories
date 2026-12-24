@@ -31,7 +31,15 @@
           "zIndex": 1
         }
       ],
-      "svg": "samaria_court"
+      "svg": "samaria_court",
+      "readAloud": true,
+      "cite": "1 Kings 16:30",
+      "audioSfx": "../shared/audio/elijah/sfx/desert_wind.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_01_drought/page_01/background.svg",
+        "middleGround": "assets/svg/act_01_drought/page_01/middleGround.svg",
+        "foreground": "assets/svg/act_01_drought/page_01/foreground.svg"
+      }
     },
     {
       "id": "drought_1",
@@ -59,7 +67,15 @@
           "zIndex": 1
         }
       ],
-      "svg": "samaria_court"
+      "svg": "samaria_court",
+      "readAloud": true,
+      "cite": "1 Kings 17:1",
+      "audioSfx": "../shared/audio/elijah/sfx/desert_wind.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_01_drought/page_02/background.svg",
+        "middleGround": "assets/svg/act_01_drought/page_02/middleGround.svg",
+        "foreground": "assets/svg/act_01_drought/page_02/foreground.svg"
+      }
     },
     {
       "id": "drought_2",
@@ -98,7 +114,15 @@
         }
       ],
       "svg": "samaria_court",
-      "sfx": "../shared/audio/elijah/sfx/desert_wind.mp3"
+      "sfx": "../shared/audio/elijah/sfx/desert_wind.mp3",
+      "readAloud": true,
+      "cite": "1 Kings 17:1",
+      "audioSfx": "../shared/audio/elijah/sfx/desert_wind.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_01_drought/page_03/background.svg",
+        "middleGround": "assets/svg/act_01_drought/page_03/middleGround.svg",
+        "foreground": "assets/svg/act_01_drought/page_03/foreground.svg"
+      }
     },
     {
       "id": "drought_3",
@@ -126,7 +150,15 @@
           "zIndex": 1
         }
       ],
-      "svg": "kerith_ravine"
+      "svg": "kerith_ravine",
+      "readAloud": true,
+      "cite": "1 Kings 17:3–4",
+      "audioSfx": "../shared/audio/elijah/sfx/desert_wind.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_01_drought/page_04/background.svg",
+        "middleGround": "assets/svg/act_01_drought/page_04/middleGround.svg",
+        "foreground": "assets/svg/act_01_drought/page_04/foreground.svg"
+      }
     },
     {
       "id": "drought_4",
@@ -154,7 +186,15 @@
           "zIndex": 1
         }
       ],
-      "svg": "kerith_ravine"
+      "svg": "kerith_ravine",
+      "readAloud": true,
+      "cite": "1 Kings 17:5–6",
+      "audioSfx": "../shared/audio/elijah/sfx/desert_wind.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_01_drought/page_05/background.svg",
+        "middleGround": "assets/svg/act_01_drought/page_05/middleGround.svg",
+        "foreground": "assets/svg/act_01_drought/page_05/foreground.svg"
+      }
     },
     {
       "id": "drought_5",
@@ -182,7 +222,15 @@
           "zIndex": 1
         }
       ],
-      "svg": "kerith_ravine"
+      "svg": "kerith_ravine",
+      "readAloud": true,
+      "cite": "1 Kings 17:7",
+      "audioSfx": "../shared/audio/elijah/sfx/desert_wind.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_01_drought/page_06/background.svg",
+        "middleGround": "assets/svg/act_01_drought/page_06/middleGround.svg",
+        "foreground": "assets/svg/act_01_drought/page_06/foreground.svg"
+      }
     }
   ],
   "assetFolder": "act_01_drought",
@@ -210,5 +258,37 @@
     "assets/materials/stone-flagstone.svg",
     "assets/materials/water_fast-churn.svg",
     "assets/materials/fabric_weave-basket.svg"
-  ]
+  ],
+  "completionGame": {
+    "version": 1,
+    "mode": "memory",
+    "chapterTitle": "The Drought",
+    "plannedMechanic": "memory",
+    "scenes": [
+      {
+        "art": [
+          "assets/svg/act_01_drought/page_01/background.svg",
+          "assets/svg/act_01_drought/page_01/middleGround.svg",
+          "assets/svg/act_01_drought/page_01/foreground.svg"
+        ],
+        "caption": "In the northern kingdom of Israel, King Ahab had turned away from the LORD. Queen Jezebel had promoted the worship of Baal, and the nation was being led deeper into idolatry."
+      },
+      {
+        "art": [
+          "assets/svg/act_01_drought/page_03/background.svg",
+          "assets/svg/act_01_drought/page_03/middleGround.svg",
+          "assets/svg/act_01_drought/page_03/foreground.svg"
+        ],
+        "caption": "As surely as the LORD, the God of Israel, lives—the God I serve—there will be no dew or rain unless the LORD gives the word."
+      },
+      {
+        "art": [
+          "assets/svg/act_01_drought/page_06/background.svg",
+          "assets/svg/act_01_drought/page_06/middleGround.svg",
+          "assets/svg/act_01_drought/page_06/foreground.svg"
+        ],
+        "caption": "But after a time the brook dried up. The drought had reached even the place where God had provided for Elijah."
+      }
+    ]
+  }
 }

@@ -7,13 +7,13 @@
   "lines": [
     {
       "id": "laban_s_bargain_0",
-      "cite": "Genesis 25–50",
+      "cite": "Genesis 29:15–20",
       "items": [
         {
           "id": "laban_s_bargain_0_text",
           "type": "text",
           "sfx": false,
-          "text": "Track changing wages and wedding promises.",
+          "text": "Jacob loved Rachel and agreed to work for Laban for seven years in order to marry her.",
           "position": "middle-left",
           "margin": "M",
           "delay": 800,
@@ -31,7 +31,14 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_05_laban_s_bargain/page_01/background.svg",
+        "middleGround": "assets/svg/act_05_laban_s_bargain/page_01/middleGround.svg",
+        "foreground": "assets/svg/act_05_laban_s_bargain/page_01/foreground.svg"
+      },
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "readAloud": true
     },
     {
       "id": "laban_s_bargain_1",
@@ -40,8 +47,8 @@
           "id": "laban_s_bargain_1_text",
           "type": "text",
           "sfx": false,
-          "text": "Can a grasping deceiver become someone who receives blessing without stealing it? — Laban’s Bargain is the next step in that question.",
-          "position": "center",
+          "text": "When the wedding came, Laban gave Jacob his older daughter Leah instead. Jacob discovered the deception the following morning.",
+          "position": "middle-left",
           "margin": "M",
           "delay": 800,
           "visibleDuration": 0,
@@ -54,11 +61,19 @@
           "font": "default",
           "fontSize": 0,
           "speaker": "narrator",
-          "align": "center",
+          "align": "left",
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_05_laban_s_bargain/page_02/background.svg",
+        "middleGround": "assets/svg/act_05_laban_s_bargain/page_02/middleGround.svg",
+        "foreground": "assets/svg/act_05_laban_s_bargain/page_02/foreground.svg"
+      },
+      "cite": "Genesis 29:21–25",
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "readAloud": true
     },
     {
       "id": "laban_s_bargain_2",
@@ -67,67 +82,8 @@
           "id": "laban_s_bargain_2_text",
           "type": "text",
           "sfx": false,
-          "text": "The story does not turn on a hero's strength. It turns on the choice made in the ordinary moment.",
-          "position": "center",
-          "margin": "M",
-          "delay": 800,
-          "visibleDuration": 0,
-          "entryFx": "bounce",
-          "exitFx": "fade",
-          "style": "comic",
-          "bold": false,
-          "italic": false,
-          "rotation": 0,
-          "font": "default",
-          "fontSize": 0,
-          "speaker": "god",
-          "align": "center",
-          "width": "1/2",
-          "zIndex": 1
-        },
-        {
-          "id": "laban_s_bargain_2_sfx",
-          "type": "sfx",
-          "sfx": true,
-          "text": "THE WORD STANDS",
-          "position": "top-middle",
-          "margin": "M",
-          "delay": 800,
-          "visibleDuration": 0,
-          "entryFx": "bounce",
-          "exitFx": "fade",
-          "style": "sfx-impact",
-          "bold": false,
-          "italic": false,
-          "rotation": 0,
-          "font": "default",
-          "fontSize": 0,
-          "speaker": "god",
-          "align": "center",
-          "width": "1/2",
-          "zIndex": 2
-        }
-      ]
-    },
-    {
-      "id": "laban_s_bargain_3",
-      "choices": [
-        {
-          "label": "Walk on with the lesson",
-          "note": "The story keeps its shape and the player carries the reflection forward."
-        },
-        {
-          "label": "Rest here a moment",
-          "note": "A pause does not change the outcome. It only lets the player breathe."
-        }
-      ],
-      "items": [
-        {
-          "id": "laban_s_bargain_3_text",
-          "type": "text",
-          "sfx": false,
-          "text": "The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite.",
-          "position": "center",
+          "text": "Laban explained his custom of marrying the older daughter first. Jacob married Rachel after Leah's wedding week and agreed to work seven more years.",
+          "position": "middle-left",
           "margin": "M",
           "delay": 800,
           "visibleDuration": 0,
@@ -140,11 +96,54 @@
           "font": "default",
           "fontSize": 0,
           "speaker": "narrator",
-          "align": "center",
+          "align": "left",
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_05_laban_s_bargain/page_03/background.svg",
+        "middleGround": "assets/svg/act_05_laban_s_bargain/page_03/middleGround.svg",
+        "foreground": "assets/svg/act_05_laban_s_bargain/page_03/foreground.svg"
+      },
+      "cite": "Genesis 29:26–30",
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "readAloud": true
+    },
+    {
+      "id": "laban_s_bargain_3",
+      "items": [
+        {
+          "id": "laban_s_bargain_3_text",
+          "type": "text",
+          "sfx": false,
+          "text": "Leah felt unloved, but God saw her sadness. She became the mother of several children, including Judah.",
+          "position": "middle-left",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "fade",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "narrator",
+          "align": "left",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_05_laban_s_bargain/page_04/background.svg",
+        "middleGround": "assets/svg/act_05_laban_s_bargain/page_04/middleGround.svg",
+        "foreground": "assets/svg/act_05_laban_s_bargain/page_04/foreground.svg"
+      },
+      "cite": "Genesis 29:31–35",
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "readAloud": true
     }
   ],
   "scene": "laban_s_bargain",
@@ -174,5 +173,37 @@
     "assets/materials/wood_oak-planks3.svg",
     "assets/materials/fabric_weave-basket.svg",
     "assets/materials/grass-tufts.svg"
-  ]
+  ],
+  "completionGame": {
+    "version": 1,
+    "mode": "route",
+    "chapterTitle": "Ch.5 · Laban’s Bargain",
+    "plannedMechanic": "route",
+    "scenes": [
+      {
+        "art": [
+          "assets/svg/act_05_laban_s_bargain/page_01/background.svg",
+          "assets/svg/act_05_laban_s_bargain/page_01/middleGround.svg",
+          "assets/svg/act_05_laban_s_bargain/page_01/foreground.svg"
+        ],
+        "caption": "Jacob loved Rachel and agreed to work for Laban for seven years in order to marry her."
+      },
+      {
+        "art": [
+          "assets/svg/act_05_laban_s_bargain/page_02/background.svg",
+          "assets/svg/act_05_laban_s_bargain/page_02/middleGround.svg",
+          "assets/svg/act_05_laban_s_bargain/page_02/foreground.svg"
+        ],
+        "caption": "When the wedding came, Laban gave Jacob his older daughter Leah instead. Jacob discovered the deception the following morning."
+      },
+      {
+        "art": [
+          "assets/svg/act_05_laban_s_bargain/page_04/background.svg",
+          "assets/svg/act_05_laban_s_bargain/page_04/middleGround.svg",
+          "assets/svg/act_05_laban_s_bargain/page_04/foreground.svg"
+        ],
+        "caption": "Leah felt unloved, but God saw her sadness. She became the mother of several children, including Judah."
+      }
+    ]
+  }
 }

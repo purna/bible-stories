@@ -30,16 +30,24 @@
           "id": "act2_egypt_and_return_0_text",
           "type": "text",
           "sfx": false,
-          "text": "A famine came to Canaan, so Abram and Sarai travelled to Egypt to find food.",
+          "text": "There was not enough food in Canaan. Abram and Sarai went to Egypt, where they hoped to find food for their household.",
           "speaker": "narrator",
-          "position": "center",
-          "align": "center",
-          "width": "3/4",
+          "position": "middle-left",
+          "align": "left",
+          "width": "1/2",
           "style": "comic",
           "delay": 500,
           "entryFx": "fade"
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_02_egypt_and_return/page_01/background.svg",
+        "middleGround": "assets/svg/act_02_egypt_and_return/page_01/middleGround.svg",
+        "foreground": "assets/svg/act_02_egypt_and_return/page_01/foreground.svg"
+      },
+      "cite": "Genesis 12:10",
+      "readAloud": true,
+      "audioSfx": "../shared/audio/moses/sfx/wilderness_wind.mp3"
     },
     {
       "id": "act2_egypt_and_return_1",
@@ -48,16 +56,24 @@
           "id": "act2_egypt_and_return_1_text",
           "type": "text",
           "sfx": false,
-          "text": "Abram became afraid and asked Sarai to say she was his sister. His fearful plan brought trouble.",
-          "speaker": "narrator",
-          "position": "center",
-          "align": "center",
-          "width": "3/4",
+          "text": "I am afraid that people in Egypt will hurt me. Please tell them you are my sister.",
+          "speaker": "abraham",
+          "position": "middle-left",
+          "align": "left",
+          "width": "1/2",
           "style": "comic",
           "delay": 500,
-          "entryFx": "fade"
+          "entryFx": "wave"
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_02_egypt_and_return/page_02/background.svg",
+        "middleGround": "assets/svg/act_02_egypt_and_return/page_02/middleGround.svg",
+        "foreground": "assets/svg/act_02_egypt_and_return/page_02/foreground.svg"
+      },
+      "cite": "Genesis 12:11–15",
+      "readAloud": true,
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3"
     },
     {
       "id": "act2_egypt_and_return_2",
@@ -66,16 +82,24 @@
           "id": "act2_egypt_and_return_2_text",
           "type": "text",
           "sfx": false,
-          "text": "When the truth came out, Pharaoh sent them away. Abram had learned that fear could lead him to hurt others.",
+          "text": "Pharaoh found out that Sarai was Abram’s wife. God had brought trouble to Pharaoh’s household, so he sent Abram and Sarai away.",
           "speaker": "narrator",
-          "position": "center",
-          "align": "center",
-          "width": "3/4",
+          "position": "middle-left",
+          "align": "left",
+          "width": "1/2",
           "style": "comic",
           "delay": 500,
           "entryFx": "fade"
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_02_egypt_and_return/page_03/background.svg",
+        "middleGround": "assets/svg/act_02_egypt_and_return/page_03/middleGround.svg",
+        "foreground": "assets/svg/act_02_egypt_and_return/page_03/foreground.svg"
+      },
+      "cite": "Genesis 12:17–20",
+      "readAloud": true,
+      "audioSfx": "../shared/audio/daniel/sfx/babylon_crowd.mp3"
     },
     {
       "id": "act2_egypt_and_return_3",
@@ -84,16 +108,24 @@
           "id": "act2_egypt_and_return_3_text",
           "type": "text",
           "sfx": false,
-          "text": "Back in Canaan, Abram returned to the altar and called on God again. Faith meant returning to the right path.",
+          "text": "Back in Canaan, Abram returned to the place near Bethel where he had built an altar. There he called on God again.",
           "speaker": "narrator",
-          "position": "center",
-          "align": "center",
-          "width": "3/4",
+          "position": "middle-left",
+          "align": "left",
+          "width": "1/2",
           "style": "comic",
           "delay": 500,
           "entryFx": "fade"
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_02_egypt_and_return/page_04/background.svg",
+        "middleGround": "assets/svg/act_02_egypt_and_return/page_04/middleGround.svg",
+        "foreground": "assets/svg/act_02_egypt_and_return/page_04/foreground.svg"
+      },
+      "cite": "Genesis 13:1–4",
+      "readAloud": true,
+      "audioSfx": "../shared/audio/transitions/bell_chime_02.webm"
     }
   ]
 }

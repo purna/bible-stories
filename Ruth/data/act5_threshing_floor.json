@@ -30,7 +30,14 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "audioSfx": "../shared/audio/david/sfx/camp_fire.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_05_threshing_floor/page_01/background.svg",
+        "middleGround": "assets/svg/act_05_threshing_floor/page_01/middleGround.svg",
+        "foreground": "assets/svg/act_05_threshing_floor/page_01/foreground.svg"
+      }
     },
     {
       "id": "threshing_floor_1",
@@ -57,7 +64,15 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "audioSfx": "../shared/audio/david/sfx/camp_fire.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_05_threshing_floor/page_02/background.svg",
+        "middleGround": "assets/svg/act_05_threshing_floor/page_02/middleGround.svg",
+        "foreground": "assets/svg/act_05_threshing_floor/page_02/foreground.svg"
+      },
+      "cite": "Ruth 3:1–4"
     },
     {
       "id": "threshing_floor_2",
@@ -84,7 +99,15 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "audioSfx": "../shared/audio/david/sfx/camp_fire.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_05_threshing_floor/page_03/background.svg",
+        "middleGround": "assets/svg/act_05_threshing_floor/page_03/middleGround.svg",
+        "foreground": "assets/svg/act_05_threshing_floor/page_03/foreground.svg"
+      },
+      "cite": "Ruth 3:6–7"
     },
     {
       "id": "threshing_floor_3",
@@ -122,7 +145,14 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "audioSfx": "../shared/audio/david/sfx/camp_fire.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_05_threshing_floor/page_04/background.svg",
+        "middleGround": "assets/svg/act_05_threshing_floor/page_04/middleGround.svg",
+        "foreground": "assets/svg/act_05_threshing_floor/page_04/foreground.svg"
+      }
     },
     {
       "id": "threshing_floor_4",
@@ -150,7 +180,14 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "audioSfx": "../shared/audio/transitions/bell_chime_02.webm",
+      "sceneLayers": {
+        "background": "assets/svg/act_05_threshing_floor/page_05/background.svg",
+        "middleGround": "assets/svg/act_05_threshing_floor/page_05/middleGround.svg",
+        "foreground": "assets/svg/act_05_threshing_floor/page_05/foreground.svg"
+      }
     },
     {
       "id": "threshing_floor_5",
@@ -178,7 +215,14 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "audioSfx": "../shared/audio/transitions/bell_chime_02.webm",
+      "sceneLayers": {
+        "background": "assets/svg/act_05_threshing_floor/page_06/background.svg",
+        "middleGround": "assets/svg/act_05_threshing_floor/page_06/middleGround.svg",
+        "foreground": "assets/svg/act_05_threshing_floor/page_06/foreground.svg"
+      }
     }
   ],
   "svg": "threshing_floor",
@@ -209,5 +253,37 @@
     "assets/materials/grass-tufts.svg",
     "assets/materials/fabric_weave-basket.svg",
     "assets/materials/water_still-eddies.svg"
-  ]
+  ],
+  "completionGame": {
+    "version": 1,
+    "mode": "memory",
+    "chapterTitle": "Ch.5 · Threshing Floor",
+    "plannedMechanic": "packing",
+    "scenes": [
+      {
+        "art": [
+          "assets/svg/act_05_threshing_floor/page_01/background.svg",
+          "assets/svg/act_05_threshing_floor/page_01/middleGround.svg",
+          "assets/svg/act_05_threshing_floor/page_01/foreground.svg"
+        ],
+        "caption": "When Ruth returned home, Naomi had a plan. Boaz was winnowing barley at the threshing floor that night."
+      },
+      {
+        "art": [
+          "assets/svg/act_05_threshing_floor/page_03/background.svg",
+          "assets/svg/act_05_threshing_floor/page_03/middleGround.svg",
+          "assets/svg/act_05_threshing_floor/page_03/foreground.svg"
+        ],
+        "caption": "Ruth did everything Naomi instructed. When Boaz had eaten and drunk and was in good spirits, he went to lie down at the far end of the grain heap."
+      },
+      {
+        "art": [
+          "assets/svg/act_05_threshing_floor/page_06/background.svg",
+          "assets/svg/act_05_threshing_floor/page_06/middleGround.svg",
+          "assets/svg/act_05_threshing_floor/page_06/foreground.svg"
+        ],
+        "caption": "The LORD bless you, my daughter. This kindness is greater than that which you showed earlier. Come morning, I will do whatever you ask. All the people of my town know that you are a woman of noble character."
+      }
+    ]
+  }
 }

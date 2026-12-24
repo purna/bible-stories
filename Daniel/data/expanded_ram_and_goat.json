@@ -1,0 +1,241 @@
+{
+  "id": "ram_and_goat",
+  "name": "The Ram and Goat",
+  "file": "expanded_ram_and_goat.json",
+  "expansion": true,
+  "assetFolder": "assets/svg/expansion_08_ram_and_goat",
+  "sceneLayers": {
+    "a_establish": {
+      "background": "assets/svg/expansion_08_ram_and_goat/page_01/background.svg",
+      "middleGround": "assets/svg/expansion_08_ram_and_goat/page_01/middleGround.svg",
+      "foreground": "assets/svg/expansion_08_ram_and_goat/page_01/foreground.svg"
+    },
+    "b_core_action": {
+      "background": "assets/svg/expansion_08_ram_and_goat/page_04/background.svg",
+      "middleGround": "assets/svg/expansion_08_ram_and_goat/page_04/middleGround.svg",
+      "foreground": "assets/svg/expansion_08_ram_and_goat/page_04/foreground.svg"
+    },
+    "c_resolve": {
+      "background": "assets/svg/expansion_08_ram_and_goat/page_06/background.svg",
+      "middleGround": "assets/svg/expansion_08_ram_and_goat/page_06/middleGround.svg",
+      "foreground": "assets/svg/expansion_08_ram_and_goat/page_06/foreground.svg"
+    }
+  },
+  "bg": "radial-gradient(circle at 30% 20%, #354766, #151b2e 65%, #100f1c)",
+  "particle": "dream",
+  "reign": "belshazzar",
+  "audio": [],
+  "lines": [
+    {
+      "id": "ram_and_goat_0",
+      "items": [
+        {
+          "id": "ram_and_goat_0_text",
+          "type": "text",
+          "sfx": false,
+          "text": "Two years after the first vision, in Belshazzar’s third year, Daniel had another. He saw himself at Susa in the land of Elam, beside the Ulai canal.",
+          "speaker": "narrator",
+          "position": "middle-left",
+          "margin": "M",
+          "delay": 500,
+          "entryFx": "fade",
+          "exitFx": "fade",
+          "style": "comic",
+          "align": "left",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ],
+      "cite": "Daniel 8:1–2",
+      "readAloud": true,
+      "audioSfx": "../shared/audio/adam/sfx/garden_water.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/expansion_08_ram_and_goat/page_01/background.svg",
+        "middleGround": "assets/svg/expansion_08_ram_and_goat/page_01/middleGround.svg",
+        "foreground": "assets/svg/expansion_08_ram_and_goat/page_01/foreground.svg"
+      }
+    },
+    {
+      "id": "ram_and_goat_1",
+      "items": [
+        {
+          "id": "ram_and_goat_1_text",
+          "type": "text",
+          "sfx": false,
+          "text": "A ram with two horns stood near the canal. One horn grew higher than the other. The ram moved west, north and south, becoming very powerful.",
+          "speaker": "narrator",
+          "position": "middle-left",
+          "margin": "M",
+          "delay": 500,
+          "entryFx": "fade",
+          "exitFx": "fade",
+          "style": "comic",
+          "align": "left",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ],
+      "cite": "Daniel 8:3–4",
+      "readAloud": true,
+      "audioSfx": "../shared/audio/daniel/sfx/vision_reveal.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/expansion_08_ram_and_goat/page_02/background.svg",
+        "middleGround": "assets/svg/expansion_08_ram_and_goat/page_02/middleGround.svg",
+        "foreground": "assets/svg/expansion_08_ram_and_goat/page_02/foreground.svg"
+      }
+    },
+    {
+      "id": "ram_and_goat_2",
+      "items": [
+        {
+          "id": "ram_and_goat_2_text",
+          "type": "text",
+          "sfx": false,
+          "text": "A goat with a great horn rushed from the west and overcame the ram. Then the goat’s great horn broke, and four horns took its place.",
+          "speaker": "narrator",
+          "position": "middle-left",
+          "margin": "M",
+          "delay": 500,
+          "entryFx": "fade",
+          "exitFx": "fade",
+          "style": "comic",
+          "align": "left",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ],
+      "cite": "Daniel 8:5–8",
+      "readAloud": true,
+      "audioSfx": "../shared/audio/daniel/sfx/vision_reveal.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/expansion_08_ram_and_goat/page_03/background.svg",
+        "middleGround": "assets/svg/expansion_08_ram_and_goat/page_03/middleGround.svg",
+        "foreground": "assets/svg/expansion_08_ram_and_goat/page_03/foreground.svg"
+      }
+    },
+    {
+      "id": "ram_and_goat_3",
+      "items": [
+        {
+          "id": "ram_and_goat_3_text",
+          "type": "text",
+          "sfx": false,
+          "text": "Another horn grew powerful and challenged what was holy. Daniel heard that the sanctuary would suffer for a time, but would be restored.",
+          "speaker": "narrator",
+          "position": "middle-left",
+          "margin": "M",
+          "delay": 500,
+          "entryFx": "fade",
+          "exitFx": "fade",
+          "style": "comic",
+          "align": "left",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ],
+      "cite": "Daniel 8:9–14",
+      "readAloud": true,
+      "audioSfx": "../shared/audio/daniel/sfx/vision_reveal.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/expansion_08_ram_and_goat/page_04/background.svg",
+        "middleGround": "assets/svg/expansion_08_ram_and_goat/page_04/middleGround.svg",
+        "foreground": "assets/svg/expansion_08_ram_and_goat/page_04/foreground.svg"
+      }
+    },
+    {
+      "id": "ram_and_goat_4",
+      "items": [
+        {
+          "id": "ram_and_goat_4_text",
+          "type": "text",
+          "sfx": false,
+          "text": "Gabriel explained part of the vision. The ram represented the kings of Media and Persia, and the goat stood for Greece. The large horn represented its first king, and four kingdoms would follow.",
+          "speaker": "narrator",
+          "position": "middle-left",
+          "margin": "M",
+          "delay": 500,
+          "entryFx": "fade",
+          "exitFx": "fade",
+          "style": "comic",
+          "align": "left",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ],
+      "cite": "Daniel 8:15–22",
+      "readAloud": true,
+      "audioSfx": "../shared/audio/elijah/sfx/heavenly_transition.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/expansion_08_ram_and_goat/page_05/background.svg",
+        "middleGround": "assets/svg/expansion_08_ram_and_goat/page_05/middleGround.svg",
+        "foreground": "assets/svg/expansion_08_ram_and_goat/page_05/foreground.svg"
+      }
+    },
+    {
+      "id": "ram_and_goat_5",
+      "items": [
+        {
+          "id": "ram_and_goat_5_text",
+          "type": "text",
+          "sfx": false,
+          "text": "The troubling vision also spoke about a deceitful ruler whose power would come to an end. Daniel was exhausted and ill for several days. He recovered and returned to his work, still puzzled by what he had seen.",
+          "speaker": "narrator",
+          "position": "middle-left",
+          "margin": "M",
+          "delay": 500,
+          "entryFx": "fade",
+          "exitFx": "fade",
+          "style": "comic",
+          "align": "left",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ],
+      "cite": "Daniel 8:23–27",
+      "readAloud": true,
+      "audioSfx": "../shared/audio/moses/sfx/wilderness_wind.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/expansion_08_ram_and_goat/page_06/background.svg",
+        "middleGround": "assets/svg/expansion_08_ram_and_goat/page_06/middleGround.svg",
+        "foreground": "assets/svg/expansion_08_ram_and_goat/page_06/foreground.svg"
+      }
+    }
+  ],
+  "completionGame": {
+    "version": 1,
+    "mode": "crossing",
+    "chapterTitle": "The Ram and Goat",
+    "plannedMechanic": "watch-and-move",
+    "theme": {
+      "title": "Follow the Vision by the Canal",
+      "instruction": "Guide the vision marker across the canal. Tap a clear tile in the same or neighbouring lane.",
+      "traveller": "Vision marker"
+    },
+    "scenes": [
+      {
+        "art": [
+          "assets/svg/expansion_08_ram_and_goat/page_01/background.svg",
+          "assets/svg/expansion_08_ram_and_goat/page_01/middleGround.svg",
+          "assets/svg/expansion_08_ram_and_goat/page_01/foreground.svg"
+        ],
+        "caption": "Two years after the first vision, in Belshazzar’s third year, Daniel had another. He saw himself at Susa in the land of Elam, beside the Ulai canal."
+      },
+      {
+        "art": [
+          "assets/svg/expansion_08_ram_and_goat/page_02/background.svg",
+          "assets/svg/expansion_08_ram_and_goat/page_02/middleGround.svg",
+          "assets/svg/expansion_08_ram_and_goat/page_02/foreground.svg"
+        ],
+        "caption": "A ram with two horns stood near the canal. One horn grew higher than the other. The ram moved west, north and south, becoming very powerful."
+      },
+      {
+        "art": [
+          "assets/svg/expansion_08_ram_and_goat/page_05/background.svg",
+          "assets/svg/expansion_08_ram_and_goat/page_05/middleGround.svg",
+          "assets/svg/expansion_08_ram_and_goat/page_05/foreground.svg"
+        ],
+        "caption": "Gabriel explained part of the vision. The ram represented the kings of Media and Persia, and the goat stood for Greece. The large horn represented its first king, and four kingdoms would follow."
+      }
+    ]
+  }
+}

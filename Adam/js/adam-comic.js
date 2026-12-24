@@ -73,7 +73,7 @@ function sceneBeat(act) {
 }
 function sceneAssetPath(act, layer) {
     const beat=sceneBeat(act), key=layer==='middle_ground'?'middleGround':layer;
-    const linked=act.sceneLayers && act.sceneLayers[beat.folder] && act.sceneLayers[beat.folder][key];
+    const linked=act.lines[lineIdx]?.sceneLayers?.[key] || act.sceneLayers && act.sceneLayers[beat.folder] && act.sceneLayers[beat.folder][key];
     return linked || `assets/svg/${act.assetFolder}/${beat.folder}/${act.assetStem}_${beat.id}_${layer}.svg`;
 }
 window.__comic = { currentAct };
@@ -376,6 +376,7 @@ async function renderLine() {
     }
 
     audio.playLineSfx({ ...data, sfx: data.sceneAudioSfx ?? data.sfx });
+    window.LegacyStoryNarration?.page(data, audio);
 
     const frame = document.createElement('div');
     frame.className = `comic-frame popIn palette-act-${actIdx + 1}`;
@@ -402,7 +403,7 @@ async function renderLine() {
     }
 
     // Try 3D scene on top of SVG background
-    if (use3D && threeCanvas && window.SCENE_FACTORIES && SCENE_FACTORIES[targetSvgKey]) {
+    if (!data.sceneLayers && use3D && threeCanvas && window.SCENE_FACTORIES && SCENE_FACTORIES[targetSvgKey]) {
         graphicContainer.classList.add('canvas-mode');
         if (threeCanvas.parentNode) {
             threeCanvas.parentNode.removeChild(threeCanvas);
@@ -429,7 +430,7 @@ async function renderLine() {
 
     const lineDelay = data.delay || 800;
     setTimeout(async () => {
-        if (data.speaker && CHARACTERS[data.speaker]) {
+        if (!data.sceneLayers && data.speaker && CHARACTERS[data.speaker]) {
             const charBox = document.createElement('div');
             charBox.className = 'char-container';
             charBox.innerHTML = await getAsset(CHARACTERS[data.speaker]);
@@ -527,7 +528,7 @@ function updateNextBtn() {
     const atEnd = lineIdx === currentAct().lines.length - 1 && !choicePending;
     nextBtn.className = `palette-act-${actIdx + 1}`;
     nextBtn.classList.toggle('show', atEnd);
-    nextBtn.textContent = actIdx === STORY.length - 1 ? 'Finish story →' : 'Next Chapter ↴';
+    nextBtn.textContent = currentAct().completionGame ? 'Chapter game →' : (actIdx === STORY.length - 1 ? 'Finish story →' : 'Next Chapter ↴');
 
     const notAtEnd = lineIdx < currentAct().lines.length - 1 && !choicePending;
     nextLineBtn.className = `palette-act-${actIdx + 1}`;
@@ -559,8 +560,11 @@ async function goLine(delta) {
     await renderLine();
 }
 
-function goNextChapter() {
+function goNextChapter(skipChallenge = false) {
+    window.LegacyStoryNarration?.stop();
     if (transitioning) return;
+  if (window.StoryRuntime?.isLocked()) return;
+  if (skipChallenge !== true && window.StoryChapterGames?.open(currentAct(),actIdx,()=>goNextChapter(true))) return;
   if(window.StoryProgress){StoryProgress.markChapter(actIdx,STORY.length);if(actIdx===STORY.length-1&&StoryProgress.allComplete(STORY.length)){StoryProgress.openMap();return;}}
     if (actIdx === STORY.length - 1) { fallTransition(() => { actIdx = 0; lineIdx = 0; loadAct(); }); return; }
     fallTransition(() => { actIdx++; lineIdx = 0; loadAct(); });

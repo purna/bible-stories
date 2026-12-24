@@ -32,7 +32,14 @@
           "zIndex": 1
         }
       ],
-      "svg": "ch2_blueprint_scroll"
+      "svg": "ch2_blueprint_scroll",
+      "readAloud": true,
+      "audioSfx": "../shared/audio/noah/sfx/ark_wood_creak.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_02_blueprint/page_01/background.svg",
+        "middleGround": "assets/svg/act_02_blueprint/page_01/middleGround.svg",
+        "foreground": "assets/svg/act_02_blueprint/page_01/foreground.svg"
+      }
     },
     {
       "id": "blueprint_1",
@@ -60,7 +67,15 @@
           "zIndex": 1
         }
       ],
-      "svg": "ch2_noah_measures"
+      "svg": "ch2_noah_measures",
+      "readAloud": true,
+      "cite": "Genesis 6:15",
+      "audioSfx": "../shared/audio/noah/sfx/ark_wood_creak.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_02_blueprint/page_02/background.svg",
+        "middleGround": "assets/svg/act_02_blueprint/page_02/middleGround.svg",
+        "foreground": "assets/svg/act_02_blueprint/page_02/foreground.svg"
+      }
     },
     {
       "id": "blueprint_2",
@@ -69,7 +84,7 @@
           "id": "blueprint_2_text",
           "type": "text",
           "sfx": false,
-          "text": "Noah. The neighbours already think you've lost your mind. And now THIS?",
+          "text": "Noah had a large task ahead of him: building a sturdy ark with several levels.",
           "position": "middle-right",
           "margin": "M",
           "delay": 800,
@@ -82,13 +97,21 @@
           "rotation": 0,
           "font": "default",
           "fontSize": 0,
-          "speaker": "wife",
+          "speaker": "narrator",
           "align": "right",
           "width": "1/2",
           "zIndex": 1
         }
       ],
-      "svg": "ch2_wife_skeptical"
+      "svg": "ch2_wife_skeptical",
+      "readAloud": true,
+      "cite": "Genesis 6:14–16",
+      "audioSfx": "../shared/audio/noah/sfx/ark_wood_creak.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_02_blueprint/page_03/background.svg",
+        "middleGround": "assets/svg/act_02_blueprint/page_03/middleGround.svg",
+        "foreground": "assets/svg/act_02_blueprint/page_03/foreground.svg"
+      }
     },
     {
       "id": "blueprint_3",
@@ -97,7 +120,7 @@
           "id": "blueprint_3_text",
           "type": "text",
           "sfx": false,
-          "text": "I know how it looks. I'm building it anyway.",
+          "text": "Noah did all that God commanded him.",
           "position": "middle-left",
           "margin": "M",
           "delay": 800,
@@ -110,24 +133,32 @@
           "rotation": 0,
           "font": "default",
           "fontSize": 0,
-          "speaker": "noah",
+          "speaker": "narrator",
           "align": "left",
           "width": "1/2",
           "zIndex": 1
         }
       ],
-      "svg": "ch2_wife_skeptical"
+      "svg": "ch2_wife_skeptical",
+      "readAloud": true,
+      "cite": "Genesis 6:22",
+      "audioSfx": "../shared/audio/noah/sfx/ark_wood_creak.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_02_blueprint/page_04/background.svg",
+        "middleGround": "assets/svg/act_02_blueprint/page_04/middleGround.svg",
+        "foreground": "assets/svg/act_02_blueprint/page_04/foreground.svg"
+      }
     },
     {
       "id": "blueprint_4",
       "choices": [
         {
-          "label": "Follow the specs exactly",
-          "note": "Every joint measured twice. Every plank cut to the cubit."
+          "label": "Recall the measurements",
+          "note": "The dimensions were 300 by 50 by 30 cubits."
         },
         {
-          "label": "Estimate a few measurements",
-          "note": "It'll look about right... but a joint or two will be weaker for it."
+          "label": "Recall the materials",
+          "note": "God told Noah to build from wood and coat the ark with pitch."
         }
       ],
       "items": [
@@ -135,7 +166,7 @@
           "id": "blueprint_4_text",
           "type": "text",
           "sfx": false,
-          "text": "Three hundred cubits is the length of three football fields. Built by hand, with no machinery.",
+          "text": "The ark was 300 cubits long, 50 wide and 30 high. A cubit was an ancient unit of length, roughly the distance from an elbow to the fingertips.",
           "position": "center",
           "margin": "M",
           "delay": 800,
@@ -154,17 +185,25 @@
           "zIndex": 1
         }
       ],
-      "svg": "ch2_blueprint_scroll"
+      "svg": "ch2_blueprint_scroll",
+      "readAloud": true,
+      "cite": "Genesis 6:15",
+      "audioSfx": "../shared/audio/noah/sfx/ark_wood_creak.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_02_blueprint/page_05/background.svg",
+        "middleGround": "assets/svg/act_02_blueprint/page_05/middleGround.svg",
+        "foreground": "assets/svg/act_02_blueprint/page_05/foreground.svg"
+      }
     },
     {
       "id": "blueprint_5",
-      "cite": "Genesis 6:22",
+      "cite": "Genesis 6:14–22",
       "items": [
         {
           "id": "blueprint_5_text",
           "type": "text",
           "sfx": false,
-          "text": "Noah marked out the keel on the ground. The first timber went down.",
+          "text": "Noah prepared the ark just as God had instructed.",
           "position": "center",
           "margin": "M",
           "delay": 800,
@@ -184,7 +223,14 @@
         }
       ],
       "svg": "ch2_keel_laid",
-      "sfx": "../shared/audio/noah/sfx/ark_wood_creak.mp3"
+      "sfx": "../shared/audio/noah/sfx/ark_wood_creak.mp3",
+      "readAloud": true,
+      "audioSfx": "../shared/audio/noah/sfx/ark_wood_creak.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_02_blueprint/page_06/background.svg",
+        "middleGround": "assets/svg/act_02_blueprint/page_06/middleGround.svg",
+        "foreground": "assets/svg/act_02_blueprint/page_06/foreground.svg"
+      }
     }
   ],
   "assetFolder": "act_02_blueprint",
@@ -209,5 +255,37 @@
   },
   "materials": [
     "assets/materials/wood_dark-plank.svg"
-  ]
+  ],
+  "completionGame": {
+    "version": 1,
+    "mode": "memory",
+    "chapterTitle": "Ch.2 · The Blueprint",
+    "plannedMechanic": "memory",
+    "scenes": [
+      {
+        "art": [
+          "assets/svg/act_02_blueprint/page_01/background.svg",
+          "assets/svg/act_02_blueprint/page_01/middleGround.svg",
+          "assets/svg/act_02_blueprint/page_01/foreground.svg"
+        ],
+        "caption": "Three hundred cubits long. Fifty wide. Thirty high. Cypress wood. Sealed with pitch."
+      },
+      {
+        "art": [
+          "assets/svg/act_02_blueprint/page_03/background.svg",
+          "assets/svg/act_02_blueprint/page_03/middleGround.svg",
+          "assets/svg/act_02_blueprint/page_03/foreground.svg"
+        ],
+        "caption": "Noah had a large task ahead of him: building a sturdy ark with several levels."
+      },
+      {
+        "art": [
+          "assets/svg/act_02_blueprint/page_06/background.svg",
+          "assets/svg/act_02_blueprint/page_06/middleGround.svg",
+          "assets/svg/act_02_blueprint/page_06/foreground.svg"
+        ],
+        "caption": "Noah prepared the ark just as God had instructed."
+      }
+    ]
+  }
 }

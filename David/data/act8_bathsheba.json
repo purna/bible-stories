@@ -31,7 +31,14 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "audioSfx": "../shared/audio/david/sfx/camp_fire.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_08_bathsheba/page_01/background.svg",
+        "middleGround": "assets/svg/act_08_bathsheba/page_01/middleGround.svg",
+        "foreground": "assets/svg/act_08_bathsheba/page_01/foreground.svg"
+      }
     },
     {
       "id": "bathsheba_1",
@@ -40,117 +47,7 @@
           "id": "bathsheba_1_text",
           "type": "text",
           "sfx": false,
-          "text": "She was Bathsheba, the wife of Uriah the Hittite, one of David's own mighty men. David took her, and the child she carried was his.",
-          "position": "center",
-          "margin": "M",
-          "delay": 800,
-          "visibleDuration": 0,
-          "entryFx": "fade",
-          "exitFx": "fade",
-          "style": "comic",
-          "bold": false,
-          "italic": false,
-          "rotation": 0,
-          "font": "default",
-          "fontSize": 0,
-          "speaker": "narrator",
-          "align": "center",
-          "width": "1/2",
-          "zIndex": 1
-        }
-      ]
-    },
-    {
-      "id": "bathsheba_2",
-      "items": [
-        {
-          "id": "bathsheba_2_text",
-          "type": "text",
-          "sfx": false,
-          "text": "Send for Uriah. Let him come to me and sleep in his own house. Then we will know whether the child is his.",
-          "position": "middle-left",
-          "margin": "M",
-          "delay": 800,
-          "visibleDuration": 0,
-          "entryFx": "fade",
-          "exitFx": "fade",
-          "style": "comic",
-          "bold": false,
-          "italic": false,
-          "rotation": 0,
-          "font": "default",
-          "fontSize": 0,
-          "speaker": "david",
-          "align": "left",
-          "width": "1/2",
-          "zIndex": 1
-        }
-      ]
-    },
-    {
-      "id": "bathsheba_3",
-      "cite": "2 Samuel 11:11",
-      "items": [
-        {
-          "id": "bathsheba_3_text",
-          "type": "text",
-          "sfx": false,
-          "text": "Uriah came. He would not eat or sleep in his own house while his comrades fought under the walls of Rabbah. The king's plan would not work.",
-          "position": "center",
-          "margin": "M",
-          "delay": 800,
-          "visibleDuration": 0,
-          "entryFx": "fade",
-          "exitFx": "fade",
-          "style": "comic",
-          "bold": false,
-          "italic": false,
-          "rotation": 0,
-          "font": "default",
-          "fontSize": 0,
-          "speaker": "narrator",
-          "align": "center",
-          "width": "1/2",
-          "zIndex": 1
-        }
-      ]
-    },
-    {
-      "id": "bathsheba_4",
-      "items": [
-        {
-          "id": "bathsheba_4_text",
-          "type": "text",
-          "sfx": false,
-          "text": "Put Uriah at the front of the fight. Let the fiercest men surround him. Then retreat and leave him exposed.",
-          "position": "middle-left",
-          "margin": "M",
-          "delay": 800,
-          "visibleDuration": 0,
-          "entryFx": "fade",
-          "exitFx": "fade",
-          "style": "comic",
-          "bold": false,
-          "italic": false,
-          "rotation": 0,
-          "font": "default",
-          "fontSize": 0,
-          "speaker": "david",
-          "align": "left",
-          "width": "1/2",
-          "zIndex": 1
-        }
-      ]
-    },
-    {
-      "id": "bathsheba_5",
-      "cite": "2 Samuel 11:25",
-      "items": [
-        {
-          "id": "bathsheba_5_text",
-          "type": "text",
-          "sfx": false,
-          "text": "Uriah fell and was killed. The messenger ran to David with the news, and the king said nothing at all. The city kept its silence.",
+          "text": "Bathsheba was married to Uriah. David used his power as king to take her, and she became pregnant.",
           "position": "center",
           "margin": "M",
           "delay": 800,
@@ -169,17 +66,59 @@
           "zIndex": 1
         }
       ],
-      "sfx": "../shared/audio/david/sfx/camp_fire.mp3"
+      "readAloud": true,
+      "cite": "2 Samuel 11:3–5",
+      "audioSfx": "../shared/audio/david/sfx/camp_fire.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_08_bathsheba/page_02/background.svg",
+        "middleGround": "assets/svg/act_08_bathsheba/page_02/middleGround.svg",
+        "foreground": "assets/svg/act_08_bathsheba/page_02/foreground.svg"
+      }
     },
     {
-      "id": "bathsheba_6",
-      "cite": "2 Samuel 12:18",
+      "id": "bathsheba_2",
       "items": [
         {
-          "id": "bathsheba_6_text",
+          "id": "bathsheba_2_text",
           "type": "text",
           "sfx": false,
-          "text": "The child born to Bathsheba fell ill and died within days. David held the infant and wept, but he could not undo what had been done.",
+          "text": "David called Uriah home from the army, hoping to hide what he had done.",
+          "position": "middle-left",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "fade",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "narrator",
+          "align": "left",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ],
+      "readAloud": true,
+      "cite": "2 Samuel 11:6–8",
+      "audioSfx": "../shared/audio/david/sfx/camp_fire.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_08_bathsheba/page_03/background.svg",
+        "middleGround": "assets/svg/act_08_bathsheba/page_03/middleGround.svg",
+        "foreground": "assets/svg/act_08_bathsheba/page_03/foreground.svg"
+      }
+    },
+    {
+      "id": "bathsheba_3",
+      "cite": "2 Samuel 11:9–13",
+      "items": [
+        {
+          "id": "bathsheba_3_text",
+          "type": "text",
+          "sfx": false,
+          "text": "Uriah refused to enjoy the comforts of home while the soldiers were still away at war.",
           "position": "center",
           "margin": "M",
           "delay": 800,
@@ -197,7 +136,120 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "audioSfx": "../shared/audio/david/sfx/camp_fire.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_08_bathsheba/page_04/background.svg",
+        "middleGround": "assets/svg/act_08_bathsheba/page_04/middleGround.svg",
+        "foreground": "assets/svg/act_08_bathsheba/page_04/foreground.svg"
+      }
+    },
+    {
+      "id": "bathsheba_4",
+      "items": [
+        {
+          "id": "bathsheba_4_text",
+          "type": "text",
+          "sfx": false,
+          "text": "David sent Joab an order that placed Uriah in deadly danger. Uriah was killed in battle.",
+          "position": "middle-left",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "fade",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "narrator",
+          "align": "left",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ],
+      "readAloud": true,
+      "cite": "2 Samuel 11:14–17",
+      "audioSfx": "../shared/audio/david/sfx/camp_fire.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_08_bathsheba/page_05/background.svg",
+        "middleGround": "assets/svg/act_08_bathsheba/page_05/middleGround.svg",
+        "foreground": "assets/svg/act_08_bathsheba/page_05/foreground.svg"
+      }
+    },
+    {
+      "id": "bathsheba_5",
+      "cite": "2 Samuel 11:18–25",
+      "items": [
+        {
+          "id": "bathsheba_5_text",
+          "type": "text",
+          "sfx": false,
+          "text": "A messenger told David what had happened. David tried to treat Uriah’s death as an ordinary loss in battle.",
+          "position": "center",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "fade",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "narrator",
+          "align": "center",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ],
+      "sfx": "../shared/audio/david/sfx/camp_fire.mp3",
+      "readAloud": true,
+      "audioSfx": "../shared/audio/david/sfx/camp_fire.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_08_bathsheba/page_06/background.svg",
+        "middleGround": "assets/svg/act_08_bathsheba/page_06/middleGround.svg",
+        "foreground": "assets/svg/act_08_bathsheba/page_06/foreground.svg"
+      }
+    },
+    {
+      "id": "bathsheba_6",
+      "cite": "2 Samuel 11:26–27",
+      "items": [
+        {
+          "id": "bathsheba_6_text",
+          "type": "text",
+          "sfx": false,
+          "text": "Bathsheba mourned Uriah. After the mourning period, David married her and she had a son.",
+          "position": "center",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "fade",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "narrator",
+          "align": "center",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ],
+      "readAloud": true,
+      "audioSfx": "../shared/audio/david/sfx/camp_fire.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_08_bathsheba/page_07/background.svg",
+        "middleGround": "assets/svg/act_08_bathsheba/page_07/middleGround.svg",
+        "foreground": "assets/svg/act_08_bathsheba/page_07/foreground.svg"
+      }
     },
     {
       "id": "bathsheba_7",
@@ -206,7 +258,7 @@
           "id": "bathsheba_7_text",
           "type": "text",
           "sfx": false,
-          "text": "The most dangerous thing a king can do is use his power to make a wrong thing look like a right one. The roof was only a roof until he looked from it.",
+          "text": "God was displeased by what David had done.",
           "position": "center",
           "margin": "M",
           "delay": 800,
@@ -219,7 +271,7 @@
           "rotation": 0,
           "font": "default",
           "fontSize": 0,
-          "speaker": "god",
+          "speaker": "narrator",
           "align": "center",
           "width": "1/2",
           "zIndex": 1
@@ -246,7 +298,15 @@
           "width": "1/2",
           "zIndex": 2
         }
-      ]
+      ],
+      "readAloud": true,
+      "cite": "2 Samuel 11:27",
+      "audioSfx": "../shared/audio/david/sfx/camp_fire.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_08_bathsheba/page_08/background.svg",
+        "middleGround": "assets/svg/act_08_bathsheba/page_08/middleGround.svg",
+        "foreground": "assets/svg/act_08_bathsheba/page_08/foreground.svg"
+      }
     },
     {
       "id": "bathsheba_8",
@@ -265,7 +325,7 @@
           "id": "bathsheba_8_text",
           "type": "text",
           "sfx": false,
-          "text": "The king had taken what was not his to take and killed the man who would not help him hide it. The story does not end with a good choice.",
+          "text": "David had abused his power. God sent the prophet Nathan to confront him.",
           "position": "center",
           "margin": "M",
           "delay": 800,
@@ -283,7 +343,15 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "cite": "2 Samuel 11:27; 12:1",
+      "audioSfx": "../shared/audio/david/sfx/camp_fire.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_08_bathsheba/page_09/background.svg",
+        "middleGround": "assets/svg/act_08_bathsheba/page_09/middleGround.svg",
+        "foreground": "assets/svg/act_08_bathsheba/page_09/foreground.svg"
+      }
     }
   ],
   "scene": "bathsheba",
@@ -311,5 +379,37 @@
   },
   "materials": [
     "assets/materials/water_still-eddies.svg"
-  ]
+  ],
+  "completionGame": {
+    "version": 1,
+    "mode": "search",
+    "chapterTitle": "Ch.8 · Bathsheba and Uriah",
+    "plannedMechanic": "search",
+    "scenes": [
+      {
+        "art": [
+          "assets/svg/act_08_bathsheba/page_01/background.svg",
+          "assets/svg/act_08_bathsheba/page_01/middleGround.svg",
+          "assets/svg/act_08_bathsheba/page_01/foreground.svg"
+        ],
+        "caption": "In the spring, when kings go out to battle, David stayed in Jerusalem and walked on his roof. From there he saw a woman bathing, and he sent to learn who she was."
+      },
+      {
+        "art": [
+          "assets/svg/act_08_bathsheba/page_05/background.svg",
+          "assets/svg/act_08_bathsheba/page_05/middleGround.svg",
+          "assets/svg/act_08_bathsheba/page_05/foreground.svg"
+        ],
+        "caption": "David sent Joab an order that placed Uriah in deadly danger. Uriah was killed in battle."
+      },
+      {
+        "art": [
+          "assets/svg/act_08_bathsheba/page_09/background.svg",
+          "assets/svg/act_08_bathsheba/page_09/middleGround.svg",
+          "assets/svg/act_08_bathsheba/page_09/foreground.svg"
+        ],
+        "caption": "David had abused his power. God sent the prophet Nathan to confront him."
+      }
+    ]
+  }
 }

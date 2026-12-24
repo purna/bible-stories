@@ -7,13 +7,13 @@
   "lines": [
     {
       "id": "court_0",
-      "cite": "1 Samuel 18:2",
+      "cite": "1 Samuel 18:1–5",
       "items": [
         {
           "id": "court_0_text",
           "type": "text",
           "sfx": false,
-          "text": "The giant's head was carried to Jerusalem and David's fame spread through every tribe. Saul summoned the young man to live at his side.",
+          "text": "After the victory, Saul kept David in his service. David was successful wherever Saul sent him.",
           "position": "middle-left",
           "margin": "M",
           "delay": 800,
@@ -31,7 +31,14 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "audioSfx": "../shared/audio/david/sfx/camp_fire.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_03_court/page_01/background.svg",
+        "middleGround": "assets/svg/act_03_court/page_01/middleGround.svg",
+        "foreground": "assets/svg/act_03_court/page_01/foreground.svg"
+      }
     },
     {
       "id": "court_1",
@@ -40,7 +47,7 @@
           "id": "court_1_text",
           "type": "text",
           "sfx": false,
-          "text": "The people sang in the streets. Saul's own spear lay across his knees while David's hand was near the king's.",
+          "text": "Women came out with songs and instruments to celebrate the victory. Their praise for David made Saul jealous.",
           "position": "center",
           "margin": "M",
           "delay": 800,
@@ -58,7 +65,15 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "cite": "1 Samuel 18:6–7",
+      "audioSfx": "../shared/audio/david/sfx/camp_fire.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_03_court/page_02/background.svg",
+        "middleGround": "assets/svg/act_03_court/page_02/middleGround.svg",
+        "foreground": "assets/svg/act_03_court/page_02/foreground.svg"
+      }
     },
     {
       "id": "court_2",
@@ -67,7 +82,7 @@
           "id": "court_2_text",
           "type": "text",
           "sfx": false,
-          "text": "They have given him ten thousands, and me only thousands. What more can he want but the kingdom?",
+          "text": "They praise David more than me. Will he take the kingdom too?",
           "position": "middle-right",
           "margin": "M",
           "delay": 800,
@@ -85,17 +100,25 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "cite": "1 Samuel 18:8",
+      "audioSfx": "../shared/audio/david/sfx/camp_fire.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_03_court/page_03/background.svg",
+        "middleGround": "assets/svg/act_03_court/page_03/middleGround.svg",
+        "foreground": "assets/svg/act_03_court/page_03/foreground.svg"
+      }
     },
     {
       "id": "court_3",
-      "cite": "1 Samuel 16:23",
+      "cite": "1 Samuel 16:14–23; 18:10",
       "items": [
         {
           "id": "court_3_text",
           "type": "text",
           "sfx": false,
-          "text": "An evil spirit troubled Saul. When the music of a lyre rose from the palace, the shadow on his face lifted for a moment.",
+          "text": "Earlier, David had played the lyre whenever Saul was troubled. Now David played for Saul again.",
           "position": "center",
           "margin": "M",
           "delay": 800,
@@ -113,7 +136,14 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "audioSfx": "../shared/audio/david/sfx/camp_fire.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_03_court/page_04/background.svg",
+        "middleGround": "assets/svg/act_03_court/page_04/middleGround.svg",
+        "foreground": "assets/svg/act_03_court/page_04/foreground.svg"
+      }
     },
     {
       "id": "court_4",
@@ -122,7 +152,7 @@
           "id": "court_4_text",
           "type": "text",
           "sfx": false,
-          "text": "Play for me, David. The noise in my head is louder tonight.",
+          "text": "The Bible tells us that David’s music had brought Saul relief.",
           "position": "middle-right",
           "margin": "M",
           "delay": 800,
@@ -135,12 +165,20 @@
           "rotation": 0,
           "font": "default",
           "fontSize": 0,
-          "speaker": "saul",
+          "speaker": "narrator",
           "align": "right",
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "cite": "1 Samuel 16:23",
+      "audioSfx": "../shared/audio/david/sfx/camp_fire.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_03_court/page_05/background.svg",
+        "middleGround": "assets/svg/act_03_court/page_05/middleGround.svg",
+        "foreground": "assets/svg/act_03_court/page_05/foreground.svg"
+      }
     },
     {
       "id": "court_5",
@@ -149,7 +187,7 @@
           "id": "court_5_text",
           "type": "text",
           "sfx": false,
-          "text": "I will play, my king. But the music is not the cure. It only holds the dark at bay.",
+          "text": "One day, as David was playing, Saul was holding a spear.",
           "position": "middle-left",
           "margin": "M",
           "delay": 800,
@@ -162,12 +200,20 @@
           "rotation": 0,
           "font": "default",
           "fontSize": 0,
-          "speaker": "david",
+          "speaker": "narrator",
           "align": "left",
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "cite": "1 Samuel 18:10–11",
+      "audioSfx": "../shared/audio/david/sfx/camp_fire.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_03_court/page_06/background.svg",
+        "middleGround": "assets/svg/act_03_court/page_06/middleGround.svg",
+        "foreground": "assets/svg/act_03_court/page_06/foreground.svg"
+      }
     },
     {
       "id": "court_6",
@@ -176,7 +222,7 @@
           "id": "court_6_text",
           "type": "text",
           "sfx": false,
-          "text": "David played, and Saul's hand steadied. But the king watched the musician with a look that was not gratitude.",
+          "text": "Saul became suspicious of David. His jealousy turned into anger.",
           "position": "center",
           "margin": "M",
           "delay": 800,
@@ -194,7 +240,15 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "cite": "1 Samuel 18:9–11",
+      "audioSfx": "../shared/audio/david/sfx/camp_fire.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_03_court/page_07/background.svg",
+        "middleGround": "assets/svg/act_03_court/page_07/middleGround.svg",
+        "foreground": "assets/svg/act_03_court/page_07/foreground.svg"
+      }
     },
     {
       "id": "court_7",
@@ -204,7 +258,7 @@
           "id": "court_7_text",
           "type": "text",
           "sfx": false,
-          "text": "Saul's jealousy grew with David's honour. The spear that once defended the king became the thing he lifted against the lyre-player.",
+          "text": "Saul threw his spear at David, but David escaped.",
           "position": "center",
           "margin": "M",
           "delay": 800,
@@ -222,7 +276,14 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "audioSfx": "../shared/audio/david/sfx/camp_fire.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_03_court/page_08/background.svg",
+        "middleGround": "assets/svg/act_03_court/page_08/middleGround.svg",
+        "foreground": "assets/svg/act_03_court/page_08/foreground.svg"
+      }
     },
     {
       "id": "court_8",
@@ -231,7 +292,7 @@
           "id": "court_8_text",
           "type": "text",
           "sfx": false,
-          "text": "What have I done? Is there not a cause for this spear?",
+          "text": "Saul became afraid of David because the Lord was with him.",
           "position": "middle-left",
           "margin": "M",
           "delay": 800,
@@ -244,12 +305,20 @@
           "rotation": 0,
           "font": "default",
           "fontSize": 0,
-          "speaker": "david",
+          "speaker": "narrator",
           "align": "left",
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "cite": "1 Samuel 18:12–15",
+      "audioSfx": "../shared/audio/david/sfx/camp_fire.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_03_court/page_09/background.svg",
+        "middleGround": "assets/svg/act_03_court/page_09/middleGround.svg",
+        "foreground": "assets/svg/act_03_court/page_09/foreground.svg"
+      }
     },
     {
       "id": "court_9",
@@ -268,7 +337,7 @@
           "id": "court_9_text",
           "type": "text",
           "sfx": false,
-          "text": "David fled the palace that night. The anointed shepherd left the king's house with nothing but the echo of a song.",
+          "text": "Later, David escaped from Saul with help from his wife Michal. He went to Samuel at Ramah.",
           "position": "center",
           "margin": "M",
           "delay": 800,
@@ -286,7 +355,15 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "cite": "1 Samuel 19:11–18",
+      "audioSfx": "../shared/audio/david/sfx/camp_fire.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_03_court/page_10/background.svg",
+        "middleGround": "assets/svg/act_03_court/page_10/middleGround.svg",
+        "foreground": "assets/svg/act_03_court/page_10/foreground.svg"
+      }
     }
   ],
   "scene": "court",
@@ -314,5 +391,46 @@
   },
   "materials": [
     "assets/materials/stone-flagstone.svg"
-  ]
+  ],
+  "completionGame": {
+    "version": 1,
+    "mode": "signals",
+    "chapterTitle": "Ch.3 · Saul's Court",
+    "plannedMechanic": "sequence",
+    "theme": {
+      "title": "Saul’s Court — Lyre patterns",
+      "labels": [
+        "Blue string",
+        "Gold string",
+        "Red string"
+      ],
+      "instruction": "Remember the string pattern, then tap the strings in the same order. This is a silent visual game inspired by David playing the lyre."
+    },
+    "scenes": [
+      {
+        "art": [
+          "assets/svg/act_03_court/page_01/background.svg",
+          "assets/svg/act_03_court/page_01/middleGround.svg",
+          "assets/svg/act_03_court/page_01/foreground.svg"
+        ],
+        "caption": "After the victory, Saul kept David in his service. David was successful wherever Saul sent him."
+      },
+      {
+        "art": [
+          "assets/svg/act_03_court/page_05/background.svg",
+          "assets/svg/act_03_court/page_05/middleGround.svg",
+          "assets/svg/act_03_court/page_05/foreground.svg"
+        ],
+        "caption": "The Bible tells us that David’s music had brought Saul relief."
+      },
+      {
+        "art": [
+          "assets/svg/act_03_court/page_10/background.svg",
+          "assets/svg/act_03_court/page_10/middleGround.svg",
+          "assets/svg/act_03_court/page_10/foreground.svg"
+        ],
+        "caption": "Later, David escaped from Saul with help from his wife Michal. He went to Samuel at Ramah."
+      }
+    ]
+  }
 }

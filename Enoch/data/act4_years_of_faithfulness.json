@@ -7,13 +7,13 @@
   "lines": [
     {
       "id": "years_of_faithfulness_0",
-      "cite": "Genesis 5; Hebrews 11:5; Jude 14–15",
+      "cite": "Genesis 5:22",
       "items": [
         {
           "id": "years_of_faithfulness_0_text",
           "type": "text",
           "sfx": false,
-          "text": "Complete repeated small acts without a fame meter.",
+          "text": "Enoch’s walk with God was not just for one day. It continued over many years.",
           "position": "middle-left",
           "margin": "M",
           "delay": 800,
@@ -31,7 +31,14 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_04_years_of_faithfulness/page_01/background.svg",
+        "middleGround": "assets/svg/act_04_years_of_faithfulness/page_01/middleGround.svg",
+        "foreground": "assets/svg/act_04_years_of_faithfulness/page_01/foreground.svg"
+      },
+      "readAloud": true,
+      "audioSfx": "../shared/audio/noah/sfx/animal_march.mp3"
     },
     {
       "id": "years_of_faithfulness_1",
@@ -40,8 +47,8 @@
           "id": "years_of_faithfulness_1_text",
           "type": "text",
           "sfx": false,
-          "text": "What does it mean to walk faithfully across an ordinary lifetime? — Years of Faithfulness is the next step in that question.",
-          "position": "center",
+          "text": "His sons and daughters grew up. The Bible remembers Enoch for his relationship with God.",
+          "position": "middle-left",
           "margin": "M",
           "delay": 800,
           "visibleDuration": 0,
@@ -54,11 +61,19 @@
           "font": "default",
           "fontSize": 0,
           "speaker": "narrator",
-          "align": "center",
+          "align": "left",
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_04_years_of_faithfulness/page_02/background.svg",
+        "middleGround": "assets/svg/act_04_years_of_faithfulness/page_02/middleGround.svg",
+        "foreground": "assets/svg/act_04_years_of_faithfulness/page_02/foreground.svg"
+      },
+      "cite": "Genesis 5:22",
+      "readAloud": true,
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3"
     },
     {
       "id": "years_of_faithfulness_2",
@@ -67,67 +82,8 @@
           "id": "years_of_faithfulness_2_text",
           "type": "text",
           "sfx": false,
-          "text": "The story does not turn on a hero's strength. It turns on the choice made in the ordinary moment.",
-          "position": "center",
-          "margin": "M",
-          "delay": 800,
-          "visibleDuration": 0,
-          "entryFx": "bounce",
-          "exitFx": "fade",
-          "style": "comic",
-          "bold": false,
-          "italic": false,
-          "rotation": 0,
-          "font": "default",
-          "fontSize": 0,
-          "speaker": "god",
-          "align": "center",
-          "width": "1/2",
-          "zIndex": 1
-        },
-        {
-          "id": "years_of_faithfulness_2_sfx",
-          "type": "sfx",
-          "sfx": true,
-          "text": "THE WORD STANDS",
-          "position": "top-middle",
-          "margin": "M",
-          "delay": 800,
-          "visibleDuration": 0,
-          "entryFx": "bounce",
-          "exitFx": "fade",
-          "style": "sfx-impact",
-          "bold": false,
-          "italic": false,
-          "rotation": 0,
-          "font": "default",
-          "fontSize": 0,
-          "speaker": "god",
-          "align": "center",
-          "width": "1/2",
-          "zIndex": 2
-        }
-      ]
-    },
-    {
-      "id": "years_of_faithfulness_3",
-      "choices": [
-        {
-          "label": "Walk on with the lesson",
-          "note": "The story keeps its shape and the player carries the reflection forward."
-        },
-        {
-          "label": "Rest here a moment",
-          "note": "A pause does not change the outcome. It only lets the player breathe."
-        }
-      ],
-      "items": [
-        {
-          "id": "years_of_faithfulness_3_text",
-          "type": "text",
-          "sfx": false,
-          "text": "The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite.",
-          "position": "center",
+          "text": "The letter to the Hebrews teaches that faith involves continuing to seek God.",
+          "position": "middle-left",
           "margin": "M",
           "delay": 800,
           "visibleDuration": 0,
@@ -140,11 +96,54 @@
           "font": "default",
           "fontSize": 0,
           "speaker": "narrator",
-          "align": "center",
+          "align": "left",
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_04_years_of_faithfulness/page_03/background.svg",
+        "middleGround": "assets/svg/act_04_years_of_faithfulness/page_03/middleGround.svg",
+        "foreground": "assets/svg/act_04_years_of_faithfulness/page_03/foreground.svg"
+      },
+      "cite": "Hebrews 11:6",
+      "readAloud": true,
+      "audioSfx": "../shared/audio/moses/sfx/wilderness_wind.mp3"
+    },
+    {
+      "id": "years_of_faithfulness_3",
+      "items": [
+        {
+          "id": "years_of_faithfulness_3_text",
+          "type": "text",
+          "sfx": false,
+          "text": "Think about one small way to practise kindness and faithfulness today. This is a reflection, not another event from Enoch’s life.",
+          "position": "middle-left",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "fade",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "narrator",
+          "align": "left",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_04_years_of_faithfulness/page_04/background.svg",
+        "middleGround": "assets/svg/act_04_years_of_faithfulness/page_04/middleGround.svg",
+        "foreground": "assets/svg/act_04_years_of_faithfulness/page_04/foreground.svg"
+      },
+      "cite": "Genesis 5:22–24",
+      "readAloud": true,
+      "audioSfx": "../shared/audio/transitions/bell_chime_02.webm"
     }
   ],
   "scene": "years_of_faithfulness",
@@ -175,5 +174,37 @@
     "assets/materials/wood_oak-planks3.svg",
     "assets/materials/water_still-eddies.svg",
     "assets/materials/leaves-canopy.svg"
-  ]
+  ],
+  "completionGame": {
+    "version": 1,
+    "mode": "route",
+    "chapterTitle": "Ch.4 · Years of Faithfulness",
+    "plannedMechanic": "route",
+    "scenes": [
+      {
+        "art": [
+          "assets/svg/act_04_years_of_faithfulness/page_01/background.svg",
+          "assets/svg/act_04_years_of_faithfulness/page_01/middleGround.svg",
+          "assets/svg/act_04_years_of_faithfulness/page_01/foreground.svg"
+        ],
+        "caption": "Enoch’s walk with God was not just for one day. It continued over many years."
+      },
+      {
+        "art": [
+          "assets/svg/act_04_years_of_faithfulness/page_02/background.svg",
+          "assets/svg/act_04_years_of_faithfulness/page_02/middleGround.svg",
+          "assets/svg/act_04_years_of_faithfulness/page_02/foreground.svg"
+        ],
+        "caption": "His sons and daughters grew up. The Bible remembers Enoch for his relationship with God."
+      },
+      {
+        "art": [
+          "assets/svg/act_04_years_of_faithfulness/page_04/background.svg",
+          "assets/svg/act_04_years_of_faithfulness/page_04/middleGround.svg",
+          "assets/svg/act_04_years_of_faithfulness/page_04/foreground.svg"
+        ],
+        "caption": "Think about one small way to practise kindness and faithfulness today. This is a reflection, not another event from Enoch’s life."
+      }
+    ]
+  }
 }

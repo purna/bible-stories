@@ -17,7 +17,7 @@
           "id": "escaping_0_text",
           "type": "text",
           "sfx": false,
-          "text": "Long ago, in a small town by the sea, there lived a man named Jonah.",
+          "text": "Long ago, a prophet named Jonah lived in Israel. One day God gave him an important message.",
           "speaker": "narrator",
           "align": "left",
           "position": "middle-left",
@@ -26,7 +26,15 @@
           "entryFx": "fade",
           "delay": 800
         }
-      ]
+      ],
+      "cite": "Jonah 1:1; 2 Kings 14:25",
+      "readAloud": true,
+      "audioSfx": "../shared/audio/jonah/sfx/sea_waves.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_01_ship_map/page_01/background.svg",
+        "middleGround": "assets/svg/act_01_ship_map/page_01/middleGround.svg",
+        "foreground": "assets/svg/act_01_ship_map/page_01/foreground.svg"
+      }
     },
     {
       "speaker": "god",
@@ -39,7 +47,7 @@
           "id": "escaping_1_text",
           "type": "text",
           "sfx": false,
-          "text": "Jonah! Go to the great city of Nineveh. Tell them I see how they treat each other, and it must change.",
+          "text": "Jonah, go to the great city of Nineveh and speak against its wrongdoing.",
           "speaker": "god",
           "align": "right",
           "position": "middle-right",
@@ -48,7 +56,15 @@
           "entryFx": "bounce",
           "delay": 800
         }
-      ]
+      ],
+      "cite": "Jonah 1:1–2",
+      "readAloud": true,
+      "audioSfx": "../shared/audio/jonah/sfx/sea_waves.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_01_ship_map/page_02/background.svg",
+        "middleGround": "assets/svg/act_01_ship_map/page_02/middleGround.svg",
+        "foreground": "assets/svg/act_01_ship_map/page_02/foreground.svg"
+      }
     },
     {
       "speaker": "jonah",
@@ -61,8 +77,8 @@
           "id": "escaping_2_text",
           "type": "text",
           "sfx": false,
-          "text": "Nineveh?! Those people are loud, and rude, and NOT my problem.",
-          "speaker": "jonah",
+          "text": "Jonah did not want to go to Nineveh. He chose to run away instead.",
+          "speaker": "narrator",
           "align": "left",
           "position": "middle-left",
           "width": "1/2",
@@ -70,7 +86,15 @@
           "entryFx": "type",
           "delay": 800
         }
-      ]
+      ],
+      "cite": "Jonah 1:3; 4:2",
+      "readAloud": true,
+      "audioSfx": "../shared/audio/jonah/sfx/sea_waves.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_01_ship_map/page_03/background.svg",
+        "middleGround": "assets/svg/act_01_ship_map/page_03/middleGround.svg",
+        "foreground": "assets/svg/act_01_ship_map/page_03/foreground.svg"
+      }
     },
     {
       "speaker": "jonah",
@@ -82,8 +106,8 @@
           "id": "escaping_3_text",
           "type": "text",
           "sfx": false,
-          "text": "Nope. Nope nope nope. I am going the other way. As far as boats can go.",
-          "speaker": "jonah",
+          "text": "Jonah decided to sail towards Tarshish, far away from the place God had sent him.",
+          "speaker": "narrator",
           "align": "center",
           "position": "center",
           "width": "1/2",
@@ -91,7 +115,15 @@
           "entryFx": "wave",
           "delay": 800
         }
-      ]
+      ],
+      "cite": "Jonah 1:3",
+      "readAloud": true,
+      "audioSfx": "../shared/audio/jonah/sfx/sea_waves.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_01_ship_map/page_04/background.svg",
+        "middleGround": "assets/svg/act_01_ship_map/page_04/middleGround.svg",
+        "foreground": "assets/svg/act_01_ship_map/page_04/foreground.svg"
+      }
     },
     {
       "speaker": "narrator",
@@ -100,12 +132,12 @@
       "svg": "Act1_05_The_Docks_at_Joppa",
       "choices": [
         {
-          "label": "Buy a ticket super fast",
-          "note": "Jonah buys the very first ticket he sees. The ship is still headed to Tarshish."
+          "label": "Remember Joppa",
+          "note": "Jonah found a ship going to Tarshish and paid his fare."
         },
         {
-          "label": "Hide behind a crate first",
-          "note": "Jonah peeks around a crate... then buys a ticket anyway. Tarshish it is."
+          "label": "Remember Nineveh",
+          "note": "God had sent Jonah to Nineveh, but Jonah chose to sail away."
         }
       ],
       "id": "escaping_4",
@@ -114,7 +146,7 @@
           "id": "escaping_4_text",
           "type": "text",
           "sfx": false,
-          "text": "So Jonah packed a bag, ran to the docks at Joppa, and looked for a ship.",
+          "text": "Jonah went down to Joppa, where he found a ship sailing away.",
           "speaker": "narrator",
           "align": "center",
           "position": "center",
@@ -123,7 +155,15 @@
           "entryFx": "fade",
           "delay": 800
         }
-      ]
+      ],
+      "cite": "Jonah 1:3",
+      "readAloud": true,
+      "audioSfx": "../shared/audio/jonah/sfx/sea_waves.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_01_ship_map/page_05/background.svg",
+        "middleGround": "assets/svg/act_01_ship_map/page_05/middleGround.svg",
+        "foreground": "assets/svg/act_01_ship_map/page_05/foreground.svg"
+      }
     },
     {
       "speaker": "narrator",
@@ -136,7 +176,7 @@
           "id": "escaping_5_text",
           "type": "text",
           "sfx": false,
-          "text": "He found a ship sailing to Tarshish — which was in the exact opposite direction of Nineveh.",
+          "text": "The ship was heading for Tarshish. Jonah paid his fare and went aboard.",
           "speaker": "narrator",
           "align": "center",
           "position": "center",
@@ -145,7 +185,14 @@
           "entryFx": "type",
           "delay": 800
         }
-      ]
+      ],
+      "cite": "Jonah 1:3",
+      "readAloud": true,
+      "sceneLayers": {
+        "background": "assets/svg/act_01_ship_map/page_06/background.svg",
+        "middleGround": "assets/svg/act_01_ship_map/page_06/middleGround.svg",
+        "foreground": "assets/svg/act_01_ship_map/page_06/foreground.svg"
+      }
     },
     {
       "speaker": "jonah",
@@ -157,8 +204,8 @@
           "id": "escaping_6_text",
           "type": "text",
           "sfx": false,
-          "text": "Perfect. If I just sail away fast enough, maybe I can outrun a job I don't want to do.",
-          "speaker": "jonah",
+          "text": "He was trying to flee from the Lord instead of obeying the message he had been given.",
+          "speaker": "narrator",
           "align": "center",
           "position": "center",
           "width": "1/2",
@@ -166,7 +213,15 @@
           "entryFx": "fade",
           "delay": 800
         }
-      ]
+      ],
+      "cite": "Jonah 1:3",
+      "readAloud": true,
+      "audioSfx": "../shared/audio/jonah/sfx/sea_waves.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_01_ship_map/page_07/background.svg",
+        "middleGround": "assets/svg/act_01_ship_map/page_07/middleGround.svg",
+        "foreground": "assets/svg/act_01_ship_map/page_07/foreground.svg"
+      }
     },
     {
       "speaker": "narrator",
@@ -178,7 +233,7 @@
           "id": "escaping_7_text",
           "type": "text",
           "sfx": false,
-          "text": "Jonah climbed aboard, went below deck, curled up... and fell fast asleep.",
+          "text": "A great storm arose while Jonah was aboard. He had gone below deck and fallen into a deep sleep.",
           "speaker": "narrator",
           "align": "center",
           "position": "center",
@@ -187,7 +242,15 @@
           "entryFx": "fade",
           "delay": 800
         }
-      ]
+      ],
+      "cite": "Jonah 1:4–5",
+      "readAloud": true,
+      "audioSfx": "../shared/audio/jonah/sfx/sea_waves.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_01_ship_map/page_08/background.svg",
+        "middleGround": "assets/svg/act_01_ship_map/page_08/middleGround.svg",
+        "foreground": "assets/svg/act_01_ship_map/page_08/foreground.svg"
+      }
     }
   ],
   "sceneLayers": {

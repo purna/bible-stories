@@ -7,13 +7,13 @@
   "lines": [
     {
       "id": "solomon_0",
-      "cite": "1 Kings 1:39",
+      "cite": "1 Kings 1:28–40",
       "items": [
         {
           "id": "solomon_0_text",
           "type": "text",
           "sfx": false,
-          "text": "David was old and full of days. The kingdom was at peace on every side, and the king gathered the leaders of Israel to his bedside.",
+          "text": "When David was old, he appointed Solomon as the next king. Zadok the priest anointed him, and the people celebrated.",
           "position": "middle-left",
           "margin": "M",
           "delay": 800,
@@ -31,7 +31,14 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "audioSfx": "../shared/audio/david/sfx/camp_fire.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_12_solomon/page_01/background.svg",
+        "middleGround": "assets/svg/act_12_solomon/page_01/middleGround.svg",
+        "foreground": "assets/svg/act_12_solomon/page_01/foreground.svg"
+      }
     },
     {
       "id": "solomon_1",
@@ -40,7 +47,7 @@
           "id": "solomon_1_text",
           "type": "text",
           "sfx": false,
-          "text": "He had not built a house for the name of the LORD with his own hands. The temple had waited through a lifetime of battles and grief.",
+          "text": "David wanted to build a temple, but God told him that he would not be the one to build it.",
           "position": "center",
           "margin": "M",
           "delay": 800,
@@ -58,17 +65,25 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "cite": "1 Chronicles 28:2–3",
+      "audioSfx": "../shared/audio/david/sfx/camp_fire.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_12_solomon/page_02/background.svg",
+        "middleGround": "assets/svg/act_12_solomon/page_02/middleGround.svg",
+        "foreground": "assets/svg/act_12_solomon/page_02/foreground.svg"
+      }
     },
     {
       "id": "solomon_2",
-      "cite": "1 Chronicles 28:12",
+      "cite": "1 Chronicles 28:9–12",
       "items": [
         {
           "id": "solomon_2_text",
           "type": "text",
           "sfx": false,
-          "text": "My son, I have it in my heart to build a house for the name of the LORD my God. Take these plans and build it well.",
+          "text": "David encouraged Solomon to serve God faithfully and gave him the plans for the temple.",
           "position": "middle-left",
           "margin": "M",
           "delay": 800,
@@ -81,12 +96,19 @@
           "rotation": 0,
           "font": "default",
           "fontSize": 0,
-          "speaker": "david",
+          "speaker": "narrator",
           "align": "left",
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "audioSfx": "../shared/audio/david/sfx/camp_fire.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_12_solomon/page_03/background.svg",
+        "middleGround": "assets/svg/act_12_solomon/page_03/middleGround.svg",
+        "foreground": "assets/svg/act_12_solomon/page_03/foreground.svg"
+      }
     },
     {
       "id": "solomon_3",
@@ -113,17 +135,25 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "cite": "1 Chronicles 29:2",
+      "audioSfx": "../shared/audio/david/sfx/camp_fire.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_12_solomon/page_04/background.svg",
+        "middleGround": "assets/svg/act_12_solomon/page_04/middleGround.svg",
+        "foreground": "assets/svg/act_12_solomon/page_04/foreground.svg"
+      }
     },
     {
       "id": "solomon_4",
-      "cite": "1 Kings 3:7",
+      "cite": "1 Kings 2:10–12; 3:5–9",
       "items": [
         {
           "id": "solomon_4_text",
           "type": "text",
           "sfx": false,
-          "text": "Father, I am young and do not know how to go out or come in. Give me a wise and understanding heart to judge Thy people.",
+          "text": "After David died, Solomon asked God for wisdom to rule well.",
           "position": "middle-right",
           "margin": "M",
           "delay": 800,
@@ -136,12 +166,19 @@
           "rotation": 0,
           "font": "default",
           "fontSize": 0,
-          "speaker": "solomon",
+          "speaker": "narrator",
           "align": "right",
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "audioSfx": "../shared/audio/david/sfx/camp_fire.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_12_solomon/page_05/background.svg",
+        "middleGround": "assets/svg/act_12_solomon/page_05/middleGround.svg",
+        "foreground": "assets/svg/act_12_solomon/page_05/foreground.svg"
+      }
     },
     {
       "id": "solomon_5",
@@ -150,7 +187,7 @@
           "id": "solomon_5_text",
           "type": "text",
           "sfx": false,
-          "text": "You have not asked for riches or long life. You asked for wisdom to rule My people. That is the request of a king after My own heart.",
+          "text": "God was pleased that Solomon had asked for wisdom instead of wealth or a long life.",
           "position": "center",
           "margin": "M",
           "delay": 800,
@@ -163,7 +200,7 @@
           "rotation": 0,
           "font": "default",
           "fontSize": 0,
-          "speaker": "god",
+          "speaker": "narrator",
           "align": "center",
           "width": "1/2",
           "zIndex": 1
@@ -190,17 +227,25 @@
           "width": "1/2",
           "zIndex": 2
         }
-      ]
+      ],
+      "readAloud": true,
+      "cite": "1 Kings 3:10–12",
+      "audioSfx": "../shared/audio/david/sfx/camp_fire.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_12_solomon/page_06/background.svg",
+        "middleGround": "assets/svg/act_12_solomon/page_06/middleGround.svg",
+        "foreground": "assets/svg/act_12_solomon/page_06/foreground.svg"
+      }
     },
     {
       "id": "solomon_6",
-      "cite": "1 Kings 2:12",
+      "cite": "1 Kings 2:10–12",
       "items": [
         {
           "id": "solomon_6_text",
           "type": "text",
           "sfx": false,
-          "text": "David slept with his fathers and was buried in the city of David. Solomon sat on his throne, and the kingdom was established in his hand.",
+          "text": "David was buried in the City of David. Solomon’s kingdom was established.",
           "position": "center",
           "margin": "M",
           "delay": 800,
@@ -218,7 +263,14 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "audioSfx": "../shared/audio/transitions/bell_chime_02.webm",
+      "sceneLayers": {
+        "background": "assets/svg/act_12_solomon/page_07/background.svg",
+        "middleGround": "assets/svg/act_12_solomon/page_07/middleGround.svg",
+        "foreground": "assets/svg/act_12_solomon/page_07/foreground.svg"
+      }
     },
     {
       "id": "solomon_7",
@@ -237,7 +289,7 @@
           "id": "solomon_7_text",
           "type": "text",
           "sfx": false,
-          "text": "The shepherd boy had come through caves and courts, through failure and repentance, to the end of his days. The last thing he gave away was not gold but the plan for a house where the people could meet their God.",
+          "text": "David’s life included courage, terrible mistakes and repentance. He entrusted the temple plans to his son, whose story continues.",
           "position": "center",
           "margin": "M",
           "delay": 800,
@@ -255,7 +307,15 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "cite": "1 Chronicles 28:20; 1 Kings 3:12",
+      "audioSfx": "../shared/audio/david/sfx/camp_fire.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_12_solomon/page_08/background.svg",
+        "middleGround": "assets/svg/act_12_solomon/page_08/middleGround.svg",
+        "foreground": "assets/svg/act_12_solomon/page_08/foreground.svg"
+      }
     }
   ],
   "scene": "solomon",
@@ -284,5 +344,41 @@
   "materials": [
     "assets/materials/stone-flagstone.svg",
     "assets/materials/wood_oak-planks3.svg"
-  ]
+  ],
+  "completionGame": {
+    "version": 1,
+    "mode": "catch",
+    "chapterTitle": "Ch.12 · Solomon",
+    "plannedMechanic": "catch",
+    "theme": {
+      "title": "Ch.12 · Solomon",
+      "object": "Scroll token"
+    },
+    "scenes": [
+      {
+        "art": [
+          "assets/svg/act_12_solomon/page_01/background.svg",
+          "assets/svg/act_12_solomon/page_01/middleGround.svg",
+          "assets/svg/act_12_solomon/page_01/foreground.svg"
+        ],
+        "caption": "When David was old, he appointed Solomon as the next king. Zadok the priest anointed him, and the people celebrated."
+      },
+      {
+        "art": [
+          "assets/svg/act_12_solomon/page_04/background.svg",
+          "assets/svg/act_12_solomon/page_04/middleGround.svg",
+          "assets/svg/act_12_solomon/page_04/foreground.svg"
+        ],
+        "caption": "David gave his son the pattern of the temple, the gold and the silver, the cedar and the bronze. The old king had one last work to hand on."
+      },
+      {
+        "art": [
+          "assets/svg/act_12_solomon/page_08/background.svg",
+          "assets/svg/act_12_solomon/page_08/middleGround.svg",
+          "assets/svg/act_12_solomon/page_08/foreground.svg"
+        ],
+        "caption": "David’s life included courage, terrible mistakes and repentance. He entrusted the temple plans to his son, whose story continues."
+      }
+    ]
+  }
 }

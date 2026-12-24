@@ -26,7 +26,15 @@
           "entryFx": "shake",
           "delay": 800
         }
-      ]
+      ],
+      "readAloud": true,
+      "cite": "Jonah 4:1",
+      "audioSfx": "../shared/audio/elijah/sfx/desert_wind.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_04_figtree_map/page_01/background.svg",
+        "middleGround": "assets/svg/act_04_figtree_map/page_01/middleGround.svg",
+        "foreground": "assets/svg/act_04_figtree_map/page_01/foreground.svg"
+      }
     },
     {
       "speaker": "narrator",
@@ -35,12 +43,12 @@
       "svg": "Act4_02_Jonah_stomped_off_sat_under_a_fig_tree",
       "choices": [
         {
-          "label": "Jonah stays grumpy",
-          "note": "Jonah crosses his arms. He is, in fact, extremely grumpy."
+          "label": "Remember the shelter",
+          "note": "Jonah went east of the city and made a shelter."
         },
         {
-          "label": "Jonah kicks a pebble",
-          "note": "Jonah kicks a pebble into the dirt. Still grumpy."
+          "label": "Remember God’s mercy",
+          "note": "Jonah was angry that God had spared Nineveh."
         }
       ],
       "id": "reflection_1",
@@ -49,7 +57,7 @@
           "id": "reflection_1_text",
           "type": "text",
           "sfx": false,
-          "text": "Jonah stomped off outside the city, sat under a leafy fig tree, and sulked in its shade.",
+          "text": "Jonah made a shelter east of the city and waited. God provided a plant to give him shade.",
           "speaker": "narrator",
           "align": "right",
           "position": "middle-right",
@@ -58,7 +66,15 @@
           "entryFx": "fade",
           "delay": 800
         }
-      ]
+      ],
+      "readAloud": true,
+      "cite": "Jonah 4:5–6",
+      "audioSfx": "../shared/audio/elijah/sfx/desert_wind.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_04_figtree_map/page_02/background.svg",
+        "middleGround": "assets/svg/act_04_figtree_map/page_02/middleGround.svg",
+        "foreground": "assets/svg/act_04_figtree_map/page_02/foreground.svg"
+      }
     },
     {
       "speaker": "narrator",
@@ -70,7 +86,7 @@
           "id": "reflection_2_text",
           "type": "text",
           "sfx": false,
-          "text": "Overnight, a worm nibbled the roots, and the plant withered away completely.",
+          "text": "At dawn the next day, God provided a worm that damaged the plant, and it withered.",
           "speaker": "narrator",
           "align": "center",
           "position": "center",
@@ -79,7 +95,15 @@
           "entryFx": "fade",
           "delay": 800
         }
-      ]
+      ],
+      "readAloud": true,
+      "cite": "Jonah 4:7",
+      "audioSfx": "../shared/audio/elijah/sfx/desert_wind.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_04_figtree_map/page_03/background.svg",
+        "middleGround": "assets/svg/act_04_figtree_map/page_03/middleGround.svg",
+        "foreground": "assets/svg/act_04_figtree_map/page_03/foreground.svg"
+      }
     },
     {
       "speaker": "jonah",
@@ -91,8 +115,8 @@
           "id": "reflection_3_text",
           "type": "text",
           "sfx": false,
-          "text": "My favorite tree! Gone! Why does everything I care about disappear?!",
-          "speaker": "jonah",
+          "text": "Jonah was hot, upset and angry about the plant. God asked whether his anger was right.",
+          "speaker": "narrator",
           "align": "center",
           "position": "center",
           "width": "1/2",
@@ -109,7 +133,15 @@
           "style": "sfx-impact",
           "delay": 800
         }
-      ]
+      ],
+      "readAloud": true,
+      "cite": "Jonah 4:8–9",
+      "audioSfx": "../shared/audio/elijah/sfx/desert_wind.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_04_figtree_map/page_04/background.svg",
+        "middleGround": "assets/svg/act_04_figtree_map/page_04/middleGround.svg",
+        "foreground": "assets/svg/act_04_figtree_map/page_04/foreground.svg"
+      }
     },
     {
       "speaker": "god",
@@ -121,7 +153,7 @@
           "id": "reflection_4_text",
           "type": "text",
           "sfx": false,
-          "text": "You're upset about one small plant that you didn't even plant yourself.",
+          "text": "You care about a plant you did not grow.",
           "speaker": "god",
           "align": "center",
           "position": "center",
@@ -130,7 +162,15 @@
           "entryFx": "fade",
           "delay": 800
         }
-      ]
+      ],
+      "readAloud": true,
+      "cite": "Jonah 4:10",
+      "audioSfx": "../shared/audio/elijah/sfx/desert_wind.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_04_figtree_map/page_05/background.svg",
+        "middleGround": "assets/svg/act_04_figtree_map/page_05/middleGround.svg",
+        "foreground": "assets/svg/act_04_figtree_map/page_05/foreground.svg"
+      }
     },
     {
       "speaker": "god",
@@ -142,7 +182,7 @@
           "id": "reflection_5_text",
           "type": "text",
           "sfx": false,
-          "text": "So why is it so hard to believe I'd care about a whole city full of people — even ones who made mistakes?",
+          "text": "Should I not care about Nineveh, with its many people and animals?",
           "speaker": "god",
           "align": "center",
           "position": "center",
@@ -151,7 +191,15 @@
           "entryFx": "fade",
           "delay": 800
         }
-      ]
+      ],
+      "readAloud": true,
+      "cite": "Jonah 4:11",
+      "audioSfx": "../shared/audio/elijah/sfx/desert_wind.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_04_figtree_map/page_06/background.svg",
+        "middleGround": "assets/svg/act_04_figtree_map/page_06/middleGround.svg",
+        "foreground": "assets/svg/act_04_figtree_map/page_06/foreground.svg"
+      }
     },
     {
       "speaker": "jonah",
@@ -163,8 +211,8 @@
           "id": "reflection_6_text",
           "type": "text",
           "sfx": false,
-          "text": "...I guess I wanted them to get in trouble. But I got a second chance too. Out of a fish, of all places.",
-          "speaker": "jonah",
+          "text": "Jonah had been angry because he knew God was merciful and ready to forgive.",
+          "speaker": "narrator",
           "align": "center",
           "position": "center",
           "width": "1/2",
@@ -172,7 +220,15 @@
           "entryFx": "fade",
           "delay": 800
         }
-      ]
+      ],
+      "readAloud": true,
+      "cite": "Jonah 4:1–4",
+      "audioSfx": "../shared/audio/elijah/sfx/desert_wind.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_04_figtree_map/page_07/background.svg",
+        "middleGround": "assets/svg/act_04_figtree_map/page_07/middleGround.svg",
+        "foreground": "assets/svg/act_04_figtree_map/page_07/foreground.svg"
+      }
     },
     {
       "speaker": "narrator",
@@ -184,7 +240,7 @@
           "id": "reflection_7_text",
           "type": "text",
           "sfx": false,
-          "text": "And Jonah sat in the quiet, and understood — everyone stumbles sometimes. Everyone deserves a way back.",
+          "text": "The Bible ends with God’s question to Jonah. It invites us to think about mercy, even towards people we find difficult.",
           "speaker": "narrator",
           "align": "center",
           "position": "center",
@@ -193,7 +249,15 @@
           "entryFx": "type",
           "delay": 800
         }
-      ]
+      ],
+      "readAloud": true,
+      "cite": "Jonah 4:10–11",
+      "audioSfx": "../shared/audio/elijah/sfx/desert_wind.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_04_figtree_map/page_08/background.svg",
+        "middleGround": "assets/svg/act_04_figtree_map/page_08/middleGround.svg",
+        "foreground": "assets/svg/act_04_figtree_map/page_08/foreground.svg"
+      }
     },
     {
       "speaker": "narrator",
@@ -205,7 +269,7 @@
           "id": "reflection_8_text",
           "type": "text",
           "sfx": false,
-          "text": "THE END",
+          "text": "God cares about the people of Nineveh. What can we learn from his mercy?",
           "speaker": "narrator",
           "align": "center",
           "position": "center",
@@ -214,7 +278,15 @@
           "entryFx": "fade",
           "delay": 800
         }
-      ]
+      ],
+      "readAloud": true,
+      "cite": "Jonah 4:11",
+      "audioSfx": "../shared/audio/elijah/sfx/desert_wind.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_04_figtree_map/page_09/background.svg",
+        "middleGround": "assets/svg/act_04_figtree_map/page_09/middleGround.svg",
+        "foreground": "assets/svg/act_04_figtree_map/page_09/foreground.svg"
+      }
     }
   ],
   "sceneLayers": {

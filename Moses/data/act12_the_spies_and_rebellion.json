@@ -7,13 +7,13 @@
   "lines": [
     {
       "id": "the_spies_and_rebellion_0",
-      "cite": "Exodus; Numbers; Deuteronomy 31–34",
+      "cite": "Numbers 13:1–20",
       "items": [
         {
           "id": "the_spies_and_rebellion_0_text",
           "type": "text",
           "sfx": false,
-          "text": "Explore the land and choose trust over fear.",
+          "text": "Moses sent twelve men, one from each tribe, to explore Canaan. They were to learn about the land, the people and the crops.",
           "position": "middle-left",
           "margin": "M",
           "delay": 800,
@@ -31,7 +31,14 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act12_the_spies_and_rebellion/page_01/background.svg",
+        "middleGround": "assets/svg/act12_the_spies_and_rebellion/page_01/middleGround.svg",
+        "foreground": "assets/svg/act12_the_spies_and_rebellion/page_01/foreground.svg"
+      },
+      "readAloud": true,
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3"
     },
     {
       "id": "the_spies_and_rebellion_1",
@@ -40,8 +47,8 @@
           "id": "the_spies_and_rebellion_1_text",
           "type": "text",
           "sfx": false,
-          "text": "Will a rescued people learn to trust the God who leads them through uncertainty? — The Spies and Rebellion is the next step in that question.",
-          "position": "center",
+          "text": "They came back with fruit from the land. The land was good, but the explorers also reported strong cities and people who frightened them.",
+          "position": "middle-left",
           "margin": "M",
           "delay": 800,
           "visibleDuration": 0,
@@ -54,11 +61,19 @@
           "font": "default",
           "fontSize": 0,
           "speaker": "narrator",
-          "align": "center",
+          "align": "left",
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "cite": "Numbers 13:23–29",
+      "sceneLayers": {
+        "background": "assets/svg/act12_the_spies_and_rebellion/page_02/background.svg",
+        "middleGround": "assets/svg/act12_the_spies_and_rebellion/page_02/middleGround.svg",
+        "foreground": "assets/svg/act12_the_spies_and_rebellion/page_02/foreground.svg"
+      },
+      "readAloud": true,
+      "audioSfx": "../shared/audio/noah/sfx/animal_march.mp3"
     },
     {
       "id": "the_spies_and_rebellion_2",
@@ -67,67 +82,8 @@
           "id": "the_spies_and_rebellion_2_text",
           "type": "text",
           "sfx": false,
-          "text": "The story does not turn on a hero's strength. It turns on the choice made in the ordinary moment.",
-          "position": "center",
-          "margin": "M",
-          "delay": 800,
-          "visibleDuration": 0,
-          "entryFx": "bounce",
-          "exitFx": "fade",
-          "style": "comic",
-          "bold": false,
-          "italic": false,
-          "rotation": 0,
-          "font": "default",
-          "fontSize": 0,
-          "speaker": "god",
-          "align": "center",
-          "width": "1/2",
-          "zIndex": 1
-        },
-        {
-          "id": "the_spies_and_rebellion_2_sfx",
-          "type": "sfx",
-          "sfx": true,
-          "text": "THE WORD STANDS",
-          "position": "top-middle",
-          "margin": "M",
-          "delay": 800,
-          "visibleDuration": 0,
-          "entryFx": "bounce",
-          "exitFx": "fade",
-          "style": "sfx-impact",
-          "bold": false,
-          "italic": false,
-          "rotation": 0,
-          "font": "default",
-          "fontSize": 0,
-          "speaker": "god",
-          "align": "center",
-          "width": "1/2",
-          "zIndex": 2
-        }
-      ]
-    },
-    {
-      "id": "the_spies_and_rebellion_3",
-      "choices": [
-        {
-          "label": "Walk on with the lesson",
-          "note": "The story keeps its shape and the player carries the reflection forward."
-        },
-        {
-          "label": "Rest here a moment",
-          "note": "A pause does not change the outcome. It only lets the player breathe."
-        }
-      ],
-      "items": [
-        {
-          "id": "the_spies_and_rebellion_3_text",
-          "type": "text",
-          "sfx": false,
-          "text": "The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite.",
-          "position": "center",
+          "text": "Caleb and Joshua urged the people to trust God, but most of the explorers spread fear. The Israelites refused to go forward.",
+          "position": "middle-left",
           "margin": "M",
           "delay": 800,
           "visibleDuration": 0,
@@ -140,11 +96,54 @@
           "font": "default",
           "fontSize": 0,
           "speaker": "narrator",
-          "align": "center",
+          "align": "left",
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "cite": "Numbers 13:30–33; 14:1–9",
+      "sceneLayers": {
+        "background": "assets/svg/act12_the_spies_and_rebellion/page_03/background.svg",
+        "middleGround": "assets/svg/act12_the_spies_and_rebellion/page_03/middleGround.svg",
+        "foreground": "assets/svg/act12_the_spies_and_rebellion/page_03/foreground.svg"
+      },
+      "readAloud": true,
+      "audioSfx": "../shared/audio/daniel/sfx/babylon_crowd.mp3"
+    },
+    {
+      "id": "the_spies_and_rebellion_3",
+      "items": [
+        {
+          "id": "the_spies_and_rebellion_3_text",
+          "type": "text",
+          "sfx": false,
+          "text": "God said that the people would spend forty years in the wilderness. Their children would enter the promised land; Joshua and Caleb would enter too.",
+          "position": "middle-left",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "fade",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "narrator",
+          "align": "left",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ],
+      "cite": "Numbers 14:20–35",
+      "sceneLayers": {
+        "background": "assets/svg/act12_the_spies_and_rebellion/page_04/background.svg",
+        "middleGround": "assets/svg/act12_the_spies_and_rebellion/page_04/middleGround.svg",
+        "foreground": "assets/svg/act12_the_spies_and_rebellion/page_04/foreground.svg"
+      },
+      "readAloud": true,
+      "audioSfx": "../shared/audio/moses/sfx/wilderness_wind.mp3"
     }
   ],
   "scene": "the_spies_and_rebellion",
@@ -175,5 +174,37 @@
     "assets/materials/desert_sand-dunes.svg",
     "assets/materials/bulrush_basket-woven.svg",
     "assets/materials/stone_tablets-hewn.svg"
-  ]
+  ],
+  "completionGame": {
+    "version": 1,
+    "mode": "picture",
+    "chapterTitle": "Ch.12 · The Spies and Rebellion",
+    "plannedMechanic": "aim",
+    "scenes": [
+      {
+        "art": [
+          "assets/svg/act12_the_spies_and_rebellion/page_01/background.svg",
+          "assets/svg/act12_the_spies_and_rebellion/page_01/middleGround.svg",
+          "assets/svg/act12_the_spies_and_rebellion/page_01/foreground.svg"
+        ],
+        "caption": "Moses sent twelve men, one from each tribe, to explore Canaan. They were to learn about the land, the people and the crops."
+      },
+      {
+        "art": [
+          "assets/svg/act12_the_spies_and_rebellion/page_02/background.svg",
+          "assets/svg/act12_the_spies_and_rebellion/page_02/middleGround.svg",
+          "assets/svg/act12_the_spies_and_rebellion/page_02/foreground.svg"
+        ],
+        "caption": "They came back with fruit from the land. The land was good, but the explorers also reported strong cities and people who frightened them."
+      },
+      {
+        "art": [
+          "assets/svg/act12_the_spies_and_rebellion/page_04/background.svg",
+          "assets/svg/act12_the_spies_and_rebellion/page_04/middleGround.svg",
+          "assets/svg/act12_the_spies_and_rebellion/page_04/foreground.svg"
+        ],
+        "caption": "God said that the people would spend forty years in the wilderness. Their children would enter the promised land; Joshua and Caleb would enter too."
+      }
+    ]
+  }
 }

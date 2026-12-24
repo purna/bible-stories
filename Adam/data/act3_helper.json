@@ -35,7 +35,15 @@
           "zIndex": 1
         }
       ],
-      "svg": "forming_eve"
+      "svg": "forming_eve",
+      "cite": "Genesis 2:18",
+      "readAloud": true,
+      "audioSfx": "../shared/audio/adam/sfx/garden_water.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_03_helper/page_01/background.svg",
+        "middleGround": "assets/svg/act_03_helper/page_01/middleGround.svg",
+        "foreground": "assets/svg/act_03_helper/page_01/foreground.svg"
+      }
     },
     {
       "id": "helper_1",
@@ -44,7 +52,7 @@
           "id": "helper_1_text",
           "type": "text",
           "sfx": false,
-          "text": "God brought every creature to Adam to see what he would name them. But among all the beasts, birds, and fish...",
+          "text": "God brought the animals and birds to Adam so he could name them. But none of them was a suitable partner.",
           "position": "middle-left",
           "margin": "M",
           "delay": 800,
@@ -63,7 +71,15 @@
           "zIndex": 1
         }
       ],
-      "svg": "forming_names"
+      "svg": "forming_names",
+      "cite": "Genesis 2:19–20",
+      "readAloud": true,
+      "audioSfx": "../shared/audio/adam/sfx/garden_water.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_03_helper/page_02/background.svg",
+        "middleGround": "assets/svg/act_03_helper/page_02/middleGround.svg",
+        "foreground": "assets/svg/act_03_helper/page_02/foreground.svg"
+      }
     },
     {
       "id": "helper_2",
@@ -90,7 +106,15 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "cite": "Genesis 2:20",
+      "readAloud": true,
+      "audioSfx": "../shared/audio/adam/sfx/garden_water.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_03_helper/page_03/background.svg",
+        "middleGround": "assets/svg/act_03_helper/page_03/middleGround.svg",
+        "foreground": "assets/svg/act_03_helper/page_03/foreground.svg"
+      }
     },
     {
       "id": "helper_3",
@@ -140,7 +164,15 @@
           "zIndex": 2
         }
       ],
-      "svg": "forming_sleep"
+      "svg": "forming_sleep",
+      "cite": "Genesis 2:21",
+      "readAloud": true,
+      "audioSfx": "../shared/audio/adam/sfx/garden_water.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_03_helper/page_04/background.svg",
+        "middleGround": "assets/svg/act_03_helper/page_04/middleGround.svg",
+        "foreground": "assets/svg/act_03_helper/page_04/foreground.svg"
+      }
     },
     {
       "id": "helper_4",
@@ -167,7 +199,15 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "cite": "Genesis 2:22",
+      "readAloud": true,
+      "audioSfx": "../shared/audio/adam/sfx/garden_water.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_03_helper/page_05/background.svg",
+        "middleGround": "assets/svg/act_03_helper/page_05/middleGround.svg",
+        "foreground": "assets/svg/act_03_helper/page_05/foreground.svg"
+      }
     },
     {
       "id": "helper_5",
@@ -195,7 +235,15 @@
           "zIndex": 1
         }
       ],
-      "svg": "forming_united"
+      "svg": "forming_united",
+      "cite": "Genesis 2:23",
+      "readAloud": true,
+      "audioSfx": "../shared/audio/adam/sfx/garden_water.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_03_helper/page_06/background.svg",
+        "middleGround": "assets/svg/act_03_helper/page_06/middleGround.svg",
+        "foreground": "assets/svg/act_03_helper/page_06/foreground.svg"
+      }
     },
     {
       "id": "helper_6",
@@ -222,7 +270,15 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "cite": "Genesis 2:24",
+      "readAloud": true,
+      "audioSfx": "../shared/audio/adam/sfx/garden_water.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_03_helper/page_07/background.svg",
+        "middleGround": "assets/svg/act_03_helper/page_07/middleGround.svg",
+        "foreground": "assets/svg/act_03_helper/page_07/foreground.svg"
+      }
     },
     {
       "id": "helper_7",
@@ -250,7 +306,15 @@
           "zIndex": 1
         }
       ],
-      "svg": "garden_paradise"
+      "svg": "garden_paradise",
+      "cite": "Genesis 2:25",
+      "readAloud": true,
+      "audioSfx": "../shared/audio/adam/sfx/garden_water.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_03_helper/page_08/background.svg",
+        "middleGround": "assets/svg/act_03_helper/page_08/middleGround.svg",
+        "foreground": "assets/svg/act_03_helper/page_08/foreground.svg"
+      }
     }
   ],
   "assetFolder": "act_03_helper",
@@ -280,5 +344,37 @@
     "assets/materials/stone-flagstone.svg",
     "assets/materials/wood_oak-planks3.svg",
     "assets/materials/fabric_weave-basket.svg"
-  ]
+  ],
+  "completionGame": {
+    "version": 1,
+    "mode": "sequence",
+    "chapterTitle": "Helper Suitable",
+    "plannedMechanic": "sequence",
+    "scenes": [
+      {
+        "art": [
+          "assets/svg/act_03_helper/page_01/background.svg",
+          "assets/svg/act_03_helper/page_01/middleGround.svg",
+          "assets/svg/act_03_helper/page_01/foreground.svg"
+        ],
+        "caption": "The Lord God said, 'It is not good for the man to be alone. I will make a helper suitable for him.'"
+      },
+      {
+        "art": [
+          "assets/svg/act_03_helper/page_04/background.svg",
+          "assets/svg/act_03_helper/page_04/middleGround.svg",
+          "assets/svg/act_03_helper/page_04/foreground.svg"
+        ],
+        "caption": "So the Lord God caused a deep sleep to fall on the man. While he slept, God took one of his ribs."
+      },
+      {
+        "art": [
+          "assets/svg/act_03_helper/page_08/background.svg",
+          "assets/svg/act_03_helper/page_08/middleGround.svg",
+          "assets/svg/act_03_helper/page_08/foreground.svg"
+        ],
+        "caption": "Thus the garden held its first couple — naked in innocence, walking in peace."
+      }
+    ]
+  }
 }

@@ -7,13 +7,13 @@
   "lines": [
     {
       "id": "the_stolen_blessing_0",
-      "cite": "Genesis 25–50",
+      "cite": "Genesis 27:1–10",
       "items": [
         {
           "id": "the_stolen_blessing_0_text",
           "type": "text",
           "sfx": false,
-          "text": "Assemble the disguise, then witness its cost.",
+          "text": "Isaac was old and could not see well. He planned to bless Esau, but Rebekah overheard him and prepared a different plan.",
           "position": "middle-left",
           "margin": "M",
           "delay": 800,
@@ -31,7 +31,14 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_02_the_stolen_blessing/page_01/background.svg",
+        "middleGround": "assets/svg/act_02_the_stolen_blessing/page_01/middleGround.svg",
+        "foreground": "assets/svg/act_02_the_stolen_blessing/page_01/foreground.svg"
+      },
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "readAloud": true
     },
     {
       "id": "the_stolen_blessing_1",
@@ -40,8 +47,8 @@
           "id": "the_stolen_blessing_1_text",
           "type": "text",
           "sfx": false,
-          "text": "Can a grasping deceiver become someone who receives blessing without stealing it? — The Stolen Blessing is the next step in that question.",
-          "position": "center",
+          "text": "Rebekah dressed Jacob in Esau's clothes and covered his hands with goatskins, so Isaac would think he was his brother.",
+          "position": "middle-left",
           "margin": "M",
           "delay": 800,
           "visibleDuration": 0,
@@ -54,11 +61,19 @@
           "font": "default",
           "fontSize": 0,
           "speaker": "narrator",
-          "align": "center",
+          "align": "left",
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_02_the_stolen_blessing/page_02/background.svg",
+        "middleGround": "assets/svg/act_02_the_stolen_blessing/page_02/middleGround.svg",
+        "foreground": "assets/svg/act_02_the_stolen_blessing/page_02/foreground.svg"
+      },
+      "cite": "Genesis 27:11–17",
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "readAloud": true
     },
     {
       "id": "the_stolen_blessing_2",
@@ -67,67 +82,8 @@
           "id": "the_stolen_blessing_2_text",
           "type": "text",
           "sfx": false,
-          "text": "The story does not turn on a hero's strength. It turns on the choice made in the ordinary moment.",
-          "position": "center",
-          "margin": "M",
-          "delay": 800,
-          "visibleDuration": 0,
-          "entryFx": "bounce",
-          "exitFx": "fade",
-          "style": "comic",
-          "bold": false,
-          "italic": false,
-          "rotation": 0,
-          "font": "default",
-          "fontSize": 0,
-          "speaker": "god",
-          "align": "center",
-          "width": "1/2",
-          "zIndex": 1
-        },
-        {
-          "id": "the_stolen_blessing_2_sfx",
-          "type": "sfx",
-          "sfx": true,
-          "text": "THE WORD STANDS",
-          "position": "top-middle",
-          "margin": "M",
-          "delay": 800,
-          "visibleDuration": 0,
-          "entryFx": "bounce",
-          "exitFx": "fade",
-          "style": "sfx-impact",
-          "bold": false,
-          "italic": false,
-          "rotation": 0,
-          "font": "default",
-          "fontSize": 0,
-          "speaker": "god",
-          "align": "center",
-          "width": "1/2",
-          "zIndex": 2
-        }
-      ]
-    },
-    {
-      "id": "the_stolen_blessing_3",
-      "choices": [
-        {
-          "label": "Walk on with the lesson",
-          "note": "The story keeps its shape and the player carries the reflection forward."
-        },
-        {
-          "label": "Rest here a moment",
-          "note": "A pause does not change the outcome. It only lets the player breathe."
-        }
-      ],
-      "items": [
-        {
-          "id": "the_stolen_blessing_3_text",
-          "type": "text",
-          "sfx": false,
-          "text": "The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite.",
-          "position": "center",
+          "text": "Jacob pretended to be Esau and received his father's blessing. He had gained it through deception.",
+          "position": "middle-left",
           "margin": "M",
           "delay": 800,
           "visibleDuration": 0,
@@ -140,11 +96,54 @@
           "font": "default",
           "fontSize": 0,
           "speaker": "narrator",
-          "align": "center",
+          "align": "left",
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_02_the_stolen_blessing/page_03/background.svg",
+        "middleGround": "assets/svg/act_02_the_stolen_blessing/page_03/middleGround.svg",
+        "foreground": "assets/svg/act_02_the_stolen_blessing/page_03/foreground.svg"
+      },
+      "cite": "Genesis 27:18–29",
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "readAloud": true
+    },
+    {
+      "id": "the_stolen_blessing_3",
+      "items": [
+        {
+          "id": "the_stolen_blessing_3_text",
+          "type": "text",
+          "sfx": false,
+          "text": "Esau returned and discovered what happened. He was furious. Rebekah urged Jacob to leave for Haran until his brother's anger passed.",
+          "position": "middle-left",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "fade",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "narrator",
+          "align": "left",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_02_the_stolen_blessing/page_04/background.svg",
+        "middleGround": "assets/svg/act_02_the_stolen_blessing/page_04/middleGround.svg",
+        "foreground": "assets/svg/act_02_the_stolen_blessing/page_04/foreground.svg"
+      },
+      "cite": "Genesis 27:30–45",
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "readAloud": true
     }
   ],
   "scene": "the_stolen_blessing",
@@ -174,5 +173,37 @@
     "assets/materials/wood_oak-planks3.svg",
     "assets/materials/fabric_weave-basket.svg",
     "assets/materials/grass-tufts.svg"
-  ]
+  ],
+  "completionGame": {
+    "version": 1,
+    "mode": "sequence",
+    "chapterTitle": "Ch.2 · The Stolen Blessing",
+    "plannedMechanic": "sequence",
+    "scenes": [
+      {
+        "art": [
+          "assets/svg/act_02_the_stolen_blessing/page_01/background.svg",
+          "assets/svg/act_02_the_stolen_blessing/page_01/middleGround.svg",
+          "assets/svg/act_02_the_stolen_blessing/page_01/foreground.svg"
+        ],
+        "caption": "Isaac was old and could not see well. He planned to bless Esau, but Rebekah overheard him and prepared a different plan."
+      },
+      {
+        "art": [
+          "assets/svg/act_02_the_stolen_blessing/page_02/background.svg",
+          "assets/svg/act_02_the_stolen_blessing/page_02/middleGround.svg",
+          "assets/svg/act_02_the_stolen_blessing/page_02/foreground.svg"
+        ],
+        "caption": "Rebekah dressed Jacob in Esau's clothes and covered his hands with goatskins, so Isaac would think he was his brother."
+      },
+      {
+        "art": [
+          "assets/svg/act_02_the_stolen_blessing/page_04/background.svg",
+          "assets/svg/act_02_the_stolen_blessing/page_04/middleGround.svg",
+          "assets/svg/act_02_the_stolen_blessing/page_04/foreground.svg"
+        ],
+        "caption": "Esau returned and discovered what happened. He was furious. Rebekah urged Jacob to leave for Haran until his brother's anger passed."
+      }
+    ]
+  }
 }

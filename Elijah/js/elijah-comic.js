@@ -63,7 +63,7 @@ function sceneBeat(act) {
 }
 function sceneAssetPath(act, layer) {
     const beat=sceneBeat(act), key=layer==='middle_ground'?'middleGround':layer;
-    const linked=act.sceneLayers && act.sceneLayers[beat.folder] && act.sceneLayers[beat.folder][key];
+    const linked=act.lines[lineIdx]?.sceneLayers?.[key] || act.sceneLayers?.[beat.folder]?.[key];
     return linked || `assets/svg/${act.assetFolder}/${beat.folder}/${act.assetStem}_${beat.id}_${layer}.svg`;
 }
 window.__comic = { currentAct };
@@ -440,6 +440,7 @@ async function renderLine() {
     }
 
     audio.playLineSfx({ ...line, sfx: line.sceneAudioSfx ?? line.sfx });
+    window.LegacyStoryNarration?.page(line, audio);
 
     const frame = await createFrame(actIdx);
     const graphicContainer = await createGraphicContainer(line, act);
@@ -457,7 +458,7 @@ async function renderLine() {
         frame.appendChild(overlay);
         overlay.appendChild(delayNote);
 
-        if (line.speaker && CHARACTERS[line.speaker]) {
+        if (!line.sceneLayers && line.speaker && CHARACTERS[line.speaker]) {
             const charBox = document.createElement('div');
             charBox.className = 'char-container';
             charBox.innerHTML = await getAsset(CHARACTERS[line.speaker]);
@@ -541,7 +542,7 @@ function updateNextBtn() {
     const atEnd = lineIdx === currentAct().lines.length - 1 && !choicePending;
     nextBtn.className = `palette-act-${actIdx + 1}`;
     nextBtn.classList.toggle('show', atEnd);
-    nextBtn.textContent = actIdx === STORY.length - 1 ? 'Finish story →' : 'Next Chapter ↴';
+    nextBtn.textContent = currentAct().completionGame ? 'Chapter game →' : (actIdx === STORY.length - 1 ? 'Finish story →' : 'Next Chapter ↴');
 
     const notAtEnd = lineIdx < currentAct().lines.length - 1 && !choicePending;
     nextLineBtn.className = `palette-act-${actIdx + 1}`;
@@ -663,8 +664,11 @@ async function goLine(delta) {
     await renderLine();
 }
 
-function goNextChapter() {
+function goNextChapter(skipChallenge = false) {
+    window.LegacyStoryNarration?.stop();
     if (transitioning) return;
+  if (window.StoryRuntime?.isLocked()) return;
+  if (skipChallenge !== true && window.StoryChapterGames?.open(currentAct(),actIdx,()=>goNextChapter(true))) return;
   if(window.StoryProgress){StoryProgress.markChapter(actIdx,STORY.length);if(actIdx===STORY.length-1&&StoryProgress.allComplete(STORY.length)){StoryProgress.openMap();return;}}
     if (actIdx === STORY.length - 1) { fallTransition(() => { actIdx = 0; lineIdx = 0; loadAct(); }); return; }
     fallTransition(() => { actIdx++; lineIdx = 0; loadAct(); });

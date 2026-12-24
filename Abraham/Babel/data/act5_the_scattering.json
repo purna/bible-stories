@@ -7,13 +7,13 @@
   "lines": [
     {
       "id": "the_scattering_0",
-      "cite": "Genesis 11:1-9",
+      "cite": "Genesis 11:8",
       "items": [
         {
           "id": "the_scattering_0_text",
           "type": "text",
           "sfx": false,
-          "text": "Walk away from the half-built city.",
+          "text": "Families travelled away from the city, carrying what they needed to live.",
           "position": "middle-left",
           "margin": "M",
           "delay": 800,
@@ -31,7 +31,14 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_05_the_scattering/page_01/background.svg",
+        "middleGround": "assets/svg/act_05_the_scattering/page_01/middleGround.svg",
+        "foreground": "assets/svg/act_05_the_scattering/page_01/foreground.svg"
+      },
+      "readAloud": true,
+      "audioSfx": "../../shared/audio/david/sfx/shepherd_footsteps.mp3"
     },
     {
       "id": "the_scattering_1",
@@ -40,8 +47,8 @@
           "id": "the_scattering_1_text",
           "type": "text",
           "sfx": false,
-          "text": "Can human ambition be redirected toward shared blessing instead of self-exaltation? — The Scattering is the next step in that question.",
-          "position": "center",
+          "text": "They spread out across the earth instead of staying together in one place.",
+          "position": "middle-left",
           "margin": "M",
           "delay": 800,
           "visibleDuration": 0,
@@ -54,11 +61,19 @@
           "font": "default",
           "fontSize": 0,
           "speaker": "narrator",
-          "align": "center",
+          "align": "left",
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_05_the_scattering/page_02/background.svg",
+        "middleGround": "assets/svg/act_05_the_scattering/page_02/middleGround.svg",
+        "foreground": "assets/svg/act_05_the_scattering/page_02/foreground.svg"
+      },
+      "cite": "Genesis 11:8",
+      "readAloud": true,
+      "audioSfx": "../../shared/audio/moses/sfx/wilderness_wind.mp3"
     },
     {
       "id": "the_scattering_2",
@@ -67,12 +82,12 @@
           "id": "the_scattering_2_text",
           "type": "text",
           "sfx": false,
-          "text": "The story does not turn on a hero's strength. It turns on the choice made in the ordinary moment.",
-          "position": "center",
+          "text": "The city was called Babel because there God had confused the people’s language.",
+          "position": "middle-left",
           "margin": "M",
           "delay": 800,
           "visibleDuration": 0,
-          "entryFx": "bounce",
+          "entryFx": "fade",
           "exitFx": "fade",
           "style": "comic",
           "bold": false,
@@ -80,34 +95,20 @@
           "rotation": 0,
           "font": "default",
           "fontSize": 0,
-          "speaker": "god",
-          "align": "center",
+          "speaker": "narrator",
+          "align": "left",
           "width": "1/2",
           "zIndex": 1
-        },
-        {
-          "id": "the_scattering_2_sfx",
-          "type": "sfx",
-          "sfx": true,
-          "text": "THE WORD STANDS",
-          "position": "top-middle",
-          "margin": "M",
-          "delay": 800,
-          "visibleDuration": 0,
-          "entryFx": "bounce",
-          "exitFx": "fade",
-          "style": "sfx-impact",
-          "bold": false,
-          "italic": false,
-          "rotation": 0,
-          "font": "default",
-          "fontSize": 0,
-          "speaker": "god",
-          "align": "center",
-          "width": "1/2",
-          "zIndex": 2
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_05_the_scattering/page_03/background.svg",
+        "middleGround": "assets/svg/act_05_the_scattering/page_03/middleGround.svg",
+        "foreground": "assets/svg/act_05_the_scattering/page_03/foreground.svg"
+      },
+      "cite": "Genesis 11:9",
+      "readAloud": true,
+      "audioSfx": "../../shared/audio/transitions/bell_chime_02.webm"
     },
     {
       "id": "the_scattering_3",
@@ -126,8 +127,8 @@
           "id": "the_scattering_3_text",
           "type": "text",
           "sfx": false,
-          "text": "The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite.",
-          "position": "center",
+          "text": "Babel reminds us that working together is a gift. We can use that gift to help others rather than to make ourselves famous.",
+          "position": "middle-left",
           "margin": "M",
           "delay": 800,
           "visibleDuration": 0,
@@ -140,14 +141,58 @@
           "font": "default",
           "fontSize": 0,
           "speaker": "narrator",
-          "align": "center",
+          "align": "left",
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_05_the_scattering/page_04/background.svg",
+        "middleGround": "assets/svg/act_05_the_scattering/page_04/middleGround.svg",
+        "foreground": "assets/svg/act_05_the_scattering/page_04/foreground.svg"
+      },
+      "cite": "Genesis 11:8–9",
+      "readAloud": true,
+      "audioSfx": "../../shared/audio/transitions/bell_chime_02.webm"
     }
   ],
   "scene": "the_scattering",
   "foreground": "fg_the_scattering",
-  "index": 4
+  "index": 4,
+  "completionGame": {
+    "version": 1,
+    "mode": "crossing",
+    "chapterTitle": "Ch.5 · The Scattering",
+    "plannedMechanic": "crossing",
+    "theme": {
+      "title": "Ch.5 · The Scattering",
+      "traveller": "Traveller"
+    },
+    "scenes": [
+      {
+        "art": [
+          "assets/svg/act_05_the_scattering/page_01/background.svg",
+          "assets/svg/act_05_the_scattering/page_01/middleGround.svg",
+          "assets/svg/act_05_the_scattering/page_01/foreground.svg"
+        ],
+        "caption": "Families travelled away from the city, carrying what they needed to live."
+      },
+      {
+        "art": [
+          "assets/svg/act_05_the_scattering/page_02/background.svg",
+          "assets/svg/act_05_the_scattering/page_02/middleGround.svg",
+          "assets/svg/act_05_the_scattering/page_02/foreground.svg"
+        ],
+        "caption": "They spread out across the earth instead of staying together in one place."
+      },
+      {
+        "art": [
+          "assets/svg/act_05_the_scattering/page_04/background.svg",
+          "assets/svg/act_05_the_scattering/page_04/middleGround.svg",
+          "assets/svg/act_05_the_scattering/page_04/foreground.svg"
+        ],
+        "caption": "Babel reminds us that working together is a gift. We can use that gift to help others rather than to make ourselves famous."
+      }
+    ]
+  }
 }

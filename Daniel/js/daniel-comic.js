@@ -69,7 +69,7 @@ function sceneBeat(act) {
 }
 function sceneAssetPath(act, layer) {
     const beat=sceneBeat(act), key=layer==='middle_ground'?'middleGround':layer;
-    const linked=act.sceneLayers && act.sceneLayers[beat.folder] && act.sceneLayers[beat.folder][key];
+    const linked=act.lines[lineIdx]?.sceneLayers?.[key] || act.sceneLayers && act.sceneLayers[beat.folder] && act.sceneLayers[beat.folder][key];
     return linked || `assets/svg/${act.assetFolder}/${beat.folder}/${act.assetStem}_${beat.id}_${layer}.svg`;
 }
 window.__comic = { currentAct };
@@ -141,6 +141,7 @@ async function renderLine() {
 
     const data = resolveLine(currentAct().lines[lineIdx]);
     audio.playLineSfx({ ...data, sfx: data.sceneAudioSfx ?? data.sfx });
+    window.LegacyStoryNarration?.page(data, audio);
     const actAudio = currentAct().audioShift && lineIdx >= currentAct().audioShift.line
         ? currentAct().audioShift
         : currentAct();
@@ -168,7 +169,7 @@ async function renderLine() {
     graphicContainer.appendChild(middleLayer);
 
     // 3D scene path (toon shader) on top of SVG with transparent background
-    if (use3D && threeCanvas && window.SCENE_FACTORIES && SCENE_FACTORIES[targetSvgKey]) {
+    if ((!data.sceneLayers || visionScene) && use3D && threeCanvas && window.SCENE_FACTORIES && SCENE_FACTORIES[targetSvgKey]) {
         graphicContainer.classList.add('canvas-mode');
         if (threeCanvas.parentNode) threeCanvas.parentNode.removeChild(threeCanvas);
         graphicContainer.appendChild(threeCanvas);
@@ -198,7 +199,7 @@ async function renderLine() {
     const lineDelay = data.delay || 800;
     setTimeout(async () => {
         if (data.vision) return;
-        if (data.speaker && CHARACTERS[data.speaker]) {
+        if (!data.sceneLayers && data.speaker && CHARACTERS[data.speaker]) {
             const charBox = document.createElement('div');
             charBox.className = 'char-container';
             charBox.innerHTML = await getAsset(CHARACTERS[data.speaker]);
@@ -571,7 +572,7 @@ function updateNextBtn() {
     const atEnd = lineIdx === currentAct().lines.length - 1 && !choicePending;
     nextBtn.className = `palette-act-${actIdx + 1}`;
     nextBtn.classList.toggle('show', atEnd);
-    nextBtn.textContent = actIdx === STORY.length - 1 ? 'Finish story →' : 'Next Chapter ↴';
+    nextBtn.textContent = currentAct().completionGame ? 'Chapter game →' : (actIdx === STORY.length - 1 ? 'Finish story →' : 'Next Chapter ↴');
 
     const notAtEnd = lineIdx < currentAct().lines.length - 1 && !choicePending;
     nextLineBtn.className = `palette-act-${actIdx + 1}`;
@@ -603,8 +604,11 @@ async function goLine(delta) {
     await renderLine();
 }
 
-function goNextChapter() {
+function goNextChapter(skipChallenge = false) {
+    window.LegacyStoryNarration?.stop();
     if (transitioning || visionMode) return;
+  if (window.StoryRuntime?.isLocked()) return;
+  if (skipChallenge !== true && window.StoryChapterGames?.open(currentAct(),actIdx,()=>goNextChapter(true))) return;
   if(window.StoryProgress){StoryProgress.markChapter(actIdx,STORY.length);if(actIdx===STORY.length-1&&StoryProgress.allComplete(STORY.length)){StoryProgress.openMap();return;}}
     if (actIdx === STORY.length - 1) { fallTransition(() => { actIdx = 0; lineIdx = 0; loadAct(); }); return; }
     fallTransition(() => { actIdx++; lineIdx = 0; loadAct(); });
@@ -1016,7 +1020,7 @@ function saveState() {
         const save = {
             state: StateManager.serialize(),
             decisions: DecisionLog.serialize(),
-            actIdx, lineIdx, hasChosen,
+            actIdx, lineIdx, hasChosen, chapterLayout: '2.1',
         };
         localStorage.setItem(SAVE_KEY, JSON.stringify(save));
     } catch (e) {
@@ -1031,8 +1035,8 @@ function loadState() {
         const save = JSON.parse(raw);
         StateManager.deserialize(save.state);
         DecisionLog.deserialize(save.decisions);
-        actIdx = save.actIdx || 0;
-        lineIdx = save.lineIdx || 0;
+        actIdx = Math.max(0, Math.min(STORY.length-1, Number(save.actIdx)||0));
+        lineIdx = Math.max(0, Math.min(STORY[actIdx].lines.length-1, Number(save.lineIdx)||0));
         hasChosen = save.hasChosen || false;
         return true;
     } catch (e) {
@@ -1083,9 +1087,13 @@ async function main() {
         }));
         audio.preloadStory(STORY);
         VISION_SCENES = await loadVisionScenes();
+        try { window.DanielChapterMigration?.migrate(localStorage); } catch (_) { /* Storage may be unavailable. */ }
         populateChapterSelect();
         init3D();
         loadState();
+        const requested = new URLSearchParams(location.search).get("chapter");
+        const requestedIndex = STORY.findIndex(act => act.id === requested);
+        if (requestedIndex >= 0) { actIdx = requestedIndex; lineIdx = 0; hasChosen = false; }
         loadAct();
     } catch (error) {
         console.error("Failed to load story data:", error);

@@ -1,0 +1,1110 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Abraham/Babel QA</title><style>*{box-sizing:border-box}body{font:16px/1.55 system-ui,sans-serif;color:#28313c;background:#f3f1eb;margin:0}main{max-width:1320px;margin:auto;padding:24px}a{color:#155d86}h1,h2,h3{line-height:1.2}h1{font-size:2rem}h2{border-bottom:2px solid #c8b99b;padding-bottom:.5rem;margin-top:2rem}article[hidden]{display:none!important}article{background:white;border:1px solid #dbd6c9;border-radius:12px;padding:18px;margin:16px 0;break-inside:avoid}header{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}header h3{margin:0}.stats{display:flex;flex-wrap:wrap;gap:10px}.stat{background:#e5e9e3;border-radius:8px;padding:8px 12px}.warn{color:#8a4016;font-weight:650}.ok{color:#286540}figure{margin:0;min-width:0}figcaption{font-size:.8rem;overflow-wrap:anywhere;margin-top:5px}img{width:100%;display:block;aspect-ratio:16/9;object-fit:contain;background:transparent}.layers{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.layer,.composite{background:repeating-conic-gradient(#deddd6 0% 25%,#f5f4ee 0% 50%) 50%/20px 20px;border:1px solid #ddd;border-radius:6px;overflow:hidden}.composite{position:relative;aspect-ratio:16/9;max-width:800px;margin:12px auto}.composite img{position:absolute;inset:0;height:100%;object-fit:contain}.missing{display:grid;place-items:center;aspect-ratio:16/9;color:#8a4016}.panel{display:grid;grid-template-columns:1fr 1fr;gap:20px}.text{font-size:1.08rem}.speaker{font-weight:bold;color:#595044}details{margin:10px 0}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px;background:#f3f4f4;padding:10px}textarea{width:100%;min-height:70px;padding:8px;font:inherit}select,button{padding:8px;font:inherit}table{border-collapse:collapse;width:100%}td,th{padding:8px;text-align:left;border-bottom:1px solid #d9d5ca}audio{width:100%;max-width:350px}nav{display:flex;flex-wrap:wrap;gap:12px}.chapter{font-size:.9rem;color:#545b60}@media(max-width:780px){main{padding:12px}.panel{grid-template-columns:1fr}.layers{grid-template-columns:1fr 1fr 1fr}.table-wrap{overflow:auto}}@media print{textarea,select,button,nav{display:none}body{background:white}article{border:1px solid #bbb}}</style><main><nav><a href="../../../__docs/story-qa/index.html">All stories</a><a href="../index.html">Play story</a></nav><h1>Abraham/Babel — story QA</h1><p>Live comic data, not the design plan. Review text for ages 6–12 (audience 6–16), Scripture faithfulness, animation and visual composition. Dialogue is an adapted retelling unless explicitly identified with a Bible translation; a passage reference is not proof of a verbatim quotation. A present asset is not necessarily finished artwork. Notes and review status are stored locally in this browser.</p><p><label>Show panels: <select id="qaFilter"><option value="all">All</option><option value="reuse">Reused artwork</option><option value="motion">No detected SVG motion</option><option value="reference">Missing Bible reference</option><option value="audio">Missing SFX</option><option value="review">Needs review</option></select></label> <span id="qaVisible" role="status"></span> <button type="button" id="exportNotes">Export review notes</button></p><p>Story reference: Genesis 11:1-9</p><nav><a href="#ch1">Ch. 1</a><a href="#ch2">Ch. 2</a><a href="#ch3">Ch. 3</a><a href="#ch4">Ch. 4</a><a href="#ch5">Ch. 5</a></nav><h2 id="ch1">1. Ch.1 · The Brick</h2><p class="chapter">Chapter game: Mix clay and shape a brick for the tower. · See runtime mapping below. Runtime: <strong>Connected shared memory adaptation (planned: memory; playtest pending)</strong>. Historical export audit: <strong>not-connected</strong> .</p><details><summary>Chapter extras / game plan</summary><pre>{
+  &quot;chapter&quot;: {
+    &quot;number&quot;: 1,
+    &quot;title&quot;: &quot;The Brick&quot;,
+    &quot;game&quot;: &quot;Mix clay and shape a brick for the tower.&quot;
+  },
+  &quot;planned&quot;: {
+    &quot;chapter&quot;: 1,
+    &quot;id&quot;: &quot;the_brick&quot;,
+    &quot;chapterTitle&quot;: &quot;The Brick&quot;,
+    &quot;storyAction&quot;: &quot;Complete a visual task based on the “The Brick” comic panels.&quot;,
+    &quot;mechanic&quot;: &quot;memory&quot;,
+    &quot;title&quot;: &quot;The Brick — Memory cards adaptation&quot;,
+    &quot;rules&quot;: &quot;Reveal pairs of illustrated story objects; matched pairs stay visible.&quot;,
+    &quot;source&quot;: &quot;https://github.com/he-is-talha/html-css-javascript-games/tree/main/22-Memory-Card-Game&quot;,
+    &quot;status&quot;: &quot;planned&quot;,
+    &quot;success&quot;: &quot;Show Well done! and Chapter complete! with comic SFX; show “You can continue the story.” then Continue →.&quot;,
+    &quot;skip&quot;: &quot;Skip → continues the adventure without recording a game win.&quot;
+  },
+  &quot;exported&quot;: {
+    &quot;chapter&quot;: 1,
+    &quot;id&quot;: &quot;the_brick&quot;,
+    &quot;title&quot;: &quot;Ch.1 · The Brick&quot;,
+    &quot;status&quot;: &quot;not-connected&quot;,
+    &quot;kind&quot;: null,
+    &quot;source&quot;: &quot;Abraham/Babel/data/act1_the_brick.json&quot;,
+    &quot;runtimeStatus&quot;: &quot;shared-adaptation&quot;,
+    &quot;runtimeMode&quot;: &quot;memory&quot;,
+    &quot;runtimeSource&quot;: &quot;Abraham/Babel/data/act1_the_brick.json&quot;
+  },
+  &quot;act&quot;: {
+    &quot;id&quot;: &quot;the_brick&quot;,
+    &quot;name&quot;: &quot;Ch.1 · The Brick&quot;,
+    &quot;file&quot;: &quot;act1_the_brick.json&quot;,
+    &quot;scene&quot;: &quot;the_brick&quot;,
+    &quot;foreground&quot;: &quot;fg_the_brick&quot;,
+    &quot;assetFolder&quot;: &quot;act_01_the_brick&quot;,
+    &quot;assetStem&quot;: &quot;babel_act1&quot;,
+    &quot;particle&quot;: &quot;dawn&quot;,
+    &quot;bg&quot;: &quot;radial-gradient(circle at 50% 30%, #1a2a1a, #060402 65%)&quot;,
+    &quot;svg&quot;: &quot;placeholder&quot;,
+    &quot;index&quot;: 0,
+    &quot;completionGame&quot;: {
+      &quot;version&quot;: 1,
+      &quot;mode&quot;: &quot;memory&quot;,
+      &quot;chapterTitle&quot;: &quot;Ch.1 · The Brick&quot;,
+      &quot;plannedMechanic&quot;: &quot;memory&quot;,
+      &quot;scenes&quot;: [
+        {
+          &quot;art&quot;: [
+            &quot;assets/svg/act_01_the_brick/page_01/background.svg&quot;,
+            &quot;assets/svg/act_01_the_brick/page_01/middleGround.svg&quot;,
+            &quot;assets/svg/act_01_the_brick/page_01/foreground.svg&quot;
+          ],
+          &quot;caption&quot;: &quot;Long ago, the people of the earth all spoke the same language. They could understand one another.&quot;
+        },
+        {
+          &quot;art&quot;: [
+            &quot;assets/svg/act_01_the_brick/page_02/background.svg&quot;,
+            &quot;assets/svg/act_01_the_brick/page_02/middleGround.svg&quot;,
+            &quot;assets/svg/act_01_the_brick/page_02/foreground.svg&quot;
+          ],
+          &quot;caption&quot;: &quot;As they travelled, they found a wide plain in a land called Shinar. They decided to settle there.&quot;
+        },
+        {
+          &quot;art&quot;: [
+            &quot;assets/svg/act_01_the_brick/page_04/background.svg&quot;,
+            &quot;assets/svg/act_01_the_brick/page_04/middleGround.svg&quot;,
+            &quot;assets/svg/act_01_the_brick/page_04/foreground.svg&quot;
+          ],
+          &quot;caption&quot;: &quot;They used bricks instead of stone, and sticky black tar to hold the bricks together. They had everything they needed to begin building.&quot;
+        }
+      ]
+    }
+  }
+}</pre></details><article data-review="Abraham/Babel:the_brick:the_brick_0" data-reused="false" data-motion="true" data-reference="true" data-audio="true"><header><h3>Page 1 · the_brick_0</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · SVG motion markup found · Atmospheric depth: plain · Cast: worker (adult), herder (adult), messenger (adult)</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_01_the_brick/page_01/background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_01_the_brick/page_01/middleGround.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_01_the_brick/page_01/foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_01_the_brick/page_01/background.svg"></div><figcaption>background<br>assets/svg/act_01_the_brick/page_01/background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_01_the_brick/page_01/middleGround.svg"></div><figcaption>middleGround<br>assets/svg/act_01_the_brick/page_01/middleGround.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_01_the_brick/page_01/foreground.svg"></div><figcaption>foreground<br>assets/svg/act_01_the_brick/page_01/foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Long ago, the people of the earth all spoke the same language. They could understand one another. <small>(fade)</small></p><p>Reference: <a href="https://www.biblegateway.com/passage/?search=Genesis%2011%3A1">Genesis 11:1</a></p><p><strong>Read aloud:</strong> Local browser voice (if available) · 17 words · ~8s reading estimate at 130 wpm (not measured narration)</p><p><strong>Sound effects:</strong> </p><div><small>../../shared/audio/daniel/sfx/babylon_crowd.mp3</small><br><audio controls preload="none" src="../../../shared/audio/daniel/sfx/babylon_crowd.mp3"></audio><span class="chapter cue-duration" role="status"></span></div><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_brick_0&quot;,
+  &quot;cite&quot;: &quot;Genesis 11:1&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_brick_0_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Long ago, the people of the earth all spoke the same language. They could understand one another.&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ],
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_01_the_brick/page_01/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_01_the_brick/page_01/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_01_the_brick/page_01/foreground.svg&quot;
+  },
+  &quot;readAloud&quot;: true,
+  &quot;audioSfx&quot;: &quot;../../shared/audio/daniel/sfx/babylon_crowd.mp3&quot;
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Abraham/Babel:the_brick:the_brick_1" data-reused="false" data-motion="true" data-reference="true" data-audio="true"><header><h3>Page 2 · the_brick_1</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · SVG motion markup found · Atmospheric depth: river · Cast: worker (adult), herder (adult), messenger (adult)</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_01_the_brick/page_02/background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_01_the_brick/page_02/middleGround.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_01_the_brick/page_02/foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_01_the_brick/page_02/background.svg"></div><figcaption>background<br>assets/svg/act_01_the_brick/page_02/background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_01_the_brick/page_02/middleGround.svg"></div><figcaption>middleGround<br>assets/svg/act_01_the_brick/page_02/middleGround.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_01_the_brick/page_02/foreground.svg"></div><figcaption>foreground<br>assets/svg/act_01_the_brick/page_02/foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> As they travelled, they found a wide plain in a land called Shinar. They decided to settle there. <small>(fade)</small></p><p>Reference: <a href="https://www.biblegateway.com/passage/?search=Genesis%2011%3A2">Genesis 11:2</a></p><p><strong>Read aloud:</strong> Local browser voice (if available) · 18 words · ~9s reading estimate at 130 wpm (not measured narration)</p><p><strong>Sound effects:</strong> </p><div><small>../../shared/audio/david/sfx/shepherd_footsteps.mp3</small><br><audio controls preload="none" src="../../../shared/audio/david/sfx/shepherd_footsteps.mp3"></audio><span class="chapter cue-duration" role="status"></span></div><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_brick_1&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_brick_1_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;As they travelled, they found a wide plain in a land called Shinar. They decided to settle there.&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ],
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_01_the_brick/page_02/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_01_the_brick/page_02/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_01_the_brick/page_02/foreground.svg&quot;
+  },
+  &quot;cite&quot;: &quot;Genesis 11:2&quot;,
+  &quot;readAloud&quot;: true,
+  &quot;audioSfx&quot;: &quot;../../shared/audio/david/sfx/shepherd_footsteps.mp3&quot;
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Abraham/Babel:the_brick:the_brick_2" data-reused="false" data-motion="true" data-reference="true" data-audio="true"><header><h3>Page 3 · the_brick_2</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · SVG motion markup found · Atmospheric depth: city · Cast: worker (adult)</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_01_the_brick/page_03/background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_01_the_brick/page_03/middleGround.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_01_the_brick/page_03/foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_01_the_brick/page_03/background.svg"></div><figcaption>background<br>assets/svg/act_01_the_brick/page_03/background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_01_the_brick/page_03/middleGround.svg"></div><figcaption>middleGround<br>assets/svg/act_01_the_brick/page_03/middleGround.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_01_the_brick/page_03/foreground.svg"></div><figcaption>foreground<br>assets/svg/act_01_the_brick/page_03/foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">builder:</span> Let us make bricks and bake them until they are strong. <small>(wave)</small></p><p>Reference: <a href="https://www.biblegateway.com/passage/?search=Genesis%2011%3A3">Genesis 11:3</a></p><p><strong>Read aloud:</strong> Local browser voice (if available) · 11 words · ~6s reading estimate at 130 wpm (not measured narration)</p><p><strong>Sound effects:</strong> </p><div><small>../../shared/audio/david/sfx/camp_fire.mp3</small><br><audio controls preload="none" src="../../../shared/audio/david/sfx/camp_fire.mp3"></audio><span class="chapter cue-duration" role="status"></span></div><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_brick_2&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_brick_2_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Let us make bricks and bake them until they are strong.&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;wave&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;builder&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ],
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_01_the_brick/page_03/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_01_the_brick/page_03/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_01_the_brick/page_03/foreground.svg&quot;
+  },
+  &quot;cite&quot;: &quot;Genesis 11:3&quot;,
+  &quot;readAloud&quot;: true,
+  &quot;audioSfx&quot;: &quot;../../shared/audio/david/sfx/camp_fire.mp3&quot;
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Abraham/Babel:the_brick:the_brick_3" data-reused="false" data-motion="true" data-reference="true" data-audio="true"><header><h3>Page 4 · the_brick_3</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · SVG motion markup found · Atmospheric depth: city · Cast: worker (adult)</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_01_the_brick/page_04/background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_01_the_brick/page_04/middleGround.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_01_the_brick/page_04/foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_01_the_brick/page_04/background.svg"></div><figcaption>background<br>assets/svg/act_01_the_brick/page_04/background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_01_the_brick/page_04/middleGround.svg"></div><figcaption>middleGround<br>assets/svg/act_01_the_brick/page_04/middleGround.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_01_the_brick/page_04/foreground.svg"></div><figcaption>foreground<br>assets/svg/act_01_the_brick/page_04/foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> They used bricks instead of stone, and sticky black tar to hold the bricks together. They had everything they needed to begin building. <small>(fade)</small></p><p>Reference: <a href="https://www.biblegateway.com/passage/?search=Genesis%2011%3A3">Genesis 11:3</a></p><p>Choice: Walk on with the lesson → The story keeps its shape and the player carries the reflection forward.</p><p>Choice: Rest here a moment → A pause does not change the outcome. It only lets the player breathe.</p><p><strong>Read aloud:</strong> Local browser voice (if available) · 23 words · ~11s reading estimate at 130 wpm (not measured narration)</p><p><strong>Sound effects:</strong> </p><div><small>../../shared/audio/daniel/sfx/stone_footsteps.mp3</small><br><audio controls preload="none" src="../../../shared/audio/daniel/sfx/stone_footsteps.mp3"></audio><span class="chapter cue-duration" role="status"></span></div><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_brick_3&quot;,
+  &quot;choices&quot;: [
+    {
+      &quot;label&quot;: &quot;Walk on with the lesson&quot;,
+      &quot;note&quot;: &quot;The story keeps its shape and the player carries the reflection forward.&quot;
+    },
+    {
+      &quot;label&quot;: &quot;Rest here a moment&quot;,
+      &quot;note&quot;: &quot;A pause does not change the outcome. It only lets the player breathe.&quot;
+    }
+  ],
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_brick_3_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;They used bricks instead of stone, and sticky black tar to hold the bricks together. They had everything they needed to begin building.&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ],
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_01_the_brick/page_04/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_01_the_brick/page_04/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_01_the_brick/page_04/foreground.svg&quot;
+  },
+  &quot;cite&quot;: &quot;Genesis 11:3&quot;,
+  &quot;readAloud&quot;: true,
+  &quot;audioSfx&quot;: &quot;../../shared/audio/daniel/sfx/stone_footsteps.mp3&quot;
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><h2 id="ch2">2. Ch.2 · The Tower</h2><p class="chapter">Chapter game: Stack bricks toward the sky without a plan. · See runtime mapping below. Runtime: <strong>Connected shared picture adaptation (planned: faith-crafting; playtest pending)</strong>. Historical export audit: <strong>not-connected</strong> .</p><details><summary>Chapter extras / game plan</summary><pre>{
+  &quot;chapter&quot;: {
+    &quot;number&quot;: 2,
+    &quot;title&quot;: &quot;The Tower&quot;,
+    &quot;game&quot;: &quot;Stack bricks toward the sky without a plan.&quot;
+  },
+  &quot;planned&quot;: {
+    &quot;chapter&quot;: 2,
+    &quot;id&quot;: &quot;the_tower&quot;,
+    &quot;chapterTitle&quot;: &quot;The Tower&quot;,
+    &quot;storyAction&quot;: &quot;Complete a visual task based on the “The Tower” comic panels.&quot;,
+    &quot;mechanic&quot;: &quot;faith-crafting&quot;,
+    &quot;title&quot;: &quot;Babel: Built by Faith&quot;,
+    &quot;rules&quot;: &quot;Gather materials → select recipe ingredients → combine → use the finished objects in the story scene.&quot;,
+    &quot;source&quot;: &quot;local-crafting-examples&quot;,
+    &quot;status&quot;: &quot;planned&quot;,
+    &quot;success&quot;: &quot;Show Well done! and Chapter complete! with comic SFX; show “You can continue the story.” then Continue →.&quot;,
+    &quot;skip&quot;: &quot;Skip → continues the adventure without recording a game win.&quot;
+  },
+  &quot;exported&quot;: {
+    &quot;chapter&quot;: 2,
+    &quot;id&quot;: &quot;the_tower&quot;,
+    &quot;title&quot;: &quot;Ch.2 · The Tower&quot;,
+    &quot;status&quot;: &quot;not-connected&quot;,
+    &quot;kind&quot;: null,
+    &quot;source&quot;: &quot;Abraham/Babel/data/act2_the_tower.json&quot;,
+    &quot;runtimeStatus&quot;: &quot;shared-adaptation&quot;,
+    &quot;runtimeMode&quot;: &quot;picture&quot;,
+    &quot;runtimeSource&quot;: &quot;Abraham/Babel/data/act2_the_tower.json&quot;
+  },
+  &quot;act&quot;: {
+    &quot;id&quot;: &quot;the_tower&quot;,
+    &quot;name&quot;: &quot;Ch.2 · The Tower&quot;,
+    &quot;file&quot;: &quot;act2_the_tower.json&quot;,
+    &quot;scene&quot;: &quot;the_tower&quot;,
+    &quot;foreground&quot;: &quot;fg_the_tower&quot;,
+    &quot;assetFolder&quot;: &quot;act_02_the_tower&quot;,
+    &quot;assetStem&quot;: &quot;babel_act2&quot;,
+    &quot;particle&quot;: &quot;dusk&quot;,
+    &quot;bg&quot;: &quot;radial-gradient(circle at 50% 30%, #2d1a0e, #060402 65%)&quot;,
+    &quot;svg&quot;: &quot;placeholder&quot;,
+    &quot;index&quot;: 1,
+    &quot;completionGame&quot;: {
+      &quot;version&quot;: 1,
+      &quot;mode&quot;: &quot;picture&quot;,
+      &quot;chapterTitle&quot;: &quot;Ch.2 · The Tower&quot;,
+      &quot;plannedMechanic&quot;: &quot;faith-crafting&quot;,
+      &quot;scenes&quot;: [
+        {
+          &quot;art&quot;: [
+            &quot;assets/svg/act_02_the_tower/page_01/background.svg&quot;,
+            &quot;assets/svg/act_02_the_tower/page_01/middleGround.svg&quot;,
+            &quot;assets/svg/act_02_the_tower/page_01/foreground.svg&quot;
+          ],
+          &quot;caption&quot;: &quot;The people decided to build a city for themselves. They worked together, carrying bricks to the building site.&quot;
+        },
+        {
+          &quot;art&quot;: [
+            &quot;assets/svg/act_02_the_tower/page_02/background.svg&quot;,
+            &quot;assets/svg/act_02_the_tower/page_02/middleGround.svg&quot;,
+            &quot;assets/svg/act_02_the_tower/page_02/foreground.svg&quot;
+          ],
+          &quot;caption&quot;: &quot;Let us build a tower that reaches high into the sky!&quot;
+        },
+        {
+          &quot;art&quot;: [
+            &quot;assets/svg/act_02_the_tower/page_04/background.svg&quot;,
+            &quot;assets/svg/act_02_the_tower/page_04/middleGround.svg&quot;,
+            &quot;assets/svg/act_02_the_tower/page_04/foreground.svg&quot;
+          ],
+          &quot;caption&quot;: &quot;They hoped their city and tower would keep them together, so they would not be scattered across the earth.&quot;
+        }
+      ]
+    }
+  }
+}</pre></details><article data-review="Abraham/Babel:the_tower:the_tower_0" data-reused="false" data-motion="true" data-reference="true" data-audio="true"><header><h3>Page 1 · the_tower_0</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · SVG motion markup found · Atmospheric depth: plain · Cast: worker (adult), herder (adult), messenger (adult)</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_02_the_tower/page_01/background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_02_the_tower/page_01/middleGround.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_02_the_tower/page_01/foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_02_the_tower/page_01/background.svg"></div><figcaption>background<br>assets/svg/act_02_the_tower/page_01/background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_02_the_tower/page_01/middleGround.svg"></div><figcaption>middleGround<br>assets/svg/act_02_the_tower/page_01/middleGround.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_02_the_tower/page_01/foreground.svg"></div><figcaption>foreground<br>assets/svg/act_02_the_tower/page_01/foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> The people decided to build a city for themselves. They worked together, carrying bricks to the building site. <small>(fade)</small></p><p>Reference: <a href="https://www.biblegateway.com/passage/?search=Genesis%2011%3A4">Genesis 11:4</a></p><p><strong>Read aloud:</strong> Local browser voice (if available) · 18 words · ~9s reading estimate at 130 wpm (not measured narration)</p><p><strong>Sound effects:</strong> </p><div><small>../../shared/audio/daniel/sfx/stone_footsteps.mp3</small><br><audio controls preload="none" src="../../../shared/audio/daniel/sfx/stone_footsteps.mp3"></audio><span class="chapter cue-duration" role="status"></span></div><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_tower_0&quot;,
+  &quot;cite&quot;: &quot;Genesis 11:4&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_tower_0_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The people decided to build a city for themselves. They worked together, carrying bricks to the building site.&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ],
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_02_the_tower/page_01/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_02_the_tower/page_01/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_02_the_tower/page_01/foreground.svg&quot;
+  },
+  &quot;readAloud&quot;: true,
+  &quot;audioSfx&quot;: &quot;../../shared/audio/daniel/sfx/stone_footsteps.mp3&quot;
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Abraham/Babel:the_tower:the_tower_1" data-reused="false" data-motion="true" data-reference="true" data-audio="true"><header><h3>Page 2 · the_tower_1</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · SVG motion markup found · Atmospheric depth: city · Cast: worker (adult)</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_02_the_tower/page_02/background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_02_the_tower/page_02/middleGround.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_02_the_tower/page_02/foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_02_the_tower/page_02/background.svg"></div><figcaption>background<br>assets/svg/act_02_the_tower/page_02/background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_02_the_tower/page_02/middleGround.svg"></div><figcaption>middleGround<br>assets/svg/act_02_the_tower/page_02/middleGround.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_02_the_tower/page_02/foreground.svg"></div><figcaption>foreground<br>assets/svg/act_02_the_tower/page_02/foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">builder:</span> Let us build a tower that reaches high into the sky! <small>(wave)</small></p><p>Reference: <a href="https://www.biblegateway.com/passage/?search=Genesis%2011%3A4">Genesis 11:4</a></p><p><strong>Read aloud:</strong> Local browser voice (if available) · 11 words · ~6s reading estimate at 130 wpm (not measured narration)</p><p><strong>Sound effects:</strong> </p><div><small>../../shared/audio/daniel/sfx/stone_footsteps.mp3</small><br><audio controls preload="none" src="../../../shared/audio/daniel/sfx/stone_footsteps.mp3"></audio><span class="chapter cue-duration" role="status"></span></div><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_tower_1&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_tower_1_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Let us build a tower that reaches high into the sky!&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;wave&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;builder&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ],
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_02_the_tower/page_02/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_02_the_tower/page_02/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_02_the_tower/page_02/foreground.svg&quot;
+  },
+  &quot;cite&quot;: &quot;Genesis 11:4&quot;,
+  &quot;readAloud&quot;: true,
+  &quot;audioSfx&quot;: &quot;../../shared/audio/daniel/sfx/stone_footsteps.mp3&quot;
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Abraham/Babel:the_tower:the_tower_2" data-reused="false" data-motion="true" data-reference="true" data-audio="true"><header><h3>Page 3 · the_tower_2</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · SVG motion markup found · Atmospheric depth: city · Cast: worker (adult), herder (adult), messenger (adult)</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_02_the_tower/page_03/background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_02_the_tower/page_03/middleGround.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_02_the_tower/page_03/foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_02_the_tower/page_03/background.svg"></div><figcaption>background<br>assets/svg/act_02_the_tower/page_03/background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_02_the_tower/page_03/middleGround.svg"></div><figcaption>middleGround<br>assets/svg/act_02_the_tower/page_03/middleGround.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_02_the_tower/page_03/foreground.svg"></div><figcaption>foreground<br>assets/svg/act_02_the_tower/page_03/foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> The tower grew taller. The people wanted a famous name for themselves. <small>(fade)</small></p><p>Reference: <a href="https://www.biblegateway.com/passage/?search=Genesis%2011%3A4">Genesis 11:4</a></p><p><strong>Read aloud:</strong> Local browser voice (if available) · 12 words · ~6s reading estimate at 130 wpm (not measured narration)</p><p><strong>Sound effects:</strong> </p><div><small>../../shared/audio/daniel/sfx/babylon_crowd.mp3</small><br><audio controls preload="none" src="../../../shared/audio/daniel/sfx/babylon_crowd.mp3"></audio><span class="chapter cue-duration" role="status"></span></div><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_tower_2&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_tower_2_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The tower grew taller. The people wanted a famous name for themselves.&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ],
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_02_the_tower/page_03/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_02_the_tower/page_03/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_02_the_tower/page_03/foreground.svg&quot;
+  },
+  &quot;cite&quot;: &quot;Genesis 11:4&quot;,
+  &quot;readAloud&quot;: true,
+  &quot;audioSfx&quot;: &quot;../../shared/audio/daniel/sfx/babylon_crowd.mp3&quot;
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Abraham/Babel:the_tower:the_tower_3" data-reused="false" data-motion="true" data-reference="true" data-audio="true"><header><h3>Page 4 · the_tower_3</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · SVG motion markup found · Atmospheric depth: city · Cast: worker (adult), herder (adult), messenger (adult)</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_02_the_tower/page_04/background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_02_the_tower/page_04/middleGround.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_02_the_tower/page_04/foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_02_the_tower/page_04/background.svg"></div><figcaption>background<br>assets/svg/act_02_the_tower/page_04/background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_02_the_tower/page_04/middleGround.svg"></div><figcaption>middleGround<br>assets/svg/act_02_the_tower/page_04/middleGround.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_02_the_tower/page_04/foreground.svg"></div><figcaption>foreground<br>assets/svg/act_02_the_tower/page_04/foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> They hoped their city and tower would keep them together, so they would not be scattered across the earth. <small>(fade)</small></p><p>Reference: <a href="https://www.biblegateway.com/passage/?search=Genesis%2011%3A4">Genesis 11:4</a></p><p>Choice: Walk on with the lesson → The story keeps its shape and the player carries the reflection forward.</p><p>Choice: Rest here a moment → A pause does not change the outcome. It only lets the player breathe.</p><p><strong>Read aloud:</strong> Local browser voice (if available) · 19 words · ~9s reading estimate at 130 wpm (not measured narration)</p><p><strong>Sound effects:</strong> </p><div><small>../../shared/audio/moses/sfx/wilderness_wind.mp3</small><br><audio controls preload="none" src="../../../shared/audio/moses/sfx/wilderness_wind.mp3"></audio><span class="chapter cue-duration" role="status"></span></div><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_tower_3&quot;,
+  &quot;choices&quot;: [
+    {
+      &quot;label&quot;: &quot;Walk on with the lesson&quot;,
+      &quot;note&quot;: &quot;The story keeps its shape and the player carries the reflection forward.&quot;
+    },
+    {
+      &quot;label&quot;: &quot;Rest here a moment&quot;,
+      &quot;note&quot;: &quot;A pause does not change the outcome. It only lets the player breathe.&quot;
+    }
+  ],
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_tower_3_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;They hoped their city and tower would keep them together, so they would not be scattered across the earth.&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ],
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_02_the_tower/page_04/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_02_the_tower/page_04/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_02_the_tower/page_04/foreground.svg&quot;
+  },
+  &quot;cite&quot;: &quot;Genesis 11:4&quot;,
+  &quot;readAloud&quot;: true,
+  &quot;audioSfx&quot;: &quot;../../shared/audio/moses/sfx/wilderness_wind.mp3&quot;
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><h2 id="ch3">3. Ch.3 · The Summit</h2><p class="chapter">Chapter game: Reach the top and name the project after yourself. · See runtime mapping below. Runtime: <strong>Connected shared sequence adaptation (planned: sequence; playtest pending)</strong>. Historical export audit: <strong>not-connected</strong> .</p><details><summary>Chapter extras / game plan</summary><pre>{
+  &quot;chapter&quot;: {
+    &quot;number&quot;: 3,
+    &quot;title&quot;: &quot;The Summit&quot;,
+    &quot;game&quot;: &quot;Reach the top and name the project after yourself.&quot;
+  },
+  &quot;planned&quot;: {
+    &quot;chapter&quot;: 3,
+    &quot;id&quot;: &quot;the_summit&quot;,
+    &quot;chapterTitle&quot;: &quot;The Summit&quot;,
+    &quot;storyAction&quot;: &quot;Complete a visual task based on the “The Summit” comic panels.&quot;,
+    &quot;mechanic&quot;: &quot;sequence&quot;,
+    &quot;title&quot;: &quot;The Summit — Simon Says adaptation&quot;,
+    &quot;rules&quot;: &quot;Repeat a short visual signal sequence; add one signal after each round.&quot;,
+    &quot;source&quot;: &quot;https://github.com/he-is-talha/html-css-javascript-games/tree/main/36-Simon-Says-Game&quot;,
+    &quot;status&quot;: &quot;planned&quot;,
+    &quot;success&quot;: &quot;Show Well done! and Chapter complete! with comic SFX; show “You can continue the story.” then Continue →.&quot;,
+    &quot;skip&quot;: &quot;Skip → continues the adventure without recording a game win.&quot;
+  },
+  &quot;exported&quot;: {
+    &quot;chapter&quot;: 3,
+    &quot;id&quot;: &quot;the_summit&quot;,
+    &quot;title&quot;: &quot;Ch.3 · The Summit&quot;,
+    &quot;status&quot;: &quot;not-connected&quot;,
+    &quot;kind&quot;: null,
+    &quot;source&quot;: &quot;Abraham/Babel/data/act3_the_summit.json&quot;,
+    &quot;runtimeStatus&quot;: &quot;shared-adaptation&quot;,
+    &quot;runtimeMode&quot;: &quot;sequence&quot;,
+    &quot;runtimeSource&quot;: &quot;Abraham/Babel/data/act3_the_summit.json&quot;
+  },
+  &quot;act&quot;: {
+    &quot;id&quot;: &quot;the_summit&quot;,
+    &quot;name&quot;: &quot;Ch.3 · The Summit&quot;,
+    &quot;file&quot;: &quot;act3_the_summit.json&quot;,
+    &quot;scene&quot;: &quot;the_summit&quot;,
+    &quot;foreground&quot;: &quot;fg_the_summit&quot;,
+    &quot;assetFolder&quot;: &quot;act_03_the_summit&quot;,
+    &quot;assetStem&quot;: &quot;babel_act3&quot;,
+    &quot;particle&quot;: &quot;ember&quot;,
+    &quot;bg&quot;: &quot;radial-gradient(circle at 50% 30%, #2a1a10, #060402 65%)&quot;,
+    &quot;svg&quot;: &quot;placeholder&quot;,
+    &quot;index&quot;: 2,
+    &quot;completionGame&quot;: {
+      &quot;version&quot;: 1,
+      &quot;mode&quot;: &quot;sequence&quot;,
+      &quot;chapterTitle&quot;: &quot;Ch.3 · The Summit&quot;,
+      &quot;plannedMechanic&quot;: &quot;sequence&quot;,
+      &quot;scenes&quot;: [
+        {
+          &quot;art&quot;: [
+            &quot;assets/svg/act_03_the_summit/page_01/background.svg&quot;,
+            &quot;assets/svg/act_03_the_summit/page_01/middleGround.svg&quot;,
+            &quot;assets/svg/act_03_the_summit/page_01/foreground.svg&quot;
+          ],
+          &quot;caption&quot;: &quot;The people wanted their tower to reach the sky. They cared about making themselves great.&quot;
+        },
+        {
+          &quot;art&quot;: [
+            &quot;assets/svg/act_03_the_summit/page_02/background.svg&quot;,
+            &quot;assets/svg/act_03_the_summit/page_02/middleGround.svg&quot;,
+            &quot;assets/svg/act_03_the_summit/page_02/foreground.svg&quot;
+          ],
+          &quot;caption&quot;: &quot;The Lord came down to see the city and tower they were building.&quot;
+        },
+        {
+          &quot;art&quot;: [
+            &quot;assets/svg/act_03_the_summit/page_04/background.svg&quot;,
+            &quot;assets/svg/act_03_the_summit/page_04/middleGround.svg&quot;,
+            &quot;assets/svg/act_03_the_summit/page_04/foreground.svg&quot;
+          ],
+          &quot;caption&quot;: &quot;God decided to mix up their language, so they would no longer understand each other.&quot;
+        }
+      ]
+    }
+  }
+}</pre></details><article data-review="Abraham/Babel:the_summit:the_summit_0" data-reused="false" data-motion="true" data-reference="true" data-audio="true"><header><h3>Page 1 · the_summit_0</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · SVG motion markup found · Atmospheric depth: city · Cast: worker (adult)</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_03_the_summit/page_01/background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_03_the_summit/page_01/middleGround.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_03_the_summit/page_01/foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_03_the_summit/page_01/background.svg"></div><figcaption>background<br>assets/svg/act_03_the_summit/page_01/background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_03_the_summit/page_01/middleGround.svg"></div><figcaption>middleGround<br>assets/svg/act_03_the_summit/page_01/middleGround.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_03_the_summit/page_01/foreground.svg"></div><figcaption>foreground<br>assets/svg/act_03_the_summit/page_01/foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> The people wanted their tower to reach the sky. They cared about making themselves great. <small>(fade)</small></p><p>Reference: <a href="https://www.biblegateway.com/passage/?search=Genesis%2011%3A4%E2%80%935">Genesis 11:4–5</a></p><p><strong>Read aloud:</strong> Local browser voice (if available) · 15 words · ~7s reading estimate at 130 wpm (not measured narration)</p><p><strong>Sound effects:</strong> </p><div><small>../../shared/audio/daniel/sfx/babylon_crowd.mp3</small><br><audio controls preload="none" src="../../../shared/audio/daniel/sfx/babylon_crowd.mp3"></audio><span class="chapter cue-duration" role="status"></span></div><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_summit_0&quot;,
+  &quot;cite&quot;: &quot;Genesis 11:4–5&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_summit_0_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The people wanted their tower to reach the sky. They cared about making themselves great.&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ],
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_03_the_summit/page_01/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_03_the_summit/page_01/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_03_the_summit/page_01/foreground.svg&quot;
+  },
+  &quot;readAloud&quot;: true,
+  &quot;audioSfx&quot;: &quot;../../shared/audio/daniel/sfx/babylon_crowd.mp3&quot;
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Abraham/Babel:the_summit:the_summit_1" data-reused="false" data-motion="true" data-reference="true" data-audio="true"><header><h3>Page 2 · the_summit_1</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · SVG motion markup found · Atmospheric depth: dusk · Cast: worker (adult), herder (adult), messenger (adult)</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_03_the_summit/page_02/background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_03_the_summit/page_02/middleGround.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_03_the_summit/page_02/foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_03_the_summit/page_02/background.svg"></div><figcaption>background<br>assets/svg/act_03_the_summit/page_02/background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_03_the_summit/page_02/middleGround.svg"></div><figcaption>middleGround<br>assets/svg/act_03_the_summit/page_02/middleGround.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_03_the_summit/page_02/foreground.svg"></div><figcaption>foreground<br>assets/svg/act_03_the_summit/page_02/foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> The Lord came down to see the city and tower they were building. <small>(fade)</small></p><p>Reference: <a href="https://www.biblegateway.com/passage/?search=Genesis%2011%3A5">Genesis 11:5</a></p><p><strong>Read aloud:</strong> Local browser voice (if available) · 13 words · ~6s reading estimate at 130 wpm (not measured narration)</p><p><strong>Sound effects:</strong> </p><div><small>../../shared/audio/transitions/bell_chime_02.webm</small><br><audio controls preload="none" src="../../../shared/audio/transitions/bell_chime_02.webm"></audio><span class="chapter cue-duration" role="status"></span></div><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_summit_1&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_summit_1_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The Lord came down to see the city and tower they were building.&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ],
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_03_the_summit/page_02/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_03_the_summit/page_02/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_03_the_summit/page_02/foreground.svg&quot;
+  },
+  &quot;cite&quot;: &quot;Genesis 11:5&quot;,
+  &quot;readAloud&quot;: true,
+  &quot;audioSfx&quot;: &quot;../../shared/audio/transitions/bell_chime_02.webm&quot;
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Abraham/Babel:the_summit:the_summit_2" data-reused="false" data-motion="true" data-reference="true" data-audio="true"><header><h3>Page 3 · the_summit_2</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · SVG motion markup found · Atmospheric depth: dusk · Cast: worker (adult), herder (adult), messenger (adult)</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_03_the_summit/page_03/background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_03_the_summit/page_03/middleGround.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_03_the_summit/page_03/foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_03_the_summit/page_03/background.svg"></div><figcaption>background<br>assets/svg/act_03_the_summit/page_03/background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_03_the_summit/page_03/middleGround.svg"></div><figcaption>middleGround<br>assets/svg/act_03_the_summit/page_03/middleGround.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_03_the_summit/page_03/foreground.svg"></div><figcaption>foreground<br>assets/svg/act_03_the_summit/page_03/foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> God saw that the people were united and spoke one language. They had begun a great project together. <small>(fade)</small></p><p>Reference: <a href="https://www.biblegateway.com/passage/?search=Genesis%2011%3A6">Genesis 11:6</a></p><p><strong>Read aloud:</strong> Local browser voice (if available) · 18 words · ~9s reading estimate at 130 wpm (not measured narration)</p><p><strong>Sound effects:</strong> </p><div><small>../../shared/audio/daniel/sfx/stone_footsteps.mp3</small><br><audio controls preload="none" src="../../../shared/audio/daniel/sfx/stone_footsteps.mp3"></audio><span class="chapter cue-duration" role="status"></span></div><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_summit_2&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_summit_2_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;God saw that the people were united and spoke one language. They had begun a great project together.&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ],
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_03_the_summit/page_03/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_03_the_summit/page_03/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_03_the_summit/page_03/foreground.svg&quot;
+  },
+  &quot;cite&quot;: &quot;Genesis 11:6&quot;,
+  &quot;readAloud&quot;: true,
+  &quot;audioSfx&quot;: &quot;../../shared/audio/daniel/sfx/stone_footsteps.mp3&quot;
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Abraham/Babel:the_summit:the_summit_3" data-reused="false" data-motion="true" data-reference="true" data-audio="true"><header><h3>Page 4 · the_summit_3</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · SVG motion markup found · Atmospheric depth: dusk · Cast: worker (adult), herder (adult), messenger (adult)</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_03_the_summit/page_04/background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_03_the_summit/page_04/middleGround.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_03_the_summit/page_04/foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_03_the_summit/page_04/background.svg"></div><figcaption>background<br>assets/svg/act_03_the_summit/page_04/background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_03_the_summit/page_04/middleGround.svg"></div><figcaption>middleGround<br>assets/svg/act_03_the_summit/page_04/middleGround.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_03_the_summit/page_04/foreground.svg"></div><figcaption>foreground<br>assets/svg/act_03_the_summit/page_04/foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> God decided to mix up their language, so they would no longer understand each other. <small>(fade)</small></p><p>Reference: <a href="https://www.biblegateway.com/passage/?search=Genesis%2011%3A7">Genesis 11:7</a></p><p>Choice: Walk on with the lesson → The story keeps its shape and the player carries the reflection forward.</p><p>Choice: Rest here a moment → A pause does not change the outcome. It only lets the player breathe.</p><p><strong>Read aloud:</strong> Local browser voice (if available) · 15 words · ~7s reading estimate at 130 wpm (not measured narration)</p><p><strong>Sound effects:</strong> </p><div><small>../../shared/audio/transitions/bell_chime_02.webm</small><br><audio controls preload="none" src="../../../shared/audio/transitions/bell_chime_02.webm"></audio><span class="chapter cue-duration" role="status"></span></div><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_summit_3&quot;,
+  &quot;choices&quot;: [
+    {
+      &quot;label&quot;: &quot;Walk on with the lesson&quot;,
+      &quot;note&quot;: &quot;The story keeps its shape and the player carries the reflection forward.&quot;
+    },
+    {
+      &quot;label&quot;: &quot;Rest here a moment&quot;,
+      &quot;note&quot;: &quot;A pause does not change the outcome. It only lets the player breathe.&quot;
+    }
+  ],
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_summit_3_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;God decided to mix up their language, so they would no longer understand each other.&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ],
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_03_the_summit/page_04/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_03_the_summit/page_04/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_03_the_summit/page_04/foreground.svg&quot;
+  },
+  &quot;cite&quot;: &quot;Genesis 11:7&quot;,
+  &quot;readAloud&quot;: true,
+  &quot;audioSfx&quot;: &quot;../../shared/audio/transitions/bell_chime_02.webm&quot;
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><h2 id="ch4">4. Ch.4 · The Confusion</h2><p class="chapter">Chapter game: Watch the languages scatter as the work stops. · See runtime mapping below. Runtime: <strong>Connected shared route adaptation (planned: route; playtest pending)</strong>. Historical export audit: <strong>not-connected</strong> .</p><details><summary>Chapter extras / game plan</summary><pre>{
+  &quot;chapter&quot;: {
+    &quot;number&quot;: 4,
+    &quot;title&quot;: &quot;The Confusion&quot;,
+    &quot;game&quot;: &quot;Watch the languages scatter as the work stops.&quot;
+  },
+  &quot;planned&quot;: {
+    &quot;chapter&quot;: 4,
+    &quot;id&quot;: &quot;the_confusion&quot;,
+    &quot;chapterTitle&quot;: &quot;The Confusion&quot;,
+    &quot;storyAction&quot;: &quot;Complete a visual task based on the “The Confusion” comic panels.&quot;,
+    &quot;mechanic&quot;: &quot;route&quot;,
+    &quot;title&quot;: &quot;The Confusion — Tilting Maze adaptation&quot;,
+    &quot;rules&quot;: &quot;Choose adjacent route cells to guide a marker to the goal; use taps instead of device tilt.&quot;,
+    &quot;source&quot;: &quot;https://github.com/he-is-talha/html-css-javascript-games/tree/main/21-Tilting-Maze-Game&quot;,
+    &quot;status&quot;: &quot;planned&quot;,
+    &quot;success&quot;: &quot;Show Well done! and Chapter complete! with comic SFX; show “You can continue the story.” then Continue →.&quot;,
+    &quot;skip&quot;: &quot;Skip → continues the adventure without recording a game win.&quot;
+  },
+  &quot;exported&quot;: {
+    &quot;chapter&quot;: 4,
+    &quot;id&quot;: &quot;the_confusion&quot;,
+    &quot;title&quot;: &quot;Ch.4 · The Confusion&quot;,
+    &quot;status&quot;: &quot;not-connected&quot;,
+    &quot;kind&quot;: null,
+    &quot;source&quot;: &quot;Abraham/Babel/data/act4_the_confusion.json&quot;,
+    &quot;runtimeStatus&quot;: &quot;shared-adaptation&quot;,
+    &quot;runtimeMode&quot;: &quot;route&quot;,
+    &quot;runtimeSource&quot;: &quot;Abraham/Babel/data/act4_the_confusion.json&quot;
+  },
+  &quot;act&quot;: {
+    &quot;id&quot;: &quot;the_confusion&quot;,
+    &quot;name&quot;: &quot;Ch.4 · The Confusion&quot;,
+    &quot;file&quot;: &quot;act4_the_confusion.json&quot;,
+    &quot;scene&quot;: &quot;the_confusion&quot;,
+    &quot;foreground&quot;: &quot;fg_the_confusion&quot;,
+    &quot;assetFolder&quot;: &quot;act_04_the_confusion&quot;,
+    &quot;assetStem&quot;: &quot;babel_act4&quot;,
+    &quot;particle&quot;: &quot;dawn&quot;,
+    &quot;bg&quot;: &quot;radial-gradient(circle at 50% 30%, #1a1024, #060402 65%)&quot;,
+    &quot;svg&quot;: &quot;placeholder&quot;,
+    &quot;index&quot;: 3,
+    &quot;completionGame&quot;: {
+      &quot;version&quot;: 1,
+      &quot;mode&quot;: &quot;route&quot;,
+      &quot;chapterTitle&quot;: &quot;Ch.4 · The Confusion&quot;,
+      &quot;plannedMechanic&quot;: &quot;route&quot;,
+      &quot;scenes&quot;: [
+        {
+          &quot;art&quot;: [
+            &quot;assets/svg/act_04_the_confusion/page_01/background.svg&quot;,
+            &quot;assets/svg/act_04_the_confusion/page_01/middleGround.svg&quot;,
+            &quot;assets/svg/act_04_the_confusion/page_01/foreground.svg&quot;
+          ],
+          &quot;caption&quot;: &quot;The people could no longer understand one another’s words.&quot;
+        },
+        {
+          &quot;art&quot;: [
+            &quot;assets/svg/act_04_the_confusion/page_02/background.svg&quot;,
+            &quot;assets/svg/act_04_the_confusion/page_02/middleGround.svg&quot;,
+            &quot;assets/svg/act_04_the_confusion/page_02/foreground.svg&quot;
+          ],
+          &quot;caption&quot;: &quot;Imagine trying to ask for a brick when nobody understands your words! The workers could not keep building together.&quot;
+        },
+        {
+          &quot;art&quot;: [
+            &quot;assets/svg/act_04_the_confusion/page_04/background.svg&quot;,
+            &quot;assets/svg/act_04_the_confusion/page_04/middleGround.svg&quot;,
+            &quot;assets/svg/act_04_the_confusion/page_04/foreground.svg&quot;
+          ],
+          &quot;caption&quot;: &quot;God scattered the people from Shinar across the earth. They began to leave the city in different directions.&quot;
+        }
+      ]
+    }
+  }
+}</pre></details><article data-review="Abraham/Babel:the_confusion:the_confusion_0" data-reused="false" data-motion="true" data-reference="true" data-audio="true"><header><h3>Page 1 · the_confusion_0</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · SVG motion markup found · Atmospheric depth: city · Cast: worker (adult), herder (adult), messenger (adult)</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_04_the_confusion/page_01/background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_04_the_confusion/page_01/middleGround.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_04_the_confusion/page_01/foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_04_the_confusion/page_01/background.svg"></div><figcaption>background<br>assets/svg/act_04_the_confusion/page_01/background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_04_the_confusion/page_01/middleGround.svg"></div><figcaption>middleGround<br>assets/svg/act_04_the_confusion/page_01/middleGround.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_04_the_confusion/page_01/foreground.svg"></div><figcaption>foreground<br>assets/svg/act_04_the_confusion/page_01/foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> The people could no longer understand one another’s words. <small>(fade)</small></p><p>Reference: <a href="https://www.biblegateway.com/passage/?search=Genesis%2011%3A7">Genesis 11:7</a></p><p><strong>Read aloud:</strong> Local browser voice (if available) · 9 words · ~5s reading estimate at 130 wpm (not measured narration)</p><p><strong>Sound effects:</strong> </p><div><small>../../shared/audio/daniel/sfx/babylon_crowd.mp3</small><br><audio controls preload="none" src="../../../shared/audio/daniel/sfx/babylon_crowd.mp3"></audio><span class="chapter cue-duration" role="status"></span></div><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_confusion_0&quot;,
+  &quot;cite&quot;: &quot;Genesis 11:7&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_confusion_0_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The people could no longer understand one another’s words.&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ],
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_04_the_confusion/page_01/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_04_the_confusion/page_01/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_04_the_confusion/page_01/foreground.svg&quot;
+  },
+  &quot;readAloud&quot;: true,
+  &quot;audioSfx&quot;: &quot;../../shared/audio/daniel/sfx/babylon_crowd.mp3&quot;
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Abraham/Babel:the_confusion:the_confusion_1" data-reused="false" data-motion="true" data-reference="true" data-audio="true"><header><h3>Page 2 · the_confusion_1</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · SVG motion markup found · Atmospheric depth: city · Cast: worker (adult)</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_04_the_confusion/page_02/background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_04_the_confusion/page_02/middleGround.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_04_the_confusion/page_02/foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_04_the_confusion/page_02/background.svg"></div><figcaption>background<br>assets/svg/act_04_the_confusion/page_02/background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_04_the_confusion/page_02/middleGround.svg"></div><figcaption>middleGround<br>assets/svg/act_04_the_confusion/page_02/middleGround.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_04_the_confusion/page_02/foreground.svg"></div><figcaption>foreground<br>assets/svg/act_04_the_confusion/page_02/foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Imagine trying to ask for a brick when nobody understands your words! The workers could not keep building together. <small>(fade)</small></p><p>Reference: <a href="https://www.biblegateway.com/passage/?search=Genesis%2011%3A7%E2%80%938">Genesis 11:7–8</a></p><p><strong>Read aloud:</strong> Local browser voice (if available) · 19 words · ~9s reading estimate at 130 wpm (not measured narration)</p><p><strong>Sound effects:</strong> </p><div><small>../../shared/audio/daniel/sfx/stone_footsteps.mp3</small><br><audio controls preload="none" src="../../../shared/audio/daniel/sfx/stone_footsteps.mp3"></audio><span class="chapter cue-duration" role="status"></span></div><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_confusion_1&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_confusion_1_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Imagine trying to ask for a brick when nobody understands your words! The workers could not keep building together.&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ],
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_04_the_confusion/page_02/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_04_the_confusion/page_02/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_04_the_confusion/page_02/foreground.svg&quot;
+  },
+  &quot;cite&quot;: &quot;Genesis 11:7–8&quot;,
+  &quot;readAloud&quot;: true,
+  &quot;audioSfx&quot;: &quot;../../shared/audio/daniel/sfx/stone_footsteps.mp3&quot;
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Abraham/Babel:the_confusion:the_confusion_2" data-reused="false" data-motion="true" data-reference="true" data-audio="true"><header><h3>Page 3 · the_confusion_2</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · SVG motion markup found · Atmospheric depth: dusk</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_04_the_confusion/page_03/background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_04_the_confusion/page_03/middleGround.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_04_the_confusion/page_03/foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_04_the_confusion/page_03/background.svg"></div><figcaption>background<br>assets/svg/act_04_the_confusion/page_03/background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_04_the_confusion/page_03/middleGround.svg"></div><figcaption>middleGround<br>assets/svg/act_04_the_confusion/page_03/middleGround.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_04_the_confusion/page_03/foreground.svg"></div><figcaption>foreground<br>assets/svg/act_04_the_confusion/page_03/foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Their work stopped. The city was left unfinished. <small>(fade)</small></p><p>Reference: <a href="https://www.biblegateway.com/passage/?search=Genesis%2011%3A8">Genesis 11:8</a></p><p><strong>Read aloud:</strong> Local browser voice (if available) · 8 words · ~4s reading estimate at 130 wpm (not measured narration)</p><p><strong>Sound effects:</strong> </p><div><small>../../shared/audio/moses/sfx/wilderness_wind.mp3</small><br><audio controls preload="none" src="../../../shared/audio/moses/sfx/wilderness_wind.mp3"></audio><span class="chapter cue-duration" role="status"></span></div><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_confusion_2&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_confusion_2_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Their work stopped. The city was left unfinished.&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ],
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_04_the_confusion/page_03/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_04_the_confusion/page_03/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_04_the_confusion/page_03/foreground.svg&quot;
+  },
+  &quot;cite&quot;: &quot;Genesis 11:8&quot;,
+  &quot;readAloud&quot;: true,
+  &quot;audioSfx&quot;: &quot;../../shared/audio/moses/sfx/wilderness_wind.mp3&quot;
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Abraham/Babel:the_confusion:the_confusion_3" data-reused="false" data-motion="true" data-reference="true" data-audio="true"><header><h3>Page 4 · the_confusion_3</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · SVG motion markup found · Atmospheric depth: plain · Cast: worker (adult), herder (adult), messenger (adult)</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_04_the_confusion/page_04/background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_04_the_confusion/page_04/middleGround.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_04_the_confusion/page_04/foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_04_the_confusion/page_04/background.svg"></div><figcaption>background<br>assets/svg/act_04_the_confusion/page_04/background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_04_the_confusion/page_04/middleGround.svg"></div><figcaption>middleGround<br>assets/svg/act_04_the_confusion/page_04/middleGround.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_04_the_confusion/page_04/foreground.svg"></div><figcaption>foreground<br>assets/svg/act_04_the_confusion/page_04/foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> God scattered the people from Shinar across the earth. They began to leave the city in different directions. <small>(fade)</small></p><p>Reference: <a href="https://www.biblegateway.com/passage/?search=Genesis%2011%3A8">Genesis 11:8</a></p><p>Choice: Walk on with the lesson → The story keeps its shape and the player carries the reflection forward.</p><p>Choice: Rest here a moment → A pause does not change the outcome. It only lets the player breathe.</p><p><strong>Read aloud:</strong> Local browser voice (if available) · 18 words · ~9s reading estimate at 130 wpm (not measured narration)</p><p><strong>Sound effects:</strong> </p><div><small>../../shared/audio/david/sfx/shepherd_footsteps.mp3</small><br><audio controls preload="none" src="../../../shared/audio/david/sfx/shepherd_footsteps.mp3"></audio><span class="chapter cue-duration" role="status"></span></div><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_confusion_3&quot;,
+  &quot;choices&quot;: [
+    {
+      &quot;label&quot;: &quot;Walk on with the lesson&quot;,
+      &quot;note&quot;: &quot;The story keeps its shape and the player carries the reflection forward.&quot;
+    },
+    {
+      &quot;label&quot;: &quot;Rest here a moment&quot;,
+      &quot;note&quot;: &quot;A pause does not change the outcome. It only lets the player breathe.&quot;
+    }
+  ],
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_confusion_3_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;God scattered the people from Shinar across the earth. They began to leave the city in different directions.&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ],
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_04_the_confusion/page_04/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_04_the_confusion/page_04/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_04_the_confusion/page_04/foreground.svg&quot;
+  },
+  &quot;cite&quot;: &quot;Genesis 11:8&quot;,
+  &quot;readAloud&quot;: true,
+  &quot;audioSfx&quot;: &quot;../../shared/audio/david/sfx/shepherd_footsteps.mp3&quot;
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><h2 id="ch5">5. Ch.5 · The Scattering</h2><p class="chapter">Chapter game: Walk away from the half-built city. · See runtime mapping below. Runtime: <strong>Connected shared crossing adaptation (planned: crossing; playtest pending)</strong>. Historical export audit: <strong>not-connected</strong> .</p><p><strong>Specialised game: Ch.5 · The Scattering</strong> — </p><details><summary>Chapter extras / game plan</summary><pre>{
+  &quot;chapter&quot;: {
+    &quot;number&quot;: 5,
+    &quot;title&quot;: &quot;The Scattering&quot;,
+    &quot;game&quot;: &quot;Walk away from the half-built city.&quot;
+  },
+  &quot;planned&quot;: {
+    &quot;chapter&quot;: 5,
+    &quot;id&quot;: &quot;the_scattering&quot;,
+    &quot;chapterTitle&quot;: &quot;The Scattering&quot;,
+    &quot;storyAction&quot;: &quot;Complete a visual task based on the “The Scattering” comic panels.&quot;,
+    &quot;mechanic&quot;: &quot;crossing&quot;,
+    &quot;title&quot;: &quot;The Scattering — Frogger adaptation&quot;,
+    &quot;rules&quot;: &quot;Move one lane at a time when the passage is clear; pause the lanes while reading.&quot;,
+    &quot;source&quot;: &quot;https://github.com/he-is-talha/html-css-javascript-games/tree/main/46-Frogger-Game&quot;,
+    &quot;status&quot;: &quot;planned&quot;,
+    &quot;success&quot;: &quot;Show Well done! and Chapter complete! with comic SFX; show “You can continue the story.” then Continue →.&quot;,
+    &quot;skip&quot;: &quot;Skip → continues the adventure without recording a game win.&quot;
+  },
+  &quot;exported&quot;: {
+    &quot;chapter&quot;: 5,
+    &quot;id&quot;: &quot;the_scattering&quot;,
+    &quot;title&quot;: &quot;Ch.5 · The Scattering&quot;,
+    &quot;status&quot;: &quot;not-connected&quot;,
+    &quot;kind&quot;: null,
+    &quot;source&quot;: &quot;Abraham/Babel/data/act5_the_scattering.json&quot;,
+    &quot;runtimeStatus&quot;: &quot;shared-adaptation&quot;,
+    &quot;runtimeMode&quot;: &quot;crossing&quot;,
+    &quot;runtimeSource&quot;: &quot;Abraham/Babel/data/act5_the_scattering.json&quot;
+  },
+  &quot;act&quot;: {
+    &quot;id&quot;: &quot;the_scattering&quot;,
+    &quot;name&quot;: &quot;Ch.5 · The Scattering&quot;,
+    &quot;file&quot;: &quot;act5_the_scattering.json&quot;,
+    &quot;scene&quot;: &quot;the_scattering&quot;,
+    &quot;foreground&quot;: &quot;fg_the_scattering&quot;,
+    &quot;assetFolder&quot;: &quot;act_05_the_scattering&quot;,
+    &quot;assetStem&quot;: &quot;babel_act5&quot;,
+    &quot;particle&quot;: &quot;dusk&quot;,
+    &quot;bg&quot;: &quot;radial-gradient(circle at 50% 30%, #241810, #060402 65%)&quot;,
+    &quot;svg&quot;: &quot;placeholder&quot;,
+    &quot;index&quot;: 4,
+    &quot;completionGame&quot;: {
+      &quot;version&quot;: 1,
+      &quot;mode&quot;: &quot;crossing&quot;,
+      &quot;chapterTitle&quot;: &quot;Ch.5 · The Scattering&quot;,
+      &quot;plannedMechanic&quot;: &quot;crossing&quot;,
+      &quot;theme&quot;: {
+        &quot;title&quot;: &quot;Ch.5 · The Scattering&quot;,
+        &quot;traveller&quot;: &quot;Traveller&quot;
+      },
+      &quot;scenes&quot;: [
+        {
+          &quot;art&quot;: [
+            &quot;assets/svg/act_05_the_scattering/page_01/background.svg&quot;,
+            &quot;assets/svg/act_05_the_scattering/page_01/middleGround.svg&quot;,
+            &quot;assets/svg/act_05_the_scattering/page_01/foreground.svg&quot;
+          ],
+          &quot;caption&quot;: &quot;Families travelled away from the city, carrying what they needed to live.&quot;
+        },
+        {
+          &quot;art&quot;: [
+            &quot;assets/svg/act_05_the_scattering/page_02/background.svg&quot;,
+            &quot;assets/svg/act_05_the_scattering/page_02/middleGround.svg&quot;,
+            &quot;assets/svg/act_05_the_scattering/page_02/foreground.svg&quot;
+          ],
+          &quot;caption&quot;: &quot;They spread out across the earth instead of staying together in one place.&quot;
+        },
+        {
+          &quot;art&quot;: [
+            &quot;assets/svg/act_05_the_scattering/page_04/background.svg&quot;,
+            &quot;assets/svg/act_05_the_scattering/page_04/middleGround.svg&quot;,
+            &quot;assets/svg/act_05_the_scattering/page_04/foreground.svg&quot;
+          ],
+          &quot;caption&quot;: &quot;Babel reminds us that working together is a gift. We can use that gift to help others rather than to make ourselves famous.&quot;
+        }
+      ]
+    }
+  }
+}</pre></details><article data-review="Abraham/Babel:the_scattering:the_scattering_0" data-reused="false" data-motion="true" data-reference="true" data-audio="true"><header><h3>Page 1 · the_scattering_0</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · SVG motion markup found · Atmospheric depth: plain · Cast: worker (adult), herder (adult), messenger (adult)</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_05_the_scattering/page_01/background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_05_the_scattering/page_01/middleGround.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_05_the_scattering/page_01/foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_05_the_scattering/page_01/background.svg"></div><figcaption>background<br>assets/svg/act_05_the_scattering/page_01/background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_05_the_scattering/page_01/middleGround.svg"></div><figcaption>middleGround<br>assets/svg/act_05_the_scattering/page_01/middleGround.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_05_the_scattering/page_01/foreground.svg"></div><figcaption>foreground<br>assets/svg/act_05_the_scattering/page_01/foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Families travelled away from the city, carrying what they needed to live. <small>(fade)</small></p><p>Reference: <a href="https://www.biblegateway.com/passage/?search=Genesis%2011%3A8">Genesis 11:8</a></p><p><strong>Read aloud:</strong> Local browser voice (if available) · 12 words · ~6s reading estimate at 130 wpm (not measured narration)</p><p><strong>Sound effects:</strong> </p><div><small>../../shared/audio/david/sfx/shepherd_footsteps.mp3</small><br><audio controls preload="none" src="../../../shared/audio/david/sfx/shepherd_footsteps.mp3"></audio><span class="chapter cue-duration" role="status"></span></div><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_scattering_0&quot;,
+  &quot;cite&quot;: &quot;Genesis 11:8&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_scattering_0_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Families travelled away from the city, carrying what they needed to live.&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ],
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_05_the_scattering/page_01/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_05_the_scattering/page_01/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_05_the_scattering/page_01/foreground.svg&quot;
+  },
+  &quot;readAloud&quot;: true,
+  &quot;audioSfx&quot;: &quot;../../shared/audio/david/sfx/shepherd_footsteps.mp3&quot;
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Abraham/Babel:the_scattering:the_scattering_1" data-reused="false" data-motion="true" data-reference="true" data-audio="true"><header><h3>Page 2 · the_scattering_1</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · SVG motion markup found · Atmospheric depth: hill · Cast: worker (adult), herder (adult), messenger (adult)</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_05_the_scattering/page_02/background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_05_the_scattering/page_02/middleGround.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_05_the_scattering/page_02/foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_05_the_scattering/page_02/background.svg"></div><figcaption>background<br>assets/svg/act_05_the_scattering/page_02/background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_05_the_scattering/page_02/middleGround.svg"></div><figcaption>middleGround<br>assets/svg/act_05_the_scattering/page_02/middleGround.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_05_the_scattering/page_02/foreground.svg"></div><figcaption>foreground<br>assets/svg/act_05_the_scattering/page_02/foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> They spread out across the earth instead of staying together in one place. <small>(fade)</small></p><p>Reference: <a href="https://www.biblegateway.com/passage/?search=Genesis%2011%3A8">Genesis 11:8</a></p><p><strong>Read aloud:</strong> Local browser voice (if available) · 13 words · ~6s reading estimate at 130 wpm (not measured narration)</p><p><strong>Sound effects:</strong> </p><div><small>../../shared/audio/moses/sfx/wilderness_wind.mp3</small><br><audio controls preload="none" src="../../../shared/audio/moses/sfx/wilderness_wind.mp3"></audio><span class="chapter cue-duration" role="status"></span></div><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_scattering_1&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_scattering_1_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;They spread out across the earth instead of staying together in one place.&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ],
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_05_the_scattering/page_02/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_05_the_scattering/page_02/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_05_the_scattering/page_02/foreground.svg&quot;
+  },
+  &quot;cite&quot;: &quot;Genesis 11:8&quot;,
+  &quot;readAloud&quot;: true,
+  &quot;audioSfx&quot;: &quot;../../shared/audio/moses/sfx/wilderness_wind.mp3&quot;
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Abraham/Babel:the_scattering:the_scattering_2" data-reused="false" data-motion="true" data-reference="true" data-audio="true"><header><h3>Page 3 · the_scattering_2</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · SVG motion markup found · Atmospheric depth: dusk</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_05_the_scattering/page_03/background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_05_the_scattering/page_03/middleGround.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_05_the_scattering/page_03/foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_05_the_scattering/page_03/background.svg"></div><figcaption>background<br>assets/svg/act_05_the_scattering/page_03/background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_05_the_scattering/page_03/middleGround.svg"></div><figcaption>middleGround<br>assets/svg/act_05_the_scattering/page_03/middleGround.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_05_the_scattering/page_03/foreground.svg"></div><figcaption>foreground<br>assets/svg/act_05_the_scattering/page_03/foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> The city was called Babel because there God had confused the people’s language. <small>(fade)</small></p><p>Reference: <a href="https://www.biblegateway.com/passage/?search=Genesis%2011%3A9">Genesis 11:9</a></p><p><strong>Read aloud:</strong> Local browser voice (if available) · 13 words · ~6s reading estimate at 130 wpm (not measured narration)</p><p><strong>Sound effects:</strong> </p><div><small>../../shared/audio/transitions/bell_chime_02.webm</small><br><audio controls preload="none" src="../../../shared/audio/transitions/bell_chime_02.webm"></audio><span class="chapter cue-duration" role="status"></span></div><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_scattering_2&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_scattering_2_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The city was called Babel because there God had confused the people’s language.&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ],
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_05_the_scattering/page_03/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_05_the_scattering/page_03/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_05_the_scattering/page_03/foreground.svg&quot;
+  },
+  &quot;cite&quot;: &quot;Genesis 11:9&quot;,
+  &quot;readAloud&quot;: true,
+  &quot;audioSfx&quot;: &quot;../../shared/audio/transitions/bell_chime_02.webm&quot;
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Abraham/Babel:the_scattering:the_scattering_3" data-reused="false" data-motion="true" data-reference="true" data-audio="true"><header><h3>Page 4 · the_scattering_3</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · SVG motion markup found · Atmospheric depth: dawn · Cast: worker (adult), herder (adult), messenger (adult)</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_05_the_scattering/page_04/background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_05_the_scattering/page_04/middleGround.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_05_the_scattering/page_04/foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_05_the_scattering/page_04/background.svg"></div><figcaption>background<br>assets/svg/act_05_the_scattering/page_04/background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_05_the_scattering/page_04/middleGround.svg"></div><figcaption>middleGround<br>assets/svg/act_05_the_scattering/page_04/middleGround.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_05_the_scattering/page_04/foreground.svg"></div><figcaption>foreground<br>assets/svg/act_05_the_scattering/page_04/foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Babel reminds us that working together is a gift. We can use that gift to help others rather than to make ourselves famous. <small>(fade)</small></p><p>Reference: <a href="https://www.biblegateway.com/passage/?search=Genesis%2011%3A8%E2%80%939">Genesis 11:8–9</a></p><p>Choice: Walk on with the lesson → The story keeps its shape and the player carries the reflection forward.</p><p>Choice: Rest here a moment → A pause does not change the outcome. It only lets the player breathe.</p><p><strong>Read aloud:</strong> Local browser voice (if available) · 23 words · ~11s reading estimate at 130 wpm (not measured narration)</p><p><strong>Sound effects:</strong> </p><div><small>../../shared/audio/transitions/bell_chime_02.webm</small><br><audio controls preload="none" src="../../../shared/audio/transitions/bell_chime_02.webm"></audio><span class="chapter cue-duration" role="status"></span></div><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_scattering_3&quot;,
+  &quot;choices&quot;: [
+    {
+      &quot;label&quot;: &quot;Walk on with the lesson&quot;,
+      &quot;note&quot;: &quot;The story keeps its shape and the player carries the reflection forward.&quot;
+    },
+    {
+      &quot;label&quot;: &quot;Rest here a moment&quot;,
+      &quot;note&quot;: &quot;A pause does not change the outcome. It only lets the player breathe.&quot;
+    }
+  ],
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_scattering_3_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Babel reminds us that working together is a gift. We can use that gift to help others rather than to make ourselves famous.&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ],
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_05_the_scattering/page_04/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_05_the_scattering/page_04/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_05_the_scattering/page_04/foreground.svg&quot;
+  },
+  &quot;cite&quot;: &quot;Genesis 11:8–9&quot;,
+  &quot;readAloud&quot;: true,
+  &quot;audioSfx&quot;: &quot;../../shared/audio/transitions/bell_chime_02.webm&quot;
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article></main><script>const cuePlayers=[...document.querySelectorAll('audio')];for(const cue of cuePlayers){cue.addEventListener('play',()=>cuePlayers.filter(other=>other!==cue).forEach(other=>other.pause()));cue.addEventListener('loadedmetadata',()=>{if(Number.isFinite(cue.duration))cue.nextElementSibling.textContent=' '+cue.duration.toFixed(2)+'s';});cue.addEventListener('error',()=>{cue.nextElementSibling.textContent=' Cue could not be loaded';});}document.querySelectorAll('[data-review]').forEach(el=>{const key='bible-qa:'+el.dataset.review,s=el.querySelector('select'),t=el.querySelector('textarea');try{const v=JSON.parse(localStorage.getItem(key)||'null');if(v){s.value=v.status;t.value=v.notes}}catch{};for(const field of [s,t])field.addEventListener('input',()=>{try{localStorage.setItem(key,JSON.stringify({status:s.value,notes:t.value}))}catch{}})});const filter=document.querySelector('#qaFilter');function applyFilter(){const panels=[...document.querySelectorAll('[data-review]')];let visible=0;for(const p of panels){const value=filter.value;const show=value==='all'||value==='reuse'&&p.dataset.reused==='true'||value==='motion'&&p.dataset.motion!=='true'||value==='reference'&&p.dataset.reference!=='true'||value==='audio'&&p.dataset.audio!=='true'||value==='review'&&!['Approved','Pass'].includes(p.querySelector('select').value);p.hidden=!show;if(show)visible++}document.querySelector('#qaVisible').textContent=visible+' of '+panels.length+' panels'}filter.addEventListener('change',applyFilter);applyFilter();document.querySelector('#exportNotes').addEventListener('click',()=>{const reviews=[...document.querySelectorAll('[data-review]')].map(el=>({page:el.dataset.review,status:el.querySelector('select').value,notes:el.querySelector('textarea').value})).filter(r=>r.status!=='Not reviewed'||r.notes);const url=URL.createObjectURL(new Blob([JSON.stringify(reviews,null,2)],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download='story-review-notes.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)})</script></html>

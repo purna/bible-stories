@@ -27,7 +27,14 @@
           "entryFx": "shake",
           "delay": 800
         }
-      ]
+      ],
+      "readAloud": true,
+      "cite": "Jonah 1:4",
+      "sceneLayers": {
+        "background": "assets/svg/act_02_whale_map/page_01/background.svg",
+        "middleGround": "assets/svg/act_02_whale_map/page_01/middleGround.svg",
+        "foreground": "assets/svg/act_02_whale_map/page_01/foreground.svg"
+      }
     },
     {
       "speaker": "sailors",
@@ -40,8 +47,8 @@
           "id": "trapped_1_text",
           "type": "text",
           "sfx": false,
-          "text": "ALL HANDS! THE SEA IS EATING THE SHIP!",
-          "speaker": "sailors",
+          "text": "The captain found Jonah asleep and urged him to call on his God.",
+          "speaker": "narrator",
           "align": "center",
           "position": "center",
           "width": "1/2",
@@ -58,7 +65,15 @@
           "style": "sfx-impact",
           "delay": 800
         }
-      ]
+      ],
+      "readAloud": true,
+      "cite": "Jonah 1:6",
+      "audioSfx": "../shared/audio/jonah/sfx/storm_wind.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_02_whale_map/page_02/background.svg",
+        "middleGround": "assets/svg/act_02_whale_map/page_02/middleGround.svg",
+        "foreground": "assets/svg/act_02_whale_map/page_02/foreground.svg"
+      }
     },
     {
       "speaker": "narrator",
@@ -67,12 +82,12 @@
       "svg": "Act2_03_Sailors_threw_cargo_overboard",
       "choices": [
         {
-          "label": "Jonah stays quiet below",
-          "note": "Jonah tries to sleep through it. The storm gets louder anyway."
+          "label": "Remember the sailors",
+          "note": "The sailors were afraid and threw cargo overboard."
         },
         {
-          "label": "Jonah grips the mast",
-          "note": "Jonah holds on tight. The storm doesn't care. It keeps roaring."
+          "label": "Remember Jonah",
+          "note": "Jonah was sleeping below deck when the captain found him."
         }
       ],
       "id": "trapped_2",
@@ -90,7 +105,15 @@
           "entryFx": "shake",
           "delay": 800
         }
-      ]
+      ],
+      "readAloud": true,
+      "cite": "Jonah 1:5",
+      "audioSfx": "../shared/audio/jonah/sfx/storm_wind.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_02_whale_map/page_03/background.svg",
+        "middleGround": "assets/svg/act_02_whale_map/page_03/middleGround.svg",
+        "foreground": "assets/svg/act_02_whale_map/page_03/foreground.svg"
+      }
     },
     {
       "speaker": "sailors",
@@ -102,8 +125,8 @@
           "id": "trapped_3_text",
           "type": "text",
           "sfx": false,
-          "text": "Sleeping man! Wake up! Whoever's fault this storm is — CONFESS!",
-          "speaker": "sailors",
+          "text": "The sailors cast lots to find out who was responsible for the trouble. The lot fell on Jonah.",
+          "speaker": "narrator",
           "align": "center",
           "position": "center",
           "width": "1/2",
@@ -111,7 +134,15 @@
           "entryFx": "shake",
           "delay": 800
         }
-      ]
+      ],
+      "readAloud": true,
+      "cite": "Jonah 1:7–8",
+      "audioSfx": "../shared/audio/jonah/sfx/storm_wind.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_02_whale_map/page_04/background.svg",
+        "middleGround": "assets/svg/act_02_whale_map/page_04/middleGround.svg",
+        "foreground": "assets/svg/act_02_whale_map/page_04/foreground.svg"
+      }
     },
     {
       "speaker": "jonah",
@@ -123,7 +154,7 @@
           "id": "trapped_4_text",
           "type": "text",
           "sfx": false,
-          "text": "...It's me. I ran from something I was supposed to do.",
+          "text": "I worship the Lord, who made the sea and dry land. I am running away from him.",
           "speaker": "jonah",
           "align": "center",
           "position": "center",
@@ -132,7 +163,15 @@
           "entryFx": "fade",
           "delay": 800
         }
-      ]
+      ],
+      "readAloud": true,
+      "cite": "Jonah 1:9–10",
+      "audioSfx": "../shared/audio/jonah/sfx/storm_wind.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_02_whale_map/page_05/background.svg",
+        "middleGround": "assets/svg/act_02_whale_map/page_05/middleGround.svg",
+        "foreground": "assets/svg/act_02_whale_map/page_05/foreground.svg"
+      }
     },
     {
       "speaker": "jonah",
@@ -144,7 +183,7 @@
           "id": "trapped_5_text",
           "type": "text",
           "sfx": false,
-          "text": "Throw me in — maybe the sea will calm down.",
+          "text": "Throw me into the sea. I know that this storm has come because of me.",
           "speaker": "jonah",
           "align": "center",
           "position": "center",
@@ -153,7 +192,15 @@
           "entryFx": "fade",
           "delay": 800
         }
-      ]
+      ],
+      "readAloud": true,
+      "cite": "Jonah 1:12",
+      "audioSfx": "../shared/audio/jonah/sfx/storm_wind.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_02_whale_map/page_06/background.svg",
+        "middleGround": "assets/svg/act_02_whale_map/page_06/middleGround.svg",
+        "foreground": "assets/svg/act_02_whale_map/page_06/foreground.svg"
+      }
     },
     {
       "speaker": "narrator",
@@ -165,7 +212,7 @@
           "id": "trapped_6_text",
           "type": "text",
           "sfx": false,
-          "text": "The sailors didn't want to. But the storm gave them no choice.",
+          "text": "The sailors tried to row back to land. When they could not, they prayed to the Lord for mercy.",
           "speaker": "narrator",
           "align": "center",
           "position": "center",
@@ -174,7 +221,15 @@
           "entryFx": "fade",
           "delay": 800
         }
-      ]
+      ],
+      "readAloud": true,
+      "cite": "Jonah 1:13–14",
+      "audioSfx": "../shared/audio/jonah/sfx/storm_wind.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_02_whale_map/page_07/background.svg",
+        "middleGround": "assets/svg/act_02_whale_map/page_07/middleGround.svg",
+        "foreground": "assets/svg/act_02_whale_map/page_07/foreground.svg"
+      }
     },
     {
       "speaker": "narrator",
@@ -196,7 +251,14 @@
           "entryFx": "fade",
           "delay": 800
         }
-      ]
+      ],
+      "readAloud": true,
+      "cite": "Jonah 1:15",
+      "sceneLayers": {
+        "background": "assets/svg/act_02_whale_map/page_08/background.svg",
+        "middleGround": "assets/svg/act_02_whale_map/page_08/middleGround.svg",
+        "foreground": "assets/svg/act_02_whale_map/page_08/foreground.svg"
+      }
     },
     {
       "speaker": "narrator",
@@ -208,7 +270,7 @@
           "id": "trapped_8_text",
           "type": "text",
           "sfx": false,
-          "text": "Down, down, down he sank... until something HUGE rose up beneath him.",
+          "text": "God provided a great fish to swallow Jonah.",
           "speaker": "narrator",
           "align": "center",
           "position": "center",
@@ -226,7 +288,15 @@
           "style": "sfx-impact",
           "delay": 800
         }
-      ]
+      ],
+      "readAloud": true,
+      "cite": "Jonah 1:17",
+      "audioSfx": "../shared/audio/jonah/sfx/deep_bubbles.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_02_whale_map/page_09/background.svg",
+        "middleGround": "assets/svg/act_02_whale_map/page_09/middleGround.svg",
+        "foreground": "assets/svg/act_02_whale_map/page_09/foreground.svg"
+      }
     },
     {
       "speaker": "narrator",
@@ -238,7 +308,7 @@
           "id": "trapped_9_text",
           "type": "text",
           "sfx": false,
-          "text": "A colossal whale opened its enormous jaws and swallowed Jonah whole.",
+          "text": "Jonah was inside the fish for three days and three nights.",
           "speaker": "narrator",
           "align": "center",
           "position": "center",
@@ -247,7 +317,15 @@
           "entryFx": "bounce",
           "delay": 800
         }
-      ]
+      ],
+      "readAloud": true,
+      "cite": "Jonah 1:17",
+      "audioSfx": "../shared/audio/jonah/sfx/deep_bubbles.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_02_whale_map/page_10/background.svg",
+        "middleGround": "assets/svg/act_02_whale_map/page_10/middleGround.svg",
+        "foreground": "assets/svg/act_02_whale_map/page_10/foreground.svg"
+      }
     },
     {
       "speaker": "jonah",
@@ -260,8 +338,8 @@
           "id": "trapped_10_text",
           "type": "text",
           "sfx": false,
-          "text": "It's... dark in here. And warm. And it smells like the bottom of the sea.",
-          "speaker": "jonah",
+          "text": "From inside the fish Jonah prayed to God.",
+          "speaker": "narrator",
           "align": "center",
           "position": "center",
           "width": "1/2",
@@ -269,7 +347,14 @@
           "entryFx": "fade",
           "delay": 800
         }
-      ]
+      ],
+      "readAloud": true,
+      "cite": "Jonah 2:1–2",
+      "sceneLayers": {
+        "background": "assets/svg/act_02_whale_map/page_11/background.svg",
+        "middleGround": "assets/svg/act_02_whale_map/page_11/middleGround.svg",
+        "foreground": "assets/svg/act_02_whale_map/page_11/foreground.svg"
+      }
     },
     {
       "speaker": "narrator",
@@ -281,7 +366,7 @@
           "id": "trapped_11_text",
           "type": "text",
           "sfx": false,
-          "text": "For three days, Jonah sat inside the belly of the whale, wrapped in ribs like a cave, with nothing to do but think.",
+          "text": "Jonah described his danger in the sea and thanked God for rescuing him from the depths.",
           "speaker": "narrator",
           "align": "center",
           "position": "center",
@@ -290,7 +375,15 @@
           "entryFx": "fade",
           "delay": 800
         }
-      ]
+      ],
+      "readAloud": true,
+      "cite": "Jonah 2:3–6",
+      "audioSfx": "../shared/audio/jonah/sfx/deep_bubbles.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_02_whale_map/page_12/background.svg",
+        "middleGround": "assets/svg/act_02_whale_map/page_12/middleGround.svg",
+        "foreground": "assets/svg/act_02_whale_map/page_12/foreground.svg"
+      }
     },
     {
       "speaker": "jonah",
@@ -302,8 +395,8 @@
           "id": "trapped_12_text",
           "type": "text",
           "sfx": false,
-          "text": "I ran because I was scared. Not of Nineveh — of what it would mean to actually go there.",
-          "speaker": "jonah",
+          "text": "When Jonah felt his life slipping away, he remembered the Lord.",
+          "speaker": "narrator",
           "align": "center",
           "position": "center",
           "width": "1/2",
@@ -311,7 +404,15 @@
           "entryFx": "type",
           "delay": 800
         }
-      ]
+      ],
+      "readAloud": true,
+      "cite": "Jonah 2:7–9",
+      "audioSfx": "../shared/audio/jonah/sfx/deep_bubbles.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_02_whale_map/page_13/background.svg",
+        "middleGround": "assets/svg/act_02_whale_map/page_13/middleGround.svg",
+        "foreground": "assets/svg/act_02_whale_map/page_13/foreground.svg"
+      }
     },
     {
       "speaker": "jonah",
@@ -323,8 +424,8 @@
           "id": "trapped_13_text",
           "type": "text",
           "sfx": false,
-          "text": "Okay. I hear you. I'll go. Just... please, get me out of this fish.",
-          "speaker": "jonah",
+          "text": "Jonah promised to give thanks and keep his vows. God commanded the fish to release him.",
+          "speaker": "narrator",
           "align": "center",
           "position": "center",
           "width": "1/2",
@@ -332,7 +433,15 @@
           "entryFx": "fade",
           "delay": 800
         }
-      ]
+      ],
+      "readAloud": true,
+      "cite": "Jonah 2:9–10",
+      "audioSfx": "../shared/audio/jonah/sfx/deep_bubbles.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_02_whale_map/page_14/background.svg",
+        "middleGround": "assets/svg/act_02_whale_map/page_14/middleGround.svg",
+        "foreground": "assets/svg/act_02_whale_map/page_14/foreground.svg"
+      }
     }
   ],
   "sceneLayers": {

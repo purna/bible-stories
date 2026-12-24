@@ -7,13 +7,13 @@
   "lines": [
     {
       "id": "remembered_0",
-      "cite": "1 Samuel 1–2",
+      "cite": "1 Samuel 1:19",
       "items": [
         {
           "id": "remembered_0_text",
           "type": "text",
           "sfx": false,
-          "text": "Prepare for Samuel’s birth.",
+          "text": "The family worshipped early the next morning and returned to Ramah.",
           "position": "middle-left",
           "margin": "M",
           "delay": 800,
@@ -31,7 +31,14 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_05_remembered/page_01/background.svg",
+        "middleGround": "assets/svg/act_05_remembered/page_01/middleGround.svg",
+        "foreground": "assets/svg/act_05_remembered/page_01/foreground.svg"
+      },
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "readAloud": true
     },
     {
       "id": "remembered_1",
@@ -40,8 +47,8 @@
           "id": "remembered_1_text",
           "type": "text",
           "sfx": false,
-          "text": "Can longing be voiced honestly and a cherished gift released faithfully? — Remembered is the next step in that question.",
-          "position": "center",
+          "text": "God remembered Hannah. She became pregnant and gave birth to a son.",
+          "position": "middle-left",
           "margin": "M",
           "delay": 800,
           "visibleDuration": 0,
@@ -54,11 +61,19 @@
           "font": "default",
           "fontSize": 0,
           "speaker": "narrator",
-          "align": "center",
+          "align": "left",
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_05_remembered/page_02/background.svg",
+        "middleGround": "assets/svg/act_05_remembered/page_02/middleGround.svg",
+        "foreground": "assets/svg/act_05_remembered/page_02/foreground.svg"
+      },
+      "cite": "1 Samuel 1:19–20",
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "readAloud": true
     },
     {
       "id": "remembered_2",
@@ -67,67 +82,8 @@
           "id": "remembered_2_text",
           "type": "text",
           "sfx": false,
-          "text": "The story does not turn on a hero's strength. It turns on the choice made in the ordinary moment.",
-          "position": "center",
-          "margin": "M",
-          "delay": 800,
-          "visibleDuration": 0,
-          "entryFx": "bounce",
-          "exitFx": "fade",
-          "style": "comic",
-          "bold": false,
-          "italic": false,
-          "rotation": 0,
-          "font": "default",
-          "fontSize": 0,
-          "speaker": "god",
-          "align": "center",
-          "width": "1/2",
-          "zIndex": 1
-        },
-        {
-          "id": "remembered_2_sfx",
-          "type": "sfx",
-          "sfx": true,
-          "text": "THE WORD STANDS",
-          "position": "top-middle",
-          "margin": "M",
-          "delay": 800,
-          "visibleDuration": 0,
-          "entryFx": "bounce",
-          "exitFx": "fade",
-          "style": "sfx-impact",
-          "bold": false,
-          "italic": false,
-          "rotation": 0,
-          "font": "default",
-          "fontSize": 0,
-          "speaker": "god",
-          "align": "center",
-          "width": "1/2",
-          "zIndex": 2
-        }
-      ]
-    },
-    {
-      "id": "remembered_3",
-      "choices": [
-        {
-          "label": "Walk on with the lesson",
-          "note": "The story keeps its shape and the player carries the reflection forward."
-        },
-        {
-          "label": "Rest here a moment",
-          "note": "A pause does not change the outcome. It only lets the player breathe."
-        }
-      ],
-      "items": [
-        {
-          "id": "remembered_3_text",
-          "type": "text",
-          "sfx": false,
-          "text": "The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite.",
-          "position": "center",
+          "text": "Hannah named him Samuel because she had asked the Lord for him.",
+          "position": "middle-left",
           "margin": "M",
           "delay": 800,
           "visibleDuration": 0,
@@ -140,11 +96,54 @@
           "font": "default",
           "fontSize": 0,
           "speaker": "narrator",
-          "align": "center",
+          "align": "left",
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_05_remembered/page_03/background.svg",
+        "middleGround": "assets/svg/act_05_remembered/page_03/middleGround.svg",
+        "foreground": "assets/svg/act_05_remembered/page_03/foreground.svg"
+      },
+      "cite": "1 Samuel 1:20",
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "readAloud": true
+    },
+    {
+      "id": "remembered_3",
+      "items": [
+        {
+          "id": "remembered_3_text",
+          "type": "text",
+          "sfx": false,
+          "text": "When Elkanah went to Shiloh again, Hannah stayed home until Samuel was weaned. Elkanah agreed.",
+          "position": "middle-left",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "fade",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "narrator",
+          "align": "left",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_05_remembered/page_04/background.svg",
+        "middleGround": "assets/svg/act_05_remembered/page_04/middleGround.svg",
+        "foreground": "assets/svg/act_05_remembered/page_04/foreground.svg"
+      },
+      "cite": "1 Samuel 1:21–23",
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "readAloud": true
     }
   ],
   "scene": "remembered",
@@ -172,5 +171,41 @@
   },
   "materials": [
     "assets/materials/wood_oak-planks3.svg"
-  ]
+  ],
+  "completionGame": {
+    "version": 1,
+    "mode": "stack",
+    "chapterTitle": "Ch.5 · Remembered",
+    "plannedMechanic": "stack",
+    "theme": {
+      "title": "Ch.5 · Remembered",
+      "object": "Cloth bundle"
+    },
+    "scenes": [
+      {
+        "art": [
+          "assets/svg/act_05_remembered/page_01/background.svg",
+          "assets/svg/act_05_remembered/page_01/middleGround.svg",
+          "assets/svg/act_05_remembered/page_01/foreground.svg"
+        ],
+        "caption": "The family worshipped early the next morning and returned to Ramah."
+      },
+      {
+        "art": [
+          "assets/svg/act_05_remembered/page_02/background.svg",
+          "assets/svg/act_05_remembered/page_02/middleGround.svg",
+          "assets/svg/act_05_remembered/page_02/foreground.svg"
+        ],
+        "caption": "God remembered Hannah. She became pregnant and gave birth to a son."
+      },
+      {
+        "art": [
+          "assets/svg/act_05_remembered/page_04/background.svg",
+          "assets/svg/act_05_remembered/page_04/middleGround.svg",
+          "assets/svg/act_05_remembered/page_04/foreground.svg"
+        ],
+        "caption": "When Elkanah went to Shiloh again, Hannah stayed home until Samuel was weaned. Elkanah agreed."
+      }
+    ]
+  }
 }

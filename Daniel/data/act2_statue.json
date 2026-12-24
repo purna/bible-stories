@@ -37,7 +37,15 @@
           "zIndex": 1
         }
       ],
-      "svg": "throne_room"
+      "svg": "throne_room",
+      "readAloud": true,
+      "cite": "Daniel 2:1",
+      "audioSfx": "../shared/audio/daniel/sfx/vision_reveal.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_02_statue/page_01/background.svg",
+        "middleGround": "assets/svg/act_02_statue/page_01/middleGround.svg",
+        "foreground": "assets/svg/act_02_statue/page_01/foreground.svg"
+      }
     },
     {
       "id": "statue_1",
@@ -46,7 +54,7 @@
           "id": "statue_1_text",
           "type": "text",
           "sfx": false,
-          "text": "Interpret my dream — or ALL the wise men of Babylon die. Including you, Daniel.",
+          "text": "The king threatened the wise men with death if no one could tell him his dream and explain it.",
           "position": "center",
           "margin": "M",
           "delay": 800,
@@ -59,7 +67,7 @@
           "rotation": 0,
           "font": "default",
           "fontSize": 0,
-          "speaker": "nebuchadnezzar",
+          "speaker": "narrator",
           "align": "center",
           "width": "1/2",
           "zIndex": 1
@@ -87,7 +95,15 @@
           "zIndex": 2
         }
       ],
-      "svg": "throne_room"
+      "svg": "throne_room",
+      "readAloud": true,
+      "cite": "Daniel 2:5–13",
+      "audioSfx": "../shared/audio/daniel/sfx/vision_reveal.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_02_statue/page_02/background.svg",
+        "middleGround": "assets/svg/act_02_statue/page_02/middleGround.svg",
+        "foreground": "assets/svg/act_02_statue/page_02/foreground.svg"
+      }
     },
     {
       "id": "statue_2",
@@ -115,7 +131,15 @@
           "zIndex": 1
         }
       ],
-      "svg": "daniel_prays"
+      "svg": "daniel_prays",
+      "readAloud": true,
+      "cite": "Daniel 2:17–18",
+      "audioSfx": "../shared/audio/daniel/sfx/vision_reveal.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_02_statue/page_03/background.svg",
+        "middleGround": "assets/svg/act_02_statue/page_03/middleGround.svg",
+        "foreground": "assets/svg/act_02_statue/page_03/foreground.svg"
+      }
     },
     {
       "id": "statue_3",
@@ -144,7 +168,15 @@
         }
       ],
       "svg": "daniel_prays",
-      "sfx": "../shared/audio/daniel/sfx/vision_reveal.mp3"
+      "sfx": "../shared/audio/daniel/sfx/vision_reveal.mp3",
+      "readAloud": true,
+      "cite": "Daniel 2:28",
+      "audioSfx": "../shared/audio/daniel/sfx/vision_reveal.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_02_statue/page_04/background.svg",
+        "middleGround": "assets/svg/act_02_statue/page_04/middleGround.svg",
+        "foreground": "assets/svg/act_02_statue/page_04/foreground.svg"
+      }
     },
     {
       "id": "statue_4",
@@ -172,7 +204,15 @@
           "zIndex": 1
         }
       ],
-      "svg": "statue_dream"
+      "svg": "statue_dream",
+      "readAloud": true,
+      "cite": "Daniel 2:32",
+      "audioSfx": "../shared/audio/daniel/sfx/vision_reveal.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_02_statue/page_05/background.svg",
+        "middleGround": "assets/svg/act_02_statue/page_05/middleGround.svg",
+        "foreground": "assets/svg/act_02_statue/page_05/foreground.svg"
+      }
     },
     {
       "id": "statue_5",
@@ -200,15 +240,23 @@
           "zIndex": 1
         }
       ],
-      "svg": "statue_dream"
+      "svg": "statue_dream",
+      "readAloud": true,
+      "cite": "Daniel 2:38",
+      "audioSfx": "../shared/audio/daniel/sfx/vision_reveal.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_02_statue/page_06/background.svg",
+        "middleGround": "assets/svg/act_02_statue/page_06/middleGround.svg",
+        "foreground": "assets/svg/act_02_statue/page_06/foreground.svg"
+      }
     },
     {
       "id": "statue_6",
       "vision": true,
       "choices": [
         {
-          "label": "Daniel softens the message",
-          "note": "A flattering reading protects favor with the king now — but dents Discernment.",
+          "label": "Could Daniel soften the message?",
+          "note": "That would be an invented alternative. Daniel told the king what God revealed.",
           "decisionId": "statue_softened",
           "tags": [
             "loyalty:diplomatic",
@@ -216,8 +264,8 @@
           ]
         },
         {
-          "label": "Daniel delivers it plainly",
-          "note": "The true reading, even the uncomfortable parts. That's what earns the king's respect.",
+          "label": "Tell the meaning honestly",
+          "note": "Daniel explained the dream as God had revealed it.",
           "decisionId": "statue_plain",
           "tags": [
             "loyalty:god",
@@ -250,7 +298,15 @@
           "zIndex": 1
         }
       ],
-      "svg": "nebuchadnezzar_bows"
+      "svg": "nebuchadnezzar_bows",
+      "readAloud": true,
+      "cite": "Daniel 2:46",
+      "audioSfx": "../shared/audio/daniel/sfx/vision_reveal.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_02_statue/page_07/background.svg",
+        "middleGround": "assets/svg/act_02_statue/page_07/middleGround.svg",
+        "foreground": "assets/svg/act_02_statue/page_07/foreground.svg"
+      }
     },
     {
       "id": "statue_7",
@@ -278,7 +334,15 @@
           "zIndex": 1
         }
       ],
-      "svg": "nebuchadnezzar_bows"
+      "svg": "nebuchadnezzar_bows",
+      "readAloud": true,
+      "cite": "Daniel 2:47",
+      "audioSfx": "../shared/audio/daniel/sfx/vision_reveal.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_02_statue/page_08/background.svg",
+        "middleGround": "assets/svg/act_02_statue/page_08/middleGround.svg",
+        "foreground": "assets/svg/act_02_statue/page_08/foreground.svg"
+      }
     },
     {
       "id": "statue_8",
@@ -287,7 +351,7 @@
           "id": "statue_8_text",
           "type": "text",
           "sfx": false,
-          "text": "Daniel used his promotion not to protect himself, but to save the other wise men who had no power to answer.",
+          "text": "Daniel asked that the wise men be spared. The king promoted Daniel, and Daniel requested positions for his three friends.",
           "position": "center",
           "margin": "M",
           "delay": 800,
@@ -306,7 +370,15 @@
           "zIndex": 1
         }
       ],
-      "svg": "daniel_serve"
+      "svg": "daniel_serve",
+      "readAloud": true,
+      "cite": "Daniel 2:24,48–49",
+      "audioSfx": "../shared/audio/daniel/sfx/vision_reveal.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_02_statue/page_09/background.svg",
+        "middleGround": "assets/svg/act_02_statue/page_09/middleGround.svg",
+        "foreground": "assets/svg/act_02_statue/page_09/foreground.svg"
+      }
     }
   ],
   "assetFolder": "act_02_statue",

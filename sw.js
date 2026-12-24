@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'v45-map-panel';
+const CACHE_VERSION = 'v45-map-panel-depth1-games74-cast2-mix1-daniel21';
 const CACHE_NAME = 'bible-stories-cache-' + CACHE_VERSION;
 const RUNTIME_CACHE_NAME = 'bible-stories-runtime-' + CACHE_VERSION;
 const OFFLINE_PAGE = new URL('offline.html', self.location).href;
@@ -71,7 +71,8 @@ self.addEventListener('activate', (event) => {
     caches.keys()
       .then((cacheNames) => Promise.all(
         cacheNames.map((name) => {
-          if (!currentCaches.includes(name)) {
+          if (name.startsWith('bible-stories-cache-') || name.startsWith('bible-stories-runtime-')) {
+            if (currentCaches.includes(name)) return;
             return caches.delete(name);
           }
         })

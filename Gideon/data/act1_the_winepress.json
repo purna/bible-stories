@@ -31,7 +31,14 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_01_the_winepress/page_01/background.svg",
+        "middleGround": "assets/svg/act_01_the_winepress/page_01/middleGround.svg",
+        "foreground": "assets/svg/act_01_the_winepress/page_01/foreground.svg"
+      }
     },
     {
       "id": "the_winepress_1",
@@ -59,7 +66,14 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_01_the_winepress/page_02/background.svg",
+        "middleGround": "assets/svg/act_01_the_winepress/page_02/middleGround.svg",
+        "foreground": "assets/svg/act_01_the_winepress/page_02/foreground.svg"
+      }
     },
     {
       "id": "the_winepress_2",
@@ -109,7 +123,14 @@
           "width": "1/2",
           "zIndex": 2
         }
-      ]
+      ],
+      "readAloud": true,
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_01_the_winepress/page_03/background.svg",
+        "middleGround": "assets/svg/act_01_the_winepress/page_03/middleGround.svg",
+        "foreground": "assets/svg/act_01_the_winepress/page_03/foreground.svg"
+      }
     },
     {
       "id": "the_winepress_3",
@@ -137,7 +158,14 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_01_the_winepress/page_04/background.svg",
+        "middleGround": "assets/svg/act_01_the_winepress/page_04/middleGround.svg",
+        "foreground": "assets/svg/act_01_the_winepress/page_04/foreground.svg"
+      }
     },
     {
       "id": "the_winepress_4",
@@ -165,7 +193,14 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_01_the_winepress/page_05/background.svg",
+        "middleGround": "assets/svg/act_01_the_winepress/page_05/middleGround.svg",
+        "foreground": "assets/svg/act_01_the_winepress/page_05/foreground.svg"
+      }
     },
     {
       "id": "the_winepress_5",
@@ -193,7 +228,14 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_01_the_winepress/page_06/background.svg",
+        "middleGround": "assets/svg/act_01_the_winepress/page_06/middleGround.svg",
+        "foreground": "assets/svg/act_01_the_winepress/page_06/foreground.svg"
+      }
     },
     {
       "id": "the_winepress_6",
@@ -243,18 +285,25 @@
           "width": "1/2",
           "zIndex": 2
         }
-      ]
+      ],
+      "readAloud": true,
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_01_the_winepress/page_07/background.svg",
+        "middleGround": "assets/svg/act_01_the_winepress/page_07/middleGround.svg",
+        "foreground": "assets/svg/act_01_the_winepress/page_07/foreground.svg"
+      }
     },
     {
       "id": "the_winepress_7",
       "choices": [
         {
-          "label": "Answer the call",
-          "note": "The story keeps its shape; Gideon carries the promise forward."
+          "label": "What did Gideon fear?",
+          "note": "Gideon felt his clan and family were too weak. God promised to be with him."
         },
         {
-          "label": "Rest in the winepress",
-          "note": "A pause does not change the outcome. It only lets the player breathe."
+          "label": "What did God promise?",
+          "note": "God promised Gideon his presence, not that Gideon would win by his own strength."
         }
       ],
       "items": [
@@ -280,7 +329,15 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_01_the_winepress/page_08/background.svg",
+        "middleGround": "assets/svg/act_01_the_winepress/page_08/middleGround.svg",
+        "foreground": "assets/svg/act_01_the_winepress/page_08/foreground.svg"
+      },
+      "cite": "Judges 6:12–16"
     }
   ],
   "scene": "the_winepress",
@@ -308,5 +365,37 @@
   },
   "materials": [
     "assets/materials/wheat_stalks-field.svg"
-  ]
+  ],
+  "completionGame": {
+    "version": 1,
+    "mode": "memory",
+    "chapterTitle": "Ch.1 · The Winepress",
+    "plannedMechanic": "memory",
+    "scenes": [
+      {
+        "art": [
+          "assets/svg/act_01_the_winepress/page_01/background.svg",
+          "assets/svg/act_01_the_winepress/page_01/middleGround.svg",
+          "assets/svg/act_01_the_winepress/page_01/foreground.svg"
+        ],
+        "caption": "Seven years the Midianites ruled. Each harvest, raiders swept the land like locusts."
+      },
+      {
+        "art": [
+          "assets/svg/act_01_the_winepress/page_04/background.svg",
+          "assets/svg/act_01_the_winepress/page_04/middleGround.svg",
+          "assets/svg/act_01_the_winepress/page_04/foreground.svg"
+        ],
+        "caption": "If the Lord is with us, why has all this happened? Where are His wonders?"
+      },
+      {
+        "art": [
+          "assets/svg/act_01_the_winepress/page_08/background.svg",
+          "assets/svg/act_01_the_winepress/page_08/middleGround.svg",
+          "assets/svg/act_01_the_winepress/page_08/foreground.svg"
+        ],
+        "caption": "The call does not turn on a hero's strength. It turns on the presence of the Lord with the unlikely."
+      }
+    ]
+  }
 }

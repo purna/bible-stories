@@ -7,13 +7,13 @@
   "lines": [
     {
       "id": "abigail_0",
-      "cite": "1 Samuel 25:2",
+      "cite": "1 Samuel 25:2–8",
       "items": [
         {
           "id": "abigail_0_text",
           "type": "text",
           "sfx": false,
-          "text": "Nabal was a wealthy man in Maon, and his servants grazed his sheep in Carmel. David and his men had protected those flocks through the winter.",
+          "text": "Nabal owned many sheep near Carmel. David’s men had treated his shepherds well while they were in the wilderness.",
           "position": "middle-left",
           "margin": "M",
           "delay": 800,
@@ -31,7 +31,14 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_06_abigail/page_01/background.svg",
+        "middleGround": "assets/svg/act_06_abigail/page_01/middleGround.svg",
+        "foreground": "assets/svg/act_06_abigail/page_01/foreground.svg"
+      }
     },
     {
       "id": "abigail_1",
@@ -40,7 +47,7 @@
           "id": "abigail_1_text",
           "type": "text",
           "sfx": false,
-          "text": "When the shearing came, David sent men to ask Nabal for a gift. Nabal answered with insults and a curse.",
+          "text": "At shearing time David sent messengers asking for food. Nabal insulted David and refused.",
           "position": "center",
           "margin": "M",
           "delay": 800,
@@ -58,7 +65,15 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "cite": "1 Samuel 25:9–11",
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_06_abigail/page_02/background.svg",
+        "middleGround": "assets/svg/act_06_abigail/page_02/middleGround.svg",
+        "foreground": "assets/svg/act_06_abigail/page_02/foreground.svg"
+      }
     },
     {
       "id": "abigail_2",
@@ -67,7 +82,7 @@
           "id": "abigail_2_text",
           "type": "text",
           "sfx": false,
-          "text": "By the living God, I will not spare one man of this household. Go and get your swords ready.",
+          "text": "David became furious and set out with his men to take revenge.",
           "position": "middle-left",
           "margin": "M",
           "delay": 800,
@@ -80,22 +95,30 @@
           "rotation": 0,
           "font": "default",
           "fontSize": 0,
-          "speaker": "david",
+          "speaker": "narrator",
           "align": "left",
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "cite": "1 Samuel 25:13,21–22",
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_06_abigail/page_03/background.svg",
+        "middleGround": "assets/svg/act_06_abigail/page_03/middleGround.svg",
+        "foreground": "assets/svg/act_06_abigail/page_03/foreground.svg"
+      }
     },
     {
       "id": "abigail_3",
-      "cite": "1 Samuel 25:18",
+      "cite": "1 Samuel 25:14–19",
       "items": [
         {
           "id": "abigail_3_text",
           "type": "text",
           "sfx": false,
-          "text": "A servant ran ahead and told Nabal's wife. Abigail was beautiful and wise. She loaded two donkeys with bread, wine, figs, and raisins.",
+          "text": "Abigail was told what had happened. She quickly sent donkeys loaded with bread, wine, grain, raisins and figs.",
           "position": "center",
           "margin": "M",
           "delay": 800,
@@ -113,7 +136,14 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_06_abigail/page_04/background.svg",
+        "middleGround": "assets/svg/act_06_abigail/page_04/middleGround.svg",
+        "foreground": "assets/svg/act_06_abigail/page_04/foreground.svg"
+      }
     },
     {
       "id": "abigail_4",
@@ -122,7 +152,7 @@
           "id": "abigail_4_text",
           "type": "text",
           "sfx": false,
-          "text": "My lord, let your hand be blessed. Take this gift. I have come to speak for the men of the house, for Nabal is a fool.",
+          "text": "Abigail met David and begged him not to take revenge. She brought food and asked him to remember God’s promises.",
           "position": "middle-right",
           "margin": "M",
           "delay": 800,
@@ -135,12 +165,20 @@
           "rotation": 0,
           "font": "default",
           "fontSize": 0,
-          "speaker": "abigail",
+          "speaker": "narrator",
           "align": "right",
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "cite": "1 Samuel 25:23–31",
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_06_abigail/page_05/background.svg",
+        "middleGround": "assets/svg/act_06_abigail/page_05/middleGround.svg",
+        "foreground": "assets/svg/act_06_abigail/page_05/foreground.svg"
+      }
     },
     {
       "id": "abigail_5",
@@ -167,17 +205,25 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "cite": "1 Samuel 25:33",
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_06_abigail/page_06/background.svg",
+        "middleGround": "assets/svg/act_06_abigail/page_06/middleGround.svg",
+        "foreground": "assets/svg/act_06_abigail/page_06/foreground.svg"
+      }
     },
     {
       "id": "abigail_6",
-      "cite": "1 Samuel 25:38",
+      "cite": "1 Samuel 25:36–42",
       "items": [
         {
           "id": "abigail_6_text",
           "type": "text",
           "sfx": false,
-          "text": "Ten days later the LORD struck Nabal and he died. David took Abigail to be his wife.",
+          "text": "Nabal later fell ill and died. After hearing the news, David asked Abigail to marry him, and she agreed.",
           "position": "center",
           "margin": "M",
           "delay": 800,
@@ -195,7 +241,14 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_06_abigail/page_07/background.svg",
+        "middleGround": "assets/svg/act_06_abigail/page_07/middleGround.svg",
+        "foreground": "assets/svg/act_06_abigail/page_07/foreground.svg"
+      }
     },
     {
       "id": "abigail_7",
@@ -244,7 +297,15 @@
           "width": "1/2",
           "zIndex": 2
         }
-      ]
+      ],
+      "readAloud": true,
+      "cite": "1 Samuel 25:32",
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_06_abigail/page_08/background.svg",
+        "middleGround": "assets/svg/act_06_abigail/page_08/middleGround.svg",
+        "foreground": "assets/svg/act_06_abigail/page_08/foreground.svg"
+      }
     },
     {
       "id": "abigail_8",
@@ -263,7 +324,7 @@
           "id": "abigail_8_text",
           "type": "text",
           "sfx": false,
-          "text": "David's men named her a blessing. The wilderness had taught him restraint, and Abigail taught him that restraint has a voice.",
+          "text": "David thanked God for sending Abigail to stop him from doing wrong.",
           "position": "center",
           "margin": "M",
           "delay": 800,
@@ -281,7 +342,15 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "cite": "1 Samuel 25:32–35",
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_06_abigail/page_09/background.svg",
+        "middleGround": "assets/svg/act_06_abigail/page_09/middleGround.svg",
+        "foreground": "assets/svg/act_06_abigail/page_09/foreground.svg"
+      }
     }
   ],
   "scene": "abigail",
@@ -309,5 +378,41 @@
   },
   "materials": [
     "assets/materials/water_still-eddies.svg"
-  ]
+  ],
+  "completionGame": {
+    "version": 1,
+    "mode": "stack",
+    "chapterTitle": "Ch.6 · Abigail",
+    "plannedMechanic": "stack",
+    "theme": {
+      "title": "Ch.6 · Abigail",
+      "object": "Food basket"
+    },
+    "scenes": [
+      {
+        "art": [
+          "assets/svg/act_06_abigail/page_01/background.svg",
+          "assets/svg/act_06_abigail/page_01/middleGround.svg",
+          "assets/svg/act_06_abigail/page_01/foreground.svg"
+        ],
+        "caption": "Nabal owned many sheep near Carmel. David’s men had treated his shepherds well while they were in the wilderness."
+      },
+      {
+        "art": [
+          "assets/svg/act_06_abigail/page_05/background.svg",
+          "assets/svg/act_06_abigail/page_05/middleGround.svg",
+          "assets/svg/act_06_abigail/page_05/foreground.svg"
+        ],
+        "caption": "Abigail met David and begged him not to take revenge. She brought food and asked him to remember God’s promises."
+      },
+      {
+        "art": [
+          "assets/svg/act_06_abigail/page_09/background.svg",
+          "assets/svg/act_06_abigail/page_09/middleGround.svg",
+          "assets/svg/act_06_abigail/page_09/foreground.svg"
+        ],
+        "caption": "David thanked God for sending Abigail to stop him from doing wrong."
+      }
+    ]
+  }
 }

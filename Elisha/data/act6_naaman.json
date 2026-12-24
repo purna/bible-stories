@@ -7,13 +7,13 @@
   "lines": [
     {
       "id": "naaman_0",
-      "cite": "1 Kings 19; 2 Kings 2–13",
+      "cite": "2 Kings 5:1–4",
       "items": [
         {
           "id": "naaman_0_text",
           "type": "text",
           "sfx": false,
-          "text": "Guide the commander through seven Jordan immersions.",
+          "text": "Naaman, a commander from Aram, had a serious skin disease. A young Israelite servant suggested he seek help from the prophet in Samaria.",
           "position": "middle-left",
           "margin": "M",
           "delay": 800,
@@ -31,7 +31,14 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_06_naaman/page_01/background.svg",
+        "middleGround": "assets/svg/act_06_naaman/page_01/middleGround.svg",
+        "foreground": "assets/svg/act_06_naaman/page_01/foreground.svg"
+      },
+      "audioSfx": "../shared/audio/daniel/sfx/babylon_crowd.mp3",
+      "readAloud": true
     },
     {
       "id": "naaman_1",
@@ -40,8 +47,8 @@
           "id": "naaman_1_text",
           "type": "text",
           "sfx": false,
-          "text": "How can everyday acts of mercy reveal faithful power? — Naaman is the next step in that question.",
-          "position": "center",
+          "text": "Naaman travelled to Israel. Elisha sent a messenger telling him to wash seven times in the Jordan River.",
+          "position": "middle-left",
           "margin": "M",
           "delay": 800,
           "visibleDuration": 0,
@@ -54,11 +61,19 @@
           "font": "default",
           "fontSize": 0,
           "speaker": "narrator",
-          "align": "center",
+          "align": "left",
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_06_naaman/page_02/background.svg",
+        "middleGround": "assets/svg/act_06_naaman/page_02/middleGround.svg",
+        "foreground": "assets/svg/act_06_naaman/page_02/foreground.svg"
+      },
+      "cite": "2 Kings 5:5–10",
+      "audioSfx": "../shared/audio/daniel/sfx/babylon_crowd.mp3",
+      "readAloud": true
     },
     {
       "id": "naaman_2",
@@ -67,67 +82,8 @@
           "id": "naaman_2_text",
           "type": "text",
           "sfx": false,
-          "text": "The story does not turn on a hero's strength. It turns on the choice made in the ordinary moment.",
-          "position": "center",
-          "margin": "M",
-          "delay": 800,
-          "visibleDuration": 0,
-          "entryFx": "bounce",
-          "exitFx": "fade",
-          "style": "comic",
-          "bold": false,
-          "italic": false,
-          "rotation": 0,
-          "font": "default",
-          "fontSize": 0,
-          "speaker": "god",
-          "align": "center",
-          "width": "1/2",
-          "zIndex": 1
-        },
-        {
-          "id": "naaman_2_sfx",
-          "type": "sfx",
-          "sfx": true,
-          "text": "THE WORD STANDS",
-          "position": "top-middle",
-          "margin": "M",
-          "delay": 800,
-          "visibleDuration": 0,
-          "entryFx": "bounce",
-          "exitFx": "fade",
-          "style": "sfx-impact",
-          "bold": false,
-          "italic": false,
-          "rotation": 0,
-          "font": "default",
-          "fontSize": 0,
-          "speaker": "god",
-          "align": "center",
-          "width": "1/2",
-          "zIndex": 2
-        }
-      ]
-    },
-    {
-      "id": "naaman_3",
-      "choices": [
-        {
-          "label": "Walk on with the lesson",
-          "note": "The story keeps its shape and the player carries the reflection forward."
-        },
-        {
-          "label": "Rest here a moment",
-          "note": "A pause does not change the outcome. It only lets the player breathe."
-        }
-      ],
-      "items": [
-        {
-          "id": "naaman_3_text",
-          "type": "text",
-          "sfx": false,
-          "text": "The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite.",
-          "position": "center",
+          "text": "Naaman was angry at first, but his servants encouraged him to try. He washed seven times, and his skin was healed.",
+          "position": "middle-left",
           "margin": "M",
           "delay": 800,
           "visibleDuration": 0,
@@ -140,11 +96,54 @@
           "font": "default",
           "fontSize": 0,
           "speaker": "narrator",
-          "align": "center",
+          "align": "left",
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_06_naaman/page_03/background.svg",
+        "middleGround": "assets/svg/act_06_naaman/page_03/middleGround.svg",
+        "foreground": "assets/svg/act_06_naaman/page_03/foreground.svg"
+      },
+      "cite": "2 Kings 5:11–14",
+      "audioSfx": "../shared/audio/jonah/sfx/sea_waves.mp3",
+      "readAloud": true
+    },
+    {
+      "id": "naaman_3",
+      "items": [
+        {
+          "id": "naaman_3_text",
+          "type": "text",
+          "sfx": false,
+          "text": "Naaman returned and acknowledged Israel's God. Elisha refused his offered gifts and sent him away in peace.",
+          "position": "middle-left",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "fade",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "narrator",
+          "align": "left",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_06_naaman/page_04/background.svg",
+        "middleGround": "assets/svg/act_06_naaman/page_04/middleGround.svg",
+        "foreground": "assets/svg/act_06_naaman/page_04/foreground.svg"
+      },
+      "cite": "2 Kings 5:15–19",
+      "audioSfx": "../shared/audio/daniel/sfx/babylon_crowd.mp3",
+      "readAloud": true
     }
   ],
   "scene": "naaman",
@@ -173,5 +172,41 @@
   "materials": [
     "assets/materials/water_still-eddies.svg",
     "assets/materials/water_fast-churn.svg"
-  ]
+  ],
+  "completionGame": {
+    "version": 1,
+    "mode": "crossing",
+    "chapterTitle": "Ch.6 · Naaman",
+    "plannedMechanic": "crossing",
+    "theme": {
+      "title": "Ch.6 · Naaman",
+      "traveller": "Traveller"
+    },
+    "scenes": [
+      {
+        "art": [
+          "assets/svg/act_06_naaman/page_01/background.svg",
+          "assets/svg/act_06_naaman/page_01/middleGround.svg",
+          "assets/svg/act_06_naaman/page_01/foreground.svg"
+        ],
+        "caption": "Naaman, a commander from Aram, had a serious skin disease. A young Israelite servant suggested he seek help from the prophet in Samaria."
+      },
+      {
+        "art": [
+          "assets/svg/act_06_naaman/page_02/background.svg",
+          "assets/svg/act_06_naaman/page_02/middleGround.svg",
+          "assets/svg/act_06_naaman/page_02/foreground.svg"
+        ],
+        "caption": "Naaman travelled to Israel. Elisha sent a messenger telling him to wash seven times in the Jordan River."
+      },
+      {
+        "art": [
+          "assets/svg/act_06_naaman/page_04/background.svg",
+          "assets/svg/act_06_naaman/page_04/middleGround.svg",
+          "assets/svg/act_06_naaman/page_04/foreground.svg"
+        ],
+        "caption": "Naaman returned and acknowledged Israel's God. Elisha refused his offered gifts and sent him away in peace."
+      }
+    ]
+  }
 }

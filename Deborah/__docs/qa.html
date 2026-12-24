@@ -1,0 +1,1480 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Deborah QA</title><style>*{box-sizing:border-box}body{font:16px/1.55 system-ui,sans-serif;color:#28313c;background:#f3f1eb;margin:0}main{max-width:1320px;margin:auto;padding:24px}a{color:#155d86}h1,h2,h3{line-height:1.2}h1{font-size:2rem}h2{border-bottom:2px solid #c8b99b;padding-bottom:.5rem;margin-top:2rem}article[hidden]{display:none!important}article{background:white;border:1px solid #dbd6c9;border-radius:12px;padding:18px;margin:16px 0;break-inside:avoid}header{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}header h3{margin:0}.stats{display:flex;flex-wrap:wrap;gap:10px}.stat{background:#e5e9e3;border-radius:8px;padding:8px 12px}.warn{color:#8a4016;font-weight:650}.ok{color:#286540}figure{margin:0;min-width:0}figcaption{font-size:.8rem;overflow-wrap:anywhere;margin-top:5px}img{width:100%;display:block;aspect-ratio:16/9;object-fit:contain;background:transparent}.layers{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.layer,.composite{background:repeating-conic-gradient(#deddd6 0% 25%,#f5f4ee 0% 50%) 50%/20px 20px;border:1px solid #ddd;border-radius:6px;overflow:hidden}.composite{position:relative;aspect-ratio:16/9;max-width:800px;margin:12px auto}.composite img{position:absolute;inset:0;height:100%;object-fit:contain}.missing{display:grid;place-items:center;aspect-ratio:16/9;color:#8a4016}.panel{display:grid;grid-template-columns:1fr 1fr;gap:20px}.text{font-size:1.08rem}.speaker{font-weight:bold;color:#595044}details{margin:10px 0}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px;background:#f3f4f4;padding:10px}textarea{width:100%;min-height:70px;padding:8px;font:inherit}select,button{padding:8px;font:inherit}table{border-collapse:collapse;width:100%}td,th{padding:8px;text-align:left;border-bottom:1px solid #d9d5ca}audio{width:100%;max-width:350px}nav{display:flex;flex-wrap:wrap;gap:12px}.chapter{font-size:.9rem;color:#545b60}@media(max-width:780px){main{padding:12px}.panel{grid-template-columns:1fr}.layers{grid-template-columns:1fr 1fr 1fr}.table-wrap{overflow:auto}}@media print{textarea,select,button,nav{display:none}body{background:white}article{border:1px solid #bbb}}</style><main><nav><a href="../../__docs/story-qa/index.html">All stories</a><a href="../index.html">Play story</a></nav><h1>Deborah — story QA</h1><p>Live comic data, not the design plan. Review text for ages 6–12 (audience 6–16), Scripture faithfulness, animation and visual composition. Dialogue is an adapted retelling unless explicitly identified with a Bible translation; a passage reference is not proof of a verbatim quotation. A present asset is not necessarily finished artwork. Notes and review status are stored locally in this browser.</p><p><label>Show panels: <select id="qaFilter"><option value="all">All</option><option value="reuse">Reused artwork</option><option value="motion">No detected SVG motion</option><option value="reference">Missing Bible reference</option><option value="audio">Missing SFX</option><option value="review">Needs review</option></select></label> <span id="qaVisible" role="status"></span> <button type="button" id="exportNotes">Export review notes</button></p><p>Story reference: Judges 4–5</p><nav><a href="#ch1">Ch. 1</a><a href="#ch2">Ch. 2</a><a href="#ch3">Ch. 3</a><a href="#ch4">Ch. 4</a><a href="#ch5">Ch. 5</a><a href="#ch6">Ch. 6</a><a href="#ch7">Ch. 7</a></nav><h2 id="ch1">1. Ch.1 · Under the Palm</h2><p class="chapter">Chapter game: Hear disputes and restore a fair path. · See runtime mapping below. Runtime: <strong>Existing native game export</strong>. Historical export audit: <strong>live-copy</strong> <a href="../../__games/games/Deborah/chapter-01.html">Open game export</a>.</p><details><summary>Chapter extras / game plan</summary><pre>{
+  &quot;chapter&quot;: {
+    &quot;number&quot;: 1,
+    &quot;title&quot;: &quot;Under the Palm&quot;,
+    &quot;game&quot;: &quot;Hear disputes and restore a fair path.&quot;,
+    &quot;engine&quot;: &quot;listen-respond&quot;
+  },
+  &quot;planned&quot;: {
+    &quot;chapter&quot;: 1,
+    &quot;id&quot;: &quot;under_the_palm&quot;,
+    &quot;chapterTitle&quot;: &quot;Under the Palm&quot;,
+    &quot;storyAction&quot;: &quot;Hear disputes and restore a fair path.&quot;,
+    &quot;mechanic&quot;: &quot;memory&quot;,
+    &quot;title&quot;: &quot;Under the Palm — Memory cards adaptation&quot;,
+    &quot;rules&quot;: &quot;Reveal pairs of illustrated story objects; matched pairs stay visible.&quot;,
+    &quot;source&quot;: &quot;https://github.com/he-is-talha/html-css-javascript-games/tree/main/22-Memory-Card-Game&quot;,
+    &quot;status&quot;: &quot;planned&quot;,
+    &quot;success&quot;: &quot;Show Well done! and Chapter complete! with comic SFX; show “You can continue the story.” then Continue →.&quot;,
+    &quot;skip&quot;: &quot;Skip → continues the adventure without recording a game win.&quot;
+  },
+  &quot;exported&quot;: {
+    &quot;chapter&quot;: 1,
+    &quot;id&quot;: &quot;under_the_palm&quot;,
+    &quot;title&quot;: &quot;Ch.1 · Under the Palm&quot;,
+    &quot;status&quot;: &quot;live-copy&quot;,
+    &quot;kind&quot;: &quot;deborah&quot;,
+    &quot;source&quot;: &quot;Deborah/data/act1_under_the_palm.json&quot;,
+    &quot;file&quot;: &quot;chapter-01.html&quot;,
+    &quot;line&quot;: null
+  },
+  &quot;act&quot;: {
+    &quot;id&quot;: &quot;under_the_palm&quot;,
+    &quot;name&quot;: &quot;Ch.1 · Under the Palm&quot;,
+    &quot;file&quot;: &quot;act1_under_the_palm.json&quot;,
+    &quot;assetFolder&quot;: &quot;act_01_under_the_palm&quot;,
+    &quot;assetStem&quot;: &quot;deborah_act1&quot;,
+    &quot;sceneLayers&quot;: {
+      &quot;a_establish&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_01_under_the_palm/a_establish/deborah_act1_a_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_01_under_the_palm/a_establish/deborah_act1_a_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_01_under_the_palm/a_establish/deborah_act1_a_foreground.svg&quot;
+      },
+      &quot;b_core_action&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_01_under_the_palm/b_core_action/deborah_act1_b_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_01_under_the_palm/b_core_action/deborah_act1_b_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_01_under_the_palm/b_core_action/deborah_act1_b_foreground.svg&quot;
+      },
+      &quot;c_resolve&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_01_under_the_palm/c_resolve/deborah_act1_c_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_01_under_the_palm/c_resolve/deborah_act1_c_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_01_under_the_palm/c_resolve/deborah_act1_c_foreground.svg&quot;
+      }
+    },
+    &quot;materials&quot;: [
+      &quot;assets/materials/stone-flagstone.svg&quot;
+    ],
+    &quot;particle&quot;: &quot;dawn&quot;,
+    &quot;bg&quot;: &quot;radial-gradient(circle at 50% 25%, #6db86a, #2d5f2d 70%)&quot;,
+    &quot;game&quot;: &quot;wisdom&quot;,
+    &quot;gameTitle&quot;: &quot;Restore a fair path&quot;,
+    &quot;gameInstructions&quot;: &quot;Listen to both sides, then choose the response that brings truth and peace.&quot;,
+    &quot;gameChoices&quot;: [
+      [
+        &quot;wrong&quot;,
+        &quot;Decide before hearing the whole dispute&quot;
+      ],
+      [
+        &quot;right&quot;,
+        &quot;Listen to both sides and seek truth&quot;
+      ],
+      [
+        &quot;wrong&quot;,
+        &quot;Choose whoever speaks the loudest&quot;
+      ]
+    ],
+    &quot;gameSuccess&quot;: &quot;Wise judgment makes room for truth and peace.&quot;,
+    &quot;gameRetry&quot;: &quot;Not quite. Wisdom begins by hearing both sides before deciding.&quot;,
+    &quot;artFolder&quot;: &quot;assets/svg/act_01_under_the_palm&quot;
+  }
+}</pre></details><article data-review="Deborah:under_the_palm:under_the_palm_0" data-reused="false" data-motion="true" data-reference="true" data-audio="true"><header><h3>Page 1 · under_the_palm_0</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · SVG motion markup found · Atmospheric depth: dry · Cast: soldier (adult)</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_01_under_the_palm/page_01/background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_01_under_the_palm/page_01/middleGround.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_01_under_the_palm/page_01/foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_01_under_the_palm/page_01/background.svg"></div><figcaption>background<br>assets/svg/act_01_under_the_palm/page_01/background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_01_under_the_palm/page_01/middleGround.svg"></div><figcaption>middleGround<br>assets/svg/act_01_under_the_palm/page_01/middleGround.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_01_under_the_palm/page_01/foreground.svg"></div><figcaption>foreground<br>assets/svg/act_01_under_the_palm/page_01/foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> For twenty years, King Jabin’s power and Sisera’s iron chariots pressed hard upon Israel. <small>(fade)</small></p><p>Reference: <a href="https://www.biblegateway.com/passage/?search=Judges%204%3A1%E2%80%933">Judges 4:1–3</a></p><p><strong>Read aloud:</strong> Local browser voice (if available) · 14 words · ~7s reading estimate at 130 wpm (not measured narration)</p><p><strong>Sound effects:</strong> </p><div><small>../shared/audio/david/sfx/army_crowd.mp3</small><br><audio controls preload="none" src="../../shared/audio/david/sfx/army_crowd.mp3"></audio><span class="chapter cue-duration" role="status"></span></div><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;under_the_palm_0&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;under_the_palm_0_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;For twenty years, King Jabin’s power and Sisera’s iron chariots pressed hard upon Israel.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ],
+  &quot;readAloud&quot;: true,
+  &quot;cite&quot;: &quot;Judges 4:1–3&quot;,
+  &quot;audioSfx&quot;: &quot;../shared/audio/david/sfx/army_crowd.mp3&quot;,
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_01_under_the_palm/page_01/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_01_under_the_palm/page_01/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_01_under_the_palm/page_01/foreground.svg&quot;
+  }
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Deborah:under_the_palm:under_the_palm_1" data-reused="false" data-motion="true" data-reference="true" data-audio="true"><header><h3>Page 2 · under_the_palm_1</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · SVG motion markup found · Atmospheric depth: oak · Cast: deborah (adult)</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_01_under_the_palm/page_02/background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_01_under_the_palm/page_02/middleGround.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_01_under_the_palm/page_02/foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_01_under_the_palm/page_02/background.svg"></div><figcaption>background<br>assets/svg/act_01_under_the_palm/page_02/background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_01_under_the_palm/page_02/middleGround.svg"></div><figcaption>middleGround<br>assets/svg/act_01_under_the_palm/page_02/middleGround.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_01_under_the_palm/page_02/foreground.svg"></div><figcaption>foreground<br>assets/svg/act_01_under_the_palm/page_02/foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Under a palm between Ramah and Bethel sat Deborah—a prophet, a judge, and a listener. <small>(fade)</small></p><p>Reference: <a href="https://www.biblegateway.com/passage/?search=Judges%204%3A4%E2%80%935">Judges 4:4–5</a></p><p><strong>Read aloud:</strong> Local browser voice (if available) · 15 words · ~7s reading estimate at 130 wpm (not measured narration)</p><p><strong>Sound effects:</strong> </p><div><small>../shared/audio/transitions/bell_chime_02.webm</small><br><audio controls preload="none" src="../../shared/audio/transitions/bell_chime_02.webm"></audio><span class="chapter cue-duration" role="status"></span></div><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;under_the_palm_1&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;under_the_palm_1_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Under a palm between Ramah and Bethel sat Deborah—a prophet, a judge, and a listener.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ],
+  &quot;readAloud&quot;: true,
+  &quot;cite&quot;: &quot;Judges 4:4–5&quot;,
+  &quot;audioSfx&quot;: &quot;../shared/audio/transitions/bell_chime_02.webm&quot;,
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_01_under_the_palm/page_02/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_01_under_the_palm/page_02/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_01_under_the_palm/page_02/foreground.svg&quot;
+  }
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Deborah:under_the_palm:under_the_palm_2" data-reused="false" data-motion="true" data-reference="true" data-audio="true"><header><h3>Page 3 · under_the_palm_2</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · SVG motion markup found · Atmospheric depth: oak · Cast: deborah (adult), worker (adult), herder (adult), messenger (adult)</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_01_under_the_palm/page_03/background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_01_under_the_palm/page_03/middleGround.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_01_under_the_palm/page_03/foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_01_under_the_palm/page_03/background.svg"></div><figcaption>background<br>assets/svg/act_01_under_the_palm/page_03/background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_01_under_the_palm/page_03/middleGround.svg"></div><figcaption>middleGround<br>assets/svg/act_01_under_the_palm/page_03/middleGround.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_01_under_the_palm/page_03/foreground.svg"></div><figcaption>foreground<br>assets/svg/act_01_under_the_palm/page_03/foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> People brought their disputes to her, and she made room for truth, fairness, and peace. <small>(fade)</small></p><p>Reference: <a href="https://www.biblegateway.com/passage/?search=Judges%204%3A5">Judges 4:5</a></p><p><strong>Read aloud:</strong> Local browser voice (if available) · 15 words · ~7s reading estimate at 130 wpm (not measured narration)</p><p><strong>Sound effects:</strong> </p><div><small>../shared/audio/daniel/sfx/babylon_crowd.mp3</small><br><audio controls preload="none" src="../../shared/audio/daniel/sfx/babylon_crowd.mp3"></audio><span class="chapter cue-duration" role="status"></span></div><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;under_the_palm_2&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;under_the_palm_2_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;People brought their disputes to her, and she made room for truth, fairness, and peace.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ],
+  &quot;readAloud&quot;: true,
+  &quot;cite&quot;: &quot;Judges 4:5&quot;,
+  &quot;audioSfx&quot;: &quot;../shared/audio/daniel/sfx/babylon_crowd.mp3&quot;,
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_01_under_the_palm/page_03/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_01_under_the_palm/page_03/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_01_under_the_palm/page_03/foreground.svg&quot;
+  }
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Deborah:under_the_palm:under_the_palm_3" data-reused="false" data-motion="true" data-reference="true" data-audio="true"><header><h3>Page 4 · under_the_palm_3</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · SVG motion markup found · Atmospheric depth: oak · Cast: deborah (adult), worker (adult), herder (adult), messenger (adult)</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_01_under_the_palm/page_04/background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_01_under_the_palm/page_04/middleGround.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_01_under_the_palm/page_04/foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_01_under_the_palm/page_04/background.svg"></div><figcaption>background<br>assets/svg/act_01_under_the_palm/page_04/background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_01_under_the_palm/page_04/middleGround.svg"></div><figcaption>middleGround<br>assets/svg/act_01_under_the_palm/page_04/middleGround.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_01_under_the_palm/page_04/foreground.svg"></div><figcaption>foreground<br>assets/svg/act_01_under_the_palm/page_04/foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> The Israelites went up to her to have their disputes decided. <small>(fade)</small></p><p>Reference: <a href="https://www.biblegateway.com/passage/?search=Judges%204%3A4%E2%80%935">Judges 4:4–5</a></p><p><strong>Read aloud:</strong> Local browser voice (if available) · 11 words · ~6s reading estimate at 130 wpm (not measured narration)</p><p><strong>Sound effects:</strong> </p><div><small>../shared/audio/transitions/bell_chime_02.webm</small><br><audio controls preload="none" src="../../shared/audio/transitions/bell_chime_02.webm"></audio><span class="chapter cue-duration" role="status"></span></div><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;under_the_palm_3&quot;,
+  &quot;cite&quot;: &quot;Judges 4:4–5&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;under_the_palm_3_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The Israelites went up to her to have their disputes decided.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ],
+  &quot;readAloud&quot;: true,
+  &quot;audioSfx&quot;: &quot;../shared/audio/transitions/bell_chime_02.webm&quot;,
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_01_under_the_palm/page_04/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_01_under_the_palm/page_04/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_01_under_the_palm/page_04/foreground.svg&quot;
+  }
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><h2 id="ch2">2. Ch.2 · The Summons</h2><p class="chapter">Chapter game: Carry Deborah’s message to Barak. · See runtime mapping below. Runtime: <strong>Existing native game export</strong>. Historical export audit: <strong>live-copy</strong> <a href="../../__games/games/Deborah/chapter-02.html">Open game export</a>.</p><details><summary>Chapter extras / game plan</summary><pre>{
+  &quot;chapter&quot;: {
+    &quot;number&quot;: 2,
+    &quot;title&quot;: &quot;The Summons&quot;,
+    &quot;game&quot;: &quot;Carry Deborah’s message to Barak.&quot;,
+    &quot;engine&quot;: &quot;find-path&quot;
+  },
+  &quot;planned&quot;: {
+    &quot;chapter&quot;: 2,
+    &quot;id&quot;: &quot;the_summons&quot;,
+    &quot;chapterTitle&quot;: &quot;The Summons&quot;,
+    &quot;storyAction&quot;: &quot;Carry Deborah’s message to Barak.&quot;,
+    &quot;mechanic&quot;: &quot;sequence&quot;,
+    &quot;title&quot;: &quot;The Summons — Simon Says adaptation&quot;,
+    &quot;rules&quot;: &quot;Repeat a short visual signal sequence; add one signal after each round.&quot;,
+    &quot;source&quot;: &quot;https://github.com/he-is-talha/html-css-javascript-games/tree/main/36-Simon-Says-Game&quot;,
+    &quot;status&quot;: &quot;planned&quot;,
+    &quot;success&quot;: &quot;Show Well done! and Chapter complete! with comic SFX; show “You can continue the story.” then Continue →.&quot;,
+    &quot;skip&quot;: &quot;Skip → continues the adventure without recording a game win.&quot;
+  },
+  &quot;exported&quot;: {
+    &quot;chapter&quot;: 2,
+    &quot;id&quot;: &quot;the_summons&quot;,
+    &quot;title&quot;: &quot;Ch.2 · The Summons&quot;,
+    &quot;status&quot;: &quot;live-copy&quot;,
+    &quot;kind&quot;: &quot;deborah&quot;,
+    &quot;source&quot;: &quot;Deborah/data/act2_the_summons.json&quot;,
+    &quot;file&quot;: &quot;chapter-02.html&quot;,
+    &quot;line&quot;: null
+  },
+  &quot;act&quot;: {
+    &quot;id&quot;: &quot;the_summons&quot;,
+    &quot;name&quot;: &quot;Ch.2 · The Summons&quot;,
+    &quot;file&quot;: &quot;act2_the_summons.json&quot;,
+    &quot;assetFolder&quot;: &quot;act_02_the_summons&quot;,
+    &quot;assetStem&quot;: &quot;deborah_act2&quot;,
+    &quot;sceneLayers&quot;: {
+      &quot;a_establish&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_02_the_summons/a_establish/deborah_act2_a_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_02_the_summons/a_establish/deborah_act2_a_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_02_the_summons/a_establish/deborah_act2_a_foreground.svg&quot;
+      },
+      &quot;b_core_action&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_02_the_summons/b_core_action/deborah_act2_b_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_02_the_summons/b_core_action/deborah_act2_b_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_02_the_summons/b_core_action/deborah_act2_b_foreground.svg&quot;
+      },
+      &quot;c_resolve&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_02_the_summons/c_resolve/deborah_act2_c_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_02_the_summons/c_resolve/deborah_act2_c_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_02_the_summons/c_resolve/deborah_act2_c_foreground.svg&quot;
+      }
+    },
+    &quot;materials&quot;: [
+      &quot;assets/materials/grass-tufts.svg&quot;
+    ],
+    &quot;particle&quot;: &quot;dusk&quot;,
+    &quot;bg&quot;: &quot;radial-gradient(circle at 50% 25%, #d4a76a, #6b4423 70%)&quot;,
+    &quot;game&quot;: &quot;sequence&quot;,
+    &quot;gameTitle&quot;: &quot;Carry the summons&quot;,
+    &quot;gameInstructions&quot;: &quot;Put the response in order: listen, gather, then go.&quot;,
+    &quot;gameSteps&quot;: [
+      [
+        &quot;listen&quot;,
+        &quot;1 · Listen to the summons&quot;
+      ],
+      [
+        &quot;gather&quot;,
+        &quot;2 · Gather the people&quot;
+      ],
+      [
+        &quot;go&quot;,
+        &quot;3 · Go to Mount Tabor&quot;
+      ]
+    ],
+    &quot;gameSuccess&quot;: &quot;The message reaches Barak, and courage begins with a shared road.&quot;,
+    &quot;artFolder&quot;: &quot;assets/svg/act_02_the_summons&quot;
+  }
+}</pre></details><article data-review="Deborah:the_summons:the_summons_0" data-reused="false" data-motion="true" data-reference="true" data-audio="true"><header><h3>Page 1 · the_summons_0</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · SVG motion markup found · Atmospheric depth: hill · Cast: deborah (adult), barak (adult)</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_02_the_summons/page_01/background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_02_the_summons/page_01/middleGround.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_02_the_summons/page_01/foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_02_the_summons/page_01/background.svg"></div><figcaption>background<br>assets/svg/act_02_the_summons/page_01/background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_02_the_summons/page_01/middleGround.svg"></div><figcaption>middleGround<br>assets/svg/act_02_the_summons/page_01/middleGround.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_02_the_summons/page_01/foreground.svg"></div><figcaption>foreground<br>assets/svg/act_02_the_summons/page_01/foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Deborah sent for Barak and gave him God’s command: gather ten thousand and march to Mount Tabor. <small>(fade)</small></p><p>Reference: <a href="https://www.biblegateway.com/passage/?search=Judges%204%3A6%E2%80%937">Judges 4:6–7</a></p><p><strong>Read aloud:</strong> Local browser voice (if available) · 17 words · ~8s reading estimate at 130 wpm (not measured narration)</p><p><strong>Sound effects:</strong> </p><div><small>../shared/audio/transitions/bell_chime_02.webm</small><br><audio controls preload="none" src="../../shared/audio/transitions/bell_chime_02.webm"></audio><span class="chapter cue-duration" role="status"></span></div><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_summons_0&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_summons_0_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Deborah sent for Barak and gave him God’s command: gather ten thousand and march to Mount Tabor.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ],
+  &quot;readAloud&quot;: true,
+  &quot;cite&quot;: &quot;Judges 4:6–7&quot;,
+  &quot;audioSfx&quot;: &quot;../shared/audio/transitions/bell_chime_02.webm&quot;,
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_02_the_summons/page_01/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_02_the_summons/page_01/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_02_the_summons/page_01/foreground.svg&quot;
+  }
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Deborah:the_summons:the_summons_1" data-reused="false" data-motion="true" data-reference="true" data-audio="true"><header><h3>Page 2 · the_summons_1</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · SVG motion markup found · Atmospheric depth: hill · Cast: barak (adult), deborah (adult)</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_02_the_summons/page_02/background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_02_the_summons/page_02/middleGround.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_02_the_summons/page_02/foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_02_the_summons/page_02/background.svg"></div><figcaption>background<br>assets/svg/act_02_the_summons/page_02/background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_02_the_summons/page_02/middleGround.svg"></div><figcaption>middleGround<br>assets/svg/act_02_the_summons/page_02/middleGround.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_02_the_summons/page_02/foreground.svg"></div><figcaption>foreground<br>assets/svg/act_02_the_summons/page_02/foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">barak:</span> If you go with me, I will go; but if you do not go with me, I will not go. <small>(type)</small></p><p>Reference: <a href="https://www.biblegateway.com/passage/?search=Judges%204%3A8">Judges 4:8</a></p><p><strong>Read aloud:</strong> Local browser voice (if available) · 20 words · ~10s reading estimate at 130 wpm (not measured narration)</p><p><strong>Sound effects:</strong> </p><div><small>../shared/audio/david/sfx/camp_fire.mp3</small><br><audio controls preload="none" src="../../shared/audio/david/sfx/camp_fire.mp3"></audio><span class="chapter cue-duration" role="status"></span></div><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_summons_1&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_summons_1_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;If you go with me, I will go; but if you do not go with me, I will not go.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;type&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;barak&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ],
+  &quot;readAloud&quot;: true,
+  &quot;cite&quot;: &quot;Judges 4:8&quot;,
+  &quot;audioSfx&quot;: &quot;../shared/audio/david/sfx/camp_fire.mp3&quot;,
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_02_the_summons/page_02/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_02_the_summons/page_02/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_02_the_summons/page_02/foreground.svg&quot;
+  }
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Deborah:the_summons:the_summons_2" data-reused="false" data-motion="true" data-reference="true" data-audio="true"><header><h3>Page 3 · the_summons_2</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · SVG motion markup found · Atmospheric depth: hill · Cast: deborah (adult), barak (adult)</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_02_the_summons/page_03/background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_02_the_summons/page_03/middleGround.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_02_the_summons/page_03/foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_02_the_summons/page_03/background.svg"></div><figcaption>background<br>assets/svg/act_02_the_summons/page_03/background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_02_the_summons/page_03/middleGround.svg"></div><figcaption>middleGround<br>assets/svg/act_02_the_summons/page_03/middleGround.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_02_the_summons/page_03/foreground.svg"></div><figcaption>foreground<br>assets/svg/act_02_the_summons/page_03/foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">deborah:</span> Certainly I will go with you. <small>(type)</small></p><p>Reference: <a href="https://www.biblegateway.com/passage/?search=Judges%204%3A9">Judges 4:9</a></p><p><strong>Read aloud:</strong> Local browser voice (if available) · 6 words · ~3s reading estimate at 130 wpm (not measured narration)</p><p><strong>Sound effects:</strong> </p><div><small>../shared/audio/transitions/bell_chime_02.webm</small><br><audio controls preload="none" src="../../shared/audio/transitions/bell_chime_02.webm"></audio><span class="chapter cue-duration" role="status"></span></div><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_summons_2&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_summons_2_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Certainly I will go with you.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;type&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;deborah&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ],
+  &quot;readAloud&quot;: true,
+  &quot;cite&quot;: &quot;Judges 4:9&quot;,
+  &quot;audioSfx&quot;: &quot;../shared/audio/transitions/bell_chime_02.webm&quot;,
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_02_the_summons/page_03/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_02_the_summons/page_03/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_02_the_summons/page_03/foreground.svg&quot;
+  }
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Deborah:the_summons:the_summons_3" data-reused="false" data-motion="true" data-reference="true" data-audio="true"><header><h3>Page 4 · the_summons_3</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · SVG motion markup found · Atmospheric depth: dawn · Cast: barak (adult), deborah (adult), soldier (adult)</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_02_the_summons/page_04/background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_02_the_summons/page_04/middleGround.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_02_the_summons/page_04/foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_02_the_summons/page_04/background.svg"></div><figcaption>background<br>assets/svg/act_02_the_summons/page_04/background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_02_the_summons/page_04/middleGround.svg"></div><figcaption>middleGround<br>assets/svg/act_02_the_summons/page_04/middleGround.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_02_the_summons/page_04/foreground.svg"></div><figcaption>foreground<br>assets/svg/act_02_the_summons/page_04/foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Deborah rose to share the road, while making clear that the victory would not become Barak’s glory. <small>(fade)</small></p><p>Reference: <a href="https://www.biblegateway.com/passage/?search=Judges%204%3A6%E2%80%9310">Judges 4:6–10</a></p><p><strong>Read aloud:</strong> Local browser voice (if available) · 17 words · ~8s reading estimate at 130 wpm (not measured narration)</p><p><strong>Sound effects:</strong> </p><div><small>../shared/audio/david/sfx/shepherd_footsteps.mp3</small><br><audio controls preload="none" src="../../shared/audio/david/sfx/shepherd_footsteps.mp3"></audio><span class="chapter cue-duration" role="status"></span></div><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_summons_3&quot;,
+  &quot;cite&quot;: &quot;Judges 4:6–10&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_summons_3_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Deborah rose to share the road, while making clear that the victory would not become Barak’s glory.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ],
+  &quot;readAloud&quot;: true,
+  &quot;audioSfx&quot;: &quot;../shared/audio/david/sfx/shepherd_footsteps.mp3&quot;,
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_02_the_summons/page_04/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_02_the_summons/page_04/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_02_the_summons/page_04/foreground.svg&quot;
+  }
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><h2 id="ch3">3. Ch.3 · Gather at Tabor</h2><p class="chapter">Chapter game: Rally tribes without alerting Sisera. · See runtime mapping below. Runtime: <strong>Existing native game export</strong>. Historical export audit: <strong>live-copy</strong> <a href="../../__games/games/Deborah/chapter-03.html">Open game export</a>.</p><details><summary>Chapter extras / game plan</summary><pre>{
+  &quot;chapter&quot;: {
+    &quot;number&quot;: 3,
+    &quot;title&quot;: &quot;Gather at Tabor&quot;,
+    &quot;game&quot;: &quot;Rally tribes without alerting Sisera.&quot;,
+    &quot;engine&quot;: &quot;watch-and-move&quot;
+  },
+  &quot;planned&quot;: {
+    &quot;chapter&quot;: 3,
+    &quot;id&quot;: &quot;gather_at_tabor&quot;,
+    &quot;chapterTitle&quot;: &quot;Gather at Tabor&quot;,
+    &quot;storyAction&quot;: &quot;Rally tribes without alerting Sisera.&quot;,
+    &quot;mechanic&quot;: &quot;faith-crafting&quot;,
+    &quot;title&quot;: &quot;Deborah: Built by Faith&quot;,
+    &quot;rules&quot;: &quot;Gather materials → select recipe ingredients → combine → use the finished objects in the story scene.&quot;,
+    &quot;source&quot;: &quot;local-crafting-examples&quot;,
+    &quot;status&quot;: &quot;planned&quot;,
+    &quot;success&quot;: &quot;Show Well done! and Chapter complete! with comic SFX; show “You can continue the story.” then Continue →.&quot;,
+    &quot;skip&quot;: &quot;Skip → continues the adventure without recording a game win.&quot;
+  },
+  &quot;exported&quot;: {
+    &quot;chapter&quot;: 3,
+    &quot;id&quot;: &quot;gather_at_tabor&quot;,
+    &quot;title&quot;: &quot;Ch.3 · Gather at Tabor&quot;,
+    &quot;status&quot;: &quot;live-copy&quot;,
+    &quot;kind&quot;: &quot;deborah&quot;,
+    &quot;source&quot;: &quot;Deborah/data/act3_gather_at_tabor.json&quot;,
+    &quot;file&quot;: &quot;chapter-03.html&quot;,
+    &quot;line&quot;: null
+  },
+  &quot;act&quot;: {
+    &quot;id&quot;: &quot;gather_at_tabor&quot;,
+    &quot;name&quot;: &quot;Ch.3 · Gather at Tabor&quot;,
+    &quot;file&quot;: &quot;act3_gather_at_tabor.json&quot;,
+    &quot;assetFolder&quot;: &quot;act_03_gather_at_tabor&quot;,
+    &quot;assetStem&quot;: &quot;deborah_act3&quot;,
+    &quot;sceneLayers&quot;: {
+      &quot;a_establish&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_03_gather_at_tabor/a_establish/deborah_act3_a_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_03_gather_at_tabor/a_establish/deborah_act3_a_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_03_gather_at_tabor/a_establish/deborah_act3_a_foreground.svg&quot;
+      },
+      &quot;b_core_action&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_03_gather_at_tabor/b_core_action/deborah_act3_b_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_03_gather_at_tabor/b_core_action/deborah_act3_b_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_03_gather_at_tabor/b_core_action/deborah_act3_b_foreground.svg&quot;
+      },
+      &quot;c_resolve&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_03_gather_at_tabor/c_resolve/deborah_act3_c_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_03_gather_at_tabor/c_resolve/deborah_act3_c_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_03_gather_at_tabor/c_resolve/deborah_act3_c_foreground.svg&quot;
+      }
+    },
+    &quot;materials&quot;: [
+      &quot;assets/materials/wood_oak-planks3.svg&quot;
+    ],
+    &quot;particle&quot;: &quot;dusk&quot;,
+    &quot;bg&quot;: &quot;radial-gradient(circle at 50% 22%, #9b815d, #344632 72%)&quot;,
+    &quot;game&quot;: &quot;sequence&quot;,
+    &quot;gameTitle&quot;: &quot;Gather at Tabor&quot;,
+    &quot;gameInstructions&quot;: &quot;Listen for the signal, gather the tribes, then move to the mountain.&quot;,
+    &quot;gameSteps&quot;: [
+      [
+        &quot;observe&quot;,
+        &quot;1 · Watch Sisera’s scouts&quot;
+      ],
+      [
+        &quot;gather&quot;,
+        &quot;2 · Rally the tribes&quot;
+      ],
+      [
+        &quot;move&quot;,
+        &quot;3 · Move toward Tabor&quot;
+      ]
+    ],
+    &quot;gameSuccess&quot;: &quot;The tribes gather and reach Tabor without giving away the moment.&quot;,
+    &quot;artFolder&quot;: &quot;assets/svg/act_03_gather_at_tabor&quot;
+  }
+}</pre></details><article data-review="Deborah:gather_at_tabor:gather_at_tabor_0" data-reused="false" data-motion="true" data-reference="true" data-audio="true"><header><h3>Page 1 · gather_at_tabor_0</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · SVG motion markup found · Atmospheric depth: mountain · Cast: barak (adult), soldier (adult)</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_03_gather_at_tabor/page_01/background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_03_gather_at_tabor/page_01/middleGround.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_03_gather_at_tabor/page_01/foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_03_gather_at_tabor/page_01/background.svg"></div><figcaption>background<br>assets/svg/act_03_gather_at_tabor/page_01/background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_03_gather_at_tabor/page_01/middleGround.svg"></div><figcaption>middleGround<br>assets/svg/act_03_gather_at_tabor/page_01/middleGround.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_03_gather_at_tabor/page_01/foreground.svg"></div><figcaption>foreground<br>assets/svg/act_03_gather_at_tabor/page_01/foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Barak called Zebulun and Naphtali, and the people began climbing toward Mount Tabor. <small>(fade)</small></p><p>Reference: <a href="https://www.biblegateway.com/passage/?search=Judges%204%3A10">Judges 4:10</a></p><p><strong>Read aloud:</strong> Local browser voice (if available) · 13 words · ~6s reading estimate at 130 wpm (not measured narration)</p><p><strong>Sound effects:</strong> </p><div><small>../shared/audio/david/sfx/shepherd_footsteps.mp3</small><br><audio controls preload="none" src="../../shared/audio/david/sfx/shepherd_footsteps.mp3"></audio><span class="chapter cue-duration" role="status"></span></div><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;gather_at_tabor_0&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;gather_at_tabor_0_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Barak called Zebulun and Naphtali, and the people began climbing toward Mount Tabor.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ],
+  &quot;readAloud&quot;: true,
+  &quot;cite&quot;: &quot;Judges 4:10&quot;,
+  &quot;audioSfx&quot;: &quot;../shared/audio/david/sfx/shepherd_footsteps.mp3&quot;,
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_03_gather_at_tabor/page_01/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_03_gather_at_tabor/page_01/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_03_gather_at_tabor/page_01/foreground.svg&quot;
+  }
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Deborah:gather_at_tabor:gather_at_tabor_1" data-reused="false" data-motion="true" data-reference="true" data-audio="true"><header><h3>Page 2 · gather_at_tabor_1</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · SVG motion markup found · Atmospheric depth: mountain · Cast: barak (adult), deborah (adult), soldier (adult)</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_03_gather_at_tabor/page_02/background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_03_gather_at_tabor/page_02/middleGround.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_03_gather_at_tabor/page_02/foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_03_gather_at_tabor/page_02/background.svg"></div><figcaption>background<br>assets/svg/act_03_gather_at_tabor/page_02/background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_03_gather_at_tabor/page_02/middleGround.svg"></div><figcaption>middleGround<br>assets/svg/act_03_gather_at_tabor/page_02/middleGround.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_03_gather_at_tabor/page_02/foreground.svg"></div><figcaption>foreground<br>assets/svg/act_03_gather_at_tabor/page_02/foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Barak gathered the tribes of Zebulun and Naphtali at Kedesh. <small>(type)</small></p><p>Reference: <a href="https://www.biblegateway.com/passage/?search=Judges%204%3A10">Judges 4:10</a></p><p><strong>Read aloud:</strong> Local browser voice (if available) · 10 words · ~5s reading estimate at 130 wpm (not measured narration)</p><p><strong>Sound effects:</strong> </p><div><small>../shared/audio/david/sfx/camp_fire.mp3</small><br><audio controls preload="none" src="../../shared/audio/david/sfx/camp_fire.mp3"></audio><span class="chapter cue-duration" role="status"></span></div><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;gather_at_tabor_1&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;gather_at_tabor_1_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Barak gathered the tribes of Zebulun and Naphtali at Kedesh.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;type&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ],
+  &quot;readAloud&quot;: true,
+  &quot;cite&quot;: &quot;Judges 4:10&quot;,
+  &quot;audioSfx&quot;: &quot;../shared/audio/david/sfx/camp_fire.mp3&quot;,
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_03_gather_at_tabor/page_02/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_03_gather_at_tabor/page_02/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_03_gather_at_tabor/page_02/foreground.svg&quot;
+  }
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Deborah:gather_at_tabor:gather_at_tabor_2" data-reused="false" data-motion="true" data-reference="true" data-audio="true"><header><h3>Page 3 · gather_at_tabor_2</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · SVG motion markup found · Atmospheric depth: mountain · Cast: soldier (adult), deborah (adult)</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_03_gather_at_tabor/page_03/background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_03_gather_at_tabor/page_03/middleGround.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_03_gather_at_tabor/page_03/foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_03_gather_at_tabor/page_03/background.svg"></div><figcaption>background<br>assets/svg/act_03_gather_at_tabor/page_03/background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_03_gather_at_tabor/page_03/middleGround.svg"></div><figcaption>middleGround<br>assets/svg/act_03_gather_at_tabor/page_03/middleGround.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_03_gather_at_tabor/page_03/foreground.svg"></div><figcaption>foreground<br>assets/svg/act_03_gather_at_tabor/page_03/foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Ten thousand men went with Barak, and Deborah went with him. <small>(fade)</small></p><p>Reference: <a href="https://www.biblegateway.com/passage/?search=Judges%204%3A10">Judges 4:10</a></p><p><strong>Read aloud:</strong> Local browser voice (if available) · 11 words · ~6s reading estimate at 130 wpm (not measured narration)</p><p><strong>Sound effects:</strong> </p><div><small>../shared/audio/daniel/sfx/babylon_crowd.mp3</small><br><audio controls preload="none" src="../../shared/audio/daniel/sfx/babylon_crowd.mp3"></audio><span class="chapter cue-duration" role="status"></span></div><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;gather_at_tabor_2&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;gather_at_tabor_2_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Ten thousand men went with Barak, and Deborah went with him.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ],
+  &quot;readAloud&quot;: true,
+  &quot;cite&quot;: &quot;Judges 4:10&quot;,
+  &quot;audioSfx&quot;: &quot;../shared/audio/daniel/sfx/babylon_crowd.mp3&quot;,
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_03_gather_at_tabor/page_03/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_03_gather_at_tabor/page_03/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_03_gather_at_tabor/page_03/foreground.svg&quot;
+  }
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Deborah:gather_at_tabor:gather_at_tabor_3" data-reused="false" data-motion="true" data-reference="true" data-audio="true"><header><h3>Page 4 · gather_at_tabor_3</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · SVG motion markup found · Atmospheric depth: mountain · Cast: deborah (adult), barak (adult), soldier (adult)</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_03_gather_at_tabor/page_04/background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_03_gather_at_tabor/page_04/middleGround.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_03_gather_at_tabor/page_04/foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_03_gather_at_tabor/page_04/background.svg"></div><figcaption>background<br>assets/svg/act_03_gather_at_tabor/page_04/background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_03_gather_at_tabor/page_04/middleGround.svg"></div><figcaption>middleGround<br>assets/svg/act_03_gather_at_tabor/page_04/middleGround.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_03_gather_at_tabor/page_04/foreground.svg"></div><figcaption>foreground<br>assets/svg/act_03_gather_at_tabor/page_04/foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Ten thousand men went up under his command, and Deborah also went up with him. <small>(fade)</small></p><p>Reference: <a href="https://www.biblegateway.com/passage/?search=Judges%204%3A10%3B%205%3A15%E2%80%9318">Judges 4:10; 5:15–18</a></p><p><strong>Read aloud:</strong> Local browser voice (if available) · 15 words · ~7s reading estimate at 130 wpm (not measured narration)</p><p><strong>Sound effects:</strong> </p><div><small>../shared/audio/david/sfx/shepherd_footsteps.mp3</small><br><audio controls preload="none" src="../../shared/audio/david/sfx/shepherd_footsteps.mp3"></audio><span class="chapter cue-duration" role="status"></span></div><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;gather_at_tabor_3&quot;,
+  &quot;cite&quot;: &quot;Judges 4:10; 5:15–18&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;gather_at_tabor_3_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Ten thousand men went up under his command, and Deborah also went up with him.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ],
+  &quot;readAloud&quot;: true,
+  &quot;audioSfx&quot;: &quot;../shared/audio/david/sfx/shepherd_footsteps.mp3&quot;,
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_03_gather_at_tabor/page_04/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_03_gather_at_tabor/page_04/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_03_gather_at_tabor/page_04/foreground.svg&quot;
+  }
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><h2 id="ch4">4. Ch.4 · The Storm</h2><p class="chapter">Chapter game: Use the flooded ground to break the chariot advantage. · See runtime mapping below. Runtime: <strong>Existing native game export</strong>. Historical export audit: <strong>live-copy</strong> <a href="../../__games/games/Deborah/chapter-04.html">Open game export</a>.</p><details><summary>Chapter extras / game plan</summary><pre>{
+  &quot;chapter&quot;: {
+    &quot;number&quot;: 4,
+    &quot;title&quot;: &quot;The Storm&quot;,
+    &quot;game&quot;: &quot;Use the flooded ground to break the chariot advantage.&quot;,
+    &quot;engine&quot;: &quot;tap-sequence&quot;
+  },
+  &quot;planned&quot;: {
+    &quot;chapter&quot;: 4,
+    &quot;id&quot;: &quot;the_storm&quot;,
+    &quot;chapterTitle&quot;: &quot;The Storm&quot;,
+    &quot;storyAction&quot;: &quot;Use the flooded ground to break the chariot advantage.&quot;,
+    &quot;mechanic&quot;: &quot;route&quot;,
+    &quot;title&quot;: &quot;The Storm — Tilting Maze adaptation&quot;,
+    &quot;rules&quot;: &quot;Choose adjacent route cells to guide a marker to the goal; use taps instead of device tilt.&quot;,
+    &quot;source&quot;: &quot;https://github.com/he-is-talha/html-css-javascript-games/tree/main/21-Tilting-Maze-Game&quot;,
+    &quot;status&quot;: &quot;planned&quot;,
+    &quot;success&quot;: &quot;Show Well done! and Chapter complete! with comic SFX; show “You can continue the story.” then Continue →.&quot;,
+    &quot;skip&quot;: &quot;Skip → continues the adventure without recording a game win.&quot;
+  },
+  &quot;exported&quot;: {
+    &quot;chapter&quot;: 4,
+    &quot;id&quot;: &quot;the_storm&quot;,
+    &quot;title&quot;: &quot;Ch.4 · The Storm&quot;,
+    &quot;status&quot;: &quot;live-copy&quot;,
+    &quot;kind&quot;: &quot;deborah&quot;,
+    &quot;source&quot;: &quot;Deborah/data/act4_the_storm.json&quot;,
+    &quot;file&quot;: &quot;chapter-04.html&quot;,
+    &quot;line&quot;: null
+  },
+  &quot;act&quot;: {
+    &quot;id&quot;: &quot;the_storm&quot;,
+    &quot;name&quot;: &quot;Ch.4 · The Storm&quot;,
+    &quot;file&quot;: &quot;act4_the_storm.json&quot;,
+    &quot;assetFolder&quot;: &quot;act_04_the_storm&quot;,
+    &quot;assetStem&quot;: &quot;deborah_act4&quot;,
+    &quot;sceneLayers&quot;: {
+      &quot;a_establish&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_04_the_storm/a_establish/deborah_act4_a_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_04_the_storm/a_establish/deborah_act4_a_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_04_the_storm/a_establish/deborah_act4_a_foreground.svg&quot;
+      },
+      &quot;b_core_action&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_04_the_storm/b_core_action/deborah_act4_b_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_04_the_storm/b_core_action/deborah_act4_b_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_04_the_storm/b_core_action/deborah_act4_b_foreground.svg&quot;
+      },
+      &quot;c_resolve&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_04_the_storm/c_resolve/deborah_act4_c_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_04_the_storm/c_resolve/deborah_act4_c_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_04_the_storm/c_resolve/deborah_act4_c_foreground.svg&quot;
+      }
+    },
+    &quot;materials&quot;: [
+      &quot;assets/materials/wall_brick-herringbone.svg&quot;,
+      &quot;assets/materials/stone-flagstone.svg&quot;,
+      &quot;assets/materials/water_fast-churn.svg&quot;
+    ],
+    &quot;particle&quot;: &quot;storm&quot;,
+    &quot;bg&quot;: &quot;radial-gradient(circle at 50% 25%, #4a5568, #1a202c 70%)&quot;,
+    &quot;game&quot;: &quot;river&quot;,
+    &quot;gameTitle&quot;: &quot;Turn the tide&quot;,
+    &quot;gameInstructions&quot;: &quot;Use the flooded ground to stop every iron chariot.&quot;,
+    &quot;gameSuccess&quot;: &quot;The chariots are caught in the flooded ground—the advantage is broken.&quot;,
+    &quot;artFolder&quot;: &quot;assets/svg/act_04_the_storm&quot;
+  }
+}</pre></details><article data-review="Deborah:the_storm:the_storm_0" data-reused="false" data-motion="true" data-reference="true" data-audio="true"><header><h3>Page 1 · the_storm_0</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · SVG motion markup found · Atmospheric depth: river · Cast: sisera (adult), soldier (adult)</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_04_the_storm/page_01/background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_04_the_storm/page_01/middleGround.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_04_the_storm/page_01/foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_04_the_storm/page_01/background.svg"></div><figcaption>background<br>assets/svg/act_04_the_storm/page_01/background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_04_the_storm/page_01/middleGround.svg"></div><figcaption>middleGround<br>assets/svg/act_04_the_storm/page_01/middleGround.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_04_the_storm/page_01/foreground.svg"></div><figcaption>foreground<br>assets/svg/act_04_the_storm/page_01/foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Sisera brought nine hundred iron chariots to the Kishon River. <small>(fade)</small></p><p>Reference: <a href="https://www.biblegateway.com/passage/?search=Judges%204%3A13">Judges 4:13</a></p><p><strong>Read aloud:</strong> Local browser voice (if available) · 10 words · ~5s reading estimate at 130 wpm (not measured narration)</p><p><strong>Sound effects:</strong> </p><div><small>../shared/audio/jonah/sfx/storm_wind.mp3</small><br><audio controls preload="none" src="../../shared/audio/jonah/sfx/storm_wind.mp3"></audio><span class="chapter cue-duration" role="status"></span></div><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_storm_0&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_storm_0_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Sisera brought nine hundred iron chariots to the Kishon River.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ],
+  &quot;readAloud&quot;: true,
+  &quot;cite&quot;: &quot;Judges 4:13&quot;,
+  &quot;audioSfx&quot;: &quot;../shared/audio/jonah/sfx/storm_wind.mp3&quot;,
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_04_the_storm/page_01/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_04_the_storm/page_01/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_04_the_storm/page_01/foreground.svg&quot;
+  }
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Deborah:the_storm:the_storm_1" data-reused="false" data-motion="true" data-reference="true" data-audio="true"><header><h3>Page 2 · the_storm_1</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · SVG motion markup found · Atmospheric depth: mountain · Cast: deborah (adult), barak (adult)</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_04_the_storm/page_02/background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_04_the_storm/page_02/middleGround.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_04_the_storm/page_02/foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_04_the_storm/page_02/background.svg"></div><figcaption>background<br>assets/svg/act_04_the_storm/page_02/background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_04_the_storm/page_02/middleGround.svg"></div><figcaption>middleGround<br>assets/svg/act_04_the_storm/page_02/middleGround.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_04_the_storm/page_02/foreground.svg"></div><figcaption>foreground<br>assets/svg/act_04_the_storm/page_02/foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">deborah:</span> Go! This is the day the Lord has given Sisera into your hands. <small>(type)</small></p><p>Reference: <a href="https://www.biblegateway.com/passage/?search=Judges%204%3A14">Judges 4:14</a></p><p><strong>Read aloud:</strong> Local browser voice (if available) · 13 words · ~6s reading estimate at 130 wpm (not measured narration)</p><p><strong>Sound effects:</strong> </p><div><small>../shared/audio/transitions/bell_chime_02.webm</small><br><audio controls preload="none" src="../../shared/audio/transitions/bell_chime_02.webm"></audio><span class="chapter cue-duration" role="status"></span></div><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_storm_1&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_storm_1_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Go! This is the day the Lord has given Sisera into your hands.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;type&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;deborah&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ],
+  &quot;readAloud&quot;: true,
+  &quot;cite&quot;: &quot;Judges 4:14&quot;,
+  &quot;audioSfx&quot;: &quot;../shared/audio/transitions/bell_chime_02.webm&quot;,
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_04_the_storm/page_02/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_04_the_storm/page_02/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_04_the_storm/page_02/foreground.svg&quot;
+  }
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Deborah:the_storm:the_storm_2" data-reused="false" data-motion="true" data-reference="true" data-audio="true"><header><h3>Page 3 · the_storm_2</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · SVG motion markup found · Atmospheric depth: storm · Cast: barak (adult)</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_04_the_storm/page_03/background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_04_the_storm/page_03/middleGround.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_04_the_storm/page_03/foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_04_the_storm/page_03/background.svg"></div><figcaption>background<br>assets/svg/act_04_the_storm/page_03/background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_04_the_storm/page_03/middleGround.svg"></div><figcaption>middleGround<br>assets/svg/act_04_the_storm/page_03/middleGround.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_04_the_storm/page_03/foreground.svg"></div><figcaption>foreground<br>assets/svg/act_04_the_storm/page_03/foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Barak came down from Mount Tabor. The Lord threw Sisera’s army into confusion. Deborah’s song later described the river sweeping the enemy away. <small>(fade)</small></p><p>Reference: <a href="https://www.biblegateway.com/passage/?search=Judges%204%3A15%E2%80%9316%3B%205%3A20%E2%80%9321">Judges 4:15–16; 5:20–21</a></p><p><strong>Read aloud:</strong> Local browser voice (if available) · 23 words · ~11s reading estimate at 130 wpm (not measured narration)</p><p><strong>Sound effects:</strong> </p><div><small>../shared/audio/elijah/sfx/rain_thunder.mp3</small><br><audio controls preload="none" src="../../shared/audio/elijah/sfx/rain_thunder.mp3"></audio><span class="chapter cue-duration" role="status"></span></div><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_storm_2&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_storm_2_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Barak came down from Mount Tabor. The Lord threw Sisera’s army into confusion. Deborah’s song later described the river sweeping the enemy away.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ],
+  &quot;readAloud&quot;: true,
+  &quot;cite&quot;: &quot;Judges 4:15–16; 5:20–21&quot;,
+  &quot;audioSfx&quot;: &quot;../shared/audio/elijah/sfx/rain_thunder.mp3&quot;,
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_04_the_storm/page_03/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_04_the_storm/page_03/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_04_the_storm/page_03/foreground.svg&quot;
+  }
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Deborah:the_storm:the_storm_3" data-reused="false" data-motion="true" data-reference="true" data-audio="true"><header><h3>Page 4 · the_storm_3</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · SVG motion markup found · Atmospheric depth: storm</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_04_the_storm/page_04/background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_04_the_storm/page_04/middleGround.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_04_the_storm/page_04/foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_04_the_storm/page_04/background.svg"></div><figcaption>background<br>assets/svg/act_04_the_storm/page_04/background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_04_the_storm/page_04/middleGround.svg"></div><figcaption>middleGround<br>assets/svg/act_04_the_storm/page_04/middleGround.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_04_the_storm/page_04/foreground.svg"></div><figcaption>foreground<br>assets/svg/act_04_the_storm/page_04/foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> The river Kishon swept them away—the age-old river, the river Kishon. <small>(fade)</small></p><p>Reference: <a href="https://www.biblegateway.com/passage/?search=Judges%204%3A12%E2%80%9316%3B%205%3A20%E2%80%9321">Judges 4:12–16; 5:20–21</a></p><p><strong>Read aloud:</strong> Local browser voice (if available) · 11 words · ~6s reading estimate at 130 wpm (not measured narration)</p><p><strong>Sound effects:</strong> </p><div><small>../shared/audio/elijah/sfx/rain_thunder.mp3</small><br><audio controls preload="none" src="../../shared/audio/elijah/sfx/rain_thunder.mp3"></audio><span class="chapter cue-duration" role="status"></span></div><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_storm_3&quot;,
+  &quot;cite&quot;: &quot;Judges 4:12–16; 5:20–21&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_storm_3_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The river Kishon swept them away—the age-old river, the river Kishon.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ],
+  &quot;readAloud&quot;: true,
+  &quot;audioSfx&quot;: &quot;../shared/audio/elijah/sfx/rain_thunder.mp3&quot;,
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_04_the_storm/page_04/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_04_the_storm/page_04/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_04_the_storm/page_04/foreground.svg&quot;
+  }
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><h2 id="ch5">5. Ch.5 · Sisera Flees</h2><p class="chapter">Chapter game: Track the fleeing commander to Jael’s tent. · See runtime mapping below. Runtime: <strong>Existing native game export</strong>. Historical export audit: <strong>live-copy</strong> <a href="../../__games/games/Deborah/chapter-05.html">Open game export</a>.</p><details><summary>Chapter extras / game plan</summary><pre>{
+  &quot;chapter&quot;: {
+    &quot;number&quot;: 5,
+    &quot;title&quot;: &quot;Sisera Flees&quot;,
+    &quot;game&quot;: &quot;Track the fleeing commander to Jael’s tent.&quot;,
+    &quot;engine&quot;: &quot;find-path&quot;
+  },
+  &quot;planned&quot;: {
+    &quot;chapter&quot;: 5,
+    &quot;id&quot;: &quot;sisera_flees&quot;,
+    &quot;chapterTitle&quot;: &quot;Sisera Flees&quot;,
+    &quot;storyAction&quot;: &quot;Track the fleeing commander to Jael’s tent.&quot;,
+    &quot;mechanic&quot;: &quot;stack&quot;,
+    &quot;title&quot;: &quot;Sisera Flees — Tower Blocks adaptation&quot;,
+    &quot;rules&quot;: &quot;Place a moving building piece over a marked foundation; use a wide timing window.&quot;,
+    &quot;source&quot;: &quot;https://github.com/he-is-talha/html-css-javascript-games/tree/main/13-Tower-Blocks&quot;,
+    &quot;status&quot;: &quot;planned&quot;,
+    &quot;success&quot;: &quot;Show Well done! and Chapter complete! with comic SFX; show “You can continue the story.” then Continue →.&quot;,
+    &quot;skip&quot;: &quot;Skip → continues the adventure without recording a game win.&quot;
+  },
+  &quot;exported&quot;: {
+    &quot;chapter&quot;: 5,
+    &quot;id&quot;: &quot;sisera_flees&quot;,
+    &quot;title&quot;: &quot;Ch.5 · Sisera Flees&quot;,
+    &quot;status&quot;: &quot;live-copy&quot;,
+    &quot;kind&quot;: &quot;deborah&quot;,
+    &quot;source&quot;: &quot;Deborah/data/act5_sisera_flees.json&quot;,
+    &quot;file&quot;: &quot;chapter-05.html&quot;,
+    &quot;line&quot;: null
+  },
+  &quot;act&quot;: {
+    &quot;id&quot;: &quot;sisera_flees&quot;,
+    &quot;name&quot;: &quot;Ch.5 · Sisera Flees&quot;,
+    &quot;file&quot;: &quot;act5_sisera_flees.json&quot;,
+    &quot;assetFolder&quot;: &quot;act_05_sisera_flees&quot;,
+    &quot;assetStem&quot;: &quot;deborah_act5&quot;,
+    &quot;sceneLayers&quot;: {
+      &quot;a_establish&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_05_sisera_flees/a_establish/deborah_act5_a_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_05_sisera_flees/a_establish/deborah_act5_a_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_05_sisera_flees/a_establish/deborah_act5_a_foreground.svg&quot;
+      },
+      &quot;b_core_action&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_05_sisera_flees/b_core_action/deborah_act5_b_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_05_sisera_flees/b_core_action/deborah_act5_b_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_05_sisera_flees/b_core_action/deborah_act5_b_foreground.svg&quot;
+      },
+      &quot;c_resolve&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_05_sisera_flees/c_resolve/deborah_act5_c_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_05_sisera_flees/c_resolve/deborah_act5_c_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_05_sisera_flees/c_resolve/deborah_act5_c_foreground.svg&quot;
+      }
+    },
+    &quot;materials&quot;: [
+      &quot;assets/materials/fabric_weave-basket.svg&quot;,
+      &quot;assets/materials/wood_oak-planks3.svg&quot;,
+      &quot;assets/materials/grass-tufts.svg&quot;,
+      &quot;assets/materials/water_fast-churn.svg&quot;
+    ],
+    &quot;particle&quot;: &quot;dusk&quot;,
+    &quot;bg&quot;: &quot;radial-gradient(circle at 48% 24%, #a58d65, #40382f 72%)&quot;,
+    &quot;game&quot;: &quot;sequence&quot;,
+    &quot;gameTitle&quot;: &quot;Follow the trail&quot;,
+    &quot;gameInstructions&quot;: &quot;Track the route in order: riverbank, open ground, then Jael’s tent.&quot;,
+    &quot;gameSteps&quot;: [
+      [
+        &quot;river&quot;,
+        &quot;1 · Check the riverbank&quot;
+      ],
+      [
+        &quot;trail&quot;,
+        &quot;2 · Follow the footprints&quot;
+      ],
+      [
+        &quot;tent&quot;,
+        &quot;3 · Reach Jael’s tent&quot;
+      ]
+    ],
+    &quot;gameSuccess&quot;: &quot;The trail leads from the abandoned chariot to Jael’s tent.&quot;,
+    &quot;artFolder&quot;: &quot;assets/svg/act_05_sisera_flees&quot;
+  }
+}</pre></details><article data-review="Deborah:sisera_flees:sisera_flees_0" data-reused="false" data-motion="true" data-reference="true" data-audio="true"><header><h3>Page 1 · sisera_flees_0</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · SVG motion markup found · Atmospheric depth: river · Cast: sisera (adult)</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_05_sisera_flees/page_01/background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_05_sisera_flees/page_01/middleGround.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_05_sisera_flees/page_01/foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_05_sisera_flees/page_01/background.svg"></div><figcaption>background<br>assets/svg/act_05_sisera_flees/page_01/background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_05_sisera_flees/page_01/middleGround.svg"></div><figcaption>middleGround<br>assets/svg/act_05_sisera_flees/page_01/middleGround.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_05_sisera_flees/page_01/foreground.svg"></div><figcaption>foreground<br>assets/svg/act_05_sisera_flees/page_01/foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Sisera left his chariot and fled on foot while Barak pursued the scattered army. <small>(fade)</small></p><p>Reference: <a href="https://www.biblegateway.com/passage/?search=Judges%204%3A17">Judges 4:17</a></p><p><strong>Read aloud:</strong> Local browser voice (if available) · 14 words · ~7s reading estimate at 130 wpm (not measured narration)</p><p><strong>Sound effects:</strong> </p><div><small>../shared/audio/david/sfx/shepherd_footsteps.mp3</small><br><audio controls preload="none" src="../../shared/audio/david/sfx/shepherd_footsteps.mp3"></audio><span class="chapter cue-duration" role="status"></span></div><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;sisera_flees_0&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;sisera_flees_0_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Sisera left his chariot and fled on foot while Barak pursued the scattered army.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ],
+  &quot;readAloud&quot;: true,
+  &quot;cite&quot;: &quot;Judges 4:17&quot;,
+  &quot;audioSfx&quot;: &quot;../shared/audio/david/sfx/shepherd_footsteps.mp3&quot;,
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_05_sisera_flees/page_01/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_05_sisera_flees/page_01/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_05_sisera_flees/page_01/foreground.svg&quot;
+  }
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Deborah:sisera_flees:sisera_flees_1" data-reused="false" data-motion="true" data-reference="true" data-audio="true"><header><h3>Page 2 · sisera_flees_1</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · SVG motion markup found · Atmospheric depth: dry · Cast: sisera (adult)</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_05_sisera_flees/page_02/background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_05_sisera_flees/page_02/middleGround.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_05_sisera_flees/page_02/foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_05_sisera_flees/page_02/background.svg"></div><figcaption>background<br>assets/svg/act_05_sisera_flees/page_02/background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_05_sisera_flees/page_02/middleGround.svg"></div><figcaption>middleGround<br>assets/svg/act_05_sisera_flees/page_02/middleGround.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_05_sisera_flees/page_02/foreground.svg"></div><figcaption>foreground<br>assets/svg/act_05_sisera_flees/page_02/foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">israelite_scout:</span> Footprints leave the riverbank and cross the open ground toward the tents of Heber. <small>(type)</small></p><p>Reference: <a href="https://www.biblegateway.com/passage/?search=Judges%204%3A17">Judges 4:17</a></p><p><strong>Read aloud:</strong> Local browser voice (if available) · 14 words · ~7s reading estimate at 130 wpm (not measured narration)</p><p><strong>Sound effects:</strong> </p><div><small>../shared/audio/david/sfx/shepherd_footsteps.mp3</small><br><audio controls preload="none" src="../../shared/audio/david/sfx/shepherd_footsteps.mp3"></audio><span class="chapter cue-duration" role="status"></span></div><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;sisera_flees_1&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;sisera_flees_1_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Footprints leave the riverbank and cross the open ground toward the tents of Heber.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;type&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;israelite_scout&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ],
+  &quot;readAloud&quot;: true,
+  &quot;cite&quot;: &quot;Judges 4:17&quot;,
+  &quot;audioSfx&quot;: &quot;../shared/audio/david/sfx/shepherd_footsteps.mp3&quot;,
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_05_sisera_flees/page_02/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_05_sisera_flees/page_02/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_05_sisera_flees/page_02/foreground.svg&quot;
+  }
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Deborah:sisera_flees:sisera_flees_2" data-reused="false" data-motion="true" data-reference="true" data-audio="true"><header><h3>Page 3 · sisera_flees_2</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · SVG motion markup found · Atmospheric depth: tent · Cast: sisera (adult), jael (adult)</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_05_sisera_flees/page_03/background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_05_sisera_flees/page_03/middleGround.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_05_sisera_flees/page_03/foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_05_sisera_flees/page_03/background.svg"></div><figcaption>background<br>assets/svg/act_05_sisera_flees/page_03/background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_05_sisera_flees/page_03/middleGround.svg"></div><figcaption>middleGround<br>assets/svg/act_05_sisera_flees/page_03/middleGround.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_05_sisera_flees/page_03/foreground.svg"></div><figcaption>foreground<br>assets/svg/act_05_sisera_flees/page_03/foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> He came to the tent of Jael, believing there was peace between her household and King Jabin. <small>(fade)</small></p><p>Reference: <a href="https://www.biblegateway.com/passage/?search=Judges%204%3A17">Judges 4:17</a></p><p><strong>Read aloud:</strong> Local browser voice (if available) · 17 words · ~8s reading estimate at 130 wpm (not measured narration)</p><p><strong>Sound effects:</strong> </p><div><small>../shared/audio/david/sfx/camp_fire.mp3</small><br><audio controls preload="none" src="../../shared/audio/david/sfx/camp_fire.mp3"></audio><span class="chapter cue-duration" role="status"></span></div><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;sisera_flees_2&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;sisera_flees_2_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;He came to the tent of Jael, believing there was peace between her household and King Jabin.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ],
+  &quot;readAloud&quot;: true,
+  &quot;cite&quot;: &quot;Judges 4:17&quot;,
+  &quot;audioSfx&quot;: &quot;../shared/audio/david/sfx/camp_fire.mp3&quot;,
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_05_sisera_flees/page_03/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_05_sisera_flees/page_03/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_05_sisera_flees/page_03/foreground.svg&quot;
+  }
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Deborah:sisera_flees:sisera_flees_3" data-reused="false" data-motion="true" data-reference="true" data-audio="true"><header><h3>Page 4 · sisera_flees_3</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · SVG motion markup found · Atmospheric depth: tent · Cast: jael (adult), sisera (adult)</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_05_sisera_flees/page_04/background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_05_sisera_flees/page_04/middleGround.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_05_sisera_flees/page_04/foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_05_sisera_flees/page_04/background.svg"></div><figcaption>background<br>assets/svg/act_05_sisera_flees/page_04/background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_05_sisera_flees/page_04/middleGround.svg"></div><figcaption>middleGround<br>assets/svg/act_05_sisera_flees/page_04/middleGround.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_05_sisera_flees/page_04/foreground.svg"></div><figcaption>foreground<br>assets/svg/act_05_sisera_flees/page_04/foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">jael:</span> Come, my lord, come right in. Do not be afraid. <small>(type)</small></p><p>Reference: <a href="https://www.biblegateway.com/passage/?search=Judges%204%3A17%E2%80%9318">Judges 4:17–18</a></p><p><strong>Read aloud:</strong> Local browser voice (if available) · 10 words · ~5s reading estimate at 130 wpm (not measured narration)</p><p><strong>Sound effects:</strong> </p><div><small>../shared/audio/david/sfx/camp_fire.mp3</small><br><audio controls preload="none" src="../../shared/audio/david/sfx/camp_fire.mp3"></audio><span class="chapter cue-duration" role="status"></span></div><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;sisera_flees_3&quot;,
+  &quot;cite&quot;: &quot;Judges 4:17–18&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;sisera_flees_3_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Come, my lord, come right in. Do not be afraid.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;type&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;jael&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ],
+  &quot;readAloud&quot;: true,
+  &quot;audioSfx&quot;: &quot;../shared/audio/david/sfx/camp_fire.mp3&quot;,
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_05_sisera_flees/page_04/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_05_sisera_flees/page_04/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_05_sisera_flees/page_04/foreground.svg&quot;
+  }
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><h2 id="ch6">6. Ch.6 · Jael’s Choice</h2><p class="chapter">Chapter game: Prepare hospitality, then protect the camp. · See runtime mapping below. Runtime: <strong>Existing native game export</strong>. Historical export audit: <strong>live-copy</strong> <a href="../../__games/games/Deborah/chapter-06.html">Open game export</a>.</p><details><summary>Chapter extras / game plan</summary><pre>{
+  &quot;chapter&quot;: {
+    &quot;number&quot;: 6,
+    &quot;title&quot;: &quot;Jael’s Choice&quot;,
+    &quot;game&quot;: &quot;Prepare hospitality, then protect the camp.&quot;,
+    &quot;engine&quot;: &quot;gather-with-care&quot;
+  },
+  &quot;planned&quot;: {
+    &quot;chapter&quot;: 6,
+    &quot;id&quot;: &quot;jaels_choice&quot;,
+    &quot;chapterTitle&quot;: &quot;Jael’s Choice&quot;,
+    &quot;storyAction&quot;: &quot;Prepare hospitality, then protect the camp.&quot;,
+    &quot;mechanic&quot;: &quot;crossing&quot;,
+    &quot;title&quot;: &quot;Jael’s Choice — Frogger adaptation&quot;,
+    &quot;rules&quot;: &quot;Move one lane at a time when the passage is clear; pause the lanes while reading.&quot;,
+    &quot;source&quot;: &quot;https://github.com/he-is-talha/html-css-javascript-games/tree/main/46-Frogger-Game&quot;,
+    &quot;status&quot;: &quot;planned&quot;,
+    &quot;success&quot;: &quot;Show Well done! and Chapter complete! with comic SFX; show “You can continue the story.” then Continue →.&quot;,
+    &quot;skip&quot;: &quot;Skip → continues the adventure without recording a game win.&quot;
+  },
+  &quot;exported&quot;: {
+    &quot;chapter&quot;: 6,
+    &quot;id&quot;: &quot;jaels_choice&quot;,
+    &quot;title&quot;: &quot;Ch.6 · Jael’s Choice&quot;,
+    &quot;status&quot;: &quot;live-copy&quot;,
+    &quot;kind&quot;: &quot;deborah&quot;,
+    &quot;source&quot;: &quot;Deborah/data/act6_jaels_choice.json&quot;,
+    &quot;file&quot;: &quot;chapter-06.html&quot;,
+    &quot;line&quot;: null
+  },
+  &quot;act&quot;: {
+    &quot;id&quot;: &quot;jaels_choice&quot;,
+    &quot;name&quot;: &quot;Ch.6 · Jael’s Choice&quot;,
+    &quot;file&quot;: &quot;act6_jaels_choice.json&quot;,
+    &quot;assetFolder&quot;: &quot;act_06_jael_s_choice&quot;,
+    &quot;assetStem&quot;: &quot;deborah_act6&quot;,
+    &quot;sceneLayers&quot;: {
+      &quot;a_establish&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_06_jael_s_choice/a_establish/deborah_act6_a_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_06_jael_s_choice/a_establish/deborah_act6_a_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_06_jael_s_choice/a_establish/deborah_act6_a_foreground.svg&quot;
+      },
+      &quot;b_core_action&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_06_jael_s_choice/b_core_action/deborah_act6_b_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_06_jael_s_choice/b_core_action/deborah_act6_b_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_06_jael_s_choice/b_core_action/deborah_act6_b_foreground.svg&quot;
+      },
+      &quot;c_resolve&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_06_jael_s_choice/c_resolve/deborah_act6_c_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_06_jael_s_choice/c_resolve/deborah_act6_c_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_06_jael_s_choice/c_resolve/deborah_act6_c_foreground.svg&quot;
+      }
+    },
+    &quot;materials&quot;: [
+      &quot;assets/materials/fabric_weave-basket.svg&quot;,
+      &quot;assets/materials/wood_oak-planks3.svg&quot;,
+      &quot;assets/materials/stone-flagstone.svg&quot;
+    ],
+    &quot;particle&quot;: &quot;ember&quot;,
+    &quot;bg&quot;: &quot;radial-gradient(circle at 50% 30%, #8a6948, #181821 74%)&quot;,
+    &quot;game&quot;: &quot;wisdom&quot;,
+    &quot;gameTitle&quot;: &quot;Act with care&quot;,
+    &quot;gameInstructions&quot;: &quot;Choose the response that protects those threatened by Sisera without turning violence into spectacle.&quot;,
+    &quot;gameChoices&quot;: [
+      [
+        &quot;wrong&quot;,
+        &quot;Ignore the danger outside the tent&quot;
+      ],
+      [
+        &quot;wrong&quot;,
+        &quot;Seek praise for a dramatic display&quot;
+      ],
+      [
+        &quot;right&quot;,
+        &quot;Protect those in danger and tell the truth&quot;
+      ]
+    ],
+    &quot;gameSuccess&quot;: &quot;Jael acts decisively, and Sisera’s threat is ended.&quot;,
+    &quot;gameRetry&quot;: &quot;Not quite. Choose the response that protects others without seeking glory.&quot;,
+    &quot;artFolder&quot;: &quot;assets/svg/act_06_jael_s_choice&quot;
+  }
+}</pre></details><article data-review="Deborah:jaels_choice:jaels_choice_0" data-reused="false" data-motion="true" data-reference="true" data-audio="true"><header><h3>Page 1 · jaels_choice_0</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · SVG motion markup found · Atmospheric depth: tent · Cast: jael (adult), sisera (adult)</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_06_jael_s_choice/page_01/background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_06_jael_s_choice/page_01/middleGround.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_06_jael_s_choice/page_01/foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_06_jael_s_choice/page_01/background.svg"></div><figcaption>background<br>assets/svg/act_06_jael_s_choice/page_01/background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_06_jael_s_choice/page_01/middleGround.svg"></div><figcaption>middleGround<br>assets/svg/act_06_jael_s_choice/page_01/middleGround.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_06_jael_s_choice/page_01/foreground.svg"></div><figcaption>foreground<br>assets/svg/act_06_jael_s_choice/page_01/foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Jael welcomed Sisera, covered him, and gave him milk when he asked for water. <small>(fade)</small></p><p>Reference: <a href="https://www.biblegateway.com/passage/?search=Judges%204%3A18%E2%80%9319">Judges 4:18–19</a></p><p><strong>Read aloud:</strong> Local browser voice (if available) · 14 words · ~7s reading estimate at 130 wpm (not measured narration)</p><p><strong>Sound effects:</strong> </p><div><small>../shared/audio/david/sfx/camp_fire.mp3</small><br><audio controls preload="none" src="../../shared/audio/david/sfx/camp_fire.mp3"></audio><span class="chapter cue-duration" role="status"></span></div><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;jaels_choice_0&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;jaels_choice_0_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Jael welcomed Sisera, covered him, and gave him milk when he asked for water.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ],
+  &quot;readAloud&quot;: true,
+  &quot;cite&quot;: &quot;Judges 4:18–19&quot;,
+  &quot;audioSfx&quot;: &quot;../shared/audio/david/sfx/camp_fire.mp3&quot;,
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_06_jael_s_choice/page_01/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_06_jael_s_choice/page_01/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_06_jael_s_choice/page_01/foreground.svg&quot;
+  }
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Deborah:jaels_choice:jaels_choice_1" data-reused="false" data-motion="true" data-reference="true" data-audio="true"><header><h3>Page 2 · jaels_choice_1</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · SVG motion markup found · Atmospheric depth: tent · Cast: sisera (adult), jael (adult)</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_06_jael_s_choice/page_02/background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_06_jael_s_choice/page_02/middleGround.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_06_jael_s_choice/page_02/foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_06_jael_s_choice/page_02/background.svg"></div><figcaption>background<br>assets/svg/act_06_jael_s_choice/page_02/background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_06_jael_s_choice/page_02/middleGround.svg"></div><figcaption>middleGround<br>assets/svg/act_06_jael_s_choice/page_02/middleGround.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_06_jael_s_choice/page_02/foreground.svg"></div><figcaption>foreground<br>assets/svg/act_06_jael_s_choice/page_02/foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">sisera:</span> Stand in the doorway. If anyone asks whether a man is here, say no. <small>(type)</small></p><p>Reference: <a href="https://www.biblegateway.com/passage/?search=Judges%204%3A20">Judges 4:20</a></p><p><strong>Read aloud:</strong> Local browser voice (if available) · 14 words · ~7s reading estimate at 130 wpm (not measured narration)</p><p><strong>Sound effects:</strong> </p><div><small>../shared/audio/david/sfx/camp_fire.mp3</small><br><audio controls preload="none" src="../../shared/audio/david/sfx/camp_fire.mp3"></audio><span class="chapter cue-duration" role="status"></span></div><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;jaels_choice_1&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;jaels_choice_1_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Stand in the doorway. If anyone asks whether a man is here, say no.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;type&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;sisera&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ],
+  &quot;readAloud&quot;: true,
+  &quot;cite&quot;: &quot;Judges 4:20&quot;,
+  &quot;audioSfx&quot;: &quot;../shared/audio/david/sfx/camp_fire.mp3&quot;,
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_06_jael_s_choice/page_02/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_06_jael_s_choice/page_02/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_06_jael_s_choice/page_02/foreground.svg&quot;
+  }
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Deborah:jaels_choice:jaels_choice_2" data-reused="false" data-motion="true" data-reference="true" data-audio="true"><header><h3>Page 3 · jaels_choice_2</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · SVG motion markup found · Atmospheric depth: night · Cast: jael (adult)</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_06_jael_s_choice/page_03/background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_06_jael_s_choice/page_03/middleGround.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_06_jael_s_choice/page_03/foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_06_jael_s_choice/page_03/background.svg"></div><figcaption>background<br>assets/svg/act_06_jael_s_choice/page_03/background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_06_jael_s_choice/page_03/middleGround.svg"></div><figcaption>middleGround<br>assets/svg/act_06_jael_s_choice/page_03/middleGround.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_06_jael_s_choice/page_03/foreground.svg"></div><figcaption>foreground<br>assets/svg/act_06_jael_s_choice/page_03/foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> When he slept, Jael made a grave and decisive choice that ended the commander’s threat. <small>(fade)</small></p><p>Reference: <a href="https://www.biblegateway.com/passage/?search=Judges%204%3A21">Judges 4:21</a></p><p><strong>Read aloud:</strong> Local browser voice (if available) · 15 words · ~7s reading estimate at 130 wpm (not measured narration)</p><p><strong>Sound effects:</strong> </p><div><small>../shared/audio/transitions/bell_chime_02.webm</small><br><audio controls preload="none" src="../../shared/audio/transitions/bell_chime_02.webm"></audio><span class="chapter cue-duration" role="status"></span></div><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;jaels_choice_2&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;jaels_choice_2_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;When he slept, Jael made a grave and decisive choice that ended the commander’s threat.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ],
+  &quot;readAloud&quot;: true,
+  &quot;cite&quot;: &quot;Judges 4:21&quot;,
+  &quot;audioSfx&quot;: &quot;../shared/audio/transitions/bell_chime_02.webm&quot;,
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_06_jael_s_choice/page_03/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_06_jael_s_choice/page_03/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_06_jael_s_choice/page_03/foreground.svg&quot;
+  }
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Deborah:jaels_choice:jaels_choice_3" data-reused="false" data-motion="true" data-reference="true" data-audio="true"><header><h3>Page 4 · jaels_choice_3</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · SVG motion markup found · Atmospheric depth: dawn · Cast: jael (adult), barak (adult)</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_06_jael_s_choice/page_04/background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_06_jael_s_choice/page_04/middleGround.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_06_jael_s_choice/page_04/foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_06_jael_s_choice/page_04/background.svg"></div><figcaption>background<br>assets/svg/act_06_jael_s_choice/page_04/background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_06_jael_s_choice/page_04/middleGround.svg"></div><figcaption>middleGround<br>assets/svg/act_06_jael_s_choice/page_04/middleGround.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_06_jael_s_choice/page_04/foreground.svg"></div><figcaption>foreground<br>assets/svg/act_06_jael_s_choice/page_04/foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Jael went out to meet Barak and showed him that Sisera’s power was finished. <small>(fade)</small></p><p>Reference: <a href="https://www.biblegateway.com/passage/?search=Judges%204%3A18%E2%80%9322">Judges 4:18–22</a></p><p><strong>Read aloud:</strong> Local browser voice (if available) · 14 words · ~7s reading estimate at 130 wpm (not measured narration)</p><p><strong>Sound effects:</strong> </p><div><small>../shared/audio/transitions/bell_chime_02.webm</small><br><audio controls preload="none" src="../../shared/audio/transitions/bell_chime_02.webm"></audio><span class="chapter cue-duration" role="status"></span></div><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;jaels_choice_3&quot;,
+  &quot;cite&quot;: &quot;Judges 4:18–22&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;jaels_choice_3_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Jael went out to meet Barak and showed him that Sisera’s power was finished.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ],
+  &quot;readAloud&quot;: true,
+  &quot;audioSfx&quot;: &quot;../shared/audio/transitions/bell_chime_02.webm&quot;,
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_06_jael_s_choice/page_04/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_06_jael_s_choice/page_04/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_06_jael_s_choice/page_04/foreground.svg&quot;
+  }
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><h2 id="ch7">7. Ch.7 · The Song</h2><p class="chapter">Chapter game: Rebuild the victory song in call-and-response. · See runtime mapping below. Runtime: <strong>Existing native game export</strong>. Historical export audit: <strong>live-copy</strong> <a href="../../__games/games/Deborah/chapter-07.html">Open game export</a>.</p><details><summary>Chapter extras / game plan</summary><pre>{
+  &quot;chapter&quot;: {
+    &quot;number&quot;: 7,
+    &quot;title&quot;: &quot;The Song&quot;,
+    &quot;game&quot;: &quot;Rebuild the victory song in call-and-response.&quot;,
+    &quot;engine&quot;: &quot;fit-pieces&quot;
+  },
+  &quot;planned&quot;: {
+    &quot;chapter&quot;: 7,
+    &quot;id&quot;: &quot;the_song&quot;,
+    &quot;chapterTitle&quot;: &quot;The Song&quot;,
+    &quot;storyAction&quot;: &quot;Rebuild the victory song in call-and-response.&quot;,
+    &quot;mechanic&quot;: &quot;packing&quot;,
+    &quot;title&quot;: &quot;The Song — Tetris adaptation&quot;,
+    &quot;rules&quot;: &quot;Rotate and place a small set of fixed pieces into an outline; no falling timer.&quot;,
+    &quot;source&quot;: &quot;https://github.com/he-is-talha/html-css-javascript-games/tree/main/20-Tetris-Game&quot;,
+    &quot;status&quot;: &quot;planned&quot;,
+    &quot;success&quot;: &quot;Show Well done! and Chapter complete! with comic SFX; show “You can continue the story.” then Continue →.&quot;,
+    &quot;skip&quot;: &quot;Skip → continues the adventure without recording a game win.&quot;
+  },
+  &quot;exported&quot;: {
+    &quot;chapter&quot;: 7,
+    &quot;id&quot;: &quot;the_song&quot;,
+    &quot;title&quot;: &quot;Ch.7 · The Song&quot;,
+    &quot;status&quot;: &quot;live-copy&quot;,
+    &quot;kind&quot;: &quot;deborah&quot;,
+    &quot;source&quot;: &quot;Deborah/data/act7_the_song.json&quot;,
+    &quot;file&quot;: &quot;chapter-07.html&quot;,
+    &quot;line&quot;: null
+  },
+  &quot;act&quot;: {
+    &quot;id&quot;: &quot;the_song&quot;,
+    &quot;name&quot;: &quot;Ch.7 · The Song&quot;,
+    &quot;file&quot;: &quot;act7_the_song.json&quot;,
+    &quot;assetFolder&quot;: &quot;act_07_the_song&quot;,
+    &quot;assetStem&quot;: &quot;deborah_act7&quot;,
+    &quot;sceneLayers&quot;: {
+      &quot;a_establish&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_07_the_song/a_establish/deborah_act7_a_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_07_the_song/a_establish/deborah_act7_a_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_07_the_song/a_establish/deborah_act7_a_foreground.svg&quot;
+      },
+      &quot;b_core_action&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_07_the_song/b_core_action/deborah_act7_b_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_07_the_song/b_core_action/deborah_act7_b_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_07_the_song/b_core_action/deborah_act7_b_foreground.svg&quot;
+      },
+      &quot;c_resolve&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_07_the_song/c_resolve/deborah_act7_c_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_07_the_song/c_resolve/deborah_act7_c_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_07_the_song/c_resolve/deborah_act7_c_foreground.svg&quot;
+      }
+    },
+    &quot;materials&quot;: [
+      &quot;assets/materials/water_fast-churn.svg&quot;
+    ],
+    &quot;particle&quot;: &quot;dawn&quot;,
+    &quot;bg&quot;: &quot;radial-gradient(circle at 50% 25%, #f6e05e, #7b5a28 72%)&quot;,
+    &quot;game&quot;: &quot;song&quot;,
+    &quot;gameTitle&quot;: &quot;Build the victory song&quot;,
+    &quot;gameInstructions&quot;: &quot;Choose the three words that best remember Deborah’s story.&quot;,
+    &quot;gameSuccess&quot;: &quot;The song remembers courage, wisdom, and people acting together.&quot;,
+    &quot;artFolder&quot;: &quot;assets/svg/act_07_the_song&quot;
+  }
+}</pre></details><article data-review="Deborah:the_song:the_song_0" data-reused="false" data-motion="true" data-reference="true" data-audio="true"><header><h3>Page 1 · the_song_0</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · SVG motion markup found · Atmospheric depth: hill · Cast: deborah (adult), barak (adult), worker (adult), herder (adult), messenger (adult)</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_07_the_song/page_01/background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_07_the_song/page_01/middleGround.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_07_the_song/page_01/foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_07_the_song/page_01/background.svg"></div><figcaption>background<br>assets/svg/act_07_the_song/page_01/background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_07_the_song/page_01/middleGround.svg"></div><figcaption>middleGround<br>assets/svg/act_07_the_song/page_01/middleGround.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_07_the_song/page_01/foreground.svg"></div><figcaption>foreground<br>assets/svg/act_07_the_song/page_01/foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Deborah and Barak sang, remembering willing leaders, courageous people, and the God who went before them. <small>(fade)</small></p><p>Reference: <a href="https://www.biblegateway.com/passage/?search=Judges%205%3A1">Judges 5:1</a></p><p><strong>Read aloud:</strong> Local browser voice (if available) · 16 words · ~8s reading estimate at 130 wpm (not measured narration)</p><p><strong>Sound effects:</strong> </p><div><small>../shared/audio/transitions/bell_chime_02.webm</small><br><audio controls preload="none" src="../../shared/audio/transitions/bell_chime_02.webm"></audio><span class="chapter cue-duration" role="status"></span></div><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_song_0&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_song_0_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Deborah and Barak sang, remembering willing leaders, courageous people, and the God who went before them.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ],
+  &quot;readAloud&quot;: true,
+  &quot;cite&quot;: &quot;Judges 5:1&quot;,
+  &quot;audioSfx&quot;: &quot;../shared/audio/transitions/bell_chime_02.webm&quot;,
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_07_the_song/page_01/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_07_the_song/page_01/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_07_the_song/page_01/foreground.svg&quot;
+  }
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Deborah:the_song:the_song_1" data-reused="false" data-motion="true" data-reference="true" data-audio="true"><header><h3>Page 2 · the_song_1</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · SVG motion markup found · Atmospheric depth: hill · Cast: deborah (adult), barak (adult)</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_07_the_song/page_02/background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_07_the_song/page_02/middleGround.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_07_the_song/page_02/foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_07_the_song/page_02/background.svg"></div><figcaption>background<br>assets/svg/act_07_the_song/page_02/background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_07_the_song/page_02/middleGround.svg"></div><figcaption>middleGround<br>assets/svg/act_07_the_song/page_02/middleGround.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_07_the_song/page_02/foreground.svg"></div><figcaption>foreground<br>assets/svg/act_07_the_song/page_02/foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">deborah:</span> Wake up, wake up, Deborah! Wake up, wake up, break out in song! <small>(type)</small></p><p>Reference: <a href="https://www.biblegateway.com/passage/?search=Judges%205%3A12">Judges 5:12</a></p><p><strong>Read aloud:</strong> Local browser voice (if available) · 13 words · ~6s reading estimate at 130 wpm (not measured narration)</p><p><strong>Sound effects:</strong> </p><div><small>../shared/audio/transitions/bell_chime_02.webm</small><br><audio controls preload="none" src="../../shared/audio/transitions/bell_chime_02.webm"></audio><span class="chapter cue-duration" role="status"></span></div><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_song_1&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_song_1_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Wake up, wake up, Deborah! Wake up, wake up, break out in song!&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;type&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;deborah&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ],
+  &quot;readAloud&quot;: true,
+  &quot;cite&quot;: &quot;Judges 5:12&quot;,
+  &quot;audioSfx&quot;: &quot;../shared/audio/transitions/bell_chime_02.webm&quot;,
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_07_the_song/page_02/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_07_the_song/page_02/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_07_the_song/page_02/foreground.svg&quot;
+  }
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Deborah:the_song:the_song_2" data-reused="false" data-motion="true" data-reference="true" data-audio="true"><header><h3>Page 3 · the_song_2</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · SVG motion markup found · Atmospheric depth: pasture · Cast: deborah (adult), worker (adult), herder (adult), messenger (adult)</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_07_the_song/page_03/background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_07_the_song/page_03/middleGround.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_07_the_song/page_03/foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_07_the_song/page_03/background.svg"></div><figcaption>background<br>assets/svg/act_07_the_song/page_03/background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_07_the_song/page_03/middleGround.svg"></div><figcaption>middleGround<br>assets/svg/act_07_the_song/page_03/middleGround.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_07_the_song/page_03/foreground.svg"></div><figcaption>foreground<br>assets/svg/act_07_the_song/page_03/foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> The song honoured those who answered the call and did not hide the cost borne by the land. <small>(fade)</small></p><p>Reference: <a href="https://www.biblegateway.com/passage/?search=Judges%205%3A9">Judges 5:9</a></p><p><strong>Read aloud:</strong> Local browser voice (if available) · 18 words · ~9s reading estimate at 130 wpm (not measured narration)</p><p><strong>Sound effects:</strong> </p><div><small>../shared/audio/transitions/bell_chime_02.webm</small><br><audio controls preload="none" src="../../shared/audio/transitions/bell_chime_02.webm"></audio><span class="chapter cue-duration" role="status"></span></div><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_song_2&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_song_2_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The song honoured those who answered the call and did not hide the cost borne by the land.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ],
+  &quot;readAloud&quot;: true,
+  &quot;cite&quot;: &quot;Judges 5:9&quot;,
+  &quot;audioSfx&quot;: &quot;../shared/audio/transitions/bell_chime_02.webm&quot;,
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_07_the_song/page_03/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_07_the_song/page_03/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_07_the_song/page_03/foreground.svg&quot;
+  }
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article><article data-review="Deborah:the_song:the_song_3" data-reused="false" data-motion="true" data-reference="true" data-audio="true"><header><h3>Page 4 · the_song_3</h3><span class="ok">3/3 layer files</span></header><p class="chapter">Distinct layer set so far in this chapter. · SVG motion markup found · Atmospheric depth: dawn · Cast: deborah (adult), barak (adult)</p><div class="panel"><div><div class="composite"><img loading="lazy" alt="background" src="../assets/svg/act_07_the_song/page_04/background.svg"><img loading="lazy" alt="middleGround" src="../assets/svg/act_07_the_song/page_04/middleGround.svg"><img loading="lazy" alt="foreground" src="../assets/svg/act_07_the_song/page_04/foreground.svg"></div><div class="layers"><figure><div class="layer"><img loading="lazy" alt="background" src="../assets/svg/act_07_the_song/page_04/background.svg"></div><figcaption>background<br>assets/svg/act_07_the_song/page_04/background.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="middleGround" src="../assets/svg/act_07_the_song/page_04/middleGround.svg"></div><figcaption>middleGround<br>assets/svg/act_07_the_song/page_04/middleGround.svg</figcaption></figure><figure><div class="layer"><img loading="lazy" alt="foreground" src="../assets/svg/act_07_the_song/page_04/foreground.svg"></div><figcaption>foreground<br>assets/svg/act_07_the_song/page_04/foreground.svg</figcaption></figure></div></div><div><p class="text"><span class="speaker">narrator:</span> Then the land had peace forty years. <small>(fade)</small></p><p>Reference: <a href="https://www.biblegateway.com/passage/?search=Judges%205%3A1%E2%80%9331">Judges 5:1–31</a></p><p><strong>Read aloud:</strong> Local browser voice (if available) · 7 words · ~4s reading estimate at 130 wpm (not measured narration)</p><p><strong>Sound effects:</strong> </p><div><small>../shared/audio/transitions/bell_chime_02.webm</small><br><audio controls preload="none" src="../../shared/audio/transitions/bell_chime_02.webm"></audio><span class="chapter cue-duration" role="status"></span></div><details><summary>All page data and extras</summary><pre>{
+  &quot;id&quot;: &quot;the_song_3&quot;,
+  &quot;cite&quot;: &quot;Judges 5:1–31&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;the_song_3_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Then the land had peace forty years.&quot;,
+      &quot;position&quot;: &quot;center&quot;,
+      &quot;margin&quot;: &quot;M&quot;,
+      &quot;delay&quot;: 800,
+      &quot;visibleDuration&quot;: 0,
+      &quot;entryFx&quot;: &quot;fade&quot;,
+      &quot;exitFx&quot;: &quot;fade&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;bold&quot;: false,
+      &quot;italic&quot;: false,
+      &quot;rotation&quot;: 0,
+      &quot;font&quot;: &quot;default&quot;,
+      &quot;fontSize&quot;: 0,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;align&quot;: &quot;center&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;zIndex&quot;: 1
+    }
+  ],
+  &quot;readAloud&quot;: true,
+  &quot;audioSfx&quot;: &quot;../shared/audio/transitions/bell_chime_02.webm&quot;,
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_07_the_song/page_04/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_07_the_song/page_04/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_07_the_song/page_04/foreground.svg&quot;
+  }
+}</pre></details><label>Review status <select><option>Not reviewed</option><option>Needs work</option><option>Approved</option></select></label><label><br>Review notes<textarea placeholder="Record text, sound, animation or image changes"></textarea></label></div></div></article></main><script>const cuePlayers=[...document.querySelectorAll('audio')];for(const cue of cuePlayers){cue.addEventListener('play',()=>cuePlayers.filter(other=>other!==cue).forEach(other=>other.pause()));cue.addEventListener('loadedmetadata',()=>{if(Number.isFinite(cue.duration))cue.nextElementSibling.textContent=' '+cue.duration.toFixed(2)+'s';});cue.addEventListener('error',()=>{cue.nextElementSibling.textContent=' Cue could not be loaded';});}document.querySelectorAll('[data-review]').forEach(el=>{const key='bible-qa:'+el.dataset.review,s=el.querySelector('select'),t=el.querySelector('textarea');try{const v=JSON.parse(localStorage.getItem(key)||'null');if(v){s.value=v.status;t.value=v.notes}}catch{};for(const field of [s,t])field.addEventListener('input',()=>{try{localStorage.setItem(key,JSON.stringify({status:s.value,notes:t.value}))}catch{}})});const filter=document.querySelector('#qaFilter');function applyFilter(){const panels=[...document.querySelectorAll('[data-review]')];let visible=0;for(const p of panels){const value=filter.value;const show=value==='all'||value==='reuse'&&p.dataset.reused==='true'||value==='motion'&&p.dataset.motion!=='true'||value==='reference'&&p.dataset.reference!=='true'||value==='audio'&&p.dataset.audio!=='true'||value==='review'&&!['Approved','Pass'].includes(p.querySelector('select').value);p.hidden=!show;if(show)visible++}document.querySelector('#qaVisible').textContent=visible+' of '+panels.length+' panels'}filter.addEventListener('change',applyFilter);applyFilter();document.querySelector('#exportNotes').addEventListener('click',()=>{const reviews=[...document.querySelectorAll('[data-review]')].map(el=>({page:el.dataset.review,status:el.querySelector('select').value,notes:el.querySelector('textarea').value})).filter(r=>r.status!=='Not reviewed'||r.notes);const url=URL.createObjectURL(new Blob([JSON.stringify(reviews,null,2)],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download='story-review-notes.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)})</script></html>

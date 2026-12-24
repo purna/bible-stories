@@ -31,7 +31,14 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_03_the_fleece/page_01/background.svg",
+        "middleGround": "assets/svg/act_03_the_fleece/page_01/middleGround.svg",
+        "foreground": "assets/svg/act_03_the_fleece/page_01/foreground.svg"
+      }
     },
     {
       "id": "the_fleece_1",
@@ -59,7 +66,14 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_03_the_fleece/page_02/background.svg",
+        "middleGround": "assets/svg/act_03_the_fleece/page_02/middleGround.svg",
+        "foreground": "assets/svg/act_03_the_fleece/page_02/foreground.svg"
+      }
     },
     {
       "id": "the_fleece_2",
@@ -109,7 +123,14 @@
           "width": "1/2",
           "zIndex": 2
         }
-      ]
+      ],
+      "readAloud": true,
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_03_the_fleece/page_03/background.svg",
+        "middleGround": "assets/svg/act_03_the_fleece/page_03/middleGround.svg",
+        "foreground": "assets/svg/act_03_the_fleece/page_03/foreground.svg"
+      }
     },
     {
       "id": "the_fleece_3",
@@ -137,7 +158,14 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_03_the_fleece/page_04/background.svg",
+        "middleGround": "assets/svg/act_03_the_fleece/page_04/middleGround.svg",
+        "foreground": "assets/svg/act_03_the_fleece/page_04/foreground.svg"
+      }
     },
     {
       "id": "the_fleece_4",
@@ -187,7 +215,14 @@
           "width": "1/2",
           "zIndex": 2
         }
-      ]
+      ],
+      "readAloud": true,
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_03_the_fleece/page_05/background.svg",
+        "middleGround": "assets/svg/act_03_the_fleece/page_05/middleGround.svg",
+        "foreground": "assets/svg/act_03_the_fleece/page_05/foreground.svg"
+      }
     },
     {
       "id": "the_fleece_5",
@@ -196,7 +231,7 @@
           "id": "the_fleece_5_text",
           "type": "text",
           "sfx": false,
-          "text": "God condescends to the weakness of one man. The fleece is not a command — it is a gift of reassurance.",
+          "text": "God answered Gideon’s request twice. The signs reassured him before the battle.",
           "position": "center",
           "margin": "M",
           "delay": 800,
@@ -214,18 +249,26 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_03_the_fleece/page_06/background.svg",
+        "middleGround": "assets/svg/act_03_the_fleece/page_06/middleGround.svg",
+        "foreground": "assets/svg/act_03_the_fleece/page_06/foreground.svg"
+      },
+      "cite": "Judges 6:36–40"
     },
     {
       "id": "the_fleece_6",
       "choices": [
         {
-          "label": "March at dawn",
-          "note": "The story keeps its shape; Gideon carries the reassurance forward."
+          "label": "Recall the first sign",
+          "note": "The fleece was wet and the ground dry."
         },
         {
-          "label": "Rest on the floor",
-          "note": "A pause does not change the outcome. It only lets the player breathe."
+          "label": "Recall the second sign",
+          "note": "The fleece was dry and the ground wet."
         }
       ],
       "items": [
@@ -233,7 +276,7 @@
           "id": "the_fleece_6_text",
           "type": "text",
           "sfx": false,
-          "text": "The test settles. The confirmation was given, not earned. What remains is trust, not timing skill.",
+          "text": "Gideon found the fleece dry and the ground wet, just as he had requested.",
           "position": "center",
           "margin": "M",
           "delay": 800,
@@ -251,7 +294,15 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_03_the_fleece/page_07/background.svg",
+        "middleGround": "assets/svg/act_03_the_fleece/page_07/middleGround.svg",
+        "foreground": "assets/svg/act_03_the_fleece/page_07/foreground.svg"
+      },
+      "cite": "Judges 6:40"
     }
   ],
   "scene": "the_fleece",
@@ -281,5 +332,37 @@
     "assets/materials/wool_fleece-fleece.svg",
     "assets/materials/torch_flame-flames.svg",
     "assets/materials/tent_fabric-basket.svg"
-  ]
+  ],
+  "completionGame": {
+    "version": 1,
+    "mode": "route",
+    "chapterTitle": "Ch.3 · The Fleece",
+    "plannedMechanic": "route",
+    "scenes": [
+      {
+        "art": [
+          "assets/svg/act_03_the_fleece/page_01/background.svg",
+          "assets/svg/act_03_the_fleece/page_01/middleGround.svg",
+          "assets/svg/act_03_the_fleece/page_01/foreground.svg"
+        ],
+        "caption": "Before the battle, Gideon asks God for one more sign. He lays a fleece of wool on the threshing floor."
+      },
+      {
+        "art": [
+          "assets/svg/act_03_the_fleece/page_04/background.svg",
+          "assets/svg/act_03_the_fleece/page_04/middleGround.svg",
+          "assets/svg/act_03_the_fleece/page_04/foreground.svg"
+        ],
+        "caption": "Let not Your anger burn against me. One more sign: let the fleece be dry, and dew be on the ground."
+      },
+      {
+        "art": [
+          "assets/svg/act_03_the_fleece/page_07/background.svg",
+          "assets/svg/act_03_the_fleece/page_07/middleGround.svg",
+          "assets/svg/act_03_the_fleece/page_07/foreground.svg"
+        ],
+        "caption": "Gideon found the fleece dry and the ground wet, just as he had requested."
+      }
+    ]
+  }
 }

@@ -31,7 +31,15 @@
           "zIndex": 1
         }
       ],
-      "svg": "naboths_vineyard"
+      "svg": "naboths_vineyard",
+      "readAloud": true,
+      "cite": "1 Kings 21:2",
+      "audioSfx": "../shared/audio/daniel/sfx/babylon_crowd.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_06_vineyard/page_01/background.svg",
+        "middleGround": "assets/svg/act_06_vineyard/page_01/middleGround.svg",
+        "foreground": "assets/svg/act_06_vineyard/page_01/foreground.svg"
+      }
     },
     {
       "id": "vineyard_1",
@@ -59,7 +67,15 @@
           "zIndex": 1
         }
       ],
-      "svg": "naboths_vineyard"
+      "svg": "naboths_vineyard",
+      "readAloud": true,
+      "cite": "1 Kings 21:13",
+      "audioSfx": "../shared/audio/daniel/sfx/babylon_crowd.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_06_vineyard/page_02/background.svg",
+        "middleGround": "assets/svg/act_06_vineyard/page_02/middleGround.svg",
+        "foreground": "assets/svg/act_06_vineyard/page_02/foreground.svg"
+      }
     },
     {
       "id": "vineyard_2",
@@ -87,7 +103,15 @@
           "zIndex": 1
         }
       ],
-      "svg": "naboths_vineyard"
+      "svg": "naboths_vineyard",
+      "readAloud": true,
+      "cite": "1 Kings 21:17",
+      "audioSfx": "../shared/audio/daniel/sfx/babylon_crowd.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_06_vineyard/page_03/background.svg",
+        "middleGround": "assets/svg/act_06_vineyard/page_03/middleGround.svg",
+        "foreground": "assets/svg/act_06_vineyard/page_03/foreground.svg"
+      }
     },
     {
       "id": "vineyard_3",
@@ -115,7 +139,15 @@
           "zIndex": 1
         }
       ],
-      "svg": "naboths_vineyard"
+      "svg": "naboths_vineyard",
+      "readAloud": true,
+      "cite": "1 Kings 21:19",
+      "audioSfx": "../shared/audio/daniel/sfx/babylon_crowd.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_06_vineyard/page_04/background.svg",
+        "middleGround": "assets/svg/act_06_vineyard/page_04/middleGround.svg",
+        "foreground": "assets/svg/act_06_vineyard/page_04/foreground.svg"
+      }
     },
     {
       "id": "vineyard_4",
@@ -124,7 +156,7 @@
           "id": "vineyard_4_text",
           "type": "text",
           "sfx": false,
-          "text": "Elijah's ministry was not only about miracles. He also confronted kings when power was used to crush the innocent.",
+          "text": "When Ahab heard the warning, he humbled himself. God told Elijah the judgment would be delayed until after Ahab’s lifetime.",
           "position": "center",
           "margin": "M",
           "delay": 800,
@@ -143,7 +175,15 @@
           "zIndex": 1
         }
       ],
-      "svg": "naboths_vineyard"
+      "svg": "naboths_vineyard",
+      "readAloud": true,
+      "cite": "1 Kings 21:27–29",
+      "audioSfx": "../shared/audio/daniel/sfx/babylon_crowd.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_06_vineyard/page_05/background.svg",
+        "middleGround": "assets/svg/act_06_vineyard/page_05/middleGround.svg",
+        "foreground": "assets/svg/act_06_vineyard/page_05/foreground.svg"
+      }
     }
   ],
   "assetFolder": "act_06_vineyard",
@@ -171,5 +211,41 @@
     "assets/materials/wood_oak-planks3.svg",
     "assets/materials/water_fast-churn.svg",
     "assets/materials/leaves-canopy.svg"
-  ]
+  ],
+  "completionGame": {
+    "version": 1,
+    "mode": "stack",
+    "chapterTitle": "Naboth's Vineyard",
+    "plannedMechanic": "stack",
+    "theme": {
+      "title": "Naboth's Vineyard",
+      "object": "Harvest crate"
+    },
+    "scenes": [
+      {
+        "art": [
+          "assets/svg/act_06_vineyard/page_01/background.svg",
+          "assets/svg/act_06_vineyard/page_01/middleGround.svg",
+          "assets/svg/act_06_vineyard/page_01/foreground.svg"
+        ],
+        "caption": "Later, Ahab wanted Naboth's vineyard because it was beside the king's palace. Naboth refused to sell the inheritance that belonged to his family."
+      },
+      {
+        "art": [
+          "assets/svg/act_06_vineyard/page_03/background.svg",
+          "assets/svg/act_06_vineyard/page_03/middleGround.svg",
+          "assets/svg/act_06_vineyard/page_03/foreground.svg"
+        ],
+        "caption": "Go down to meet Ahab in Naboth's vineyard. He has gone there to take possession of it."
+      },
+      {
+        "art": [
+          "assets/svg/act_06_vineyard/page_05/background.svg",
+          "assets/svg/act_06_vineyard/page_05/middleGround.svg",
+          "assets/svg/act_06_vineyard/page_05/foreground.svg"
+        ],
+        "caption": "When Ahab heard the warning, he humbled himself. God told Elijah the judgment would be delayed until after Ahab’s lifetime."
+      }
+    ]
+  }
 }

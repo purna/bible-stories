@@ -108,7 +108,7 @@ function sceneBeat(act) {
 }
 function sceneAssetPath(act, layer) {
   const beat=sceneBeat(act),key=layer==='middle_ground'?'middleGround':layer;
-  return (act.sceneLayers&&act.sceneLayers[beat.folder]&&act.sceneLayers[beat.folder][key]) || `assets/svg/${act.assetFolder}/${beat.folder}/${act.assetStem}_${beat.id}_${layer}.svg`;
+  return act.lines[lineIdx]?.sceneLayers?.[key] || act.sceneLayers?.[beat.folder]?.[key] || `assets/svg/${act.assetFolder}/${beat.folder}/${act.assetStem}_${beat.id}_${layer}.svg`;
 }
 window.__comic = { currentAct };
 
@@ -184,7 +184,7 @@ function updateNextBtn() {
   const pal = `palette-act-${actIdx + 1}`;
   nextBtn.className = pal;
   nextBtn.classList.toggle('show', atEnd);
-  nextBtn.textContent = actIdx === STORY.length - 1 ? 'Finish story →' : 'Next Chapter ↴';
+  nextBtn.textContent = currentAct().completionGame ? 'Chapter game →' : (actIdx === STORY.length - 1 ? 'Finish story →' : 'Next Chapter ↴');
   nextBtn.classList.toggle('finale', actIdx === STORY.length - 1);
   nextLineBtn.className = pal;
   nextLineBtn.classList.toggle('show', notAtEnd);
@@ -213,6 +213,7 @@ async function renderLine() {
     }
 
   audio.playLineSfx({ ...data, sfx: data.sceneAudioSfx ?? data.sfx });
+    window.LegacyStoryNarration?.page(data, audio);
   audio.playAct(act);
 
   bgGradient.style.background = act.bg;
@@ -251,7 +252,7 @@ async function renderLine() {
 
   const lineDelay = data.delay || 800;
   setTimeout(() => {
-    if (data.speaker && CHARACTERS[data.speaker]) {
+    if (!data.sceneLayers && data.speaker && CHARACTERS[data.speaker]) {
       const charBox = document.createElement('div');
       charBox.className = 'char-container';
       charBox.innerHTML = CHARACTERS[data.speaker];
@@ -542,8 +543,11 @@ function fallTransition(mid) {
   });
 }
 
-function goNextChapter() {
+function goNextChapter(skipChallenge = false) {
+    window.LegacyStoryNarration?.stop();
   if (transitioning) return;
+  if (window.StoryRuntime?.isLocked()) return;
+  if (skipChallenge !== true && window.StoryChapterGames?.open(currentAct(),actIdx,()=>goNextChapter(true))) return;
   if(window.StoryProgress){StoryProgress.markChapter(actIdx,STORY.length);if(actIdx===STORY.length-1&&StoryProgress.allComplete(STORY.length)){StoryProgress.openMap();return;}}
   if (actIdx >= STORY.length - 1) {
     fallTransition(() => { actIdx = 0; lineIdx = 0; populateChapterSelect(); renderLine(); });

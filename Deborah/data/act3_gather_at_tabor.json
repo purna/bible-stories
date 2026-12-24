@@ -31,7 +31,15 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "cite": "Judges 4:10",
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_03_gather_at_tabor/page_01/background.svg",
+        "middleGround": "assets/svg/act_03_gather_at_tabor/page_01/middleGround.svg",
+        "foreground": "assets/svg/act_03_gather_at_tabor/page_01/foreground.svg"
+      }
     },
     {
       "id": "gather_at_tabor_1",
@@ -40,7 +48,7 @@
           "id": "gather_at_tabor_1_text",
           "type": "text",
           "sfx": false,
-          "text": "The tribes are gathering. Sisera must not see our movement too soon.",
+          "text": "Barak gathered the tribes of Zebulun and Naphtali at Kedesh.",
           "position": "center",
           "margin": "M",
           "delay": 800,
@@ -53,12 +61,20 @@
           "rotation": 0,
           "font": "default",
           "fontSize": 0,
-          "speaker": "israelite_scout",
+          "speaker": "narrator",
           "align": "center",
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "cite": "Judges 4:10",
+      "audioSfx": "../shared/audio/david/sfx/camp_fire.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_03_gather_at_tabor/page_02/background.svg",
+        "middleGround": "assets/svg/act_03_gather_at_tabor/page_02/middleGround.svg",
+        "foreground": "assets/svg/act_03_gather_at_tabor/page_02/foreground.svg"
+      }
     },
     {
       "id": "gather_at_tabor_2",
@@ -67,7 +83,7 @@
           "id": "gather_at_tabor_2_text",
           "type": "text",
           "sfx": false,
-          "text": "Some answered readily while others held back, but ten thousand followed Barak and Deborah.",
+          "text": "Ten thousand men went with Barak, and Deborah went with him.",
           "position": "center",
           "margin": "M",
           "delay": 800,
@@ -85,7 +101,15 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "cite": "Judges 4:10",
+      "audioSfx": "../shared/audio/daniel/sfx/babylon_crowd.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_03_gather_at_tabor/page_03/background.svg",
+        "middleGround": "assets/svg/act_03_gather_at_tabor/page_03/middleGround.svg",
+        "foreground": "assets/svg/act_03_gather_at_tabor/page_03/foreground.svg"
+      }
     },
     {
       "id": "gather_at_tabor_3",
@@ -113,7 +137,14 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_03_gather_at_tabor/page_04/background.svg",
+        "middleGround": "assets/svg/act_03_gather_at_tabor/page_04/middleGround.svg",
+        "foreground": "assets/svg/act_03_gather_at_tabor/page_04/foreground.svg"
+      }
     }
   ],
   "gameSteps": [

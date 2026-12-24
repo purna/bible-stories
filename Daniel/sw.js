@@ -1,4 +1,4 @@
-const STORY_CACHE_VERSION = 'journey64';
+const STORY_CACHE_VERSION = 'completion73-depth1-games74-cast2-mix1-daniel21';
 const STORY_SCOPE = new URL('./', self.location.href);
 const STORY_FOLDER = STORY_SCOPE.pathname.split('/').filter(Boolean).pop() || 'story';
 const STORY_CACHE = `${STORY_FOLDER}-comic-${STORY_CACHE_VERSION}`;
@@ -56,7 +56,9 @@ self.addEventListener('fetch', event => {
   }
 
   // For data/precache manifest fetches, always go to network (don't serve stale)
-  if (url.pathname.includes('/precache-manifest.json') || url.pathname.includes('/data/manifest.json')) {
+  if (url.pathname.includes('/precache-manifest.json')) return;
+  if (url.pathname.includes('/data/manifest.json')) {
+    event.respondWith(fetch(event.request).catch(async () => (await caches.match(event.request, {ignoreSearch:true})) || Response.error()));
     return;
   }
 

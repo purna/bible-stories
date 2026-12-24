@@ -31,7 +31,14 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "audioSfx": "../shared/audio/david/sfx/camp_fire.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_09_nathan/page_01/background.svg",
+        "middleGround": "assets/svg/act_09_nathan/page_01/middleGround.svg",
+        "foreground": "assets/svg/act_09_nathan/page_01/foreground.svg"
+      }
     },
     {
       "id": "nathan_1",
@@ -40,7 +47,7 @@
           "id": "nathan_1_text",
           "type": "text",
           "sfx": false,
-          "text": "The rich man had many flocks and many herds. Yet he took the poor man's only lamb and slew it. What shall be done to him?",
+          "text": "The rich man owned many sheep, but took the poor man’s only lamb to feed a guest.",
           "position": "middle-right",
           "margin": "M",
           "delay": 800,
@@ -53,12 +60,20 @@
           "rotation": 0,
           "font": "default",
           "fontSize": 0,
-          "speaker": "nathan",
+          "speaker": "narrator",
           "align": "right",
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "cite": "2 Samuel 12:1–4",
+      "audioSfx": "../shared/audio/david/sfx/camp_fire.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_09_nathan/page_02/background.svg",
+        "middleGround": "assets/svg/act_09_nathan/page_02/middleGround.svg",
+        "foreground": "assets/svg/act_09_nathan/page_02/foreground.svg"
+      }
     },
     {
       "id": "nathan_2",
@@ -67,7 +82,7 @@
           "id": "nathan_2_text",
           "type": "text",
           "sfx": false,
-          "text": "As the LORD lives, the man who has done this deserves to die. He shall make restitution fourfold.",
+          "text": "David was angry. He said the rich man should be punished and repay four times what he had taken.",
           "position": "middle-left",
           "margin": "M",
           "delay": 800,
@@ -80,12 +95,20 @@
           "rotation": 0,
           "font": "default",
           "fontSize": 0,
-          "speaker": "david",
+          "speaker": "narrator",
           "align": "left",
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "cite": "2 Samuel 12:5–6",
+      "audioSfx": "../shared/audio/david/sfx/camp_fire.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_09_nathan/page_03/background.svg",
+        "middleGround": "assets/svg/act_09_nathan/page_03/middleGround.svg",
+        "foreground": "assets/svg/act_09_nathan/page_03/foreground.svg"
+      }
     },
     {
       "id": "nathan_3",
@@ -113,7 +136,14 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "audioSfx": "../shared/audio/transitions/bell_chime_02.webm",
+      "sceneLayers": {
+        "background": "assets/svg/act_09_nathan/page_04/background.svg",
+        "middleGround": "assets/svg/act_09_nathan/page_04/middleGround.svg",
+        "foreground": "assets/svg/act_09_nathan/page_04/foreground.svg"
+      }
     },
     {
       "id": "nathan_4",
@@ -122,7 +152,7 @@
           "id": "nathan_4_text",
           "type": "text",
           "sfx": false,
-          "text": "David's mouth went dry. The prophet had not spoken against the king in public. He had spoken to the king in private, as a man to a man.",
+          "text": "Nathan told David that God knew what he had done. David was responsible for the harm he had caused.",
           "position": "center",
           "margin": "M",
           "delay": 800,
@@ -140,7 +170,15 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "cite": "2 Samuel 12:7–12",
+      "audioSfx": "../shared/audio/david/sfx/camp_fire.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_09_nathan/page_05/background.svg",
+        "middleGround": "assets/svg/act_09_nathan/page_05/middleGround.svg",
+        "foreground": "assets/svg/act_09_nathan/page_05/foreground.svg"
+      }
     },
     {
       "id": "nathan_5",
@@ -150,7 +188,7 @@
           "id": "nathan_5_text",
           "type": "text",
           "sfx": false,
-          "text": "I have sinned against the LORD. Nathan, the LORD has put away my sin. I shall not die.",
+          "text": "I have sinned against the Lord.",
           "position": "middle-left",
           "margin": "M",
           "delay": 800,
@@ -168,17 +206,24 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "audioSfx": "../shared/audio/transitions/bell_chime_02.webm",
+      "sceneLayers": {
+        "background": "assets/svg/act_09_nathan/page_06/background.svg",
+        "middleGround": "assets/svg/act_09_nathan/page_06/middleGround.svg",
+        "foreground": "assets/svg/act_09_nathan/page_06/foreground.svg"
+      }
     },
     {
       "id": "nathan_6",
-      "cite": "2 Samuel 12:22",
+      "cite": "2 Samuel 12:13–24",
       "items": [
         {
           "id": "nathan_6_text",
           "type": "text",
           "sfx": false,
-          "text": "The child died, and the king fasted and wept. When the mourning was over, David went in to Bathsheba and comforted her, and she bore a son.",
+          "text": "Nathan told David that God had forgiven him, but there would still be painful consequences. The child became ill and died. Later David comforted Bathsheba.",
           "position": "center",
           "margin": "M",
           "delay": 800,
@@ -196,7 +241,14 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "audioSfx": "../shared/audio/david/sfx/camp_fire.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_09_nathan/page_07/background.svg",
+        "middleGround": "assets/svg/act_09_nathan/page_07/middleGround.svg",
+        "foreground": "assets/svg/act_09_nathan/page_07/foreground.svg"
+      }
     },
     {
       "id": "nathan_7",
@@ -205,7 +257,7 @@
           "id": "nathan_7_text",
           "type": "text",
           "sfx": false,
-          "text": "The king could have silenced the prophet. Instead he listened, and the broken place became the place from which a new child — and a new song — would grow.",
+          "text": "Psalm 51 expresses repentance: asking God for a changed heart and a renewed spirit.",
           "position": "center",
           "margin": "M",
           "delay": 800,
@@ -218,7 +270,7 @@
           "rotation": 0,
           "font": "default",
           "fontSize": 0,
-          "speaker": "god",
+          "speaker": "narrator",
           "align": "center",
           "width": "1/2",
           "zIndex": 1
@@ -245,17 +297,25 @@
           "width": "1/2",
           "zIndex": 2
         }
-      ]
+      ],
+      "readAloud": true,
+      "cite": "Psalm 51:10–17",
+      "audioSfx": "../shared/audio/david/sfx/camp_fire.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_09_nathan/page_08/background.svg",
+        "middleGround": "assets/svg/act_09_nathan/page_08/middleGround.svg",
+        "foreground": "assets/svg/act_09_nathan/page_08/foreground.svg"
+      }
     },
     {
       "id": "nathan_8",
-      "cite": "2 Samuel 12:24",
+      "cite": "2 Samuel 12:24–25",
       "items": [
         {
           "id": "nathan_8_text",
           "type": "text",
           "sfx": false,
-          "text": "The child was named Solomon, and the LORD loved him. Nathan spoke to the boy of wisdom and of a house that would be built without hands.",
+          "text": "Bathsheba later had another son named Solomon. God loved the child, and Nathan delivered a message about him.",
           "position": "center",
           "margin": "M",
           "delay": 800,
@@ -273,7 +333,14 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "audioSfx": "../shared/audio/david/sfx/camp_fire.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_09_nathan/page_09/background.svg",
+        "middleGround": "assets/svg/act_09_nathan/page_09/middleGround.svg",
+        "foreground": "assets/svg/act_09_nathan/page_09/foreground.svg"
+      }
     },
     {
       "id": "nathan_9",
@@ -282,7 +349,7 @@
           "id": "nathan_9_text",
           "type": "text",
           "sfx": false,
-          "text": "Teach him, Nathan. Let him hear the truth of what his father was and of what the LORD has made of him.",
+          "text": "Nathan gave Solomon another name, Jedidiah, because the Lord loved him.",
           "position": "middle-left",
           "margin": "M",
           "delay": 800,
@@ -295,12 +362,20 @@
           "rotation": 0,
           "font": "default",
           "fontSize": 0,
-          "speaker": "david",
+          "speaker": "narrator",
           "align": "left",
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "cite": "2 Samuel 12:24–25",
+      "audioSfx": "../shared/audio/david/sfx/camp_fire.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_09_nathan/page_10/background.svg",
+        "middleGround": "assets/svg/act_09_nathan/page_10/middleGround.svg",
+        "foreground": "assets/svg/act_09_nathan/page_10/foreground.svg"
+      }
     },
     {
       "id": "nathan_10",
@@ -319,7 +394,7 @@
           "id": "nathan_10_text",
           "type": "text",
           "sfx": false,
-          "text": "David's repentance did not erase the past. It changed what the past would become: a testimony that mercy follows the man who owns his failure.",
+          "text": "Being sorry does not erase the harm we cause. David’s story shows the importance of admitting wrongdoing and seeking forgiveness.",
           "position": "center",
           "margin": "M",
           "delay": 800,
@@ -337,7 +412,15 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "cite": "Psalm 51:17",
+      "audioSfx": "../shared/audio/david/sfx/camp_fire.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_09_nathan/page_11/background.svg",
+        "middleGround": "assets/svg/act_09_nathan/page_11/middleGround.svg",
+        "foreground": "assets/svg/act_09_nathan/page_11/foreground.svg"
+      }
     }
   ],
   "scene": "nathan",
@@ -366,5 +449,37 @@
   "materials": [
     "assets/materials/wood_oak-planks3.svg",
     "assets/materials/grass-tufts.svg"
-  ]
+  ],
+  "completionGame": {
+    "version": 1,
+    "mode": "picture",
+    "chapterTitle": "Ch.9 · Nathan's Parable",
+    "plannedMechanic": "picture",
+    "scenes": [
+      {
+        "art": [
+          "assets/svg/act_09_nathan/page_01/background.svg",
+          "assets/svg/act_09_nathan/page_01/middleGround.svg",
+          "assets/svg/act_09_nathan/page_01/foreground.svg"
+        ],
+        "caption": "The prophet Nathan came to the king with a story about a poor man who had one little ewe lamb, and a rich man who took it from him and killed it for his guest."
+      },
+      {
+        "art": [
+          "assets/svg/act_09_nathan/page_06/background.svg",
+          "assets/svg/act_09_nathan/page_06/middleGround.svg",
+          "assets/svg/act_09_nathan/page_06/foreground.svg"
+        ],
+        "caption": "I have sinned against the Lord."
+      },
+      {
+        "art": [
+          "assets/svg/act_09_nathan/page_11/background.svg",
+          "assets/svg/act_09_nathan/page_11/middleGround.svg",
+          "assets/svg/act_09_nathan/page_11/foreground.svg"
+        ],
+        "caption": "Being sorry does not erase the harm we cause. David’s story shows the importance of admitting wrongdoing and seeking forgiveness."
+      }
+    ]
+  }
 }

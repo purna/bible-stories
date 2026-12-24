@@ -43,7 +43,15 @@
           "zIndex": 1
         }
       ],
-      "svg": "persian_court"
+      "svg": "persian_court",
+      "readAloud": true,
+      "cite": "Daniel 6:3",
+      "audioSfx": "../shared/audio/daniel/sfx/stone_footsteps.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_05_den/page_01/background.svg",
+        "middleGround": "assets/svg/act_05_den/page_01/middleGround.svg",
+        "foreground": "assets/svg/act_05_den/page_01/foreground.svg"
+      }
     },
     {
       "id": "den_1",
@@ -71,7 +79,15 @@
           "zIndex": 1
         }
       ],
-      "svg": "satraps_plotting"
+      "svg": "satraps_plotting",
+      "readAloud": true,
+      "cite": "Daniel 6:4",
+      "audioSfx": "../shared/audio/daniel/sfx/stone_footsteps.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_05_den/page_02/background.svg",
+        "middleGround": "assets/svg/act_05_den/page_02/middleGround.svg",
+        "foreground": "assets/svg/act_05_den/page_02/foreground.svg"
+      }
     },
     {
       "id": "den_2",
@@ -99,14 +115,22 @@
           "zIndex": 1
         }
       ],
-      "svg": "satraps_plotting"
+      "svg": "satraps_plotting",
+      "readAloud": true,
+      "cite": "Daniel 6:5",
+      "audioSfx": "../shared/audio/daniel/sfx/stone_footsteps.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_05_den/page_03/background.svg",
+        "middleGround": "assets/svg/act_05_den/page_03/middleGround.svg",
+        "foreground": "assets/svg/act_05_den/page_03/foreground.svg"
+      }
     },
     {
       "id": "den_3",
       "choices": [
         {
-          "label": "Daniel closes his window",
-          "note": "He didn't. They couldn't find fault in him by catching him pray — so the window was always open.",
+          "label": "Could Daniel hide his prayer?",
+          "note": "The record says Daniel prayed as he had before, by windows facing Jerusalem.",
           "decisionId": "den_window",
           "tags": [
             "loyalty:diplomatic",
@@ -115,8 +139,8 @@
           ]
         },
         {
-          "label": "Daniel prays as usual",
-          "note": "Three times a day. Window open. Facing Jerusalem. Exactly as he always had. Because that's what faithfulness looks like.",
+          "label": "Pray as usual",
+          "note": "Daniel continued praying three times a day.",
           "decisionId": "den_pray",
           "tags": [
             "loyalty:god",
@@ -149,7 +173,15 @@
           "zIndex": 1
         }
       ],
-      "svg": "satraps_plotting"
+      "svg": "satraps_plotting",
+      "readAloud": true,
+      "cite": "Daniel 6:7",
+      "audioSfx": "../shared/audio/daniel/sfx/stone_footsteps.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_05_den/page_04/background.svg",
+        "middleGround": "assets/svg/act_05_den/page_04/middleGround.svg",
+        "foreground": "assets/svg/act_05_den/page_04/foreground.svg"
+      }
     },
     {
       "id": "den_4",
@@ -177,7 +209,15 @@
           "zIndex": 1
         }
       ],
-      "svg": "daniel_praying_window"
+      "svg": "daniel_praying_window",
+      "readAloud": true,
+      "cite": "Daniel 6:10",
+      "audioSfx": "../shared/audio/transitions/bell_chime_02.webm",
+      "sceneLayers": {
+        "background": "assets/svg/act_05_den/page_05/background.svg",
+        "middleGround": "assets/svg/act_05_den/page_05/middleGround.svg",
+        "foreground": "assets/svg/act_05_den/page_05/foreground.svg"
+      }
     },
     {
       "id": "den_5",
@@ -205,7 +245,15 @@
           "zIndex": 1
         }
       ],
-      "svg": "daniel_praying_window"
+      "svg": "daniel_praying_window",
+      "readAloud": true,
+      "cite": "Daniel 6:10",
+      "audioSfx": "../shared/audio/daniel/sfx/stone_footsteps.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_05_den/page_06/background.svg",
+        "middleGround": "assets/svg/act_05_den/page_06/middleGround.svg",
+        "foreground": "assets/svg/act_05_den/page_06/foreground.svg"
+      }
     },
     {
       "id": "den_6",
@@ -214,7 +262,7 @@
           "id": "den_6_text",
           "type": "text",
           "sfx": false,
-          "text": "I cannot reverse my own law. I'm so sorry, Daniel.",
+          "text": "Darius tried to find a way to rescue Daniel, but the officials insisted that the decree could not be changed.",
           "position": "center",
           "margin": "M",
           "delay": 800,
@@ -227,13 +275,21 @@
           "rotation": 0,
           "font": "default",
           "fontSize": 0,
-          "speaker": "darius",
+          "speaker": "narrator",
           "align": "center",
           "width": "1/2",
           "zIndex": 1
         }
       ],
-      "svg": "darius_distressed"
+      "svg": "darius_distressed",
+      "readAloud": true,
+      "cite": "Daniel 6:14–16",
+      "audioSfx": "../shared/audio/daniel/sfx/stone_footsteps.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_05_den/page_07/background.svg",
+        "middleGround": "assets/svg/act_05_den/page_07/middleGround.svg",
+        "foreground": "assets/svg/act_05_den/page_07/foreground.svg"
+      }
     },
     {
       "id": "den_7",
@@ -284,7 +340,15 @@
         }
       ],
       "svg": "lions_den_sealed",
-      "sfx": "../shared/audio/daniel/sfx/stone_footsteps.mp3"
+      "sfx": "../shared/audio/daniel/sfx/stone_footsteps.mp3",
+      "readAloud": true,
+      "cite": "Daniel 6:17",
+      "audioSfx": "../shared/audio/daniel/sfx/stone_footsteps.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_05_den/page_08/background.svg",
+        "middleGround": "assets/svg/act_05_den/page_08/middleGround.svg",
+        "foreground": "assets/svg/act_05_den/page_08/foreground.svg"
+      }
     },
     {
       "id": "den_8",
@@ -312,7 +376,15 @@
           "zIndex": 1
         }
       ],
-      "svg": "darius_running"
+      "svg": "darius_running",
+      "readAloud": true,
+      "cite": "Daniel 6:19",
+      "audioSfx": "../shared/audio/daniel/sfx/stone_footsteps.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_05_den/page_09/background.svg",
+        "middleGround": "assets/svg/act_05_den/page_09/middleGround.svg",
+        "foreground": "assets/svg/act_05_den/page_09/foreground.svg"
+      }
     },
     {
       "id": "den_9",
@@ -340,7 +412,15 @@
           "zIndex": 1
         }
       ],
-      "svg": "darius_running"
+      "svg": "darius_running",
+      "readAloud": true,
+      "cite": "Daniel 6:20",
+      "audioSfx": "../shared/audio/daniel/sfx/stone_footsteps.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_05_den/page_10/background.svg",
+        "middleGround": "assets/svg/act_05_den/page_10/middleGround.svg",
+        "foreground": "assets/svg/act_05_den/page_10/foreground.svg"
+      }
     },
     {
       "id": "den_10",
@@ -368,7 +448,15 @@
           "zIndex": 1
         }
       ],
-      "svg": "lions_den_open"
+      "svg": "lions_den_open",
+      "readAloud": true,
+      "cite": "Daniel 6:22",
+      "audioSfx": "../shared/audio/transitions/bell_chime_02.webm",
+      "sceneLayers": {
+        "background": "assets/svg/act_05_den/page_11/background.svg",
+        "middleGround": "assets/svg/act_05_den/page_11/middleGround.svg",
+        "foreground": "assets/svg/act_05_den/page_11/foreground.svg"
+      }
     },
     {
       "id": "den_11",
@@ -396,21 +484,29 @@
           "zIndex": 1
         }
       ],
-      "svg": "lions_den_open"
+      "svg": "lions_den_open",
+      "readAloud": true,
+      "cite": "Daniel 6:23",
+      "audioSfx": "../shared/audio/daniel/sfx/stone_footsteps.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_05_den/page_12/background.svg",
+        "middleGround": "assets/svg/act_05_den/page_12/middleGround.svg",
+        "foreground": "assets/svg/act_05_den/page_12/foreground.svg"
+      }
     },
     {
       "id": "den_12",
       "consequence": {
-        "god_only": "And Daniel prospered. Under Darius. Under Cyrus. Through four kings and two empires — seventy years of exile — he held the line, unbent and unbroken.",
-        "mixed": "And Daniel prospered. Under Darius. Under Cyrus. Through four kings and two empires — seventy years of exile — he held the line, faithful despite the compromises.",
-        "compromised": "And Daniel prospered. Under Darius. Under Cyrus. Through four kings and two empires — seventy years of exile — he held the line, a pragmatic path but a faithful one."
+        "god_only": "Daniel prospered during the reign of Darius and the reign of Cyrus the Persian.",
+        "mixed": "Daniel prospered during the reign of Darius and the reign of Cyrus the Persian.",
+        "compromised": "Daniel prospered during the reign of Darius and the reign of Cyrus the Persian."
       },
       "items": [
         {
           "id": "den_12_text",
           "type": "text",
           "sfx": false,
-          "text": "And Daniel prospered. Under Darius. Under Cyrus. Through four kings and two empires — seventy years of exile — he held the line.",
+          "text": "Daniel prospered during the reign of Darius and the reign of Cyrus the Persian.",
           "position": "center",
           "margin": "M",
           "delay": 800,
@@ -429,21 +525,29 @@
           "zIndex": 1
         }
       ],
-      "svg": "daniel_old_man"
+      "svg": "daniel_old_man",
+      "readAloud": true,
+      "cite": "Daniel 6:28",
+      "audioSfx": "../shared/audio/daniel/sfx/stone_footsteps.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_05_den/page_13/background.svg",
+        "middleGround": "assets/svg/act_05_den/page_13/middleGround.svg",
+        "foreground": "assets/svg/act_05_den/page_13/foreground.svg"
+      }
     },
     {
       "id": "den_13",
       "consequence": {
-        "god_only": "THE END — Conviction sustained across seven decades, unbroken.",
-        "mixed": "THE END — Faithfulness threaded through with compromise, but the line held.",
-        "compromised": "THE END — A different kind of faithfulness, but faithful nonetheless."
+        "god_only": "Daniel had remained faithful through great changes in the kingdom.",
+        "mixed": "Daniel had remained faithful through great changes in the kingdom.",
+        "compromised": "Daniel had remained faithful through great changes in the kingdom."
       },
       "items": [
         {
           "id": "den_13_text",
           "type": "text",
           "sfx": false,
-          "text": "THE END",
+          "text": "Daniel had remained faithful through great changes in the kingdom.",
           "position": "center",
           "margin": "M",
           "delay": 800,
@@ -462,7 +566,15 @@
           "zIndex": 1
         }
       ],
-      "svg": "daniel_old_man"
+      "svg": "daniel_old_man",
+      "readAloud": true,
+      "cite": "Daniel 6:28",
+      "audioSfx": "../shared/audio/daniel/sfx/stone_footsteps.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_05_den/page_14/background.svg",
+        "middleGround": "assets/svg/act_05_den/page_14/middleGround.svg",
+        "foreground": "assets/svg/act_05_den/page_14/foreground.svg"
+      }
     }
   ],
   "assetFolder": "act_05_den",
@@ -490,5 +602,37 @@
     "assets/materials/mosaic-chips.svg",
     "assets/materials/hammered_gold-hammered.svg",
     "assets/materials/stone-flagstone.svg"
-  ]
+  ],
+  "completionGame": {
+    "version": 1,
+    "mode": "route",
+    "chapterTitle": "The Den",
+    "plannedMechanic": "route",
+    "scenes": [
+      {
+        "art": [
+          "assets/svg/act_05_den/page_01/background.svg",
+          "assets/svg/act_05_den/page_01/middleGround.svg",
+          "assets/svg/act_05_den/page_01/foreground.svg"
+        ],
+        "caption": "Under King Darius the Mede, Daniel rose again to the highest rank. And the satraps hated him for it."
+      },
+      {
+        "art": [
+          "assets/svg/act_05_den/page_07/background.svg",
+          "assets/svg/act_05_den/page_07/middleGround.svg",
+          "assets/svg/act_05_den/page_07/foreground.svg"
+        ],
+        "caption": "Darius tried to find a way to rescue Daniel, but the officials insisted that the decree could not be changed."
+      },
+      {
+        "art": [
+          "assets/svg/act_05_den/page_14/background.svg",
+          "assets/svg/act_05_den/page_14/middleGround.svg",
+          "assets/svg/act_05_den/page_14/foreground.svg"
+        ],
+        "caption": "Daniel had remained faithful through great changes in the kingdom."
+      }
+    ]
+  }
 }

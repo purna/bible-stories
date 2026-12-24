@@ -153,7 +153,7 @@ function sceneBeat(act) {
 function sceneAssetPath(act, layer) {
   const beat = sceneBeat(act);
   const layerKey = layer === 'middle_ground' ? 'middleGround' : layer;
-  const linked = act.sceneLayers && act.sceneLayers[beat.folder] && act.sceneLayers[beat.folder][layerKey];
+  const linked = act.lines[lineIdx]?.sceneLayers?.[layerKey] || act.sceneLayers?.[beat.folder]?.[layerKey];
   return linked || `assets/svg/${act.assetFolder}/${beat.folder}/${act.assetStem}_${beat.id}_${layer}.svg`;
 }
 
@@ -227,7 +227,7 @@ function updateNextBtn() {
   const pal = `palette-act-${actIdx + 1}`;
   nextBtn.className = pal;
   nextBtn.classList.toggle('show', atEnd);
-  nextBtn.textContent = actIdx === STORY.length - 1 ? 'Finish story →' : 'Next Chapter ↴';
+  nextBtn.textContent = currentAct().completionGame ? 'Chapter game →' : (actIdx === STORY.length - 1 ? 'Finish story →' : 'Next Chapter ↴');
   nextBtn.classList.toggle('finale', actIdx === STORY.length - 1);
   nextLineBtn.className = pal;
   nextLineBtn.classList.toggle('show', notAtEnd);
@@ -270,6 +270,7 @@ async function renderLine() {
     }
 
   audio.playLineSfx({ ...data, sfx: data.sceneAudioSfx ?? data.sfx });
+    window.LegacyStoryNarration?.page(data, audio);
   audio.playAct(act);
 
   bgGradient.style.background = act.bg;
@@ -303,7 +304,7 @@ async function renderLine() {
 
   // Layer 3: 3D scene objects
   // Layer 3: 3D scene (Three.js)
-  if (use3D && renderer && threeCanvas && window.SCENE_FACTORIES && window.SCENE_FACTORIES[sceneKey]) {
+  if (!data.sceneLayers && use3D && renderer && threeCanvas && window.SCENE_FACTORIES && window.SCENE_FACTORIES[sceneKey]) {
     graphicContainer.classList.add('canvas-mode');
     if (threeCanvas.parentNode) threeCanvas.parentNode.removeChild(threeCanvas);
     graphicContainer.appendChild(threeCanvas);
@@ -330,7 +331,7 @@ async function renderLine() {
 
   const lineDelay = data.delay || 800;
     setTimeout(async () => {
-    if (data.speaker && data.speaker !== 'narrator' && data.speaker !== 'god' && CHARACTER_KEYS[data.speaker]) {
+    if (!data.sceneLayers && data.speaker && data.speaker !== 'narrator' && data.speaker !== 'god' && CHARACTER_KEYS[data.speaker]) {
       const charSvg = await loadCharacter(data.speaker);
       if (charSvg) {
         const charBox = document.createElement('div');
@@ -413,8 +414,11 @@ function fallTransition(mid) {
     setTimeout(() => { portal.className = ''; resolve(); }, 1450);
   });
 }
-function goNextChapter() {
+function goNextChapter(skipChallenge = false) {
+    window.LegacyStoryNarration?.stop();
   if (transitioning) return;
+  if (window.StoryRuntime?.isLocked()) return;
+  if (skipChallenge !== true && window.StoryChapterGames?.open(currentAct(),actIdx,()=>goNextChapter(true))) return;
   if(window.StoryProgress){StoryProgress.markChapter(actIdx,STORY.length);if(actIdx===STORY.length-1&&StoryProgress.allComplete(STORY.length)){StoryProgress.openMap();return;}}
   if (actIdx >= STORY.length - 1) {
     fallTransition(() => { actIdx = 0; lineIdx = 0; populateChapterSelect(); renderLine(); });

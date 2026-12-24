@@ -7,7 +7,10 @@
       "title": "The King's Table",
       "status": "not-connected",
       "kind": null,
-      "source": "Daniel/data/act1_table.json"
+      "source": "Daniel/data/act1_table.json",
+      "runtimeStatus": "shared-adaptation",
+      "runtimeMode": "picture",
+      "runtimeSource": "Daniel/data/act1_table.json"
     },
     {
       "chapter": 2,
@@ -25,10 +28,24 @@
       "title": "The Furnace",
       "status": "not-connected",
       "kind": null,
-      "source": "Daniel/data/act3_furnace.json"
+      "source": "Daniel/data/act3_furnace.json",
+      "runtimeStatus": "shared-adaptation",
+      "runtimeMode": "sequence",
+      "runtimeSource": "Daniel/data/act3_furnace.json"
     },
     {
       "chapter": 4,
+      "id": "proud_king",
+      "title": "The Proud King",
+      "status": "not-connected",
+      "kind": null,
+      "source": "Daniel/data/expanded_proud_king.json",
+      "runtimeStatus": "shared-adaptation",
+      "runtimeMode": "sequence",
+      "runtimeSource": "Daniel/data/expanded_proud_king.json"
+    },
+    {
+      "chapter": 5,
       "id": "writing",
       "title": "The Writing on the Wall",
       "status": "live-copy",
@@ -38,12 +55,59 @@
       "line": 5
     },
     {
-      "chapter": 5,
+      "chapter": 6,
       "id": "den",
       "title": "The Den",
       "status": "not-connected",
       "kind": null,
-      "source": "Daniel/data/act5_den.json"
+      "source": "Daniel/data/act5_den.json",
+      "runtimeStatus": "shared-adaptation",
+      "runtimeMode": "route",
+      "runtimeSource": "Daniel/data/act5_den.json"
+    },
+    {
+      "chapter": 7,
+      "id": "four_beasts",
+      "title": "Four Beasts",
+      "status": "not-connected",
+      "kind": null,
+      "source": "Daniel/data/expanded_four_beasts.json",
+      "runtimeStatus": "shared-adaptation",
+      "runtimeMode": "memory",
+      "runtimeSource": "Daniel/data/expanded_four_beasts.json"
+    },
+    {
+      "chapter": 8,
+      "id": "ram_and_goat",
+      "title": "The Ram and Goat",
+      "status": "not-connected",
+      "kind": null,
+      "source": "Daniel/data/expanded_ram_and_goat.json",
+      "runtimeStatus": "shared-adaptation",
+      "runtimeMode": "crossing",
+      "runtimeSource": "Daniel/data/expanded_ram_and_goat.json"
+    },
+    {
+      "chapter": 9,
+      "id": "seventy_weeks",
+      "title": "Seventy Weeks",
+      "status": "not-connected",
+      "kind": null,
+      "source": "Daniel/data/expanded_seventy_weeks.json",
+      "runtimeStatus": "shared-adaptation",
+      "runtimeMode": "sequence",
+      "runtimeSource": "Daniel/data/expanded_seventy_weeks.json"
+    },
+    {
+      "chapter": 10,
+      "id": "final_vision",
+      "title": "Final Vision",
+      "status": "not-connected",
+      "kind": null,
+      "source": "Daniel/data/expanded_final_vision.json",
+      "runtimeStatus": "shared-adaptation",
+      "runtimeMode": "route",
+      "runtimeSource": "Daniel/data/expanded_final_vision.json"
     }
   ],
   "snapshotSources": [

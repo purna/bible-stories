@@ -362,6 +362,26 @@ function settings(){
     fgPlants:$("fgPlants").checked,fgRocks:$("fgRocks").checked,fgStructures:$("fgStructures").checked,fgProps:$("fgProps").checked,fgFraming:$("fgFraming").checked,
     skyTop:$("skyTop").value,skyBottom:$("skyBottom").value,far:$("far").value,near:$("near").value,accent:$("accent").value,ink:$("ink").value};
 }
+/* Time-of-day post-pass: each story's palette drives the sky colours, so the chosen
+   time of day is applied on top of any story-specific background — a celestial body
+   plus a soft tint that keep the art direction but make the control take effect. */
+function applyTimeOfDay(svg,s){
+  const t=s&&s.tod==="dusk"?"sunset":s&&s.tod;
+  if(!t||t==="day"||!svg.includes("</svg>"))return svg;
+  const defs={
+    dawn:'<linearGradient id="todTint" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffca7a" stop-opacity=".34"/><stop offset=".55" stop-color="#ff9e7a" stop-opacity=".14"/><stop offset="1" stop-color="#ff9e7a" stop-opacity="0"/></linearGradient>',
+    sunset:'<linearGradient id="todTint" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7a4a8f" stop-opacity=".30"/><stop offset=".6" stop-color="#e07a3f" stop-opacity=".16"/><stop offset="1" stop-color="#e07a3f" stop-opacity="0"/></linearGradient>',
+    night:'<linearGradient id="todTint" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1030" stop-opacity=".42"/><stop offset="1" stop-color="#0a1030" stop-opacity=".18"/></linearGradient>'
+  }[t]||"";
+  const body={
+    dawn:'<circle cx="330" cy="560" r="120" fill="#ffd98a" opacity=".85"/><circle cx="330" cy="560" r="210" fill="#ffd98a" opacity=".22"/>',
+    sunset:'<circle cx="1590" cy="580" r="130" fill="#ff9e5a" opacity=".9"/><circle cx="1590" cy="580" r="230" fill="#ff9e5a" opacity=".22"/>',
+    night:`${stars(mulberry32(hash("tod|"+(s.seed||1))),42)}<circle cx="1520" cy="250" r="60" fill="#efe4bd" opacity=".95"/><circle cx="1497" cy="232" r="50" fill="#101735" opacity=".9"/>`
+  }[t]||"";
+  if(!defs&&!body)return svg;
+  const inject=`<defs>${defs}</defs><rect width="1920" height="1080" fill="url(#todTint)"/>${body}`;
+  return svg.replace(/<\/svg>\s*$/,inject+"</svg>");
+}
 function render(){
   const c=currentChapter(), b=currentBeat(), s=settings(), act=(Number($("chapter").value)||0)+1;
   const stem=c.assetStem||`${slug(displayStory(storyKey))}_act${act}`;
@@ -369,7 +389,7 @@ function render(){
   const bg=buildBackgroundSVG(c,b,s,act);
   const mid=buildMiddleSVG(c,b,s,act);
   const fg=buildForegroundSVG(c,b,s,act);
-  $("bgLayer").innerHTML=bg; $("midLayer").innerHTML=mid; $("fgLayer").innerHTML=fg;
+  $("bgLayer").innerHTML=applyTimeOfDay(bg,s); $("midLayer").innerHTML=mid; $("fgLayer").innerHTML=fg;
   $("brief").innerHTML=`<strong>${escapeHtml(c.title)}</strong><br>${escapeHtml(c.director||c.brief||"")}<br><small>${escapeHtml(c.panelNotes?.[b.id]||b.note)}</small>${c.materials?.length?`<br><small>Materials: ${escapeHtml(c.materials.join(", "))}</small>`:""}`;
   $("sceneName").textContent=`Act ${act} · ${c.title} · ${b.id} ${b.name}`;
   $("sceneMeta").textContent=`${displayStory(storyKey)} · ${s.env} · ${s.tod} · seed ${s.seed}`;

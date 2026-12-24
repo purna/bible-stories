@@ -35,7 +35,15 @@
           "zIndex": 1
         }
       ],
-      "svg": "garden_eden"
+      "svg": "garden_eden",
+      "cite": "Genesis 2:7",
+      "readAloud": true,
+      "audioSfx": "../shared/audio/adam/sfx/garden_water.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_02_garden/page_01/background.svg",
+        "middleGround": "assets/svg/act_02_garden/page_01/middleGround.svg",
+        "foreground": "assets/svg/act_02_garden/page_01/foreground.svg"
+      }
     },
     {
       "id": "garden_1",
@@ -63,7 +71,15 @@
           "zIndex": 1
         }
       ],
-      "svg": "garden_placed"
+      "svg": "garden_placed",
+      "cite": "Genesis 2:15",
+      "readAloud": true,
+      "audioSfx": "../shared/audio/adam/sfx/garden_water.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_02_garden/page_02/background.svg",
+        "middleGround": "assets/svg/act_02_garden/page_02/middleGround.svg",
+        "foreground": "assets/svg/act_02_garden/page_02/foreground.svg"
+      }
     },
     {
       "id": "garden_2",
@@ -92,7 +108,15 @@
         }
       ],
       "svg": "garden_trees",
-      "sfx": "../shared/audio/adam/sfx/garden_water.mp3"
+      "sfx": "../shared/audio/adam/sfx/garden_water.mp3",
+      "cite": "Genesis 2:8–9",
+      "readAloud": true,
+      "audioSfx": "../shared/audio/adam/sfx/garden_water.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_02_garden/page_03/background.svg",
+        "middleGround": "assets/svg/act_02_garden/page_03/middleGround.svg",
+        "foreground": "assets/svg/act_02_garden/page_03/foreground.svg"
+      }
     },
     {
       "id": "garden_3",
@@ -120,7 +144,15 @@
           "zIndex": 1
         }
       ],
-      "svg": "garden_command"
+      "svg": "garden_command",
+      "cite": "Genesis 2:16–17",
+      "readAloud": true,
+      "audioSfx": "../shared/audio/adam/sfx/garden_water.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_02_garden/page_04/background.svg",
+        "middleGround": "assets/svg/act_02_garden/page_04/middleGround.svg",
+        "foreground": "assets/svg/act_02_garden/page_04/foreground.svg"
+      }
     },
     {
       "id": "garden_4",
@@ -158,7 +190,15 @@
           "zIndex": 1
         }
       ],
-      "svg": "garden_warning"
+      "svg": "garden_warning",
+      "cite": "Genesis 2:17",
+      "readAloud": true,
+      "audioSfx": "../shared/audio/adam/sfx/garden_water.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_02_garden/page_05/background.svg",
+        "middleGround": "assets/svg/act_02_garden/page_05/middleGround.svg",
+        "foreground": "assets/svg/act_02_garden/page_05/foreground.svg"
+      }
     },
     {
       "id": "garden_5",
@@ -167,7 +207,7 @@
           "id": "garden_5_text",
           "type": "text",
           "sfx": false,
-          "text": "So the man tended the garden. He named every creature. And he walked with God in the cool of the day.",
+          "text": "Adam cared for the garden and gave names to the animals.",
           "position": "center",
           "margin": "M",
           "delay": 800,
@@ -186,7 +226,15 @@
           "zIndex": 1
         }
       ],
-      "svg": "garden_tended"
+      "svg": "garden_tended",
+      "cite": "Genesis 2:15,19–20",
+      "readAloud": true,
+      "audioSfx": "../shared/audio/adam/sfx/garden_water.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_02_garden/page_06/background.svg",
+        "middleGround": "assets/svg/act_02_garden/page_06/middleGround.svg",
+        "foreground": "assets/svg/act_02_garden/page_06/foreground.svg"
+      }
     }
   ],
   "assetFolder": "act_02_garden",
@@ -213,5 +261,62 @@
     "assets/materials/leaves-canopy.svg",
     "assets/materials/water_still-eddies.svg",
     "assets/materials/wood_oak-planks3.svg"
-  ]
+  ],
+  "completionGame": {
+    "version": 1,
+    "mode": "craft",
+    "chapterTitle": "The Garden",
+    "plannedMechanic": "faith-crafting",
+    "theme": {
+      "title": "Care for the Garden",
+      "recipes": [
+        {
+          "result": "Plant a seed",
+          "ingredients": [
+            "Seed",
+            "Soil"
+          ],
+          "hint": "A seed needs a place to grow."
+        },
+        {
+          "result": "Water a plant",
+          "ingredients": [
+            "Water",
+            "Water jar"
+          ],
+          "hint": "Carry water to the growing plants."
+        }
+      ],
+      "extras": [
+        "Stone",
+        "Wool"
+      ]
+    },
+    "scenes": [
+      {
+        "art": [
+          "assets/svg/act_02_garden/page_01/background.svg",
+          "assets/svg/act_02_garden/page_01/middleGround.svg",
+          "assets/svg/act_02_garden/page_01/foreground.svg"
+        ],
+        "caption": "The Lord God formed a man from the dust of the ground, and breathed into his nostrils the breath of life. And the man became a living being."
+      },
+      {
+        "art": [
+          "assets/svg/act_02_garden/page_03/background.svg",
+          "assets/svg/act_02_garden/page_03/middleGround.svg",
+          "assets/svg/act_02_garden/page_03/foreground.svg"
+        ],
+        "caption": "The garden was a paradise — every tree was pleasing to the eye, and every fruit was good for food. The tree of life and the tree of the knowledge of good and evil stood in its midst."
+      },
+      {
+        "art": [
+          "assets/svg/act_02_garden/page_06/background.svg",
+          "assets/svg/act_02_garden/page_06/middleGround.svg",
+          "assets/svg/act_02_garden/page_06/foreground.svg"
+        ],
+        "caption": "Adam cared for the garden and gave names to the animals."
+      }
+    ]
+  }
 }

@@ -31,17 +31,24 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_05_the_dream/page_01/background.svg",
+        "middleGround": "assets/svg/act_05_the_dream/page_01/middleGround.svg",
+        "foreground": "assets/svg/act_05_the_dream/page_01/foreground.svg"
+      }
     },
     {
       "id": "the_dream_1",
-      "cite": "Judges 6:37",
+      "cite": "Judges 7:10–11",
       "items": [
         {
           "id": "the_dream_1_text",
           "type": "text",
           "sfx": false,
-          "text": "If you will save Israel by my hand, let this be the sign: a fleece of dew, a bowl of water.",
+          "text": "If you are afraid, take your servant Purah with you and listen to what the people in the camp are saying.",
           "position": "center",
           "margin": "M",
           "delay": 800,
@@ -54,12 +61,19 @@
           "rotation": 0,
           "font": "default",
           "fontSize": 0,
-          "speaker": "gideon",
+          "speaker": "god",
           "align": "center",
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_05_the_dream/page_02/background.svg",
+        "middleGround": "assets/svg/act_05_the_dream/page_02/middleGround.svg",
+        "foreground": "assets/svg/act_05_the_dream/page_02/foreground.svg"
+      }
     },
     {
       "id": "the_dream_2",
@@ -87,7 +101,14 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_05_the_dream/page_03/background.svg",
+        "middleGround": "assets/svg/act_05_the_dream/page_03/middleGround.svg",
+        "foreground": "assets/svg/act_05_the_dream/page_03/foreground.svg"
+      }
     },
     {
       "id": "the_dream_3",
@@ -137,7 +158,14 @@
           "width": "1/2",
           "zIndex": 2
         }
-      ]
+      ],
+      "readAloud": true,
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_05_the_dream/page_04/background.svg",
+        "middleGround": "assets/svg/act_05_the_dream/page_04/middleGround.svg",
+        "foreground": "assets/svg/act_05_the_dream/page_04/foreground.svg"
+      }
     },
     {
       "id": "the_dream_4",
@@ -165,7 +193,14 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_05_the_dream/page_05/background.svg",
+        "middleGround": "assets/svg/act_05_the_dream/page_05/middleGround.svg",
+        "foreground": "assets/svg/act_05_the_dream/page_05/foreground.svg"
+      }
     },
     {
       "id": "the_dream_5",
@@ -193,7 +228,14 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_05_the_dream/page_06/background.svg",
+        "middleGround": "assets/svg/act_05_the_dream/page_06/middleGround.svg",
+        "foreground": "assets/svg/act_05_the_dream/page_06/foreground.svg"
+      }
     },
     {
       "id": "the_dream_6",
@@ -202,7 +244,7 @@
           "id": "the_dream_6_text",
           "type": "text",
           "sfx": false,
-          "text": "The dream is not Gideon's, and the falling tent is not a real attack. It is a whisper the enemy spoke against itself.",
+          "text": "The dream and its meaning gave Gideon courage to return to the Israelites.",
           "position": "center",
           "margin": "M",
           "delay": 800,
@@ -220,18 +262,26 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_05_the_dream/page_07/background.svg",
+        "middleGround": "assets/svg/act_05_the_dream/page_07/middleGround.svg",
+        "foreground": "assets/svg/act_05_the_dream/page_07/foreground.svg"
+      },
+      "cite": "Judges 7:13–15"
     },
     {
       "id": "the_dream_7",
       "choices": [
         {
-          "label": "Return to the three hundred",
-          "note": "The story keeps its shape; Gideon carries the assurance forward."
+          "label": "Who dreamed of the barley loaf?",
+          "note": "A Midianite soldier told the dream; Gideon overheard it."
         },
         {
-          "label": "Rest at the camp's edge",
-          "note": "A pause does not change the outcome. It only lets the player breathe."
+          "label": "What did Gideon do afterwards?",
+          "note": "He worshipped God and returned to encourage his men."
         }
       ],
       "items": [
@@ -239,7 +289,7 @@
           "id": "the_dream_7_text",
           "type": "text",
           "sfx": false,
-          "text": "The overheard assurance settles. The route was an adaptation — it cannot change the outcome. What remains is trust.",
+          "text": "Gideon worshipped God and told his army that the Lord had given them victory.",
           "position": "center",
           "margin": "M",
           "delay": 800,
@@ -257,7 +307,15 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_05_the_dream/page_08/background.svg",
+        "middleGround": "assets/svg/act_05_the_dream/page_08/middleGround.svg",
+        "foreground": "assets/svg/act_05_the_dream/page_08/foreground.svg"
+      },
+      "cite": "Judges 7:15"
     }
   ],
   "scene": "the_dream",
@@ -287,5 +345,41 @@
     "assets/materials/torch_flame-flames.svg",
     "assets/materials/tent_fabric-basket.svg",
     "assets/materials/sword_iron-blade.svg"
-  ]
+  ],
+  "completionGame": {
+    "version": 1,
+    "mode": "stack",
+    "chapterTitle": "Ch.5 · The Dream",
+    "plannedMechanic": "stack",
+    "theme": {
+      "title": "Ch.5 · The Dream",
+      "object": "Barley loaf"
+    },
+    "scenes": [
+      {
+        "art": [
+          "assets/svg/act_05_the_dream/page_01/background.svg",
+          "assets/svg/act_05_the_dream/page_01/middleGround.svg",
+          "assets/svg/act_05_the_dream/page_01/foreground.svg"
+        ],
+        "caption": "That night, the Lord says: arise, go down to the camp. I have given it into your hand."
+      },
+      {
+        "art": [
+          "assets/svg/act_05_the_dream/page_04/background.svg",
+          "assets/svg/act_05_the_dream/page_04/middleGround.svg",
+          "assets/svg/act_05_the_dream/page_04/foreground.svg"
+        ],
+        "caption": "In a tent, a soldier tells his friend a dream: a barley cake tumbled into the camp, struck the tent, and it lay flat."
+      },
+      {
+        "art": [
+          "assets/svg/act_05_the_dream/page_08/background.svg",
+          "assets/svg/act_05_the_dream/page_08/middleGround.svg",
+          "assets/svg/act_05_the_dream/page_08/foreground.svg"
+        ],
+        "caption": "Gideon worshipped God and told his army that the Lord had given them victory."
+      }
+    ]
+  }
 }

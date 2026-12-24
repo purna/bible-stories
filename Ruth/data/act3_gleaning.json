@@ -6,13 +6,13 @@
   "lines": [
     {
       "id": "gleaning_0",
-      "cite": "Ruth 2:2",
+      "cite": "Ruth 1:22; 2:2",
       "items": [
         {
           "id": "gleaning_0_text",
           "type": "text",
           "sfx": false,
-          "text": "When they arrived in Bethlehem, the barley harvest had just begun. Ruth spoke to Naomi with a plan.",
+          "text": "When they arrived in Bethlehem, the barley harvest was beginning. Ruth asked Naomi if she could gather leftover grain.",
           "position": "center",
           "margin": "M",
           "delay": 800,
@@ -30,7 +30,14 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "audioSfx": "../shared/audio/daniel/sfx/babylon_crowd.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_03_gleaning/page_01/background.svg",
+        "middleGround": "assets/svg/act_03_gleaning/page_01/middleGround.svg",
+        "foreground": "assets/svg/act_03_gleaning/page_01/foreground.svg"
+      }
     },
     {
       "id": "gleaning_1",
@@ -57,7 +64,15 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "cite": "Ruth 2:2",
+      "audioSfx": "../shared/audio/daniel/sfx/babylon_crowd.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_03_gleaning/page_02/background.svg",
+        "middleGround": "assets/svg/act_03_gleaning/page_02/middleGround.svg",
+        "foreground": "assets/svg/act_03_gleaning/page_02/foreground.svg"
+      }
     },
     {
       "id": "gleaning_2",
@@ -84,7 +99,15 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "cite": "Ruth 2:2",
+      "audioSfx": "../shared/audio/daniel/sfx/babylon_crowd.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_03_gleaning/page_03/background.svg",
+        "middleGround": "assets/svg/act_03_gleaning/page_03/middleGround.svg",
+        "foreground": "assets/svg/act_03_gleaning/page_03/foreground.svg"
+      }
     },
     {
       "id": "gleaning_3",
@@ -112,7 +135,14 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_03_gleaning/page_04/background.svg",
+        "middleGround": "assets/svg/act_03_gleaning/page_04/middleGround.svg",
+        "foreground": "assets/svg/act_03_gleaning/page_04/foreground.svg"
+      }
     },
     {
       "id": "gleaning_4",
@@ -150,7 +180,14 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_03_gleaning/page_05/background.svg",
+        "middleGround": "assets/svg/act_03_gleaning/page_05/middleGround.svg",
+        "foreground": "assets/svg/act_03_gleaning/page_05/foreground.svg"
+      }
     },
     {
       "id": "gleaning_5",
@@ -177,7 +214,15 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "cite": "Ruth 2:7",
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_03_gleaning/page_06/background.svg",
+        "middleGround": "assets/svg/act_03_gleaning/page_06/middleGround.svg",
+        "foreground": "assets/svg/act_03_gleaning/page_06/foreground.svg"
+      }
     }
   ],
   "svg": "gleaning",
@@ -207,5 +252,37 @@
   "materials": [
     "assets/materials/grass-tufts.svg",
     "assets/materials/water_still-eddies.svg"
-  ]
+  ],
+  "completionGame": {
+    "version": 1,
+    "mode": "picture",
+    "chapterTitle": "Ch.3 · Gleaning",
+    "plannedMechanic": "faith-crafting",
+    "scenes": [
+      {
+        "art": [
+          "assets/svg/act_03_gleaning/page_01/background.svg",
+          "assets/svg/act_03_gleaning/page_01/middleGround.svg",
+          "assets/svg/act_03_gleaning/page_01/foreground.svg"
+        ],
+        "caption": "When they arrived in Bethlehem, the barley harvest was beginning. Ruth asked Naomi if she could gather leftover grain."
+      },
+      {
+        "art": [
+          "assets/svg/act_03_gleaning/page_03/background.svg",
+          "assets/svg/act_03_gleaning/page_03/middleGround.svg",
+          "assets/svg/act_03_gleaning/page_03/foreground.svg"
+        ],
+        "caption": "Go ahead, my daughter."
+      },
+      {
+        "art": [
+          "assets/svg/act_03_gleaning/page_06/background.svg",
+          "assets/svg/act_03_gleaning/page_06/middleGround.svg",
+          "assets/svg/act_03_gleaning/page_06/foreground.svg"
+        ],
+        "caption": "The sun rose higher. Ruth kept her head down and her hands steady. The field was generous to those who came last."
+      }
+    ]
+  }
 }

@@ -7,13 +7,47 @@
   "lines": [
     {
       "id": "before_the_throne_0",
-      "cite": "Exodus; Numbers; Deuteronomy 31–34",
+      "cite": "Exodus 5:1–2",
       "items": [
         {
           "id": "before_the_throne_0_text",
           "type": "text",
           "sfx": false,
-          "text": "Match signs and warnings to each audience.",
+          "text": "The God of Israel says to let his people go so they can worship him in the wilderness.",
+          "position": "middle-left",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "wave",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "moses",
+          "align": "left",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act03_before_the_throne/page_01/background.svg",
+        "middleGround": "assets/svg/act03_before_the_throne/page_01/middleGround.svg",
+        "foreground": "assets/svg/act03_before_the_throne/page_01/foreground.svg"
+      },
+      "readAloud": true,
+      "audioSfx": "../shared/audio/daniel/sfx/babylon_crowd.mp3"
+    },
+    {
+      "id": "before_the_throne_1",
+      "items": [
+        {
+          "id": "before_the_throne_1_text",
+          "type": "text",
+          "sfx": false,
+          "text": "Instead, Pharaoh made the slaves work even harder. They had to find their own straw but still make the same number of bricks.",
           "position": "middle-left",
           "margin": "M",
           "delay": 800,
@@ -31,34 +65,15 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
-    },
-    {
-      "id": "before_the_throne_1",
-      "items": [
-        {
-          "id": "before_the_throne_1_text",
-          "type": "text",
-          "sfx": false,
-          "text": "Will a rescued people learn to trust the God who leads them through uncertainty? — Before the Throne is the next step in that question.",
-          "position": "center",
-          "margin": "M",
-          "delay": 800,
-          "visibleDuration": 0,
-          "entryFx": "fade",
-          "exitFx": "fade",
-          "style": "comic",
-          "bold": false,
-          "italic": false,
-          "rotation": 0,
-          "font": "default",
-          "fontSize": 0,
-          "speaker": "narrator",
-          "align": "center",
-          "width": "1/2",
-          "zIndex": 1
-        }
-      ]
+      ],
+      "cite": "Exodus 5:6–19",
+      "sceneLayers": {
+        "background": "assets/svg/act03_before_the_throne/page_02/background.svg",
+        "middleGround": "assets/svg/act03_before_the_throne/page_02/middleGround.svg",
+        "foreground": "assets/svg/act03_before_the_throne/page_02/foreground.svg"
+      },
+      "readAloud": true,
+      "audioSfx": "../shared/audio/daniel/sfx/stone_footsteps.mp3"
     },
     {
       "id": "before_the_throne_2",
@@ -67,67 +82,8 @@
           "id": "before_the_throne_2_text",
           "type": "text",
           "sfx": false,
-          "text": "The story does not turn on a hero's strength. It turns on the choice made in the ordinary moment.",
-          "position": "center",
-          "margin": "M",
-          "delay": 800,
-          "visibleDuration": 0,
-          "entryFx": "bounce",
-          "exitFx": "fade",
-          "style": "comic",
-          "bold": false,
-          "italic": false,
-          "rotation": 0,
-          "font": "default",
-          "fontSize": 0,
-          "speaker": "god",
-          "align": "center",
-          "width": "1/2",
-          "zIndex": 1
-        },
-        {
-          "id": "before_the_throne_2_sfx",
-          "type": "sfx",
-          "sfx": true,
-          "text": "THE WORD STANDS",
-          "position": "top-middle",
-          "margin": "M",
-          "delay": 800,
-          "visibleDuration": 0,
-          "entryFx": "bounce",
-          "exitFx": "fade",
-          "style": "sfx-impact",
-          "bold": false,
-          "italic": false,
-          "rotation": 0,
-          "font": "default",
-          "fontSize": 0,
-          "speaker": "god",
-          "align": "center",
-          "width": "1/2",
-          "zIndex": 2
-        }
-      ]
-    },
-    {
-      "id": "before_the_throne_3",
-      "choices": [
-        {
-          "label": "Walk on with the lesson",
-          "note": "The story keeps its shape and the player carries the reflection forward."
-        },
-        {
-          "label": "Rest here a moment",
-          "note": "A pause does not change the outcome. It only lets the player breathe."
-        }
-      ],
-      "items": [
-        {
-          "id": "before_the_throne_3_text",
-          "type": "text",
-          "sfx": false,
-          "text": "The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite.",
-          "position": "center",
+          "text": "God sent signs and plagues across Egypt: the river was affected, frogs came, and darkness covered the land. Pharaoh repeatedly refused to free the people.",
+          "position": "middle-left",
           "margin": "M",
           "delay": 800,
           "visibleDuration": 0,
@@ -140,11 +96,54 @@
           "font": "default",
           "fontSize": 0,
           "speaker": "narrator",
-          "align": "center",
+          "align": "left",
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "cite": "Exodus 7–10",
+      "sceneLayers": {
+        "background": "assets/svg/act03_before_the_throne/page_03/background.svg",
+        "middleGround": "assets/svg/act03_before_the_throne/page_03/middleGround.svg",
+        "foreground": "assets/svg/act03_before_the_throne/page_03/foreground.svg"
+      },
+      "readAloud": true,
+      "audioSfx": "../shared/audio/moses/sfx/wilderness_wind.mp3"
+    },
+    {
+      "id": "before_the_throne_3",
+      "items": [
+        {
+          "id": "before_the_throne_3_text",
+          "type": "text",
+          "sfx": false,
+          "text": "Moses warned Pharaoh about one final, terrible plague. After it, Pharaoh would finally let the Israelites leave.",
+          "position": "middle-left",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "fade",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "narrator",
+          "align": "left",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ],
+      "cite": "Exodus 11:1–8",
+      "sceneLayers": {
+        "background": "assets/svg/act03_before_the_throne/page_04/background.svg",
+        "middleGround": "assets/svg/act03_before_the_throne/page_04/middleGround.svg",
+        "foreground": "assets/svg/act03_before_the_throne/page_04/foreground.svg"
+      },
+      "readAloud": true,
+      "audioSfx": "../shared/audio/transitions/bell_chime_02.webm"
     }
   ],
   "scene": "before_the_throne",
@@ -175,5 +174,37 @@
     "assets/materials/nile_reeds-riverbank.svg",
     "assets/materials/hammered_gold-hammered.svg",
     "assets/materials/stone_tablets-hewn.svg"
-  ]
+  ],
+  "completionGame": {
+    "version": 1,
+    "mode": "sequence",
+    "chapterTitle": "Ch.3 · Before the Throne",
+    "plannedMechanic": "sequence",
+    "scenes": [
+      {
+        "art": [
+          "assets/svg/act03_before_the_throne/page_01/background.svg",
+          "assets/svg/act03_before_the_throne/page_01/middleGround.svg",
+          "assets/svg/act03_before_the_throne/page_01/foreground.svg"
+        ],
+        "caption": "The God of Israel says to let his people go so they can worship him in the wilderness."
+      },
+      {
+        "art": [
+          "assets/svg/act03_before_the_throne/page_02/background.svg",
+          "assets/svg/act03_before_the_throne/page_02/middleGround.svg",
+          "assets/svg/act03_before_the_throne/page_02/foreground.svg"
+        ],
+        "caption": "Instead, Pharaoh made the slaves work even harder. They had to find their own straw but still make the same number of bricks."
+      },
+      {
+        "art": [
+          "assets/svg/act03_before_the_throne/page_04/background.svg",
+          "assets/svg/act03_before_the_throne/page_04/middleGround.svg",
+          "assets/svg/act03_before_the_throne/page_04/foreground.svg"
+        ],
+        "caption": "Moses warned Pharaoh about one final, terrible plague. After it, Pharaoh would finally let the Israelites leave."
+      }
+    ]
+  }
 }

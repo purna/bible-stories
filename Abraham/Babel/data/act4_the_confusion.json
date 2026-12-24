@@ -7,13 +7,13 @@
   "lines": [
     {
       "id": "the_confusion_0",
-      "cite": "Genesis 11:1-9",
+      "cite": "Genesis 11:7",
       "items": [
         {
           "id": "the_confusion_0_text",
           "type": "text",
           "sfx": false,
-          "text": "Watch the languages scatter as the work stops.",
+          "text": "The people could no longer understand one another’s words.",
           "position": "middle-left",
           "margin": "M",
           "delay": 800,
@@ -31,7 +31,14 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_04_the_confusion/page_01/background.svg",
+        "middleGround": "assets/svg/act_04_the_confusion/page_01/middleGround.svg",
+        "foreground": "assets/svg/act_04_the_confusion/page_01/foreground.svg"
+      },
+      "readAloud": true,
+      "audioSfx": "../../shared/audio/daniel/sfx/babylon_crowd.mp3"
     },
     {
       "id": "the_confusion_1",
@@ -40,8 +47,8 @@
           "id": "the_confusion_1_text",
           "type": "text",
           "sfx": false,
-          "text": "Can human ambition be redirected toward shared blessing instead of self-exaltation? — The Confusion is the next step in that question.",
-          "position": "center",
+          "text": "Imagine trying to ask for a brick when nobody understands your words! The workers could not keep building together.",
+          "position": "middle-left",
           "margin": "M",
           "delay": 800,
           "visibleDuration": 0,
@@ -54,11 +61,19 @@
           "font": "default",
           "fontSize": 0,
           "speaker": "narrator",
-          "align": "center",
+          "align": "left",
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_04_the_confusion/page_02/background.svg",
+        "middleGround": "assets/svg/act_04_the_confusion/page_02/middleGround.svg",
+        "foreground": "assets/svg/act_04_the_confusion/page_02/foreground.svg"
+      },
+      "cite": "Genesis 11:7–8",
+      "readAloud": true,
+      "audioSfx": "../../shared/audio/daniel/sfx/stone_footsteps.mp3"
     },
     {
       "id": "the_confusion_2",
@@ -67,12 +82,12 @@
           "id": "the_confusion_2_text",
           "type": "text",
           "sfx": false,
-          "text": "The story does not turn on a hero's strength. It turns on the choice made in the ordinary moment.",
-          "position": "center",
+          "text": "Their work stopped. The city was left unfinished.",
+          "position": "middle-left",
           "margin": "M",
           "delay": 800,
           "visibleDuration": 0,
-          "entryFx": "bounce",
+          "entryFx": "fade",
           "exitFx": "fade",
           "style": "comic",
           "bold": false,
@@ -80,34 +95,20 @@
           "rotation": 0,
           "font": "default",
           "fontSize": 0,
-          "speaker": "god",
-          "align": "center",
+          "speaker": "narrator",
+          "align": "left",
           "width": "1/2",
           "zIndex": 1
-        },
-        {
-          "id": "the_confusion_2_sfx",
-          "type": "sfx",
-          "sfx": true,
-          "text": "THE WORD STANDS",
-          "position": "top-middle",
-          "margin": "M",
-          "delay": 800,
-          "visibleDuration": 0,
-          "entryFx": "bounce",
-          "exitFx": "fade",
-          "style": "sfx-impact",
-          "bold": false,
-          "italic": false,
-          "rotation": 0,
-          "font": "default",
-          "fontSize": 0,
-          "speaker": "god",
-          "align": "center",
-          "width": "1/2",
-          "zIndex": 2
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_04_the_confusion/page_03/background.svg",
+        "middleGround": "assets/svg/act_04_the_confusion/page_03/middleGround.svg",
+        "foreground": "assets/svg/act_04_the_confusion/page_03/foreground.svg"
+      },
+      "cite": "Genesis 11:8",
+      "readAloud": true,
+      "audioSfx": "../../shared/audio/moses/sfx/wilderness_wind.mp3"
     },
     {
       "id": "the_confusion_3",
@@ -126,8 +127,8 @@
           "id": "the_confusion_3_text",
           "type": "text",
           "sfx": false,
-          "text": "The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite.",
-          "position": "center",
+          "text": "God scattered the people from Shinar across the earth. They began to leave the city in different directions.",
+          "position": "middle-left",
           "margin": "M",
           "delay": 800,
           "visibleDuration": 0,
@@ -140,14 +141,54 @@
           "font": "default",
           "fontSize": 0,
           "speaker": "narrator",
-          "align": "center",
+          "align": "left",
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act_04_the_confusion/page_04/background.svg",
+        "middleGround": "assets/svg/act_04_the_confusion/page_04/middleGround.svg",
+        "foreground": "assets/svg/act_04_the_confusion/page_04/foreground.svg"
+      },
+      "cite": "Genesis 11:8",
+      "readAloud": true,
+      "audioSfx": "../../shared/audio/david/sfx/shepherd_footsteps.mp3"
     }
   ],
   "scene": "the_confusion",
   "foreground": "fg_the_confusion",
-  "index": 3
+  "index": 3,
+  "completionGame": {
+    "version": 1,
+    "mode": "route",
+    "chapterTitle": "Ch.4 · The Confusion",
+    "plannedMechanic": "route",
+    "scenes": [
+      {
+        "art": [
+          "assets/svg/act_04_the_confusion/page_01/background.svg",
+          "assets/svg/act_04_the_confusion/page_01/middleGround.svg",
+          "assets/svg/act_04_the_confusion/page_01/foreground.svg"
+        ],
+        "caption": "The people could no longer understand one another’s words."
+      },
+      {
+        "art": [
+          "assets/svg/act_04_the_confusion/page_02/background.svg",
+          "assets/svg/act_04_the_confusion/page_02/middleGround.svg",
+          "assets/svg/act_04_the_confusion/page_02/foreground.svg"
+        ],
+        "caption": "Imagine trying to ask for a brick when nobody understands your words! The workers could not keep building together."
+      },
+      {
+        "art": [
+          "assets/svg/act_04_the_confusion/page_04/background.svg",
+          "assets/svg/act_04_the_confusion/page_04/middleGround.svg",
+          "assets/svg/act_04_the_confusion/page_04/foreground.svg"
+        ],
+        "caption": "God scattered the people from Shinar across the earth. They began to leave the city in different directions."
+      }
+    ]
+  }
 }

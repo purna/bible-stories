@@ -1,4 +1,4 @@
-const CACHE_NAME = 'journey64';
+const CACHE_NAME = 'abraham-story-bundle-completion68-depth1-games74-cast2-mix1';
 const STORY_SCOPE = new URL('./', self.location.href);
 
 self.addEventListener('install', event => {

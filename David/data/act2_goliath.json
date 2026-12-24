@@ -7,13 +7,13 @@
   "lines": [
     {
       "id": "goliath_0",
-      "cite": "1 Samuel 17:4",
+      "cite": "1 Samuel 17:4–16",
       "items": [
         {
           "id": "goliath_0_text",
           "type": "text",
           "sfx": false,
-          "text": "For forty days the Philistine champion stood in the valley, morning and evening, calling for a champion of Israel. His height was six cubits and his spear was like a weaver's beam.",
+          "text": "For forty days Goliath challenged Israel. He was a huge Philistine warrior, and the Israelite soldiers were frightened.",
           "position": "middle-left",
           "margin": "M",
           "delay": 800,
@@ -31,7 +31,14 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "audioSfx": "../shared/audio/david/sfx/army_crowd.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_02_goliath/page_01/background.svg",
+        "middleGround": "assets/svg/act_02_goliath/page_01/middleGround.svg",
+        "foreground": "assets/svg/act_02_goliath/page_01/foreground.svg"
+      }
     },
     {
       "id": "goliath_1",
@@ -58,7 +65,15 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "cite": "1 Samuel 17:24",
+      "audioSfx": "../shared/audio/david/sfx/army_crowd.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_02_goliath/page_02/background.svg",
+        "middleGround": "assets/svg/act_02_goliath/page_02/middleGround.svg",
+        "foreground": "assets/svg/act_02_goliath/page_02/foreground.svg"
+      }
     },
     {
       "id": "goliath_2",
@@ -67,7 +82,7 @@
           "id": "goliath_2_text",
           "type": "text",
           "sfx": false,
-          "text": "Send me a man! Let him come down and fight. If he falls, we serve you. If I fall, we serve your God.",
+          "text": "Choose someone to face me. If he defeats me, the Philistines will serve you. If I defeat him, you will serve us.",
           "position": "middle-right",
           "margin": "M",
           "delay": 800,
@@ -85,7 +100,15 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "cite": "1 Samuel 17:8–10",
+      "audioSfx": "../shared/audio/david/sfx/army_crowd.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_02_goliath/page_03/background.svg",
+        "middleGround": "assets/svg/act_02_goliath/page_03/middleGround.svg",
+        "foreground": "assets/svg/act_02_goliath/page_03/foreground.svg"
+      }
     },
     {
       "id": "goliath_3",
@@ -113,7 +136,14 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "audioSfx": "../shared/audio/david/sfx/army_crowd.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_02_goliath/page_04/background.svg",
+        "middleGround": "assets/svg/act_02_goliath/page_04/middleGround.svg",
+        "foreground": "assets/svg/act_02_goliath/page_04/foreground.svg"
+      }
     },
     {
       "id": "goliath_4",
@@ -122,7 +152,7 @@
           "id": "goliath_4_text",
           "type": "text",
           "sfx": false,
-          "text": "Who is this uncircumcised Philistine, that he should defy the armies of the living God?",
+          "text": "Who is this Philistine who dares challenge the army of the living God?",
           "position": "middle-left",
           "margin": "M",
           "delay": 800,
@@ -135,12 +165,20 @@
           "rotation": 0,
           "font": "default",
           "fontSize": 0,
-          "speaker": "david_young",
+          "speaker": "david",
           "align": "left",
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "cite": "1 Samuel 17:26",
+      "audioSfx": "../shared/audio/david/sfx/army_crowd.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_02_goliath/page_05/background.svg",
+        "middleGround": "assets/svg/act_02_goliath/page_05/middleGround.svg",
+        "foreground": "assets/svg/act_02_goliath/page_05/foreground.svg"
+      }
     },
     {
       "id": "goliath_5",
@@ -168,7 +206,14 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "audioSfx": "../shared/audio/david/sfx/army_crowd.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_02_goliath/page_06/background.svg",
+        "middleGround": "assets/svg/act_02_goliath/page_06/middleGround.svg",
+        "foreground": "assets/svg/act_02_goliath/page_06/foreground.svg"
+      }
     },
     {
       "id": "goliath_6",
@@ -195,7 +240,15 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "cite": "1 Samuel 17:39",
+      "audioSfx": "../shared/audio/david/sfx/army_crowd.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_02_goliath/page_07/background.svg",
+        "middleGround": "assets/svg/act_02_goliath/page_07/middleGround.svg",
+        "foreground": "assets/svg/act_02_goliath/page_07/foreground.svg"
+      }
     },
     {
       "id": "goliath_7",
@@ -223,7 +276,14 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "audioSfx": "../shared/audio/david/sfx/sling_impact.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_02_goliath/page_08/background.svg",
+        "middleGround": "assets/svg/act_02_goliath/page_08/middleGround.svg",
+        "foreground": "assets/svg/act_02_goliath/page_08/foreground.svg"
+      }
     },
     {
       "id": "goliath_8",
@@ -232,7 +292,7 @@
           "id": "goliath_8_text",
           "type": "text",
           "sfx": false,
-          "text": "The battle belongs to the LORD. Deliver him into your hand.",
+          "text": "You come with weapons, but I come in the name of the Lord. The battle is his.",
           "position": "center",
           "margin": "M",
           "delay": 800,
@@ -245,7 +305,7 @@
           "rotation": 0,
           "font": "default",
           "fontSize": 0,
-          "speaker": "god",
+          "speaker": "david",
           "align": "center",
           "width": "1/2",
           "zIndex": 1
@@ -272,7 +332,15 @@
           "width": "1/2",
           "zIndex": 2
         }
-      ]
+      ],
+      "readAloud": true,
+      "cite": "1 Samuel 17:45–47",
+      "audioSfx": "../shared/audio/david/sfx/army_crowd.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_02_goliath/page_09/background.svg",
+        "middleGround": "assets/svg/act_02_goliath/page_09/middleGround.svg",
+        "foreground": "assets/svg/act_02_goliath/page_09/foreground.svg"
+      }
     },
     {
       "id": "goliath_9",
@@ -301,7 +369,14 @@
           "zIndex": 1
         }
       ],
-      "sfx": "../shared/audio/david/sfx/sling_impact.mp3"
+      "sfx": "../shared/audio/david/sfx/sling_impact.mp3",
+      "readAloud": true,
+      "audioSfx": "../shared/audio/david/sfx/sling_impact.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_02_goliath/page_10/background.svg",
+        "middleGround": "assets/svg/act_02_goliath/page_10/middleGround.svg",
+        "foreground": "assets/svg/act_02_goliath/page_10/foreground.svg"
+      }
     },
     {
       "id": "goliath_10",
@@ -320,7 +395,7 @@
           "id": "goliath_10_text",
           "type": "text",
           "sfx": false,
-          "text": "David drew the giant's own sword and cut off his head. The valley erupted. The boy had not swung a sword at all.",
+          "text": "Goliath was defeated, and the Philistine soldiers fled. Israel celebrated a victory that David had trusted God to give.",
           "position": "center",
           "margin": "M",
           "delay": 800,
@@ -338,7 +413,15 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "cite": "1 Samuel 17:50–53",
+      "audioSfx": "../shared/audio/david/sfx/sling_impact.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_02_goliath/page_11/background.svg",
+        "middleGround": "assets/svg/act_02_goliath/page_11/middleGround.svg",
+        "foreground": "assets/svg/act_02_goliath/page_11/foreground.svg"
+      }
     }
   ],
   "scene": "goliath",
@@ -367,5 +450,37 @@
   "materials": [
     "assets/materials/stone-flagstone.svg",
     "assets/materials/wood_oak-planks3.svg"
-  ]
+  ],
+  "completionGame": {
+    "version": 1,
+    "mode": "picture",
+    "chapterTitle": "Ch.2 · Goliath",
+    "plannedMechanic": "faith-crafting",
+    "scenes": [
+      {
+        "art": [
+          "assets/svg/act_02_goliath/page_01/background.svg",
+          "assets/svg/act_02_goliath/page_01/middleGround.svg",
+          "assets/svg/act_02_goliath/page_01/foreground.svg"
+        ],
+        "caption": "For forty days Goliath challenged Israel. He was a huge Philistine warrior, and the Israelite soldiers were frightened."
+      },
+      {
+        "art": [
+          "assets/svg/act_02_goliath/page_06/background.svg",
+          "assets/svg/act_02_goliath/page_06/middleGround.svg",
+          "assets/svg/act_02_goliath/page_06/foreground.svg"
+        ],
+        "caption": "Saul wanted to clothe the boy in his own armour. David had not worn it before. He took it off and chose instead the tools of his trade."
+      },
+      {
+        "art": [
+          "assets/svg/act_02_goliath/page_11/background.svg",
+          "assets/svg/act_02_goliath/page_11/middleGround.svg",
+          "assets/svg/act_02_goliath/page_11/foreground.svg"
+        ],
+        "caption": "Goliath was defeated, and the Philistine soldiers fled. Israel celebrated a victory that David had trusted God to give."
+      }
+    ]
+  }
 }

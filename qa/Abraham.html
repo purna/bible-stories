@@ -1,0 +1,1478 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Abraham — QA</title><style>
+:root{font-family:system-ui,sans-serif;color:#233247;background:#eef1f4;font-size:16px}*{box-sizing:border-box}body{max-width:1440px;margin:0 auto;padding:24px}h1{font-size:2rem;margin:10px 0}h2{margin:0 0 12px}h3{margin:0}h4{margin:12px 0 5px}a{color:#185e80}nav,header,.chapter,.page{background:white;border:1px solid #d6dfe7;border-radius:14px;padding:18px;margin-bottom:16px}.page{background:#fafbfd;scroll-margin-top:20px}nav{display:flex;flex-wrap:wrap;gap:16px}.summary{display:flex;gap:12px;flex-wrap:wrap}.stat{background:#edf4f7;padding:12px;border-radius:8px;min-width:110px}.stat b{display:block;font-size:1.45rem}.bad{color:#a9282d}.warning{color:#925100}.ok{color:#27644d}.muted{color:#536579;font-size:.9rem}.text{font-size:1.12rem;line-height:1.6;white-space:pre-wrap;margin:5px 0 9px}.entry{border-left:3px solid #b7cadc;padding:4px 10px;margin:8px 0}.chips{display:flex;flex-wrap:wrap;gap:6px}.chip{background:#e7eef4;border-radius:5px;padding:4px 8px;font-size:.85rem}.art{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}.panel{position:relative;aspect-ratio:16/9;overflow:hidden;background:repeating-conic-gradient(#e2e8ec 0% 25%,#fff 0% 50%) 50%/16px 16px;border:1px solid #b9c9d5;border-radius:6px}.panel img{position:absolute;width:100%;height:100%;object-fit:contain;inset:0}.panel.animate img:nth-child(2){animation:drift 8s ease-in-out infinite alternate}.panel.animate img:nth-child(3){animation:drift 6s ease-in-out infinite alternate-reverse}@keyframes drift{to{transform:translateX(3px) scale(1.012)}}@media(prefers-reduced-motion:reduce){.panel img{animation:none!important}}figure{margin:0;min-width:0}figcaption{font-size:.8rem;overflow-wrap:anywhere;margin-top:5px}.audio{display:flex;flex-wrap:wrap;gap:12px}.audio audio{display:block;width:240px;height:36px}details{margin:10px 0}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:.85rem}textarea{font:inherit;width:100%;min-height:70px;border:1px solid #b9c9d5;border-radius:6px;padding:8px}select,button{font:inherit;padding:7px 10px;border:1px solid #b9c9d5;border-radius:6px;background:white;color:#233247}button{cursor:pointer}.toolbar{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin:10px 0}.review{margin-top:12px}.review label{display:block;font-weight:600;font-size:.9rem;margin:7px 0}table{border-collapse:collapse;width:100%}td,th{padding:8px;text-align:left;border-bottom:1px solid #d6dfe7}tbody tr:hover{background:#f3f7fa}@media(max-width:800px){body{padding:10px}.art{grid-template-columns:repeat(2,minmax(0,1fr))}td,th{padding:5px;font-size:.8rem}} </style></head><body data-story="Abraham"><header><a href="index.html">← All stories</a> · <a href="../Abraham/index.html">Open story</a><h1>Abraham — story QA</h1><div class="summary"><div class="stat"><b>10</b>Chapters</div><div class="stat"><b>40</b>Pages</div><div class="stat"><b>40</b>Layered references found</div><div class="stat"><b>40</b>Explicit page layers</div><div class="stat"><b>40</b>Pages with existing SFX</div><div class="stat"><b>0</b>Likely generic copy</div></div><p>Review text, choices, artwork and effects. Existing file references are not a pass for visual quality or runtime integration. The overlaid image is an approximation, not a screenshot of the player. Motion is a preview only.</p><div class="toolbar"><label><input id="motion" type="checkbox"> Preview gentle parallax</label><label>Show <select id="filter"><option value="all">All pages</option><option value="gaps">Flagged pages</option></select></label><button id="export">Export review notes</button></div></header><nav><a href="#chapter-1">Ch 1</a><a href="#chapter-2">Ch 2</a><a href="#chapter-3">Ch 3</a><a href="#chapter-4">Ch 4</a><a href="#chapter-5">Ch 5</a><a href="#chapter-6">Ch 6</a><a href="#chapter-7">Ch 7</a><a href="#chapter-8">Ch 8</a><a href="#chapter-9">Ch 9</a><a href="#chapter-10">Ch 10</a></nav><section class="chapter" id="chapter-1"><h2>Chapter 1 · Ch.1 · The Call</h2><p class="muted"><a href="../Abraham/data/act1_the_call.json">act1_the_call.json</a> · 4 pages</p><details><summary>Chapter audio and game</summary><h4>Music / ambience references</h4><div class="audio"></div><p class="warning">No chapter audio listed.</p><h4>Configured game</h4><pre>{
+  &quot;module&quot;: &quot;abraham&quot;,
+  &quot;chapter&quot;: 1
+}</pre><h4>Matching design / existing game</h4><p>Follow the road markers out of Haran. · find-path · <a href="../__games/examples/find_path_6x6.html">find_path_6x6.html</a> · <a href="../Abraham/__docs/examples/abraham_act1.html">chapter example</a></p><p>The Call — Tower Blocks adaptation · Place a moving building piece over a marked foundation; use a wide timing window.</p><h4>Current-games export record</h4><pre>{
+  &quot;chapter&quot;: 1,
+  &quot;id&quot;: &quot;act1_the_call&quot;,
+  &quot;title&quot;: &quot;Ch.1 · The Call&quot;,
+  &quot;status&quot;: &quot;live-copy&quot;,
+  &quot;kind&quot;: &quot;abraham&quot;,
+  &quot;source&quot;: &quot;Abraham/data/act1_the_call.json&quot;,
+  &quot;file&quot;: &quot;chapter-01.html&quot;,
+  &quot;line&quot;: null
+}</pre><details><summary>Chapter metadata and extras</summary><pre>{
+  &quot;manifest&quot;: {
+    &quot;id&quot;: &quot;act1_the_call&quot;,
+    &quot;name&quot;: &quot;Ch.1 · The Call&quot;,
+    &quot;file&quot;: &quot;act1_the_call.json&quot;,
+    &quot;game&quot;: {
+      &quot;module&quot;: &quot;abraham&quot;,
+      &quot;chapter&quot;: 1
+    }
+  },
+  &quot;chapter&quot;: {
+    &quot;id&quot;: &quot;act1_the_call&quot;,
+    &quot;name&quot;: &quot;Ch.1 · The Call&quot;,
+    &quot;bg&quot;: &quot;radial-gradient(circle at 40% 20%, #375568, #151729 75%)&quot;,
+    &quot;particle&quot;: &quot;dawn&quot;,
+    &quot;sceneLayers&quot;: {
+      &quot;a_establish&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_01_the_call/a_establish/abraham_act1_a_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_01_the_call/a_establish/abraham_act1_a_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_01_the_call/a_establish/abraham_act1_a_foreground.svg&quot;
+      },
+      &quot;b_core_action&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_01_the_call/b_core_action/abraham_act1_b_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_01_the_call/b_core_action/abraham_act1_b_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_01_the_call/b_core_action/abraham_act1_b_foreground.svg&quot;
+      },
+      &quot;c_resolve&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_01_the_call/c_resolve/abraham_act1_c_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_01_the_call/c_resolve/abraham_act1_c_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_01_the_call/c_resolve/abraham_act1_c_foreground.svg&quot;
+      }
+    },
+    &quot;assetFolder&quot;: &quot;act_01_the_call&quot;,
+    &quot;assetStem&quot;: &quot;abraham_act1&quot;
+  }
+}</pre></details></details><article class="page" data-gap="no"><h3>Page 1 <span class="muted">act1_the_call_0</span></h3><p class="chips"></p><h4>Story text &amp; effects</h4><p class="muted">Bible reference: Genesis 12:1</p><div class="entry"><div class="muted">narrator</div><p class="text">Long ago, Abram and his family lived in Haran. One day, God called him to begin a new journey.</p><div class="chips"><span class="chip">style: comic</span><span class="chip">entryFx: fade</span><span class="chip">position: middle-left</span><span class="chip">delay: 500</span></div></div><h4>Artwork · page-level mapping</h4><div class="art"><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_01_the_call/page_01/background.svg" alt=""></div><figcaption><b>Background</b><br><a href="../Abraham/assets/svg/act_01_the_call/page_01/background.svg">background.svg</a></figcaption></figure><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_01_the_call/page_01/middleGround.svg" alt=""></div><figcaption><b>Middle ground</b><br><a href="../Abraham/assets/svg/act_01_the_call/page_01/middleGround.svg">middleGround.svg</a></figcaption></figure><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_01_the_call/page_01/foreground.svg" alt=""></div><figcaption><b>Foreground</b><br><a href="../Abraham/assets/svg/act_01_the_call/page_01/foreground.svg">foreground.svg</a></figcaption></figure><figure><div class="panel composite"><img loading="lazy" src="../Abraham/assets/svg/act_01_the_call/page_01/background.svg" alt=""><img loading="lazy" src="../Abraham/assets/svg/act_01_the_call/page_01/middleGround.svg" alt=""><img loading="lazy" src="../Abraham/assets/svg/act_01_the_call/page_01/foreground.svg" alt=""></div><figcaption><b>Overlaid scene</b> · motion preview optional</figcaption></figure></div><h4>Sound effects</h4><div class="audio"><div><a href="../shared/audio/moses/sfx/wilderness_wind.mp3">../shared/audio/moses/sfx/wilderness_wind.mp3</a><audio controls preload="none" src="../shared/audio/moses/sfx/wilderness_wind.mp3"></audio></div></div><details><summary>All page data / extras (choices, interaction, timings)</summary><pre>{
+  &quot;id&quot;: &quot;act1_the_call_0&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;act1_the_call_0_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Long ago, Abram and his family lived in Haran. One day, God called him to begin a new journey.&quot;,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;delay&quot;: 500,
+      &quot;entryFx&quot;: &quot;fade&quot;
+    }
+  ],
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_01_the_call/page_01/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_01_the_call/page_01/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_01_the_call/page_01/foreground.svg&quot;
+  },
+  &quot;cite&quot;: &quot;Genesis 12:1&quot;,
+  &quot;readAloud&quot;: true,
+  &quot;audioSfx&quot;: &quot;../shared/audio/moses/sfx/wilderness_wind.mp3&quot;
+}</pre></details><div class="review"><label>Review status</label><select data-review="act1_the_call:act1_the_call_0:status"><option value="">Not reviewed</option><option>Approved</option><option>Needs copy changes</option><option>Needs artwork changes</option><option>Needs audio changes</option><option>Needs several changes</option></select><label>Review notes</label><textarea data-review="act1_the_call:act1_the_call_0:notes" placeholder="Record exact changes needed…"></textarea></div></article><article class="page" data-gap="no"><h3>Page 2 <span class="muted">act1_the_call_1</span></h3><p class="chips"></p><h4>Story text &amp; effects</h4><p class="muted">Bible reference: Genesis 12:1–3</p><div class="entry"><div class="muted">god</div><p class="text">Leave your home and go to the land I will show you. I will bless you, and through you many families will be blessed.</p><div class="chips"><span class="chip">style: comic</span><span class="chip">entryFx: wave</span><span class="chip">position: middle-left</span><span class="chip">delay: 500</span></div></div><h4>Artwork · page-level mapping</h4><div class="art"><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_01_the_call/page_02/background.svg" alt=""></div><figcaption><b>Background</b><br><a href="../Abraham/assets/svg/act_01_the_call/page_02/background.svg">background.svg</a></figcaption></figure><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_01_the_call/page_02/middleGround.svg" alt=""></div><figcaption><b>Middle ground</b><br><a href="../Abraham/assets/svg/act_01_the_call/page_02/middleGround.svg">middleGround.svg</a></figcaption></figure><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_01_the_call/page_02/foreground.svg" alt=""></div><figcaption><b>Foreground</b><br><a href="../Abraham/assets/svg/act_01_the_call/page_02/foreground.svg">foreground.svg</a></figcaption></figure><figure><div class="panel composite"><img loading="lazy" src="../Abraham/assets/svg/act_01_the_call/page_02/background.svg" alt=""><img loading="lazy" src="../Abraham/assets/svg/act_01_the_call/page_02/middleGround.svg" alt=""><img loading="lazy" src="../Abraham/assets/svg/act_01_the_call/page_02/foreground.svg" alt=""></div><figcaption><b>Overlaid scene</b> · motion preview optional</figcaption></figure></div><h4>Sound effects</h4><div class="audio"><div><a href="../shared/audio/transitions/bell_chime_02.webm">../shared/audio/transitions/bell_chime_02.webm</a><audio controls preload="none" src="../shared/audio/transitions/bell_chime_02.webm"></audio></div></div><details><summary>All page data / extras (choices, interaction, timings)</summary><pre>{
+  &quot;id&quot;: &quot;act1_the_call_1&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;act1_the_call_1_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Leave your home and go to the land I will show you. I will bless you, and through you many families will be blessed.&quot;,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;delay&quot;: 500,
+      &quot;entryFx&quot;: &quot;wave&quot;
+    }
+  ],
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_01_the_call/page_02/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_01_the_call/page_02/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_01_the_call/page_02/foreground.svg&quot;
+  },
+  &quot;cite&quot;: &quot;Genesis 12:1–3&quot;,
+  &quot;readAloud&quot;: true,
+  &quot;audioSfx&quot;: &quot;../shared/audio/transitions/bell_chime_02.webm&quot;
+}</pre></details><div class="review"><label>Review status</label><select data-review="act1_the_call:act1_the_call_1:status"><option value="">Not reviewed</option><option>Approved</option><option>Needs copy changes</option><option>Needs artwork changes</option><option>Needs audio changes</option><option>Needs several changes</option></select><label>Review notes</label><textarea data-review="act1_the_call:act1_the_call_1:notes" placeholder="Record exact changes needed…"></textarea></div></article><article class="page" data-gap="no"><h3>Page 3 <span class="muted">act1_the_call_2</span></h3><p class="chips"></p><h4>Story text &amp; effects</h4><p class="muted">Bible reference: Genesis 12:4–5</p><div class="entry"><div class="muted">narrator</div><p class="text">Abram trusted God. He packed his things and set off with Sarai, Lot and their household. They travelled to Canaan.</p><div class="chips"><span class="chip">style: comic</span><span class="chip">entryFx: type</span><span class="chip">position: middle-left</span><span class="chip">delay: 500</span></div></div><h4>Artwork · page-level mapping</h4><div class="art"><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_01_the_call/page_03/background.svg" alt=""></div><figcaption><b>Background</b><br><a href="../Abraham/assets/svg/act_01_the_call/page_03/background.svg">background.svg</a></figcaption></figure><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_01_the_call/page_03/middleGround.svg" alt=""></div><figcaption><b>Middle ground</b><br><a href="../Abraham/assets/svg/act_01_the_call/page_03/middleGround.svg">middleGround.svg</a></figcaption></figure><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_01_the_call/page_03/foreground.svg" alt=""></div><figcaption><b>Foreground</b><br><a href="../Abraham/assets/svg/act_01_the_call/page_03/foreground.svg">foreground.svg</a></figcaption></figure><figure><div class="panel composite"><img loading="lazy" src="../Abraham/assets/svg/act_01_the_call/page_03/background.svg" alt=""><img loading="lazy" src="../Abraham/assets/svg/act_01_the_call/page_03/middleGround.svg" alt=""><img loading="lazy" src="../Abraham/assets/svg/act_01_the_call/page_03/foreground.svg" alt=""></div><figcaption><b>Overlaid scene</b> · motion preview optional</figcaption></figure></div><h4>Sound effects</h4><div class="audio"><div><a href="../shared/audio/david/sfx/shepherd_footsteps.mp3">../shared/audio/david/sfx/shepherd_footsteps.mp3</a><audio controls preload="none" src="../shared/audio/david/sfx/shepherd_footsteps.mp3"></audio></div></div><details><summary>All page data / extras (choices, interaction, timings)</summary><pre>{
+  &quot;id&quot;: &quot;act1_the_call_2&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;act1_the_call_2_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Abram trusted God. He packed his things and set off with Sarai, Lot and their household. They travelled to Canaan.&quot;,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;delay&quot;: 500,
+      &quot;entryFx&quot;: &quot;type&quot;
+    }
+  ],
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_01_the_call/page_03/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_01_the_call/page_03/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_01_the_call/page_03/foreground.svg&quot;
+  },
+  &quot;cite&quot;: &quot;Genesis 12:4–5&quot;,
+  &quot;readAloud&quot;: true,
+  &quot;audioSfx&quot;: &quot;../shared/audio/david/sfx/shepherd_footsteps.mp3&quot;
+}</pre></details><div class="review"><label>Review status</label><select data-review="act1_the_call:act1_the_call_2:status"><option value="">Not reviewed</option><option>Approved</option><option>Needs copy changes</option><option>Needs artwork changes</option><option>Needs audio changes</option><option>Needs several changes</option></select><label>Review notes</label><textarea data-review="act1_the_call:act1_the_call_2:notes" placeholder="Record exact changes needed…"></textarea></div></article><article class="page" data-gap="no"><h3>Page 4 <span class="muted">act1_the_call_3</span></h3><p class="chips"></p><h4>Story text &amp; effects</h4><p class="muted">Bible reference: Genesis 12:6–7</p><div class="entry"><div class="muted">narrator</div><p class="text">When Abram reached Canaan, God promised the land to his family. Abram built an altar to worship God.</p><div class="chips"><span class="chip">style: comic</span><span class="chip">entryFx: fade</span><span class="chip">position: middle-left</span><span class="chip">delay: 500</span></div></div><h4>Artwork · page-level mapping</h4><div class="art"><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_01_the_call/page_04/background.svg" alt=""></div><figcaption><b>Background</b><br><a href="../Abraham/assets/svg/act_01_the_call/page_04/background.svg">background.svg</a></figcaption></figure><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_01_the_call/page_04/middleGround.svg" alt=""></div><figcaption><b>Middle ground</b><br><a href="../Abraham/assets/svg/act_01_the_call/page_04/middleGround.svg">middleGround.svg</a></figcaption></figure><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_01_the_call/page_04/foreground.svg" alt=""></div><figcaption><b>Foreground</b><br><a href="../Abraham/assets/svg/act_01_the_call/page_04/foreground.svg">foreground.svg</a></figcaption></figure><figure><div class="panel composite"><img loading="lazy" src="../Abraham/assets/svg/act_01_the_call/page_04/background.svg" alt=""><img loading="lazy" src="../Abraham/assets/svg/act_01_the_call/page_04/middleGround.svg" alt=""><img loading="lazy" src="../Abraham/assets/svg/act_01_the_call/page_04/foreground.svg" alt=""></div><figcaption><b>Overlaid scene</b> · motion preview optional</figcaption></figure></div><h4>Sound effects</h4><div class="audio"><div><a href="../shared/audio/transitions/bell_element_06.webm">../shared/audio/transitions/bell_element_06.webm</a><audio controls preload="none" src="../shared/audio/transitions/bell_element_06.webm"></audio></div></div><details><summary>All page data / extras (choices, interaction, timings)</summary><pre>{
+  &quot;id&quot;: &quot;act1_the_call_3&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;act1_the_call_3_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;When Abram reached Canaan, God promised the land to his family. Abram built an altar to worship God.&quot;,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;delay&quot;: 500,
+      &quot;entryFx&quot;: &quot;fade&quot;
+    }
+  ],
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_01_the_call/page_04/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_01_the_call/page_04/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_01_the_call/page_04/foreground.svg&quot;
+  },
+  &quot;cite&quot;: &quot;Genesis 12:6–7&quot;,
+  &quot;readAloud&quot;: true,
+  &quot;audioSfx&quot;: &quot;../shared/audio/transitions/bell_element_06.webm&quot;
+}</pre></details><div class="review"><label>Review status</label><select data-review="act1_the_call:act1_the_call_3:status"><option value="">Not reviewed</option><option>Approved</option><option>Needs copy changes</option><option>Needs artwork changes</option><option>Needs audio changes</option><option>Needs several changes</option></select><label>Review notes</label><textarea data-review="act1_the_call:act1_the_call_3:notes" placeholder="Record exact changes needed…"></textarea></div></article></section><section class="chapter" id="chapter-2"><h2>Chapter 2 · Ch.2 · Egypt and Return</h2><p class="muted"><a href="../Abraham/data/act2_egypt_and_return.json">act2_egypt_and_return.json</a> · 4 pages</p><details><summary>Chapter audio and game</summary><h4>Music / ambience references</h4><div class="audio"></div><p class="warning">No chapter audio listed.</p><h4>Configured game</h4><pre>{
+  &quot;module&quot;: &quot;abraham&quot;,
+  &quot;chapter&quot;: 2
+}</pre><h4>Matching design / existing game</h4><p>Choose honest repairs after a fearful mistake. · fit-pieces · <a href="../__games/examples/fit_pieces_4x3.html">fit_pieces_4x3.html</a> · <a href="../Abraham/__docs/examples/abraham_act2.html">chapter example</a></p><p>Egypt and Return — Memory cards adaptation · Reveal pairs of illustrated story objects; matched pairs stay visible.</p><h4>Current-games export record</h4><pre>{
+  &quot;chapter&quot;: 2,
+  &quot;id&quot;: &quot;act2_egypt_and_return&quot;,
+  &quot;title&quot;: &quot;Ch.2 · Egypt and Return&quot;,
+  &quot;status&quot;: &quot;live-copy&quot;,
+  &quot;kind&quot;: &quot;abraham&quot;,
+  &quot;source&quot;: &quot;Abraham/data/act2_egypt_and_return.json&quot;,
+  &quot;file&quot;: &quot;chapter-02.html&quot;,
+  &quot;line&quot;: null
+}</pre><details><summary>Chapter metadata and extras</summary><pre>{
+  &quot;manifest&quot;: {
+    &quot;id&quot;: &quot;act2_egypt_and_return&quot;,
+    &quot;name&quot;: &quot;Ch.2 · Egypt and Return&quot;,
+    &quot;file&quot;: &quot;act2_egypt_and_return.json&quot;,
+    &quot;game&quot;: {
+      &quot;module&quot;: &quot;abraham&quot;,
+      &quot;chapter&quot;: 2
+    }
+  },
+  &quot;chapter&quot;: {
+    &quot;id&quot;: &quot;act2_egypt_and_return&quot;,
+    &quot;name&quot;: &quot;Ch.2 · Egypt and Return&quot;,
+    &quot;bg&quot;: &quot;radial-gradient(circle at 40% 20%, #375568, #151729 75%)&quot;,
+    &quot;particle&quot;: &quot;dawn&quot;,
+    &quot;sceneLayers&quot;: {
+      &quot;a_establish&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_02_egypt_and_return/a_establish/abraham_act2_a_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_02_egypt_and_return/a_establish/abraham_act2_a_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_02_egypt_and_return/a_establish/abraham_act2_a_foreground.svg&quot;
+      },
+      &quot;b_core_action&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_02_egypt_and_return/b_core_action/abraham_act2_b_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_02_egypt_and_return/b_core_action/abraham_act2_b_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_02_egypt_and_return/b_core_action/abraham_act2_b_foreground.svg&quot;
+      },
+      &quot;c_resolve&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_02_egypt_and_return/c_resolve/abraham_act2_c_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_02_egypt_and_return/c_resolve/abraham_act2_c_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_02_egypt_and_return/c_resolve/abraham_act2_c_foreground.svg&quot;
+      }
+    },
+    &quot;assetFolder&quot;: &quot;act_02_egypt_and_return&quot;,
+    &quot;assetStem&quot;: &quot;abraham_act2&quot;
+  }
+}</pre></details></details><article class="page" data-gap="no"><h3>Page 1 <span class="muted">act2_egypt_and_return_0</span></h3><p class="chips"></p><h4>Story text &amp; effects</h4><p class="muted">Bible reference: Genesis 12:10</p><div class="entry"><div class="muted">narrator</div><p class="text">There was not enough food in Canaan. Abram and Sarai went to Egypt, where they hoped to find food for their household.</p><div class="chips"><span class="chip">style: comic</span><span class="chip">entryFx: fade</span><span class="chip">position: middle-left</span><span class="chip">delay: 500</span></div></div><h4>Artwork · page-level mapping</h4><div class="art"><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_02_egypt_and_return/page_01/background.svg" alt=""></div><figcaption><b>Background</b><br><a href="../Abraham/assets/svg/act_02_egypt_and_return/page_01/background.svg">background.svg</a></figcaption></figure><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_02_egypt_and_return/page_01/middleGround.svg" alt=""></div><figcaption><b>Middle ground</b><br><a href="../Abraham/assets/svg/act_02_egypt_and_return/page_01/middleGround.svg">middleGround.svg</a></figcaption></figure><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_02_egypt_and_return/page_01/foreground.svg" alt=""></div><figcaption><b>Foreground</b><br><a href="../Abraham/assets/svg/act_02_egypt_and_return/page_01/foreground.svg">foreground.svg</a></figcaption></figure><figure><div class="panel composite"><img loading="lazy" src="../Abraham/assets/svg/act_02_egypt_and_return/page_01/background.svg" alt=""><img loading="lazy" src="../Abraham/assets/svg/act_02_egypt_and_return/page_01/middleGround.svg" alt=""><img loading="lazy" src="../Abraham/assets/svg/act_02_egypt_and_return/page_01/foreground.svg" alt=""></div><figcaption><b>Overlaid scene</b> · motion preview optional</figcaption></figure></div><h4>Sound effects</h4><div class="audio"><div><a href="../shared/audio/moses/sfx/wilderness_wind.mp3">../shared/audio/moses/sfx/wilderness_wind.mp3</a><audio controls preload="none" src="../shared/audio/moses/sfx/wilderness_wind.mp3"></audio></div></div><details><summary>All page data / extras (choices, interaction, timings)</summary><pre>{
+  &quot;id&quot;: &quot;act2_egypt_and_return_0&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;act2_egypt_and_return_0_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;There was not enough food in Canaan. Abram and Sarai went to Egypt, where they hoped to find food for their household.&quot;,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;delay&quot;: 500,
+      &quot;entryFx&quot;: &quot;fade&quot;
+    }
+  ],
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_02_egypt_and_return/page_01/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_02_egypt_and_return/page_01/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_02_egypt_and_return/page_01/foreground.svg&quot;
+  },
+  &quot;cite&quot;: &quot;Genesis 12:10&quot;,
+  &quot;readAloud&quot;: true,
+  &quot;audioSfx&quot;: &quot;../shared/audio/moses/sfx/wilderness_wind.mp3&quot;
+}</pre></details><div class="review"><label>Review status</label><select data-review="act2_egypt_and_return:act2_egypt_and_return_0:status"><option value="">Not reviewed</option><option>Approved</option><option>Needs copy changes</option><option>Needs artwork changes</option><option>Needs audio changes</option><option>Needs several changes</option></select><label>Review notes</label><textarea data-review="act2_egypt_and_return:act2_egypt_and_return_0:notes" placeholder="Record exact changes needed…"></textarea></div></article><article class="page" data-gap="no"><h3>Page 2 <span class="muted">act2_egypt_and_return_1</span></h3><p class="chips"></p><h4>Story text &amp; effects</h4><p class="muted">Bible reference: Genesis 12:11–15</p><div class="entry"><div class="muted">abraham</div><p class="text">I am afraid that people in Egypt will hurt me. Please tell them you are my sister.</p><div class="chips"><span class="chip">style: comic</span><span class="chip">entryFx: wave</span><span class="chip">position: middle-left</span><span class="chip">delay: 500</span></div></div><h4>Artwork · page-level mapping</h4><div class="art"><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_02_egypt_and_return/page_02/background.svg" alt=""></div><figcaption><b>Background</b><br><a href="../Abraham/assets/svg/act_02_egypt_and_return/page_02/background.svg">background.svg</a></figcaption></figure><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_02_egypt_and_return/page_02/middleGround.svg" alt=""></div><figcaption><b>Middle ground</b><br><a href="../Abraham/assets/svg/act_02_egypt_and_return/page_02/middleGround.svg">middleGround.svg</a></figcaption></figure><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_02_egypt_and_return/page_02/foreground.svg" alt=""></div><figcaption><b>Foreground</b><br><a href="../Abraham/assets/svg/act_02_egypt_and_return/page_02/foreground.svg">foreground.svg</a></figcaption></figure><figure><div class="panel composite"><img loading="lazy" src="../Abraham/assets/svg/act_02_egypt_and_return/page_02/background.svg" alt=""><img loading="lazy" src="../Abraham/assets/svg/act_02_egypt_and_return/page_02/middleGround.svg" alt=""><img loading="lazy" src="../Abraham/assets/svg/act_02_egypt_and_return/page_02/foreground.svg" alt=""></div><figcaption><b>Overlaid scene</b> · motion preview optional</figcaption></figure></div><h4>Sound effects</h4><div class="audio"><div><a href="../shared/audio/david/sfx/shepherd_footsteps.mp3">../shared/audio/david/sfx/shepherd_footsteps.mp3</a><audio controls preload="none" src="../shared/audio/david/sfx/shepherd_footsteps.mp3"></audio></div></div><details><summary>All page data / extras (choices, interaction, timings)</summary><pre>{
+  &quot;id&quot;: &quot;act2_egypt_and_return_1&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;act2_egypt_and_return_1_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;I am afraid that people in Egypt will hurt me. Please tell them you are my sister.&quot;,
+      &quot;speaker&quot;: &quot;abraham&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;delay&quot;: 500,
+      &quot;entryFx&quot;: &quot;wave&quot;
+    }
+  ],
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_02_egypt_and_return/page_02/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_02_egypt_and_return/page_02/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_02_egypt_and_return/page_02/foreground.svg&quot;
+  },
+  &quot;cite&quot;: &quot;Genesis 12:11–15&quot;,
+  &quot;readAloud&quot;: true,
+  &quot;audioSfx&quot;: &quot;../shared/audio/david/sfx/shepherd_footsteps.mp3&quot;
+}</pre></details><div class="review"><label>Review status</label><select data-review="act2_egypt_and_return:act2_egypt_and_return_1:status"><option value="">Not reviewed</option><option>Approved</option><option>Needs copy changes</option><option>Needs artwork changes</option><option>Needs audio changes</option><option>Needs several changes</option></select><label>Review notes</label><textarea data-review="act2_egypt_and_return:act2_egypt_and_return_1:notes" placeholder="Record exact changes needed…"></textarea></div></article><article class="page" data-gap="no"><h3>Page 3 <span class="muted">act2_egypt_and_return_2</span></h3><p class="chips"></p><h4>Story text &amp; effects</h4><p class="muted">Bible reference: Genesis 12:17–20</p><div class="entry"><div class="muted">narrator</div><p class="text">Pharaoh found out that Sarai was Abram’s wife. God had brought trouble to Pharaoh’s household, so he sent Abram and Sarai away.</p><div class="chips"><span class="chip">style: comic</span><span class="chip">entryFx: fade</span><span class="chip">position: middle-left</span><span class="chip">delay: 500</span></div></div><h4>Artwork · page-level mapping</h4><div class="art"><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_02_egypt_and_return/page_03/background.svg" alt=""></div><figcaption><b>Background</b><br><a href="../Abraham/assets/svg/act_02_egypt_and_return/page_03/background.svg">background.svg</a></figcaption></figure><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_02_egypt_and_return/page_03/middleGround.svg" alt=""></div><figcaption><b>Middle ground</b><br><a href="../Abraham/assets/svg/act_02_egypt_and_return/page_03/middleGround.svg">middleGround.svg</a></figcaption></figure><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_02_egypt_and_return/page_03/foreground.svg" alt=""></div><figcaption><b>Foreground</b><br><a href="../Abraham/assets/svg/act_02_egypt_and_return/page_03/foreground.svg">foreground.svg</a></figcaption></figure><figure><div class="panel composite"><img loading="lazy" src="../Abraham/assets/svg/act_02_egypt_and_return/page_03/background.svg" alt=""><img loading="lazy" src="../Abraham/assets/svg/act_02_egypt_and_return/page_03/middleGround.svg" alt=""><img loading="lazy" src="../Abraham/assets/svg/act_02_egypt_and_return/page_03/foreground.svg" alt=""></div><figcaption><b>Overlaid scene</b> · motion preview optional</figcaption></figure></div><h4>Sound effects</h4><div class="audio"><div><a href="../shared/audio/daniel/sfx/babylon_crowd.mp3">../shared/audio/daniel/sfx/babylon_crowd.mp3</a><audio controls preload="none" src="../shared/audio/daniel/sfx/babylon_crowd.mp3"></audio></div></div><details><summary>All page data / extras (choices, interaction, timings)</summary><pre>{
+  &quot;id&quot;: &quot;act2_egypt_and_return_2&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;act2_egypt_and_return_2_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Pharaoh found out that Sarai was Abram’s wife. God had brought trouble to Pharaoh’s household, so he sent Abram and Sarai away.&quot;,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;delay&quot;: 500,
+      &quot;entryFx&quot;: &quot;fade&quot;
+    }
+  ],
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_02_egypt_and_return/page_03/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_02_egypt_and_return/page_03/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_02_egypt_and_return/page_03/foreground.svg&quot;
+  },
+  &quot;cite&quot;: &quot;Genesis 12:17–20&quot;,
+  &quot;readAloud&quot;: true,
+  &quot;audioSfx&quot;: &quot;../shared/audio/daniel/sfx/babylon_crowd.mp3&quot;
+}</pre></details><div class="review"><label>Review status</label><select data-review="act2_egypt_and_return:act2_egypt_and_return_2:status"><option value="">Not reviewed</option><option>Approved</option><option>Needs copy changes</option><option>Needs artwork changes</option><option>Needs audio changes</option><option>Needs several changes</option></select><label>Review notes</label><textarea data-review="act2_egypt_and_return:act2_egypt_and_return_2:notes" placeholder="Record exact changes needed…"></textarea></div></article><article class="page" data-gap="no"><h3>Page 4 <span class="muted">act2_egypt_and_return_3</span></h3><p class="chips"></p><h4>Story text &amp; effects</h4><p class="muted">Bible reference: Genesis 13:1–4</p><div class="entry"><div class="muted">narrator</div><p class="text">Back in Canaan, Abram returned to the place near Bethel where he had built an altar. There he called on God again.</p><div class="chips"><span class="chip">style: comic</span><span class="chip">entryFx: fade</span><span class="chip">position: middle-left</span><span class="chip">delay: 500</span></div></div><h4>Artwork · page-level mapping</h4><div class="art"><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_02_egypt_and_return/page_04/background.svg" alt=""></div><figcaption><b>Background</b><br><a href="../Abraham/assets/svg/act_02_egypt_and_return/page_04/background.svg">background.svg</a></figcaption></figure><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_02_egypt_and_return/page_04/middleGround.svg" alt=""></div><figcaption><b>Middle ground</b><br><a href="../Abraham/assets/svg/act_02_egypt_and_return/page_04/middleGround.svg">middleGround.svg</a></figcaption></figure><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_02_egypt_and_return/page_04/foreground.svg" alt=""></div><figcaption><b>Foreground</b><br><a href="../Abraham/assets/svg/act_02_egypt_and_return/page_04/foreground.svg">foreground.svg</a></figcaption></figure><figure><div class="panel composite"><img loading="lazy" src="../Abraham/assets/svg/act_02_egypt_and_return/page_04/background.svg" alt=""><img loading="lazy" src="../Abraham/assets/svg/act_02_egypt_and_return/page_04/middleGround.svg" alt=""><img loading="lazy" src="../Abraham/assets/svg/act_02_egypt_and_return/page_04/foreground.svg" alt=""></div><figcaption><b>Overlaid scene</b> · motion preview optional</figcaption></figure></div><h4>Sound effects</h4><div class="audio"><div><a href="../shared/audio/transitions/bell_chime_02.webm">../shared/audio/transitions/bell_chime_02.webm</a><audio controls preload="none" src="../shared/audio/transitions/bell_chime_02.webm"></audio></div></div><details><summary>All page data / extras (choices, interaction, timings)</summary><pre>{
+  &quot;id&quot;: &quot;act2_egypt_and_return_3&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;act2_egypt_and_return_3_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Back in Canaan, Abram returned to the place near Bethel where he had built an altar. There he called on God again.&quot;,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;delay&quot;: 500,
+      &quot;entryFx&quot;: &quot;fade&quot;
+    }
+  ],
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_02_egypt_and_return/page_04/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_02_egypt_and_return/page_04/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_02_egypt_and_return/page_04/foreground.svg&quot;
+  },
+  &quot;cite&quot;: &quot;Genesis 13:1–4&quot;,
+  &quot;readAloud&quot;: true,
+  &quot;audioSfx&quot;: &quot;../shared/audio/transitions/bell_chime_02.webm&quot;
+}</pre></details><div class="review"><label>Review status</label><select data-review="act2_egypt_and_return:act2_egypt_and_return_3:status"><option value="">Not reviewed</option><option>Approved</option><option>Needs copy changes</option><option>Needs artwork changes</option><option>Needs audio changes</option><option>Needs several changes</option></select><label>Review notes</label><textarea data-review="act2_egypt_and_return:act2_egypt_and_return_3:notes" placeholder="Record exact changes needed…"></textarea></div></article></section><section class="chapter" id="chapter-3"><h2>Chapter 3 · Ch.3 · Lot Chooses</h2><p class="muted"><a href="../Abraham/data/act3_lot_chooses.json">act3_lot_chooses.json</a> · 4 pages</p><details><summary>Chapter audio and game</summary><h4>Music / ambience references</h4><div class="audio"></div><p class="warning">No chapter audio listed.</p><h4>Configured game</h4><pre>{
+  &quot;module&quot;: &quot;abraham&quot;,
+  &quot;chapter&quot;: 3
+}</pre><h4>Matching design / existing game</h4><p>Survey the land and give Lot first choice. · watch-and-move · <a href="../__games/examples/watch_move_river_crossing_easy.html">watch_move_river_crossing_easy.html</a> · <a href="../Abraham/__docs/examples/abraham_act3.html">chapter example</a></p><p>Lot Chooses — Simon Says adaptation · Repeat a short visual signal sequence; add one signal after each round.</p><h4>Current-games export record</h4><pre>{
+  &quot;chapter&quot;: 3,
+  &quot;id&quot;: &quot;act3_lot_chooses&quot;,
+  &quot;title&quot;: &quot;Ch.3 · Lot Chooses&quot;,
+  &quot;status&quot;: &quot;live-copy&quot;,
+  &quot;kind&quot;: &quot;abraham&quot;,
+  &quot;source&quot;: &quot;Abraham/data/act3_lot_chooses.json&quot;,
+  &quot;file&quot;: &quot;chapter-03.html&quot;,
+  &quot;line&quot;: null
+}</pre><details><summary>Chapter metadata and extras</summary><pre>{
+  &quot;manifest&quot;: {
+    &quot;id&quot;: &quot;act3_lot_chooses&quot;,
+    &quot;name&quot;: &quot;Ch.3 · Lot Chooses&quot;,
+    &quot;file&quot;: &quot;act3_lot_chooses.json&quot;,
+    &quot;game&quot;: {
+      &quot;module&quot;: &quot;abraham&quot;,
+      &quot;chapter&quot;: 3
+    }
+  },
+  &quot;chapter&quot;: {
+    &quot;id&quot;: &quot;act3_lot_chooses&quot;,
+    &quot;name&quot;: &quot;Ch.3 · Lot Chooses&quot;,
+    &quot;bg&quot;: &quot;radial-gradient(circle at 40% 20%, #375568, #151729 75%)&quot;,
+    &quot;particle&quot;: &quot;dawn&quot;,
+    &quot;sceneLayers&quot;: {
+      &quot;a_establish&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_03_lot_chooses/a_establish/abraham_act3_a_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_03_lot_chooses/a_establish/abraham_act3_a_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_03_lot_chooses/a_establish/abraham_act3_a_foreground.svg&quot;
+      },
+      &quot;b_core_action&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_03_lot_chooses/b_core_action/abraham_act3_b_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_03_lot_chooses/b_core_action/abraham_act3_b_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_03_lot_chooses/b_core_action/abraham_act3_b_foreground.svg&quot;
+      },
+      &quot;c_resolve&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_03_lot_chooses/c_resolve/abraham_act3_c_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_03_lot_chooses/c_resolve/abraham_act3_c_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_03_lot_chooses/c_resolve/abraham_act3_c_foreground.svg&quot;
+      }
+    },
+    &quot;assetFolder&quot;: &quot;act_03_lot_chooses&quot;,
+    &quot;assetStem&quot;: &quot;abraham_act3&quot;
+  }
+}</pre></details></details><article class="page" data-gap="no"><h3>Page 1 <span class="muted">act3_lot_chooses_0</span></h3><p class="chips"></p><h4>Story text &amp; effects</h4><p class="muted">Bible reference: Genesis 13:5–7</p><div class="entry"><div class="muted">narrator</div><p class="text">Abram and Lot both had many sheep and cattle. There was not enough grazing land for them, and their herders began to argue.</p><div class="chips"><span class="chip">style: comic</span><span class="chip">entryFx: fade</span><span class="chip">position: middle-left</span><span class="chip">delay: 500</span></div></div><h4>Artwork · page-level mapping</h4><div class="art"><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_03_lot_chooses/page_01/background.svg" alt=""></div><figcaption><b>Background</b><br><a href="../Abraham/assets/svg/act_03_lot_chooses/page_01/background.svg">background.svg</a></figcaption></figure><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_03_lot_chooses/page_01/middleGround.svg" alt=""></div><figcaption><b>Middle ground</b><br><a href="../Abraham/assets/svg/act_03_lot_chooses/page_01/middleGround.svg">middleGround.svg</a></figcaption></figure><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_03_lot_chooses/page_01/foreground.svg" alt=""></div><figcaption><b>Foreground</b><br><a href="../Abraham/assets/svg/act_03_lot_chooses/page_01/foreground.svg">foreground.svg</a></figcaption></figure><figure><div class="panel composite"><img loading="lazy" src="../Abraham/assets/svg/act_03_lot_chooses/page_01/background.svg" alt=""><img loading="lazy" src="../Abraham/assets/svg/act_03_lot_chooses/page_01/middleGround.svg" alt=""><img loading="lazy" src="../Abraham/assets/svg/act_03_lot_chooses/page_01/foreground.svg" alt=""></div><figcaption><b>Overlaid scene</b> · motion preview optional</figcaption></figure></div><h4>Sound effects</h4><div class="audio"><div><a href="../shared/audio/noah/sfx/animal_march.mp3">../shared/audio/noah/sfx/animal_march.mp3</a><audio controls preload="none" src="../shared/audio/noah/sfx/animal_march.mp3"></audio></div></div><details><summary>All page data / extras (choices, interaction, timings)</summary><pre>{
+  &quot;id&quot;: &quot;act3_lot_chooses_0&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;act3_lot_chooses_0_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Abram and Lot both had many sheep and cattle. There was not enough grazing land for them, and their herders began to argue.&quot;,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;delay&quot;: 500,
+      &quot;entryFx&quot;: &quot;fade&quot;
+    }
+  ],
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_03_lot_chooses/page_01/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_03_lot_chooses/page_01/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_03_lot_chooses/page_01/foreground.svg&quot;
+  },
+  &quot;cite&quot;: &quot;Genesis 13:5–7&quot;,
+  &quot;readAloud&quot;: true,
+  &quot;audioSfx&quot;: &quot;../shared/audio/noah/sfx/animal_march.mp3&quot;
+}</pre></details><div class="review"><label>Review status</label><select data-review="act3_lot_chooses:act3_lot_chooses_0:status"><option value="">Not reviewed</option><option>Approved</option><option>Needs copy changes</option><option>Needs artwork changes</option><option>Needs audio changes</option><option>Needs several changes</option></select><label>Review notes</label><textarea data-review="act3_lot_chooses:act3_lot_chooses_0:notes" placeholder="Record exact changes needed…"></textarea></div></article><article class="page" data-gap="no"><h3>Page 2 <span class="muted">act3_lot_chooses_1</span></h3><p class="chips"></p><h4>Story text &amp; effects</h4><p class="muted">Bible reference: Genesis 13:8–9</p><div class="entry"><div class="muted">abraham</div><p class="text">We are family, Lot. Let us not quarrel. You choose where to live first, and I will go the other way.</p><div class="chips"><span class="chip">style: comic</span><span class="chip">entryFx: wave</span><span class="chip">position: middle-left</span><span class="chip">delay: 500</span></div></div><h4>Artwork · page-level mapping</h4><div class="art"><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_03_lot_chooses/page_02/background.svg" alt=""></div><figcaption><b>Background</b><br><a href="../Abraham/assets/svg/act_03_lot_chooses/page_02/background.svg">background.svg</a></figcaption></figure><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_03_lot_chooses/page_02/middleGround.svg" alt=""></div><figcaption><b>Middle ground</b><br><a href="../Abraham/assets/svg/act_03_lot_chooses/page_02/middleGround.svg">middleGround.svg</a></figcaption></figure><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_03_lot_chooses/page_02/foreground.svg" alt=""></div><figcaption><b>Foreground</b><br><a href="../Abraham/assets/svg/act_03_lot_chooses/page_02/foreground.svg">foreground.svg</a></figcaption></figure><figure><div class="panel composite"><img loading="lazy" src="../Abraham/assets/svg/act_03_lot_chooses/page_02/background.svg" alt=""><img loading="lazy" src="../Abraham/assets/svg/act_03_lot_chooses/page_02/middleGround.svg" alt=""><img loading="lazy" src="../Abraham/assets/svg/act_03_lot_chooses/page_02/foreground.svg" alt=""></div><figcaption><b>Overlaid scene</b> · motion preview optional</figcaption></figure></div><h4>Sound effects</h4><div class="audio"><div><a href="../shared/audio/moses/sfx/wilderness_wind.mp3">../shared/audio/moses/sfx/wilderness_wind.mp3</a><audio controls preload="none" src="../shared/audio/moses/sfx/wilderness_wind.mp3"></audio></div></div><details><summary>All page data / extras (choices, interaction, timings)</summary><pre>{
+  &quot;id&quot;: &quot;act3_lot_chooses_1&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;act3_lot_chooses_1_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;We are family, Lot. Let us not quarrel. You choose where to live first, and I will go the other way.&quot;,
+      &quot;speaker&quot;: &quot;abraham&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;delay&quot;: 500,
+      &quot;entryFx&quot;: &quot;wave&quot;
+    }
+  ],
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_03_lot_chooses/page_02/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_03_lot_chooses/page_02/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_03_lot_chooses/page_02/foreground.svg&quot;
+  },
+  &quot;cite&quot;: &quot;Genesis 13:8–9&quot;,
+  &quot;readAloud&quot;: true,
+  &quot;audioSfx&quot;: &quot;../shared/audio/moses/sfx/wilderness_wind.mp3&quot;
+}</pre></details><div class="review"><label>Review status</label><select data-review="act3_lot_chooses:act3_lot_chooses_1:status"><option value="">Not reviewed</option><option>Approved</option><option>Needs copy changes</option><option>Needs artwork changes</option><option>Needs audio changes</option><option>Needs several changes</option></select><label>Review notes</label><textarea data-review="act3_lot_chooses:act3_lot_chooses_1:notes" placeholder="Record exact changes needed…"></textarea></div></article><article class="page" data-gap="no"><h3>Page 3 <span class="muted">act3_lot_chooses_2</span></h3><p class="chips"></p><h4>Story text &amp; effects</h4><p class="muted">Bible reference: Genesis 13:10–12</p><div class="entry"><div class="muted">narrator</div><p class="text">Lot looked at the green, well-watered Jordan valley. He chose that land and moved his tents towards Sodom.</p><div class="chips"><span class="chip">style: comic</span><span class="chip">entryFx: fade</span><span class="chip">position: middle-left</span><span class="chip">delay: 500</span></div></div><h4>Artwork · page-level mapping</h4><div class="art"><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_03_lot_chooses/page_03/background.svg" alt=""></div><figcaption><b>Background</b><br><a href="../Abraham/assets/svg/act_03_lot_chooses/page_03/background.svg">background.svg</a></figcaption></figure><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_03_lot_chooses/page_03/middleGround.svg" alt=""></div><figcaption><b>Middle ground</b><br><a href="../Abraham/assets/svg/act_03_lot_chooses/page_03/middleGround.svg">middleGround.svg</a></figcaption></figure><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_03_lot_chooses/page_03/foreground.svg" alt=""></div><figcaption><b>Foreground</b><br><a href="../Abraham/assets/svg/act_03_lot_chooses/page_03/foreground.svg">foreground.svg</a></figcaption></figure><figure><div class="panel composite"><img loading="lazy" src="../Abraham/assets/svg/act_03_lot_chooses/page_03/background.svg" alt=""><img loading="lazy" src="../Abraham/assets/svg/act_03_lot_chooses/page_03/middleGround.svg" alt=""><img loading="lazy" src="../Abraham/assets/svg/act_03_lot_chooses/page_03/foreground.svg" alt=""></div><figcaption><b>Overlaid scene</b> · motion preview optional</figcaption></figure></div><h4>Sound effects</h4><div class="audio"><div><a href="../shared/audio/jonah/sfx/sea_waves.mp3">../shared/audio/jonah/sfx/sea_waves.mp3</a><audio controls preload="none" src="../shared/audio/jonah/sfx/sea_waves.mp3"></audio></div></div><details><summary>All page data / extras (choices, interaction, timings)</summary><pre>{
+  &quot;id&quot;: &quot;act3_lot_chooses_2&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;act3_lot_chooses_2_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Lot looked at the green, well-watered Jordan valley. He chose that land and moved his tents towards Sodom.&quot;,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;delay&quot;: 500,
+      &quot;entryFx&quot;: &quot;fade&quot;
+    }
+  ],
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_03_lot_chooses/page_03/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_03_lot_chooses/page_03/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_03_lot_chooses/page_03/foreground.svg&quot;
+  },
+  &quot;cite&quot;: &quot;Genesis 13:10–12&quot;,
+  &quot;readAloud&quot;: true,
+  &quot;audioSfx&quot;: &quot;../shared/audio/jonah/sfx/sea_waves.mp3&quot;
+}</pre></details><div class="review"><label>Review status</label><select data-review="act3_lot_chooses:act3_lot_chooses_2:status"><option value="">Not reviewed</option><option>Approved</option><option>Needs copy changes</option><option>Needs artwork changes</option><option>Needs audio changes</option><option>Needs several changes</option></select><label>Review notes</label><textarea data-review="act3_lot_chooses:act3_lot_chooses_2:notes" placeholder="Record exact changes needed…"></textarea></div></article><article class="page" data-gap="no"><h3>Page 4 <span class="muted">act3_lot_chooses_3</span></h3><p class="chips"></p><h4>Story text &amp; effects</h4><p class="muted">Bible reference: Genesis 13:14–18</p><div class="entry"><div class="muted">god</div><p class="text">Look in every direction, Abram. I will give this land to your family. They will be as numerous as the dust of the earth.</p><div class="chips"><span class="chip">style: comic</span><span class="chip">entryFx: wave</span><span class="chip">position: middle-left</span><span class="chip">delay: 500</span></div></div><h4>Artwork · page-level mapping</h4><div class="art"><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_03_lot_chooses/page_04/background.svg" alt=""></div><figcaption><b>Background</b><br><a href="../Abraham/assets/svg/act_03_lot_chooses/page_04/background.svg">background.svg</a></figcaption></figure><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_03_lot_chooses/page_04/middleGround.svg" alt=""></div><figcaption><b>Middle ground</b><br><a href="../Abraham/assets/svg/act_03_lot_chooses/page_04/middleGround.svg">middleGround.svg</a></figcaption></figure><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_03_lot_chooses/page_04/foreground.svg" alt=""></div><figcaption><b>Foreground</b><br><a href="../Abraham/assets/svg/act_03_lot_chooses/page_04/foreground.svg">foreground.svg</a></figcaption></figure><figure><div class="panel composite"><img loading="lazy" src="../Abraham/assets/svg/act_03_lot_chooses/page_04/background.svg" alt=""><img loading="lazy" src="../Abraham/assets/svg/act_03_lot_chooses/page_04/middleGround.svg" alt=""><img loading="lazy" src="../Abraham/assets/svg/act_03_lot_chooses/page_04/foreground.svg" alt=""></div><figcaption><b>Overlaid scene</b> · motion preview optional</figcaption></figure></div><h4>Sound effects</h4><div class="audio"><div><a href="../shared/audio/transitions/bell_chime_02.webm">../shared/audio/transitions/bell_chime_02.webm</a><audio controls preload="none" src="../shared/audio/transitions/bell_chime_02.webm"></audio></div></div><details><summary>All page data / extras (choices, interaction, timings)</summary><pre>{
+  &quot;id&quot;: &quot;act3_lot_chooses_3&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;act3_lot_chooses_3_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Look in every direction, Abram. I will give this land to your family. They will be as numerous as the dust of the earth.&quot;,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;delay&quot;: 500,
+      &quot;entryFx&quot;: &quot;wave&quot;
+    }
+  ],
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_03_lot_chooses/page_04/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_03_lot_chooses/page_04/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_03_lot_chooses/page_04/foreground.svg&quot;
+  },
+  &quot;cite&quot;: &quot;Genesis 13:14–18&quot;,
+  &quot;readAloud&quot;: true,
+  &quot;audioSfx&quot;: &quot;../shared/audio/transitions/bell_chime_02.webm&quot;
+}</pre></details><div class="review"><label>Review status</label><select data-review="act3_lot_chooses:act3_lot_chooses_3:status"><option value="">Not reviewed</option><option>Approved</option><option>Needs copy changes</option><option>Needs artwork changes</option><option>Needs audio changes</option><option>Needs several changes</option></select><label>Review notes</label><textarea data-review="act3_lot_chooses:act3_lot_chooses_3:notes" placeholder="Record exact changes needed…"></textarea></div></article></section><section class="chapter" id="chapter-4"><h2>Chapter 4 · Ch.4 · Rescue of Lot</h2><p class="muted"><a href="../Abraham/data/act4_rescue_of_lot.json">act4_rescue_of_lot.json</a> · 4 pages</p><details><summary>Chapter audio and game</summary><h4>Music / ambience references</h4><div class="audio"></div><p class="warning">No chapter audio listed.</p><h4>Configured game</h4><pre>{
+  &quot;module&quot;: &quot;abraham&quot;,
+  &quot;chapter&quot;: 4
+}</pre><h4>Matching design / existing game</h4><p>Plan a fast night rescue without taking spoil. · watch-and-move · <a href="../__games/examples/watch_move_river_crossing_easy.html">watch_move_river_crossing_easy.html</a> · <a href="../Abraham/__docs/examples/abraham_act4.html">chapter example</a></p><p>Rescue of Lot — Tetris adaptation · Rotate and place a small set of fixed pieces into an outline; no falling timer.</p><h4>Current-games export record</h4><pre>{
+  &quot;chapter&quot;: 4,
+  &quot;id&quot;: &quot;act4_rescue_of_lot&quot;,
+  &quot;title&quot;: &quot;Ch.4 · Rescue of Lot&quot;,
+  &quot;status&quot;: &quot;live-copy&quot;,
+  &quot;kind&quot;: &quot;abraham&quot;,
+  &quot;source&quot;: &quot;Abraham/data/act4_rescue_of_lot.json&quot;,
+  &quot;file&quot;: &quot;chapter-04.html&quot;,
+  &quot;line&quot;: null
+}</pre><details><summary>Chapter metadata and extras</summary><pre>{
+  &quot;manifest&quot;: {
+    &quot;id&quot;: &quot;act4_rescue_of_lot&quot;,
+    &quot;name&quot;: &quot;Ch.4 · Rescue of Lot&quot;,
+    &quot;file&quot;: &quot;act4_rescue_of_lot.json&quot;,
+    &quot;game&quot;: {
+      &quot;module&quot;: &quot;abraham&quot;,
+      &quot;chapter&quot;: 4
+    }
+  },
+  &quot;chapter&quot;: {
+    &quot;id&quot;: &quot;act4_rescue_of_lot&quot;,
+    &quot;name&quot;: &quot;Ch.4 · Rescue of Lot&quot;,
+    &quot;bg&quot;: &quot;radial-gradient(circle at 40% 20%, #375568, #151729 75%)&quot;,
+    &quot;particle&quot;: &quot;dawn&quot;,
+    &quot;sceneLayers&quot;: {
+      &quot;a_establish&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_04_rescue_of_lot/a_establish/abraham_act4_a_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_04_rescue_of_lot/a_establish/abraham_act4_a_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_04_rescue_of_lot/a_establish/abraham_act4_a_foreground.svg&quot;
+      },
+      &quot;b_core_action&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_04_rescue_of_lot/b_core_action/abraham_act4_b_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_04_rescue_of_lot/b_core_action/abraham_act4_b_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_04_rescue_of_lot/b_core_action/abraham_act4_b_foreground.svg&quot;
+      },
+      &quot;c_resolve&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_04_rescue_of_lot/c_resolve/abraham_act4_c_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_04_rescue_of_lot/c_resolve/abraham_act4_c_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_04_rescue_of_lot/c_resolve/abraham_act4_c_foreground.svg&quot;
+      }
+    },
+    &quot;assetFolder&quot;: &quot;act_04_rescue_of_lot&quot;,
+    &quot;assetStem&quot;: &quot;abraham_act4&quot;
+  }
+}</pre></details></details><article class="page" data-gap="no"><h3>Page 1 <span class="muted">act4_rescue_of_lot_0</span></h3><p class="chips"></p><h4>Story text &amp; effects</h4><p class="muted">Bible reference: Genesis 14:11–13</p><div class="entry"><div class="muted">narrator</div><p class="text">Kings fought near Sodom and took Lot away with other people and their belongings. Someone escaped and brought the news to Abram.</p><div class="chips"><span class="chip">style: comic</span><span class="chip">entryFx: fade</span><span class="chip">position: middle-left</span><span class="chip">delay: 500</span></div></div><h4>Artwork · page-level mapping</h4><div class="art"><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_04_rescue_of_lot/page_01/background.svg" alt=""></div><figcaption><b>Background</b><br><a href="../Abraham/assets/svg/act_04_rescue_of_lot/page_01/background.svg">background.svg</a></figcaption></figure><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_04_rescue_of_lot/page_01/middleGround.svg" alt=""></div><figcaption><b>Middle ground</b><br><a href="../Abraham/assets/svg/act_04_rescue_of_lot/page_01/middleGround.svg">middleGround.svg</a></figcaption></figure><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_04_rescue_of_lot/page_01/foreground.svg" alt=""></div><figcaption><b>Foreground</b><br><a href="../Abraham/assets/svg/act_04_rescue_of_lot/page_01/foreground.svg">foreground.svg</a></figcaption></figure><figure><div class="panel composite"><img loading="lazy" src="../Abraham/assets/svg/act_04_rescue_of_lot/page_01/background.svg" alt=""><img loading="lazy" src="../Abraham/assets/svg/act_04_rescue_of_lot/page_01/middleGround.svg" alt=""><img loading="lazy" src="../Abraham/assets/svg/act_04_rescue_of_lot/page_01/foreground.svg" alt=""></div><figcaption><b>Overlaid scene</b> · motion preview optional</figcaption></figure></div><h4>Sound effects</h4><div class="audio"><div><a href="../shared/audio/daniel/sfx/babylon_crowd.mp3">../shared/audio/daniel/sfx/babylon_crowd.mp3</a><audio controls preload="none" src="../shared/audio/daniel/sfx/babylon_crowd.mp3"></audio></div></div><details><summary>All page data / extras (choices, interaction, timings)</summary><pre>{
+  &quot;id&quot;: &quot;act4_rescue_of_lot_0&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;act4_rescue_of_lot_0_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Kings fought near Sodom and took Lot away with other people and their belongings. Someone escaped and brought the news to Abram.&quot;,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;delay&quot;: 500,
+      &quot;entryFx&quot;: &quot;fade&quot;
+    }
+  ],
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_04_rescue_of_lot/page_01/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_04_rescue_of_lot/page_01/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_04_rescue_of_lot/page_01/foreground.svg&quot;
+  },
+  &quot;cite&quot;: &quot;Genesis 14:11–13&quot;,
+  &quot;readAloud&quot;: true,
+  &quot;audioSfx&quot;: &quot;../shared/audio/daniel/sfx/babylon_crowd.mp3&quot;
+}</pre></details><div class="review"><label>Review status</label><select data-review="act4_rescue_of_lot:act4_rescue_of_lot_0:status"><option value="">Not reviewed</option><option>Approved</option><option>Needs copy changes</option><option>Needs artwork changes</option><option>Needs audio changes</option><option>Needs several changes</option></select><label>Review notes</label><textarea data-review="act4_rescue_of_lot:act4_rescue_of_lot_0:notes" placeholder="Record exact changes needed…"></textarea></div></article><article class="page" data-gap="no"><h3>Page 2 <span class="muted">act4_rescue_of_lot_1</span></h3><p class="chips"></p><h4>Story text &amp; effects</h4><p class="muted">Bible reference: Genesis 14:14–15</p><div class="entry"><div class="muted">narrator</div><p class="text">Abram gathered his household’s trained men. They went after the captors and surprised them during the night.</p><div class="chips"><span class="chip">style: comic</span><span class="chip">entryFx: fade</span><span class="chip">position: middle-left</span><span class="chip">delay: 500</span></div></div><h4>Artwork · page-level mapping</h4><div class="art"><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_04_rescue_of_lot/page_02/background.svg" alt=""></div><figcaption><b>Background</b><br><a href="../Abraham/assets/svg/act_04_rescue_of_lot/page_02/background.svg">background.svg</a></figcaption></figure><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_04_rescue_of_lot/page_02/middleGround.svg" alt=""></div><figcaption><b>Middle ground</b><br><a href="../Abraham/assets/svg/act_04_rescue_of_lot/page_02/middleGround.svg">middleGround.svg</a></figcaption></figure><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_04_rescue_of_lot/page_02/foreground.svg" alt=""></div><figcaption><b>Foreground</b><br><a href="../Abraham/assets/svg/act_04_rescue_of_lot/page_02/foreground.svg">foreground.svg</a></figcaption></figure><figure><div class="panel composite"><img loading="lazy" src="../Abraham/assets/svg/act_04_rescue_of_lot/page_02/background.svg" alt=""><img loading="lazy" src="../Abraham/assets/svg/act_04_rescue_of_lot/page_02/middleGround.svg" alt=""><img loading="lazy" src="../Abraham/assets/svg/act_04_rescue_of_lot/page_02/foreground.svg" alt=""></div><figcaption><b>Overlaid scene</b> · motion preview optional</figcaption></figure></div><h4>Sound effects</h4><div class="audio"><div><a href="../shared/audio/david/sfx/shepherd_footsteps.mp3">../shared/audio/david/sfx/shepherd_footsteps.mp3</a><audio controls preload="none" src="../shared/audio/david/sfx/shepherd_footsteps.mp3"></audio></div></div><details><summary>All page data / extras (choices, interaction, timings)</summary><pre>{
+  &quot;id&quot;: &quot;act4_rescue_of_lot_1&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;act4_rescue_of_lot_1_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Abram gathered his household’s trained men. They went after the captors and surprised them during the night.&quot;,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;delay&quot;: 500,
+      &quot;entryFx&quot;: &quot;fade&quot;
+    }
+  ],
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_04_rescue_of_lot/page_02/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_04_rescue_of_lot/page_02/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_04_rescue_of_lot/page_02/foreground.svg&quot;
+  },
+  &quot;cite&quot;: &quot;Genesis 14:14–15&quot;,
+  &quot;readAloud&quot;: true,
+  &quot;audioSfx&quot;: &quot;../shared/audio/david/sfx/shepherd_footsteps.mp3&quot;
+}</pre></details><div class="review"><label>Review status</label><select data-review="act4_rescue_of_lot:act4_rescue_of_lot_1:status"><option value="">Not reviewed</option><option>Approved</option><option>Needs copy changes</option><option>Needs artwork changes</option><option>Needs audio changes</option><option>Needs several changes</option></select><label>Review notes</label><textarea data-review="act4_rescue_of_lot:act4_rescue_of_lot_1:notes" placeholder="Record exact changes needed…"></textarea></div></article><article class="page" data-gap="no"><h3>Page 3 <span class="muted">act4_rescue_of_lot_2</span></h3><p class="chips"></p><h4>Story text &amp; effects</h4><p class="muted">Bible reference: Genesis 14:16</p><div class="entry"><div class="muted">narrator</div><p class="text">Abram brought back Lot, the other captives and their belongings. The rescue was over.</p><div class="chips"><span class="chip">style: comic</span><span class="chip">entryFx: fade</span><span class="chip">position: middle-left</span><span class="chip">delay: 500</span></div></div><h4>Artwork · page-level mapping</h4><div class="art"><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_04_rescue_of_lot/page_03/background.svg" alt=""></div><figcaption><b>Background</b><br><a href="../Abraham/assets/svg/act_04_rescue_of_lot/page_03/background.svg">background.svg</a></figcaption></figure><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_04_rescue_of_lot/page_03/middleGround.svg" alt=""></div><figcaption><b>Middle ground</b><br><a href="../Abraham/assets/svg/act_04_rescue_of_lot/page_03/middleGround.svg">middleGround.svg</a></figcaption></figure><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_04_rescue_of_lot/page_03/foreground.svg" alt=""></div><figcaption><b>Foreground</b><br><a href="../Abraham/assets/svg/act_04_rescue_of_lot/page_03/foreground.svg">foreground.svg</a></figcaption></figure><figure><div class="panel composite"><img loading="lazy" src="../Abraham/assets/svg/act_04_rescue_of_lot/page_03/background.svg" alt=""><img loading="lazy" src="../Abraham/assets/svg/act_04_rescue_of_lot/page_03/middleGround.svg" alt=""><img loading="lazy" src="../Abraham/assets/svg/act_04_rescue_of_lot/page_03/foreground.svg" alt=""></div><figcaption><b>Overlaid scene</b> · motion preview optional</figcaption></figure></div><h4>Sound effects</h4><div class="audio"><div><a href="../shared/audio/david/sfx/shepherd_footsteps.mp3">../shared/audio/david/sfx/shepherd_footsteps.mp3</a><audio controls preload="none" src="../shared/audio/david/sfx/shepherd_footsteps.mp3"></audio></div></div><details><summary>All page data / extras (choices, interaction, timings)</summary><pre>{
+  &quot;id&quot;: &quot;act4_rescue_of_lot_2&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;act4_rescue_of_lot_2_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Abram brought back Lot, the other captives and their belongings. The rescue was over.&quot;,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;delay&quot;: 500,
+      &quot;entryFx&quot;: &quot;fade&quot;
+    }
+  ],
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_04_rescue_of_lot/page_03/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_04_rescue_of_lot/page_03/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_04_rescue_of_lot/page_03/foreground.svg&quot;
+  },
+  &quot;cite&quot;: &quot;Genesis 14:16&quot;,
+  &quot;readAloud&quot;: true,
+  &quot;audioSfx&quot;: &quot;../shared/audio/david/sfx/shepherd_footsteps.mp3&quot;
+}</pre></details><div class="review"><label>Review status</label><select data-review="act4_rescue_of_lot:act4_rescue_of_lot_2:status"><option value="">Not reviewed</option><option>Approved</option><option>Needs copy changes</option><option>Needs artwork changes</option><option>Needs audio changes</option><option>Needs several changes</option></select><label>Review notes</label><textarea data-review="act4_rescue_of_lot:act4_rescue_of_lot_2:notes" placeholder="Record exact changes needed…"></textarea></div></article><article class="page" data-gap="no"><h3>Page 4 <span class="muted">act4_rescue_of_lot_3</span></h3><p class="chips"></p><h4>Story text &amp; effects</h4><p class="muted">Bible reference: Genesis 14:18–24</p><div class="entry"><div class="muted">narrator</div><p class="text">Melchizedek brought bread and wine and blessed Abram. Abram gave him a tenth of the goods, but refused the king of Sodom’s offer of riches.</p><div class="chips"><span class="chip">style: comic</span><span class="chip">entryFx: fade</span><span class="chip">position: middle-left</span><span class="chip">delay: 500</span></div></div><h4>Artwork · page-level mapping</h4><div class="art"><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_04_rescue_of_lot/page_04/background.svg" alt=""></div><figcaption><b>Background</b><br><a href="../Abraham/assets/svg/act_04_rescue_of_lot/page_04/background.svg">background.svg</a></figcaption></figure><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_04_rescue_of_lot/page_04/middleGround.svg" alt=""></div><figcaption><b>Middle ground</b><br><a href="../Abraham/assets/svg/act_04_rescue_of_lot/page_04/middleGround.svg">middleGround.svg</a></figcaption></figure><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_04_rescue_of_lot/page_04/foreground.svg" alt=""></div><figcaption><b>Foreground</b><br><a href="../Abraham/assets/svg/act_04_rescue_of_lot/page_04/foreground.svg">foreground.svg</a></figcaption></figure><figure><div class="panel composite"><img loading="lazy" src="../Abraham/assets/svg/act_04_rescue_of_lot/page_04/background.svg" alt=""><img loading="lazy" src="../Abraham/assets/svg/act_04_rescue_of_lot/page_04/middleGround.svg" alt=""><img loading="lazy" src="../Abraham/assets/svg/act_04_rescue_of_lot/page_04/foreground.svg" alt=""></div><figcaption><b>Overlaid scene</b> · motion preview optional</figcaption></figure></div><h4>Sound effects</h4><div class="audio"><div><a href="../shared/audio/transitions/bell_chime_02.webm">../shared/audio/transitions/bell_chime_02.webm</a><audio controls preload="none" src="../shared/audio/transitions/bell_chime_02.webm"></audio></div></div><details><summary>All page data / extras (choices, interaction, timings)</summary><pre>{
+  &quot;id&quot;: &quot;act4_rescue_of_lot_3&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;act4_rescue_of_lot_3_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Melchizedek brought bread and wine and blessed Abram. Abram gave him a tenth of the goods, but refused the king of Sodom’s offer of riches.&quot;,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;delay&quot;: 500,
+      &quot;entryFx&quot;: &quot;fade&quot;
+    }
+  ],
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_04_rescue_of_lot/page_04/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_04_rescue_of_lot/page_04/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_04_rescue_of_lot/page_04/foreground.svg&quot;
+  },
+  &quot;cite&quot;: &quot;Genesis 14:18–24&quot;,
+  &quot;readAloud&quot;: true,
+  &quot;audioSfx&quot;: &quot;../shared/audio/transitions/bell_chime_02.webm&quot;
+}</pre></details><div class="review"><label>Review status</label><select data-review="act4_rescue_of_lot:act4_rescue_of_lot_3:status"><option value="">Not reviewed</option><option>Approved</option><option>Needs copy changes</option><option>Needs artwork changes</option><option>Needs audio changes</option><option>Needs several changes</option></select><label>Review notes</label><textarea data-review="act4_rescue_of_lot:act4_rescue_of_lot_3:notes" placeholder="Record exact changes needed…"></textarea></div></article></section><section class="chapter" id="chapter-5"><h2>Chapter 5 · Ch.5 · Covenant Stars</h2><p class="muted"><a href="../Abraham/data/act5_covenant_stars.json">act5_covenant_stars.json</a> · 4 pages</p><details><summary>Chapter audio and game</summary><h4>Music / ambience references</h4><div class="audio"></div><p class="warning">No chapter audio listed.</p><h4>Configured game</h4><pre>{
+  &quot;module&quot;: &quot;abraham&quot;,
+  &quot;chapter&quot;: 5
+}</pre><h4>Matching design / existing game</h4><p>Trace the promised constellation. · match-it-up · <a href="../__games/examples/match_it_up_3x4.html">match_it_up_3x4.html</a> · <a href="../Abraham/__docs/examples/abraham_act5.html">chapter example</a></p><p>Covenant Stars — Nonogram adaptation · Fill a small picture grid from row and column clues; provide a reveal-one-cell hint.</p><h4>Current-games export record</h4><pre>{
+  &quot;chapter&quot;: 5,
+  &quot;id&quot;: &quot;act5_covenant_stars&quot;,
+  &quot;title&quot;: &quot;Ch.5 · Covenant Stars&quot;,
+  &quot;status&quot;: &quot;live-copy&quot;,
+  &quot;kind&quot;: &quot;abraham&quot;,
+  &quot;source&quot;: &quot;Abraham/data/act5_covenant_stars.json&quot;,
+  &quot;file&quot;: &quot;chapter-05.html&quot;,
+  &quot;line&quot;: null
+}</pre><details><summary>Chapter metadata and extras</summary><pre>{
+  &quot;manifest&quot;: {
+    &quot;id&quot;: &quot;act5_covenant_stars&quot;,
+    &quot;name&quot;: &quot;Ch.5 · Covenant Stars&quot;,
+    &quot;file&quot;: &quot;act5_covenant_stars.json&quot;,
+    &quot;game&quot;: {
+      &quot;module&quot;: &quot;abraham&quot;,
+      &quot;chapter&quot;: 5
+    }
+  },
+  &quot;chapter&quot;: {
+    &quot;id&quot;: &quot;act5_covenant_stars&quot;,
+    &quot;name&quot;: &quot;Ch.5 · Covenant Stars&quot;,
+    &quot;bg&quot;: &quot;radial-gradient(circle at 40% 20%, #375568, #151729 75%)&quot;,
+    &quot;particle&quot;: &quot;dawn&quot;,
+    &quot;sceneLayers&quot;: {
+      &quot;a_establish&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_05_covenant_stars/a_establish/abraham_act5_a_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_05_covenant_stars/a_establish/abraham_act5_a_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_05_covenant_stars/a_establish/abraham_act5_a_foreground.svg&quot;
+      },
+      &quot;b_core_action&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_05_covenant_stars/b_core_action/abraham_act5_b_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_05_covenant_stars/b_core_action/abraham_act5_b_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_05_covenant_stars/b_core_action/abraham_act5_b_foreground.svg&quot;
+      },
+      &quot;c_resolve&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_05_covenant_stars/c_resolve/abraham_act5_c_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_05_covenant_stars/c_resolve/abraham_act5_c_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_05_covenant_stars/c_resolve/abraham_act5_c_foreground.svg&quot;
+      }
+    },
+    &quot;assetFolder&quot;: &quot;act_05_covenant_stars&quot;,
+    &quot;assetStem&quot;: &quot;abraham_act5&quot;
+  }
+}</pre></details></details><article class="page" data-gap="no"><h3>Page 1 <span class="muted">act5_covenant_stars_0</span></h3><p class="chips"></p><h4>Story text &amp; effects</h4><p class="muted">Bible reference: Genesis 15:1–4</p><div class="entry"><div class="muted">abraham</div><p class="text">Lord, I still have no child. How will your promise of a family come true?</p><div class="chips"><span class="chip">style: comic</span><span class="chip">entryFx: wave</span><span class="chip">position: middle-left</span><span class="chip">delay: 500</span></div></div><h4>Artwork · page-level mapping</h4><div class="art"><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_05_covenant_stars/page_01/background.svg" alt=""></div><figcaption><b>Background</b><br><a href="../Abraham/assets/svg/act_05_covenant_stars/page_01/background.svg">background.svg</a></figcaption></figure><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_05_covenant_stars/page_01/middleGround.svg" alt=""></div><figcaption><b>Middle ground</b><br><a href="../Abraham/assets/svg/act_05_covenant_stars/page_01/middleGround.svg">middleGround.svg</a></figcaption></figure><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_05_covenant_stars/page_01/foreground.svg" alt=""></div><figcaption><b>Foreground</b><br><a href="../Abraham/assets/svg/act_05_covenant_stars/page_01/foreground.svg">foreground.svg</a></figcaption></figure><figure><div class="panel composite"><img loading="lazy" src="../Abraham/assets/svg/act_05_covenant_stars/page_01/background.svg" alt=""><img loading="lazy" src="../Abraham/assets/svg/act_05_covenant_stars/page_01/middleGround.svg" alt=""><img loading="lazy" src="../Abraham/assets/svg/act_05_covenant_stars/page_01/foreground.svg" alt=""></div><figcaption><b>Overlaid scene</b> · motion preview optional</figcaption></figure></div><h4>Sound effects</h4><div class="audio"><div><a href="../shared/audio/moses/sfx/wilderness_wind.mp3">../shared/audio/moses/sfx/wilderness_wind.mp3</a><audio controls preload="none" src="../shared/audio/moses/sfx/wilderness_wind.mp3"></audio></div></div><details><summary>All page data / extras (choices, interaction, timings)</summary><pre>{
+  &quot;id&quot;: &quot;act5_covenant_stars_0&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;act5_covenant_stars_0_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Lord, I still have no child. How will your promise of a family come true?&quot;,
+      &quot;speaker&quot;: &quot;abraham&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;delay&quot;: 500,
+      &quot;entryFx&quot;: &quot;wave&quot;
+    }
+  ],
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_05_covenant_stars/page_01/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_05_covenant_stars/page_01/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_05_covenant_stars/page_01/foreground.svg&quot;
+  },
+  &quot;cite&quot;: &quot;Genesis 15:1–4&quot;,
+  &quot;readAloud&quot;: true,
+  &quot;audioSfx&quot;: &quot;../shared/audio/moses/sfx/wilderness_wind.mp3&quot;
+}</pre></details><div class="review"><label>Review status</label><select data-review="act5_covenant_stars:act5_covenant_stars_0:status"><option value="">Not reviewed</option><option>Approved</option><option>Needs copy changes</option><option>Needs artwork changes</option><option>Needs audio changes</option><option>Needs several changes</option></select><label>Review notes</label><textarea data-review="act5_covenant_stars:act5_covenant_stars_0:notes" placeholder="Record exact changes needed…"></textarea></div></article><article class="page" data-gap="no"><h3>Page 2 <span class="muted">act5_covenant_stars_1</span></h3><p class="chips"></p><h4>Story text &amp; effects</h4><p class="muted">Bible reference: Genesis 15:5</p><div class="entry"><div class="muted">god</div><p class="text">Look up at the sky and try to count the stars. That is how numerous your family will be.</p><div class="chips"><span class="chip">style: comic</span><span class="chip">entryFx: wave</span><span class="chip">position: middle-left</span><span class="chip">delay: 500</span></div></div><h4>Artwork · page-level mapping</h4><div class="art"><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_05_covenant_stars/page_02/background.svg" alt=""></div><figcaption><b>Background</b><br><a href="../Abraham/assets/svg/act_05_covenant_stars/page_02/background.svg">background.svg</a></figcaption></figure><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_05_covenant_stars/page_02/middleGround.svg" alt=""></div><figcaption><b>Middle ground</b><br><a href="../Abraham/assets/svg/act_05_covenant_stars/page_02/middleGround.svg">middleGround.svg</a></figcaption></figure><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_05_covenant_stars/page_02/foreground.svg" alt=""></div><figcaption><b>Foreground</b><br><a href="../Abraham/assets/svg/act_05_covenant_stars/page_02/foreground.svg">foreground.svg</a></figcaption></figure><figure><div class="panel composite"><img loading="lazy" src="../Abraham/assets/svg/act_05_covenant_stars/page_02/background.svg" alt=""><img loading="lazy" src="../Abraham/assets/svg/act_05_covenant_stars/page_02/middleGround.svg" alt=""><img loading="lazy" src="../Abraham/assets/svg/act_05_covenant_stars/page_02/foreground.svg" alt=""></div><figcaption><b>Overlaid scene</b> · motion preview optional</figcaption></figure></div><h4>Sound effects</h4><div class="audio"><div><a href="../shared/audio/transitions/bell_chime_02.webm">../shared/audio/transitions/bell_chime_02.webm</a><audio controls preload="none" src="../shared/audio/transitions/bell_chime_02.webm"></audio></div></div><details><summary>All page data / extras (choices, interaction, timings)</summary><pre>{
+  &quot;id&quot;: &quot;act5_covenant_stars_1&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;act5_covenant_stars_1_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Look up at the sky and try to count the stars. That is how numerous your family will be.&quot;,
+      &quot;speaker&quot;: &quot;god&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;delay&quot;: 500,
+      &quot;entryFx&quot;: &quot;wave&quot;
+    }
+  ],
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_05_covenant_stars/page_02/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_05_covenant_stars/page_02/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_05_covenant_stars/page_02/foreground.svg&quot;
+  },
+  &quot;cite&quot;: &quot;Genesis 15:5&quot;,
+  &quot;readAloud&quot;: true,
+  &quot;audioSfx&quot;: &quot;../shared/audio/transitions/bell_chime_02.webm&quot;
+}</pre></details><div class="review"><label>Review status</label><select data-review="act5_covenant_stars:act5_covenant_stars_1:status"><option value="">Not reviewed</option><option>Approved</option><option>Needs copy changes</option><option>Needs artwork changes</option><option>Needs audio changes</option><option>Needs several changes</option></select><label>Review notes</label><textarea data-review="act5_covenant_stars:act5_covenant_stars_1:notes" placeholder="Record exact changes needed…"></textarea></div></article><article class="page" data-gap="no"><h3>Page 3 <span class="muted">act5_covenant_stars_2</span></h3><p class="chips"></p><h4>Story text &amp; effects</h4><p class="muted">Bible reference: Genesis 15:6</p><div class="entry"><div class="muted">narrator</div><p class="text">Abram trusted what God had told him. God counted his faith as righteousness — being right with God.</p><div class="chips"><span class="chip">style: comic</span><span class="chip">entryFx: fade</span><span class="chip">position: middle-left</span><span class="chip">delay: 500</span></div></div><h4>Artwork · page-level mapping</h4><div class="art"><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_05_covenant_stars/page_03/background.svg" alt=""></div><figcaption><b>Background</b><br><a href="../Abraham/assets/svg/act_05_covenant_stars/page_03/background.svg">background.svg</a></figcaption></figure><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_05_covenant_stars/page_03/middleGround.svg" alt=""></div><figcaption><b>Middle ground</b><br><a href="../Abraham/assets/svg/act_05_covenant_stars/page_03/middleGround.svg">middleGround.svg</a></figcaption></figure><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_05_covenant_stars/page_03/foreground.svg" alt=""></div><figcaption><b>Foreground</b><br><a href="../Abraham/assets/svg/act_05_covenant_stars/page_03/foreground.svg">foreground.svg</a></figcaption></figure><figure><div class="panel composite"><img loading="lazy" src="../Abraham/assets/svg/act_05_covenant_stars/page_03/background.svg" alt=""><img loading="lazy" src="../Abraham/assets/svg/act_05_covenant_stars/page_03/middleGround.svg" alt=""><img loading="lazy" src="../Abraham/assets/svg/act_05_covenant_stars/page_03/foreground.svg" alt=""></div><figcaption><b>Overlaid scene</b> · motion preview optional</figcaption></figure></div><h4>Sound effects</h4><div class="audio"><div><a href="../shared/audio/transitions/bell_chime_02.webm">../shared/audio/transitions/bell_chime_02.webm</a><audio controls preload="none" src="../shared/audio/transitions/bell_chime_02.webm"></audio></div></div><details><summary>All page data / extras (choices, interaction, timings)</summary><pre>{
+  &quot;id&quot;: &quot;act5_covenant_stars_2&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;act5_covenant_stars_2_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Abram trusted what God had told him. God counted his faith as righteousness — being right with God.&quot;,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;delay&quot;: 500,
+      &quot;entryFx&quot;: &quot;fade&quot;
+    }
+  ],
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_05_covenant_stars/page_03/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_05_covenant_stars/page_03/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_05_covenant_stars/page_03/foreground.svg&quot;
+  },
+  &quot;cite&quot;: &quot;Genesis 15:6&quot;,
+  &quot;readAloud&quot;: true,
+  &quot;audioSfx&quot;: &quot;../shared/audio/transitions/bell_chime_02.webm&quot;
+}</pre></details><div class="review"><label>Review status</label><select data-review="act5_covenant_stars:act5_covenant_stars_2:status"><option value="">Not reviewed</option><option>Approved</option><option>Needs copy changes</option><option>Needs artwork changes</option><option>Needs audio changes</option><option>Needs several changes</option></select><label>Review notes</label><textarea data-review="act5_covenant_stars:act5_covenant_stars_2:notes" placeholder="Record exact changes needed…"></textarea></div></article><article class="page" data-gap="no"><h3>Page 4 <span class="muted">act5_covenant_stars_3</span></h3><p class="chips"></p><h4>Story text &amp; effects</h4><p class="muted">Bible reference: Genesis 15:17–18</p><div class="entry"><div class="muted">narrator</div><p class="text">After sunset, Abram saw a smoking fire pot and a flaming torch pass between the offerings. God made a special promise, called a covenant, with him.</p><div class="chips"><span class="chip">style: comic</span><span class="chip">entryFx: fade</span><span class="chip">position: middle-left</span><span class="chip">delay: 500</span></div></div><h4>Artwork · page-level mapping</h4><div class="art"><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_05_covenant_stars/page_04/background.svg" alt=""></div><figcaption><b>Background</b><br><a href="../Abraham/assets/svg/act_05_covenant_stars/page_04/background.svg">background.svg</a></figcaption></figure><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_05_covenant_stars/page_04/middleGround.svg" alt=""></div><figcaption><b>Middle ground</b><br><a href="../Abraham/assets/svg/act_05_covenant_stars/page_04/middleGround.svg">middleGround.svg</a></figcaption></figure><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_05_covenant_stars/page_04/foreground.svg" alt=""></div><figcaption><b>Foreground</b><br><a href="../Abraham/assets/svg/act_05_covenant_stars/page_04/foreground.svg">foreground.svg</a></figcaption></figure><figure><div class="panel composite"><img loading="lazy" src="../Abraham/assets/svg/act_05_covenant_stars/page_04/background.svg" alt=""><img loading="lazy" src="../Abraham/assets/svg/act_05_covenant_stars/page_04/middleGround.svg" alt=""><img loading="lazy" src="../Abraham/assets/svg/act_05_covenant_stars/page_04/foreground.svg" alt=""></div><figcaption><b>Overlaid scene</b> · motion preview optional</figcaption></figure></div><h4>Sound effects</h4><div class="audio"><div><a href="../shared/audio/david/sfx/camp_fire.mp3">../shared/audio/david/sfx/camp_fire.mp3</a><audio controls preload="none" src="../shared/audio/david/sfx/camp_fire.mp3"></audio></div></div><details><summary>All page data / extras (choices, interaction, timings)</summary><pre>{
+  &quot;id&quot;: &quot;act5_covenant_stars_3&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;act5_covenant_stars_3_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;After sunset, Abram saw a smoking fire pot and a flaming torch pass between the offerings. God made a special promise, called a covenant, with him.&quot;,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;delay&quot;: 500,
+      &quot;entryFx&quot;: &quot;fade&quot;
+    }
+  ],
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_05_covenant_stars/page_04/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_05_covenant_stars/page_04/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_05_covenant_stars/page_04/foreground.svg&quot;
+  },
+  &quot;cite&quot;: &quot;Genesis 15:17–18&quot;,
+  &quot;readAloud&quot;: true,
+  &quot;audioSfx&quot;: &quot;../shared/audio/david/sfx/camp_fire.mp3&quot;
+}</pre></details><div class="review"><label>Review status</label><select data-review="act5_covenant_stars:act5_covenant_stars_3:status"><option value="">Not reviewed</option><option>Approved</option><option>Needs copy changes</option><option>Needs artwork changes</option><option>Needs audio changes</option><option>Needs several changes</option></select><label>Review notes</label><textarea data-review="act5_covenant_stars:act5_covenant_stars_3:notes" placeholder="Record exact changes needed…"></textarea></div></article></section><section class="chapter" id="chapter-6"><h2>Chapter 6 · Ch.6 · Hagar in the Wilderness</h2><p class="muted"><a href="../Abraham/data/act6_hagar_in_the_wilderness.json">act6_hagar_in_the_wilderness.json</a> · 4 pages</p><details><summary>Chapter audio and game</summary><h4>Music / ambience references</h4><div class="audio"></div><p class="warning">No chapter audio listed.</p><h4>Configured game</h4><pre>{
+  &quot;module&quot;: &quot;abraham&quot;,
+  &quot;chapter&quot;: 6
+}</pre><h4>Matching design / existing game</h4><p>Find water and listen before acting. · gather-with-care · <a href="../__games/examples/manna_drop.html">manna_drop.html</a> · <a href="../Abraham/__docs/examples/abraham_act6.html">chapter example</a></p><p>Hagar in the Wilderness — Tilting Maze adaptation · Choose adjacent route cells to guide a marker to the goal; use taps instead of device tilt.</p><h4>Current-games export record</h4><pre>{
+  &quot;chapter&quot;: 6,
+  &quot;id&quot;: &quot;act6_hagar_in_the_wilderness&quot;,
+  &quot;title&quot;: &quot;Ch.6 · Hagar in the Wilderness&quot;,
+  &quot;status&quot;: &quot;live-copy&quot;,
+  &quot;kind&quot;: &quot;abraham&quot;,
+  &quot;source&quot;: &quot;Abraham/data/act6_hagar_in_the_wilderness.json&quot;,
+  &quot;file&quot;: &quot;chapter-06.html&quot;,
+  &quot;line&quot;: null
+}</pre><details><summary>Chapter metadata and extras</summary><pre>{
+  &quot;manifest&quot;: {
+    &quot;id&quot;: &quot;act6_hagar_in_the_wilderness&quot;,
+    &quot;name&quot;: &quot;Ch.6 · Hagar in the Wilderness&quot;,
+    &quot;file&quot;: &quot;act6_hagar_in_the_wilderness.json&quot;,
+    &quot;game&quot;: {
+      &quot;module&quot;: &quot;abraham&quot;,
+      &quot;chapter&quot;: 6
+    }
+  },
+  &quot;chapter&quot;: {
+    &quot;id&quot;: &quot;act6_hagar_in_the_wilderness&quot;,
+    &quot;name&quot;: &quot;Ch.6 · Hagar in the Wilderness&quot;,
+    &quot;bg&quot;: &quot;radial-gradient(circle at 40% 20%, #375568, #151729 75%)&quot;,
+    &quot;particle&quot;: &quot;dawn&quot;,
+    &quot;sceneLayers&quot;: {
+      &quot;a_establish&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_06_hagar_in_the_wilderness/a_establish/abraham_act6_a_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_06_hagar_in_the_wilderness/a_establish/abraham_act6_a_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_06_hagar_in_the_wilderness/a_establish/abraham_act6_a_foreground.svg&quot;
+      },
+      &quot;b_core_action&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_06_hagar_in_the_wilderness/b_core_action/abraham_act6_b_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_06_hagar_in_the_wilderness/b_core_action/abraham_act6_b_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_06_hagar_in_the_wilderness/b_core_action/abraham_act6_b_foreground.svg&quot;
+      },
+      &quot;c_resolve&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_06_hagar_in_the_wilderness/c_resolve/abraham_act6_c_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_06_hagar_in_the_wilderness/c_resolve/abraham_act6_c_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_06_hagar_in_the_wilderness/c_resolve/abraham_act6_c_foreground.svg&quot;
+      }
+    },
+    &quot;assetFolder&quot;: &quot;act_06_hagar_in_the_wilderness&quot;,
+    &quot;assetStem&quot;: &quot;abraham_act6&quot;
+  }
+}</pre></details></details><article class="page" data-gap="no"><h3>Page 1 <span class="muted">act6_hagar_in_the_wilderness_0</span></h3><p class="chips"></p><h4>Story text &amp; effects</h4><p class="muted">Bible reference: Genesis 16:1–6</p><div class="entry"><div class="muted">narrator</div><p class="text">Sarai had no child. She and Abram made a plan involving Hagar, Sarai’s servant. When Hagar became pregnant, Sarai treated her harshly. Hagar ran away.</p><div class="chips"><span class="chip">style: comic</span><span class="chip">entryFx: fade</span><span class="chip">position: middle-left</span><span class="chip">delay: 500</span></div></div><h4>Artwork · page-level mapping</h4><div class="art"><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_06_hagar_in_the_wilderness/page_01/background.svg" alt=""></div><figcaption><b>Background</b><br><a href="../Abraham/assets/svg/act_06_hagar_in_the_wilderness/page_01/background.svg">background.svg</a></figcaption></figure><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_06_hagar_in_the_wilderness/page_01/middleGround.svg" alt=""></div><figcaption><b>Middle ground</b><br><a href="../Abraham/assets/svg/act_06_hagar_in_the_wilderness/page_01/middleGround.svg">middleGround.svg</a></figcaption></figure><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_06_hagar_in_the_wilderness/page_01/foreground.svg" alt=""></div><figcaption><b>Foreground</b><br><a href="../Abraham/assets/svg/act_06_hagar_in_the_wilderness/page_01/foreground.svg">foreground.svg</a></figcaption></figure><figure><div class="panel composite"><img loading="lazy" src="../Abraham/assets/svg/act_06_hagar_in_the_wilderness/page_01/background.svg" alt=""><img loading="lazy" src="../Abraham/assets/svg/act_06_hagar_in_the_wilderness/page_01/middleGround.svg" alt=""><img loading="lazy" src="../Abraham/assets/svg/act_06_hagar_in_the_wilderness/page_01/foreground.svg" alt=""></div><figcaption><b>Overlaid scene</b> · motion preview optional</figcaption></figure></div><h4>Sound effects</h4><div class="audio"><div><a href="../shared/audio/moses/sfx/wilderness_wind.mp3">../shared/audio/moses/sfx/wilderness_wind.mp3</a><audio controls preload="none" src="../shared/audio/moses/sfx/wilderness_wind.mp3"></audio></div></div><details><summary>All page data / extras (choices, interaction, timings)</summary><pre>{
+  &quot;id&quot;: &quot;act6_hagar_in_the_wilderness_0&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;act6_hagar_in_the_wilderness_0_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Sarai had no child. She and Abram made a plan involving Hagar, Sarai’s servant. When Hagar became pregnant, Sarai treated her harshly. Hagar ran away.&quot;,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;delay&quot;: 500,
+      &quot;entryFx&quot;: &quot;fade&quot;
+    }
+  ],
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_06_hagar_in_the_wilderness/page_01/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_06_hagar_in_the_wilderness/page_01/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_06_hagar_in_the_wilderness/page_01/foreground.svg&quot;
+  },
+  &quot;cite&quot;: &quot;Genesis 16:1–6&quot;,
+  &quot;readAloud&quot;: true,
+  &quot;audioSfx&quot;: &quot;../shared/audio/moses/sfx/wilderness_wind.mp3&quot;
+}</pre></details><div class="review"><label>Review status</label><select data-review="act6_hagar_in_the_wilderness:act6_hagar_in_the_wilderness_0:status"><option value="">Not reviewed</option><option>Approved</option><option>Needs copy changes</option><option>Needs artwork changes</option><option>Needs audio changes</option><option>Needs several changes</option></select><label>Review notes</label><textarea data-review="act6_hagar_in_the_wilderness:act6_hagar_in_the_wilderness_0:notes" placeholder="Record exact changes needed…"></textarea></div></article><article class="page" data-gap="no"><h3>Page 2 <span class="muted">act6_hagar_in_the_wilderness_1</span></h3><p class="chips"></p><h4>Story text &amp; effects</h4><p class="muted">Bible reference: Genesis 16:7–8</p><div class="entry"><div class="muted">narrator</div><p class="text">An angel of the Lord found Hagar beside a spring in the wilderness. He asked where she had come from and where she was going.</p><div class="chips"><span class="chip">style: comic</span><span class="chip">entryFx: fade</span><span class="chip">position: middle-left</span><span class="chip">delay: 500</span></div></div><h4>Artwork · page-level mapping</h4><div class="art"><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_06_hagar_in_the_wilderness/page_02/background.svg" alt=""></div><figcaption><b>Background</b><br><a href="../Abraham/assets/svg/act_06_hagar_in_the_wilderness/page_02/background.svg">background.svg</a></figcaption></figure><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_06_hagar_in_the_wilderness/page_02/middleGround.svg" alt=""></div><figcaption><b>Middle ground</b><br><a href="../Abraham/assets/svg/act_06_hagar_in_the_wilderness/page_02/middleGround.svg">middleGround.svg</a></figcaption></figure><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_06_hagar_in_the_wilderness/page_02/foreground.svg" alt=""></div><figcaption><b>Foreground</b><br><a href="../Abraham/assets/svg/act_06_hagar_in_the_wilderness/page_02/foreground.svg">foreground.svg</a></figcaption></figure><figure><div class="panel composite"><img loading="lazy" src="../Abraham/assets/svg/act_06_hagar_in_the_wilderness/page_02/background.svg" alt=""><img loading="lazy" src="../Abraham/assets/svg/act_06_hagar_in_the_wilderness/page_02/middleGround.svg" alt=""><img loading="lazy" src="../Abraham/assets/svg/act_06_hagar_in_the_wilderness/page_02/foreground.svg" alt=""></div><figcaption><b>Overlaid scene</b> · motion preview optional</figcaption></figure></div><h4>Sound effects</h4><div class="audio"><div><a href="../shared/audio/jonah/sfx/sea_waves.mp3">../shared/audio/jonah/sfx/sea_waves.mp3</a><audio controls preload="none" src="../shared/audio/jonah/sfx/sea_waves.mp3"></audio></div></div><details><summary>All page data / extras (choices, interaction, timings)</summary><pre>{
+  &quot;id&quot;: &quot;act6_hagar_in_the_wilderness_1&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;act6_hagar_in_the_wilderness_1_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;An angel of the Lord found Hagar beside a spring in the wilderness. He asked where she had come from and where she was going.&quot;,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;delay&quot;: 500,
+      &quot;entryFx&quot;: &quot;fade&quot;
+    }
+  ],
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_06_hagar_in_the_wilderness/page_02/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_06_hagar_in_the_wilderness/page_02/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_06_hagar_in_the_wilderness/page_02/foreground.svg&quot;
+  },
+  &quot;cite&quot;: &quot;Genesis 16:7–8&quot;,
+  &quot;readAloud&quot;: true,
+  &quot;audioSfx&quot;: &quot;../shared/audio/jonah/sfx/sea_waves.mp3&quot;
+}</pre></details><div class="review"><label>Review status</label><select data-review="act6_hagar_in_the_wilderness:act6_hagar_in_the_wilderness_1:status"><option value="">Not reviewed</option><option>Approved</option><option>Needs copy changes</option><option>Needs artwork changes</option><option>Needs audio changes</option><option>Needs several changes</option></select><label>Review notes</label><textarea data-review="act6_hagar_in_the_wilderness:act6_hagar_in_the_wilderness_1:notes" placeholder="Record exact changes needed…"></textarea></div></article><article class="page" data-gap="no"><h3>Page 3 <span class="muted">act6_hagar_in_the_wilderness_2</span></h3><p class="chips"></p><h4>Story text &amp; effects</h4><p class="muted">Bible reference: Genesis 16:9–12</p><div class="entry"><div class="muted">narrator</div><p class="text">The angel told Hagar to return. He promised that she would have a son named Ishmael, because God had heard her suffering.</p><div class="chips"><span class="chip">style: comic</span><span class="chip">entryFx: fade</span><span class="chip">position: middle-left</span><span class="chip">delay: 500</span></div></div><h4>Artwork · page-level mapping</h4><div class="art"><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_06_hagar_in_the_wilderness/page_03/background.svg" alt=""></div><figcaption><b>Background</b><br><a href="../Abraham/assets/svg/act_06_hagar_in_the_wilderness/page_03/background.svg">background.svg</a></figcaption></figure><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_06_hagar_in_the_wilderness/page_03/middleGround.svg" alt=""></div><figcaption><b>Middle ground</b><br><a href="../Abraham/assets/svg/act_06_hagar_in_the_wilderness/page_03/middleGround.svg">middleGround.svg</a></figcaption></figure><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_06_hagar_in_the_wilderness/page_03/foreground.svg" alt=""></div><figcaption><b>Foreground</b><br><a href="../Abraham/assets/svg/act_06_hagar_in_the_wilderness/page_03/foreground.svg">foreground.svg</a></figcaption></figure><figure><div class="panel composite"><img loading="lazy" src="../Abraham/assets/svg/act_06_hagar_in_the_wilderness/page_03/background.svg" alt=""><img loading="lazy" src="../Abraham/assets/svg/act_06_hagar_in_the_wilderness/page_03/middleGround.svg" alt=""><img loading="lazy" src="../Abraham/assets/svg/act_06_hagar_in_the_wilderness/page_03/foreground.svg" alt=""></div><figcaption><b>Overlaid scene</b> · motion preview optional</figcaption></figure></div><h4>Sound effects</h4><div class="audio"><div><a href="../shared/audio/transitions/bell_chime_02.webm">../shared/audio/transitions/bell_chime_02.webm</a><audio controls preload="none" src="../shared/audio/transitions/bell_chime_02.webm"></audio></div></div><details><summary>All page data / extras (choices, interaction, timings)</summary><pre>{
+  &quot;id&quot;: &quot;act6_hagar_in_the_wilderness_2&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;act6_hagar_in_the_wilderness_2_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The angel told Hagar to return. He promised that she would have a son named Ishmael, because God had heard her suffering.&quot;,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;delay&quot;: 500,
+      &quot;entryFx&quot;: &quot;fade&quot;
+    }
+  ],
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_06_hagar_in_the_wilderness/page_03/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_06_hagar_in_the_wilderness/page_03/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_06_hagar_in_the_wilderness/page_03/foreground.svg&quot;
+  },
+  &quot;cite&quot;: &quot;Genesis 16:9–12&quot;,
+  &quot;readAloud&quot;: true,
+  &quot;audioSfx&quot;: &quot;../shared/audio/transitions/bell_chime_02.webm&quot;
+}</pre></details><div class="review"><label>Review status</label><select data-review="act6_hagar_in_the_wilderness:act6_hagar_in_the_wilderness_2:status"><option value="">Not reviewed</option><option>Approved</option><option>Needs copy changes</option><option>Needs artwork changes</option><option>Needs audio changes</option><option>Needs several changes</option></select><label>Review notes</label><textarea data-review="act6_hagar_in_the_wilderness:act6_hagar_in_the_wilderness_2:notes" placeholder="Record exact changes needed…"></textarea></div></article><article class="page" data-gap="no"><h3>Page 4 <span class="muted">act6_hagar_in_the_wilderness_3</span></h3><p class="chips"></p><h4>Story text &amp; effects</h4><p class="muted">Bible reference: Genesis 16:13–16; 17:5,15–19</p><div class="entry"><div class="muted">narrator</div><p class="text">Hagar knew God had seen her. She later gave birth to Ishmael. Years later God gave Abram and Sarai new names: Abraham and Sarah, and promised Sarah a son.</p><div class="chips"><span class="chip">style: comic</span><span class="chip">entryFx: fade</span><span class="chip">position: middle-left</span><span class="chip">delay: 500</span></div></div><h4>Artwork · page-level mapping</h4><div class="art"><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_06_hagar_in_the_wilderness/page_04/background.svg" alt=""></div><figcaption><b>Background</b><br><a href="../Abraham/assets/svg/act_06_hagar_in_the_wilderness/page_04/background.svg">background.svg</a></figcaption></figure><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_06_hagar_in_the_wilderness/page_04/middleGround.svg" alt=""></div><figcaption><b>Middle ground</b><br><a href="../Abraham/assets/svg/act_06_hagar_in_the_wilderness/page_04/middleGround.svg">middleGround.svg</a></figcaption></figure><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_06_hagar_in_the_wilderness/page_04/foreground.svg" alt=""></div><figcaption><b>Foreground</b><br><a href="../Abraham/assets/svg/act_06_hagar_in_the_wilderness/page_04/foreground.svg">foreground.svg</a></figcaption></figure><figure><div class="panel composite"><img loading="lazy" src="../Abraham/assets/svg/act_06_hagar_in_the_wilderness/page_04/background.svg" alt=""><img loading="lazy" src="../Abraham/assets/svg/act_06_hagar_in_the_wilderness/page_04/middleGround.svg" alt=""><img loading="lazy" src="../Abraham/assets/svg/act_06_hagar_in_the_wilderness/page_04/foreground.svg" alt=""></div><figcaption><b>Overlaid scene</b> · motion preview optional</figcaption></figure></div><h4>Sound effects</h4><div class="audio"><div><a href="../shared/audio/transitions/bell_chime_02.webm">../shared/audio/transitions/bell_chime_02.webm</a><audio controls preload="none" src="../shared/audio/transitions/bell_chime_02.webm"></audio></div></div><details><summary>All page data / extras (choices, interaction, timings)</summary><pre>{
+  &quot;id&quot;: &quot;act6_hagar_in_the_wilderness_3&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;act6_hagar_in_the_wilderness_3_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Hagar knew God had seen her. She later gave birth to Ishmael. Years later God gave Abram and Sarai new names: Abraham and Sarah, and promised Sarah a son.&quot;,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;delay&quot;: 500,
+      &quot;entryFx&quot;: &quot;fade&quot;
+    }
+  ],
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_06_hagar_in_the_wilderness/page_04/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_06_hagar_in_the_wilderness/page_04/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_06_hagar_in_the_wilderness/page_04/foreground.svg&quot;
+  },
+  &quot;cite&quot;: &quot;Genesis 16:13–16; 17:5,15–19&quot;,
+  &quot;readAloud&quot;: true,
+  &quot;audioSfx&quot;: &quot;../shared/audio/transitions/bell_chime_02.webm&quot;
+}</pre></details><div class="review"><label>Review status</label><select data-review="act6_hagar_in_the_wilderness:act6_hagar_in_the_wilderness_3:status"><option value="">Not reviewed</option><option>Approved</option><option>Needs copy changes</option><option>Needs artwork changes</option><option>Needs audio changes</option><option>Needs several changes</option></select><label>Review notes</label><textarea data-review="act6_hagar_in_the_wilderness:act6_hagar_in_the_wilderness_3:notes" placeholder="Record exact changes needed…"></textarea></div></article></section><section class="chapter" id="chapter-7"><h2>Chapter 7 · Ch.7 · The Visitors</h2><p class="muted"><a href="../Abraham/data/act7_the_visitors.json">act7_the_visitors.json</a> · 4 pages</p><details><summary>Chapter audio and game</summary><h4>Music / ambience references</h4><div class="audio"></div><p class="warning">No chapter audio listed.</p><h4>Configured game</h4><pre>{
+  &quot;module&quot;: &quot;abraham&quot;,
+  &quot;chapter&quot;: 7
+}</pre><h4>Matching design / existing game</h4><p>Prepare hospitality before the guests depart. · gather-with-care · <a href="../__games/examples/good_samaritan.html">good_samaritan.html</a> · <a href="../Abraham/__docs/examples/abraham_act7.html">chapter example</a></p><p>Abraham: Built by Faith · Gather materials → select recipe ingredients → combine → use the finished objects in the story scene.</p><h4>Current-games export record</h4><pre>{
+  &quot;chapter&quot;: 7,
+  &quot;id&quot;: &quot;act7_the_visitors&quot;,
+  &quot;title&quot;: &quot;Ch.7 · The Visitors&quot;,
+  &quot;status&quot;: &quot;live-copy&quot;,
+  &quot;kind&quot;: &quot;abraham&quot;,
+  &quot;source&quot;: &quot;Abraham/data/act7_the_visitors.json&quot;,
+  &quot;file&quot;: &quot;chapter-07.html&quot;,
+  &quot;line&quot;: null
+}</pre><details><summary>Chapter metadata and extras</summary><pre>{
+  &quot;manifest&quot;: {
+    &quot;id&quot;: &quot;act7_the_visitors&quot;,
+    &quot;name&quot;: &quot;Ch.7 · The Visitors&quot;,
+    &quot;file&quot;: &quot;act7_the_visitors.json&quot;,
+    &quot;game&quot;: {
+      &quot;module&quot;: &quot;abraham&quot;,
+      &quot;chapter&quot;: 7
+    }
+  },
+  &quot;chapter&quot;: {
+    &quot;id&quot;: &quot;act7_the_visitors&quot;,
+    &quot;name&quot;: &quot;Ch.7 · The Visitors&quot;,
+    &quot;bg&quot;: &quot;radial-gradient(circle at 40% 20%, #375568, #151729 75%)&quot;,
+    &quot;particle&quot;: &quot;dawn&quot;,
+    &quot;sceneLayers&quot;: {
+      &quot;a_establish&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_07_the_visitors/a_establish/abraham_act7_a_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_07_the_visitors/a_establish/abraham_act7_a_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_07_the_visitors/a_establish/abraham_act7_a_foreground.svg&quot;
+      },
+      &quot;b_core_action&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_07_the_visitors/b_core_action/abraham_act7_b_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_07_the_visitors/b_core_action/abraham_act7_b_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_07_the_visitors/b_core_action/abraham_act7_b_foreground.svg&quot;
+      },
+      &quot;c_resolve&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_07_the_visitors/c_resolve/abraham_act7_c_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_07_the_visitors/c_resolve/abraham_act7_c_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_07_the_visitors/c_resolve/abraham_act7_c_foreground.svg&quot;
+      }
+    },
+    &quot;assetFolder&quot;: &quot;act_07_the_visitors&quot;,
+    &quot;assetStem&quot;: &quot;abraham_act7&quot;
+  }
+}</pre></details></details><article class="page" data-gap="no"><h3>Page 1 <span class="muted">act7_the_visitors_0</span></h3><p class="chips"></p><h4>Story text &amp; effects</h4><p class="muted">Bible reference: Genesis 18:1–2</p><div class="entry"><div class="muted">narrator</div><p class="text">One hot day, Abraham was sitting by his tent near the trees of Mamre. He looked up and saw three visitors approaching.</p><div class="chips"><span class="chip">style: comic</span><span class="chip">entryFx: fade</span><span class="chip">position: middle-left</span><span class="chip">delay: 500</span></div></div><h4>Artwork · page-level mapping</h4><div class="art"><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_07_the_visitors/page_01/background.svg" alt=""></div><figcaption><b>Background</b><br><a href="../Abraham/assets/svg/act_07_the_visitors/page_01/background.svg">background.svg</a></figcaption></figure><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_07_the_visitors/page_01/middleGround.svg" alt=""></div><figcaption><b>Middle ground</b><br><a href="../Abraham/assets/svg/act_07_the_visitors/page_01/middleGround.svg">middleGround.svg</a></figcaption></figure><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_07_the_visitors/page_01/foreground.svg" alt=""></div><figcaption><b>Foreground</b><br><a href="../Abraham/assets/svg/act_07_the_visitors/page_01/foreground.svg">foreground.svg</a></figcaption></figure><figure><div class="panel composite"><img loading="lazy" src="../Abraham/assets/svg/act_07_the_visitors/page_01/background.svg" alt=""><img loading="lazy" src="../Abraham/assets/svg/act_07_the_visitors/page_01/middleGround.svg" alt=""><img loading="lazy" src="../Abraham/assets/svg/act_07_the_visitors/page_01/foreground.svg" alt=""></div><figcaption><b>Overlaid scene</b> · motion preview optional</figcaption></figure></div><h4>Sound effects</h4><div class="audio"><div><a href="../shared/audio/david/sfx/shepherd_footsteps.mp3">../shared/audio/david/sfx/shepherd_footsteps.mp3</a><audio controls preload="none" src="../shared/audio/david/sfx/shepherd_footsteps.mp3"></audio></div></div><details><summary>All page data / extras (choices, interaction, timings)</summary><pre>{
+  &quot;id&quot;: &quot;act7_the_visitors_0&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;act7_the_visitors_0_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;One hot day, Abraham was sitting by his tent near the trees of Mamre. He looked up and saw three visitors approaching.&quot;,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;delay&quot;: 500,
+      &quot;entryFx&quot;: &quot;fade&quot;
+    }
+  ],
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_07_the_visitors/page_01/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_07_the_visitors/page_01/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_07_the_visitors/page_01/foreground.svg&quot;
+  },
+  &quot;cite&quot;: &quot;Genesis 18:1–2&quot;,
+  &quot;readAloud&quot;: true,
+  &quot;audioSfx&quot;: &quot;../shared/audio/david/sfx/shepherd_footsteps.mp3&quot;
+}</pre></details><div class="review"><label>Review status</label><select data-review="act7_the_visitors:act7_the_visitors_0:status"><option value="">Not reviewed</option><option>Approved</option><option>Needs copy changes</option><option>Needs artwork changes</option><option>Needs audio changes</option><option>Needs several changes</option></select><label>Review notes</label><textarea data-review="act7_the_visitors:act7_the_visitors_0:notes" placeholder="Record exact changes needed…"></textarea></div></article><article class="page" data-gap="no"><h3>Page 2 <span class="muted">act7_the_visitors_1</span></h3><p class="chips"></p><h4>Story text &amp; effects</h4><p class="muted">Bible reference: Genesis 18:3–8</p><div class="entry"><div class="muted">abraham</div><p class="text">Please rest here in the shade. We will bring water to wash your feet and food for your journey.</p><div class="chips"><span class="chip">style: comic</span><span class="chip">entryFx: wave</span><span class="chip">position: middle-left</span><span class="chip">delay: 500</span></div></div><h4>Artwork · page-level mapping</h4><div class="art"><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_07_the_visitors/page_02/background.svg" alt=""></div><figcaption><b>Background</b><br><a href="../Abraham/assets/svg/act_07_the_visitors/page_02/background.svg">background.svg</a></figcaption></figure><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_07_the_visitors/page_02/middleGround.svg" alt=""></div><figcaption><b>Middle ground</b><br><a href="../Abraham/assets/svg/act_07_the_visitors/page_02/middleGround.svg">middleGround.svg</a></figcaption></figure><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_07_the_visitors/page_02/foreground.svg" alt=""></div><figcaption><b>Foreground</b><br><a href="../Abraham/assets/svg/act_07_the_visitors/page_02/foreground.svg">foreground.svg</a></figcaption></figure><figure><div class="panel composite"><img loading="lazy" src="../Abraham/assets/svg/act_07_the_visitors/page_02/background.svg" alt=""><img loading="lazy" src="../Abraham/assets/svg/act_07_the_visitors/page_02/middleGround.svg" alt=""><img loading="lazy" src="../Abraham/assets/svg/act_07_the_visitors/page_02/foreground.svg" alt=""></div><figcaption><b>Overlaid scene</b> · motion preview optional</figcaption></figure></div><h4>Sound effects</h4><div class="audio"><div><a href="../shared/audio/jonah/sfx/sea_waves.mp3">../shared/audio/jonah/sfx/sea_waves.mp3</a><audio controls preload="none" src="../shared/audio/jonah/sfx/sea_waves.mp3"></audio></div></div><details><summary>All page data / extras (choices, interaction, timings)</summary><pre>{
+  &quot;id&quot;: &quot;act7_the_visitors_1&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;act7_the_visitors_1_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Please rest here in the shade. We will bring water to wash your feet and food for your journey.&quot;,
+      &quot;speaker&quot;: &quot;abraham&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;delay&quot;: 500,
+      &quot;entryFx&quot;: &quot;wave&quot;
+    }
+  ],
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_07_the_visitors/page_02/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_07_the_visitors/page_02/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_07_the_visitors/page_02/foreground.svg&quot;
+  },
+  &quot;cite&quot;: &quot;Genesis 18:3–8&quot;,
+  &quot;readAloud&quot;: true,
+  &quot;audioSfx&quot;: &quot;../shared/audio/jonah/sfx/sea_waves.mp3&quot;
+}</pre></details><div class="review"><label>Review status</label><select data-review="act7_the_visitors:act7_the_visitors_1:status"><option value="">Not reviewed</option><option>Approved</option><option>Needs copy changes</option><option>Needs artwork changes</option><option>Needs audio changes</option><option>Needs several changes</option></select><label>Review notes</label><textarea data-review="act7_the_visitors:act7_the_visitors_1:notes" placeholder="Record exact changes needed…"></textarea></div></article><article class="page" data-gap="no"><h3>Page 3 <span class="muted">act7_the_visitors_2</span></h3><p class="chips"></p><h4>Story text &amp; effects</h4><p class="muted">Bible reference: Genesis 18:9–12</p><div class="entry"><div class="muted">narrator</div><p class="text">One visitor said Sarah would have a baby boy by this time next year. Sarah heard from inside the tent and laughed because they were both so old.</p><div class="chips"><span class="chip">style: comic</span><span class="chip">entryFx: fade</span><span class="chip">position: middle-left</span><span class="chip">delay: 500</span></div></div><h4>Artwork · page-level mapping</h4><div class="art"><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_07_the_visitors/page_03/background.svg" alt=""></div><figcaption><b>Background</b><br><a href="../Abraham/assets/svg/act_07_the_visitors/page_03/background.svg">background.svg</a></figcaption></figure><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_07_the_visitors/page_03/middleGround.svg" alt=""></div><figcaption><b>Middle ground</b><br><a href="../Abraham/assets/svg/act_07_the_visitors/page_03/middleGround.svg">middleGround.svg</a></figcaption></figure><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_07_the_visitors/page_03/foreground.svg" alt=""></div><figcaption><b>Foreground</b><br><a href="../Abraham/assets/svg/act_07_the_visitors/page_03/foreground.svg">foreground.svg</a></figcaption></figure><figure><div class="panel composite"><img loading="lazy" src="../Abraham/assets/svg/act_07_the_visitors/page_03/background.svg" alt=""><img loading="lazy" src="../Abraham/assets/svg/act_07_the_visitors/page_03/middleGround.svg" alt=""><img loading="lazy" src="../Abraham/assets/svg/act_07_the_visitors/page_03/foreground.svg" alt=""></div><figcaption><b>Overlaid scene</b> · motion preview optional</figcaption></figure></div><h4>Sound effects</h4><div class="audio"><div><a href="../shared/audio/transitions/bell_chime_02.webm">../shared/audio/transitions/bell_chime_02.webm</a><audio controls preload="none" src="../shared/audio/transitions/bell_chime_02.webm"></audio></div></div><details><summary>All page data / extras (choices, interaction, timings)</summary><pre>{
+  &quot;id&quot;: &quot;act7_the_visitors_2&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;act7_the_visitors_2_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;One visitor said Sarah would have a baby boy by this time next year. Sarah heard from inside the tent and laughed because they were both so old.&quot;,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;delay&quot;: 500,
+      &quot;entryFx&quot;: &quot;fade&quot;
+    }
+  ],
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_07_the_visitors/page_03/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_07_the_visitors/page_03/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_07_the_visitors/page_03/foreground.svg&quot;
+  },
+  &quot;cite&quot;: &quot;Genesis 18:9–12&quot;,
+  &quot;readAloud&quot;: true,
+  &quot;audioSfx&quot;: &quot;../shared/audio/transitions/bell_chime_02.webm&quot;
+}</pre></details><div class="review"><label>Review status</label><select data-review="act7_the_visitors:act7_the_visitors_2:status"><option value="">Not reviewed</option><option>Approved</option><option>Needs copy changes</option><option>Needs artwork changes</option><option>Needs audio changes</option><option>Needs several changes</option></select><label>Review notes</label><textarea data-review="act7_the_visitors:act7_the_visitors_2:notes" placeholder="Record exact changes needed…"></textarea></div></article><article class="page" data-gap="no"><h3>Page 4 <span class="muted">act7_the_visitors_3</span></h3><p class="chips"></p><h4>Story text &amp; effects</h4><p class="muted">Bible reference: Genesis 18:13–15</p><div class="entry"><div class="muted">narrator</div><p class="text">The Lord asked why Sarah had laughed. Nothing was too difficult for God. He repeated the promise that Sarah would have a son.</p><div class="chips"><span class="chip">style: comic</span><span class="chip">entryFx: fade</span><span class="chip">position: middle-left</span><span class="chip">delay: 500</span></div></div><h4>Artwork · page-level mapping</h4><div class="art"><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_07_the_visitors/page_04/background.svg" alt=""></div><figcaption><b>Background</b><br><a href="../Abraham/assets/svg/act_07_the_visitors/page_04/background.svg">background.svg</a></figcaption></figure><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_07_the_visitors/page_04/middleGround.svg" alt=""></div><figcaption><b>Middle ground</b><br><a href="../Abraham/assets/svg/act_07_the_visitors/page_04/middleGround.svg">middleGround.svg</a></figcaption></figure><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_07_the_visitors/page_04/foreground.svg" alt=""></div><figcaption><b>Foreground</b><br><a href="../Abraham/assets/svg/act_07_the_visitors/page_04/foreground.svg">foreground.svg</a></figcaption></figure><figure><div class="panel composite"><img loading="lazy" src="../Abraham/assets/svg/act_07_the_visitors/page_04/background.svg" alt=""><img loading="lazy" src="../Abraham/assets/svg/act_07_the_visitors/page_04/middleGround.svg" alt=""><img loading="lazy" src="../Abraham/assets/svg/act_07_the_visitors/page_04/foreground.svg" alt=""></div><figcaption><b>Overlaid scene</b> · motion preview optional</figcaption></figure></div><h4>Sound effects</h4><div class="audio"><div><a href="../shared/audio/transitions/bell_chime_02.webm">../shared/audio/transitions/bell_chime_02.webm</a><audio controls preload="none" src="../shared/audio/transitions/bell_chime_02.webm"></audio></div></div><details><summary>All page data / extras (choices, interaction, timings)</summary><pre>{
+  &quot;id&quot;: &quot;act7_the_visitors_3&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;act7_the_visitors_3_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The Lord asked why Sarah had laughed. Nothing was too difficult for God. He repeated the promise that Sarah would have a son.&quot;,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;delay&quot;: 500,
+      &quot;entryFx&quot;: &quot;fade&quot;
+    }
+  ],
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_07_the_visitors/page_04/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_07_the_visitors/page_04/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_07_the_visitors/page_04/foreground.svg&quot;
+  },
+  &quot;cite&quot;: &quot;Genesis 18:13–15&quot;,
+  &quot;readAloud&quot;: true,
+  &quot;audioSfx&quot;: &quot;../shared/audio/transitions/bell_chime_02.webm&quot;
+}</pre></details><div class="review"><label>Review status</label><select data-review="act7_the_visitors:act7_the_visitors_3:status"><option value="">Not reviewed</option><option>Approved</option><option>Needs copy changes</option><option>Needs artwork changes</option><option>Needs audio changes</option><option>Needs several changes</option></select><label>Review notes</label><textarea data-review="act7_the_visitors:act7_the_visitors_3:notes" placeholder="Record exact changes needed…"></textarea></div></article></section><section class="chapter" id="chapter-8"><h2>Chapter 8 · Ch.8 · Sodom and Gomorrah</h2><p class="muted"><a href="../Abraham/data/act8_sodom_and_gomorrah.json">act8_sodom_and_gomorrah.json</a> · 4 pages</p><details><summary>Chapter audio and game</summary><h4>Music / ambience references</h4><div class="audio"></div><p class="warning">No chapter audio listed.</p><h4>Configured game</h4><pre>{
+  &quot;module&quot;: &quot;abraham&quot;,
+  &quot;chapter&quot;: 8
+}</pre><h4>Matching design / existing game</h4><p>Guide Lot’s household away without looking back. · find-path · <a href="../__games/examples/find_path_18x9_adv.html">find_path_18x9_adv.html</a> · <a href="../Abraham/__docs/examples/abraham_act8.html">chapter example</a></p><p>Sodom and Gomorrah — Frogger adaptation · Move one lane at a time when the passage is clear; pause the lanes while reading.</p><h4>Current-games export record</h4><pre>{
+  &quot;chapter&quot;: 8,
+  &quot;id&quot;: &quot;act8_sodom_and_gomorrah&quot;,
+  &quot;title&quot;: &quot;Ch.8 · Sodom and Gomorrah&quot;,
+  &quot;status&quot;: &quot;live-copy&quot;,
+  &quot;kind&quot;: &quot;abraham&quot;,
+  &quot;source&quot;: &quot;Abraham/data/act8_sodom_and_gomorrah.json&quot;,
+  &quot;file&quot;: &quot;chapter-08.html&quot;,
+  &quot;line&quot;: null
+}</pre><details><summary>Chapter metadata and extras</summary><pre>{
+  &quot;manifest&quot;: {
+    &quot;id&quot;: &quot;act8_sodom_and_gomorrah&quot;,
+    &quot;name&quot;: &quot;Ch.8 · Sodom and Gomorrah&quot;,
+    &quot;file&quot;: &quot;act8_sodom_and_gomorrah.json&quot;,
+    &quot;game&quot;: {
+      &quot;module&quot;: &quot;abraham&quot;,
+      &quot;chapter&quot;: 8
+    }
+  },
+  &quot;chapter&quot;: {
+    &quot;id&quot;: &quot;act8_sodom_and_gomorrah&quot;,
+    &quot;name&quot;: &quot;Ch.8 · Sodom and Gomorrah&quot;,
+    &quot;bg&quot;: &quot;radial-gradient(circle at 40% 20%, #375568, #151729 75%)&quot;,
+    &quot;particle&quot;: &quot;dawn&quot;,
+    &quot;sceneLayers&quot;: {
+      &quot;a_establish&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_08_sodom_and_gomorrah/a_establish/abraham_act8_a_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_08_sodom_and_gomorrah/a_establish/abraham_act8_a_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_08_sodom_and_gomorrah/a_establish/abraham_act8_a_foreground.svg&quot;
+      },
+      &quot;b_core_action&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_08_sodom_and_gomorrah/b_core_action/abraham_act8_b_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_08_sodom_and_gomorrah/b_core_action/abraham_act8_b_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_08_sodom_and_gomorrah/b_core_action/abraham_act8_b_foreground.svg&quot;
+      },
+      &quot;c_resolve&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_08_sodom_and_gomorrah/c_resolve/abraham_act8_c_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_08_sodom_and_gomorrah/c_resolve/abraham_act8_c_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_08_sodom_and_gomorrah/c_resolve/abraham_act8_c_foreground.svg&quot;
+      }
+    },
+    &quot;assetFolder&quot;: &quot;act_08_sodom_and_gomorrah&quot;,
+    &quot;assetStem&quot;: &quot;abraham_act8&quot;
+  }
+}</pre></details></details><article class="page" data-gap="no"><h3>Page 1 <span class="muted">act8_sodom_and_gomorrah_0</span></h3><p class="chips"></p><h4>Story text &amp; effects</h4><p class="muted">Bible reference: Genesis 18:20–33</p><div class="entry"><div class="muted">narrator</div><p class="text">God told Abraham about the great wrongdoing in Sodom and Gomorrah. Abraham asked if God would spare the city for the sake of people who did what was right.</p><div class="chips"><span class="chip">style: comic</span><span class="chip">entryFx: fade</span><span class="chip">position: middle-left</span><span class="chip">delay: 500</span></div></div><h4>Artwork · page-level mapping</h4><div class="art"><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_08_sodom_and_gomorrah/page_01/background.svg" alt=""></div><figcaption><b>Background</b><br><a href="../Abraham/assets/svg/act_08_sodom_and_gomorrah/page_01/background.svg">background.svg</a></figcaption></figure><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_08_sodom_and_gomorrah/page_01/middleGround.svg" alt=""></div><figcaption><b>Middle ground</b><br><a href="../Abraham/assets/svg/act_08_sodom_and_gomorrah/page_01/middleGround.svg">middleGround.svg</a></figcaption></figure><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_08_sodom_and_gomorrah/page_01/foreground.svg" alt=""></div><figcaption><b>Foreground</b><br><a href="../Abraham/assets/svg/act_08_sodom_and_gomorrah/page_01/foreground.svg">foreground.svg</a></figcaption></figure><figure><div class="panel composite"><img loading="lazy" src="../Abraham/assets/svg/act_08_sodom_and_gomorrah/page_01/background.svg" alt=""><img loading="lazy" src="../Abraham/assets/svg/act_08_sodom_and_gomorrah/page_01/middleGround.svg" alt=""><img loading="lazy" src="../Abraham/assets/svg/act_08_sodom_and_gomorrah/page_01/foreground.svg" alt=""></div><figcaption><b>Overlaid scene</b> · motion preview optional</figcaption></figure></div><h4>Sound effects</h4><div class="audio"><div><a href="../shared/audio/moses/sfx/wilderness_wind.mp3">../shared/audio/moses/sfx/wilderness_wind.mp3</a><audio controls preload="none" src="../shared/audio/moses/sfx/wilderness_wind.mp3"></audio></div></div><details><summary>All page data / extras (choices, interaction, timings)</summary><pre>{
+  &quot;id&quot;: &quot;act8_sodom_and_gomorrah_0&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;act8_sodom_and_gomorrah_0_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;God told Abraham about the great wrongdoing in Sodom and Gomorrah. Abraham asked if God would spare the city for the sake of people who did what was right.&quot;,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;delay&quot;: 500,
+      &quot;entryFx&quot;: &quot;fade&quot;
+    }
+  ],
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_08_sodom_and_gomorrah/page_01/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_08_sodom_and_gomorrah/page_01/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_08_sodom_and_gomorrah/page_01/foreground.svg&quot;
+  },
+  &quot;cite&quot;: &quot;Genesis 18:20–33&quot;,
+  &quot;readAloud&quot;: true,
+  &quot;audioSfx&quot;: &quot;../shared/audio/moses/sfx/wilderness_wind.mp3&quot;
+}</pre></details><div class="review"><label>Review status</label><select data-review="act8_sodom_and_gomorrah:act8_sodom_and_gomorrah_0:status"><option value="">Not reviewed</option><option>Approved</option><option>Needs copy changes</option><option>Needs artwork changes</option><option>Needs audio changes</option><option>Needs several changes</option></select><label>Review notes</label><textarea data-review="act8_sodom_and_gomorrah:act8_sodom_and_gomorrah_0:notes" placeholder="Record exact changes needed…"></textarea></div></article><article class="page" data-gap="no"><h3>Page 2 <span class="muted">act8_sodom_and_gomorrah_1</span></h3><p class="chips"></p><h4>Story text &amp; effects</h4><p class="muted">Bible reference: Genesis 19:1–16</p><div class="entry"><div class="muted">narrator</div><p class="text">Two angels came to Sodom. Lot welcomed them, but people in the city threatened them. The angels warned Lot’s family to leave quickly.</p><div class="chips"><span class="chip">style: comic</span><span class="chip">entryFx: fade</span><span class="chip">position: middle-left</span><span class="chip">delay: 500</span></div></div><h4>Artwork · page-level mapping</h4><div class="art"><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_08_sodom_and_gomorrah/page_02/background.svg" alt=""></div><figcaption><b>Background</b><br><a href="../Abraham/assets/svg/act_08_sodom_and_gomorrah/page_02/background.svg">background.svg</a></figcaption></figure><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_08_sodom_and_gomorrah/page_02/middleGround.svg" alt=""></div><figcaption><b>Middle ground</b><br><a href="../Abraham/assets/svg/act_08_sodom_and_gomorrah/page_02/middleGround.svg">middleGround.svg</a></figcaption></figure><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_08_sodom_and_gomorrah/page_02/foreground.svg" alt=""></div><figcaption><b>Foreground</b><br><a href="../Abraham/assets/svg/act_08_sodom_and_gomorrah/page_02/foreground.svg">foreground.svg</a></figcaption></figure><figure><div class="panel composite"><img loading="lazy" src="../Abraham/assets/svg/act_08_sodom_and_gomorrah/page_02/background.svg" alt=""><img loading="lazy" src="../Abraham/assets/svg/act_08_sodom_and_gomorrah/page_02/middleGround.svg" alt=""><img loading="lazy" src="../Abraham/assets/svg/act_08_sodom_and_gomorrah/page_02/foreground.svg" alt=""></div><figcaption><b>Overlaid scene</b> · motion preview optional</figcaption></figure></div><h4>Sound effects</h4><div class="audio"><div><a href="../shared/audio/daniel/sfx/babylon_crowd.mp3">../shared/audio/daniel/sfx/babylon_crowd.mp3</a><audio controls preload="none" src="../shared/audio/daniel/sfx/babylon_crowd.mp3"></audio></div></div><details><summary>All page data / extras (choices, interaction, timings)</summary><pre>{
+  &quot;id&quot;: &quot;act8_sodom_and_gomorrah_1&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;act8_sodom_and_gomorrah_1_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Two angels came to Sodom. Lot welcomed them, but people in the city threatened them. The angels warned Lot’s family to leave quickly.&quot;,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;delay&quot;: 500,
+      &quot;entryFx&quot;: &quot;fade&quot;
+    }
+  ],
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_08_sodom_and_gomorrah/page_02/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_08_sodom_and_gomorrah/page_02/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_08_sodom_and_gomorrah/page_02/foreground.svg&quot;
+  },
+  &quot;cite&quot;: &quot;Genesis 19:1–16&quot;,
+  &quot;readAloud&quot;: true,
+  &quot;audioSfx&quot;: &quot;../shared/audio/daniel/sfx/babylon_crowd.mp3&quot;
+}</pre></details><div class="review"><label>Review status</label><select data-review="act8_sodom_and_gomorrah:act8_sodom_and_gomorrah_1:status"><option value="">Not reviewed</option><option>Approved</option><option>Needs copy changes</option><option>Needs artwork changes</option><option>Needs audio changes</option><option>Needs several changes</option></select><label>Review notes</label><textarea data-review="act8_sodom_and_gomorrah:act8_sodom_and_gomorrah_1:notes" placeholder="Record exact changes needed…"></textarea></div></article><article class="page" data-gap="no"><h3>Page 3 <span class="muted">act8_sodom_and_gomorrah_2</span></h3><p class="chips"></p><h4>Story text &amp; effects</h4><p class="muted">Bible reference: Genesis 19:17–26</p><div class="entry"><div class="muted">narrator</div><p class="text">Lot and his two daughters escaped to safety. His wife looked back, though they had been warned not to. She became a pillar of salt.</p><div class="chips"><span class="chip">style: comic</span><span class="chip">entryFx: fade</span><span class="chip">position: middle-left</span><span class="chip">delay: 500</span></div></div><h4>Artwork · page-level mapping</h4><div class="art"><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_08_sodom_and_gomorrah/page_03/background.svg" alt=""></div><figcaption><b>Background</b><br><a href="../Abraham/assets/svg/act_08_sodom_and_gomorrah/page_03/background.svg">background.svg</a></figcaption></figure><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_08_sodom_and_gomorrah/page_03/middleGround.svg" alt=""></div><figcaption><b>Middle ground</b><br><a href="../Abraham/assets/svg/act_08_sodom_and_gomorrah/page_03/middleGround.svg">middleGround.svg</a></figcaption></figure><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_08_sodom_and_gomorrah/page_03/foreground.svg" alt=""></div><figcaption><b>Foreground</b><br><a href="../Abraham/assets/svg/act_08_sodom_and_gomorrah/page_03/foreground.svg">foreground.svg</a></figcaption></figure><figure><div class="panel composite"><img loading="lazy" src="../Abraham/assets/svg/act_08_sodom_and_gomorrah/page_03/background.svg" alt=""><img loading="lazy" src="../Abraham/assets/svg/act_08_sodom_and_gomorrah/page_03/middleGround.svg" alt=""><img loading="lazy" src="../Abraham/assets/svg/act_08_sodom_and_gomorrah/page_03/foreground.svg" alt=""></div><figcaption><b>Overlaid scene</b> · motion preview optional</figcaption></figure></div><h4>Sound effects</h4><div class="audio"><div><a href="../shared/audio/moses/sfx/wilderness_wind.mp3">../shared/audio/moses/sfx/wilderness_wind.mp3</a><audio controls preload="none" src="../shared/audio/moses/sfx/wilderness_wind.mp3"></audio></div></div><details><summary>All page data / extras (choices, interaction, timings)</summary><pre>{
+  &quot;id&quot;: &quot;act8_sodom_and_gomorrah_2&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;act8_sodom_and_gomorrah_2_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Lot and his two daughters escaped to safety. His wife looked back, though they had been warned not to. She became a pillar of salt.&quot;,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;delay&quot;: 500,
+      &quot;entryFx&quot;: &quot;fade&quot;
+    }
+  ],
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_08_sodom_and_gomorrah/page_03/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_08_sodom_and_gomorrah/page_03/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_08_sodom_and_gomorrah/page_03/foreground.svg&quot;
+  },
+  &quot;cite&quot;: &quot;Genesis 19:17–26&quot;,
+  &quot;readAloud&quot;: true,
+  &quot;audioSfx&quot;: &quot;../shared/audio/moses/sfx/wilderness_wind.mp3&quot;
+}</pre></details><div class="review"><label>Review status</label><select data-review="act8_sodom_and_gomorrah:act8_sodom_and_gomorrah_2:status"><option value="">Not reviewed</option><option>Approved</option><option>Needs copy changes</option><option>Needs artwork changes</option><option>Needs audio changes</option><option>Needs several changes</option></select><label>Review notes</label><textarea data-review="act8_sodom_and_gomorrah:act8_sodom_and_gomorrah_2:notes" placeholder="Record exact changes needed…"></textarea></div></article><article class="page" data-gap="no"><h3>Page 4 <span class="muted">act8_sodom_and_gomorrah_3</span></h3><p class="chips"></p><h4>Story text &amp; effects</h4><p class="muted">Bible reference: Genesis 19:27–29</p><div class="entry"><div class="muted">narrator</div><p class="text">The next morning Abraham looked towards Sodom and saw smoke rising. God remembered Abraham and had rescued Lot from the destruction.</p><div class="chips"><span class="chip">style: comic</span><span class="chip">entryFx: fade</span><span class="chip">position: middle-left</span><span class="chip">delay: 500</span></div></div><h4>Artwork · page-level mapping</h4><div class="art"><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_08_sodom_and_gomorrah/page_04/background.svg" alt=""></div><figcaption><b>Background</b><br><a href="../Abraham/assets/svg/act_08_sodom_and_gomorrah/page_04/background.svg">background.svg</a></figcaption></figure><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_08_sodom_and_gomorrah/page_04/middleGround.svg" alt=""></div><figcaption><b>Middle ground</b><br><a href="../Abraham/assets/svg/act_08_sodom_and_gomorrah/page_04/middleGround.svg">middleGround.svg</a></figcaption></figure><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_08_sodom_and_gomorrah/page_04/foreground.svg" alt=""></div><figcaption><b>Foreground</b><br><a href="../Abraham/assets/svg/act_08_sodom_and_gomorrah/page_04/foreground.svg">foreground.svg</a></figcaption></figure><figure><div class="panel composite"><img loading="lazy" src="../Abraham/assets/svg/act_08_sodom_and_gomorrah/page_04/background.svg" alt=""><img loading="lazy" src="../Abraham/assets/svg/act_08_sodom_and_gomorrah/page_04/middleGround.svg" alt=""><img loading="lazy" src="../Abraham/assets/svg/act_08_sodom_and_gomorrah/page_04/foreground.svg" alt=""></div><figcaption><b>Overlaid scene</b> · motion preview optional</figcaption></figure></div><h4>Sound effects</h4><div class="audio"><div><a href="../shared/audio/moses/sfx/wilderness_wind.mp3">../shared/audio/moses/sfx/wilderness_wind.mp3</a><audio controls preload="none" src="../shared/audio/moses/sfx/wilderness_wind.mp3"></audio></div></div><details><summary>All page data / extras (choices, interaction, timings)</summary><pre>{
+  &quot;id&quot;: &quot;act8_sodom_and_gomorrah_3&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;act8_sodom_and_gomorrah_3_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;The next morning Abraham looked towards Sodom and saw smoke rising. God remembered Abraham and had rescued Lot from the destruction.&quot;,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;delay&quot;: 500,
+      &quot;entryFx&quot;: &quot;fade&quot;
+    }
+  ],
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_08_sodom_and_gomorrah/page_04/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_08_sodom_and_gomorrah/page_04/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_08_sodom_and_gomorrah/page_04/foreground.svg&quot;
+  },
+  &quot;cite&quot;: &quot;Genesis 19:27–29&quot;,
+  &quot;readAloud&quot;: true,
+  &quot;audioSfx&quot;: &quot;../shared/audio/moses/sfx/wilderness_wind.mp3&quot;
+}</pre></details><div class="review"><label>Review status</label><select data-review="act8_sodom_and_gomorrah:act8_sodom_and_gomorrah_3:status"><option value="">Not reviewed</option><option>Approved</option><option>Needs copy changes</option><option>Needs artwork changes</option><option>Needs audio changes</option><option>Needs several changes</option></select><label>Review notes</label><textarea data-review="act8_sodom_and_gomorrah:act8_sodom_and_gomorrah_3:notes" placeholder="Record exact changes needed…"></textarea></div></article></section><section class="chapter" id="chapter-9"><h2>Chapter 9 · Ch.9 · Isaac Is Born</h2><p class="muted"><a href="../Abraham/data/act9_isaac_is_born.json">act9_isaac_is_born.json</a> · 4 pages</p><details><summary>Chapter audio and game</summary><h4>Music / ambience references</h4><div class="audio"></div><p class="warning">No chapter audio listed.</p><h4>Configured game</h4><pre>{
+  &quot;module&quot;: &quot;abraham&quot;,
+  &quot;chapter&quot;: 9
+}</pre><h4>Matching design / existing game</h4><p>Assemble a celebration tent. · fit-pieces · <a href="../__games/examples/fit_pieces_4x4.html">fit_pieces_4x4.html</a> · <a href="../Abraham/__docs/examples/abraham_act9.html">chapter example</a></p><p>Isaac Is Born — Minesweeper adaptation · Reveal safe locations using adjacent-count clues; a mistaken choice gives a hint, never an explosion.</p><h4>Current-games export record</h4><pre>{
+  &quot;chapter&quot;: 9,
+  &quot;id&quot;: &quot;act9_isaac_is_born&quot;,
+  &quot;title&quot;: &quot;Ch.9 · Isaac Is Born&quot;,
+  &quot;status&quot;: &quot;live-copy&quot;,
+  &quot;kind&quot;: &quot;abraham&quot;,
+  &quot;source&quot;: &quot;Abraham/data/act9_isaac_is_born.json&quot;,
+  &quot;file&quot;: &quot;chapter-09.html&quot;,
+  &quot;line&quot;: null
+}</pre><details><summary>Chapter metadata and extras</summary><pre>{
+  &quot;manifest&quot;: {
+    &quot;id&quot;: &quot;act9_isaac_is_born&quot;,
+    &quot;name&quot;: &quot;Ch.9 · Isaac Is Born&quot;,
+    &quot;file&quot;: &quot;act9_isaac_is_born.json&quot;,
+    &quot;game&quot;: {
+      &quot;module&quot;: &quot;abraham&quot;,
+      &quot;chapter&quot;: 9
+    }
+  },
+  &quot;chapter&quot;: {
+    &quot;id&quot;: &quot;act9_isaac_is_born&quot;,
+    &quot;name&quot;: &quot;Ch.9 · Isaac Is Born&quot;,
+    &quot;bg&quot;: &quot;radial-gradient(circle at 40% 20%, #375568, #151729 75%)&quot;,
+    &quot;particle&quot;: &quot;dawn&quot;,
+    &quot;sceneLayers&quot;: {
+      &quot;a_establish&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_09_isaac_is_born/a_establish/abraham_act9_a_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_09_isaac_is_born/a_establish/abraham_act9_a_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_09_isaac_is_born/a_establish/abraham_act9_a_foreground.svg&quot;
+      },
+      &quot;b_core_action&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_09_isaac_is_born/b_core_action/abraham_act9_b_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_09_isaac_is_born/b_core_action/abraham_act9_b_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_09_isaac_is_born/b_core_action/abraham_act9_b_foreground.svg&quot;
+      },
+      &quot;c_resolve&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_09_isaac_is_born/c_resolve/abraham_act9_c_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_09_isaac_is_born/c_resolve/abraham_act9_c_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_09_isaac_is_born/c_resolve/abraham_act9_c_foreground.svg&quot;
+      }
+    },
+    &quot;assetFolder&quot;: &quot;act_09_isaac_is_born&quot;,
+    &quot;assetStem&quot;: &quot;abraham_act9&quot;
+  }
+}</pre></details></details><article class="page" data-gap="no"><h3>Page 1 <span class="muted">act9_isaac_is_born_0</span></h3><p class="chips"></p><h4>Story text &amp; effects</h4><p class="muted">Bible reference: Genesis 21:1–5</p><div class="entry"><div class="muted">narrator</div><p class="text">Just as God had promised, Sarah gave birth to a son. Abraham named him Isaac. Abraham was one hundred years old!</p><div class="chips"><span class="chip">style: comic</span><span class="chip">entryFx: fade</span><span class="chip">position: middle-left</span><span class="chip">delay: 500</span></div></div><h4>Artwork · page-level mapping</h4><div class="art"><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_09_isaac_is_born/page_01/background.svg" alt=""></div><figcaption><b>Background</b><br><a href="../Abraham/assets/svg/act_09_isaac_is_born/page_01/background.svg">background.svg</a></figcaption></figure><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_09_isaac_is_born/page_01/middleGround.svg" alt=""></div><figcaption><b>Middle ground</b><br><a href="../Abraham/assets/svg/act_09_isaac_is_born/page_01/middleGround.svg">middleGround.svg</a></figcaption></figure><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_09_isaac_is_born/page_01/foreground.svg" alt=""></div><figcaption><b>Foreground</b><br><a href="../Abraham/assets/svg/act_09_isaac_is_born/page_01/foreground.svg">foreground.svg</a></figcaption></figure><figure><div class="panel composite"><img loading="lazy" src="../Abraham/assets/svg/act_09_isaac_is_born/page_01/background.svg" alt=""><img loading="lazy" src="../Abraham/assets/svg/act_09_isaac_is_born/page_01/middleGround.svg" alt=""><img loading="lazy" src="../Abraham/assets/svg/act_09_isaac_is_born/page_01/foreground.svg" alt=""></div><figcaption><b>Overlaid scene</b> · motion preview optional</figcaption></figure></div><h4>Sound effects</h4><div class="audio"><div><a href="../shared/audio/transitions/bell_chime_02.webm">../shared/audio/transitions/bell_chime_02.webm</a><audio controls preload="none" src="../shared/audio/transitions/bell_chime_02.webm"></audio></div></div><details><summary>All page data / extras (choices, interaction, timings)</summary><pre>{
+  &quot;id&quot;: &quot;act9_isaac_is_born_0&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;act9_isaac_is_born_0_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Just as God had promised, Sarah gave birth to a son. Abraham named him Isaac. Abraham was one hundred years old!&quot;,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;delay&quot;: 500,
+      &quot;entryFx&quot;: &quot;fade&quot;
+    }
+  ],
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_09_isaac_is_born/page_01/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_09_isaac_is_born/page_01/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_09_isaac_is_born/page_01/foreground.svg&quot;
+  },
+  &quot;cite&quot;: &quot;Genesis 21:1–5&quot;,
+  &quot;readAloud&quot;: true,
+  &quot;audioSfx&quot;: &quot;../shared/audio/transitions/bell_chime_02.webm&quot;
+}</pre></details><div class="review"><label>Review status</label><select data-review="act9_isaac_is_born:act9_isaac_is_born_0:status"><option value="">Not reviewed</option><option>Approved</option><option>Needs copy changes</option><option>Needs artwork changes</option><option>Needs audio changes</option><option>Needs several changes</option></select><label>Review notes</label><textarea data-review="act9_isaac_is_born:act9_isaac_is_born_0:notes" placeholder="Record exact changes needed…"></textarea></div></article><article class="page" data-gap="no"><h3>Page 2 <span class="muted">act9_isaac_is_born_1</span></h3><p class="chips"></p><h4>Story text &amp; effects</h4><p class="muted">Bible reference: Genesis 21:6–8</p><div class="entry"><div class="muted">sarah</div><p class="text">God has given me laughter! Everyone who hears my good news will laugh with me.</p><div class="chips"><span class="chip">style: comic</span><span class="chip">entryFx: wave</span><span class="chip">position: middle-left</span><span class="chip">delay: 500</span></div></div><h4>Artwork · page-level mapping</h4><div class="art"><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_09_isaac_is_born/page_02/background.svg" alt=""></div><figcaption><b>Background</b><br><a href="../Abraham/assets/svg/act_09_isaac_is_born/page_02/background.svg">background.svg</a></figcaption></figure><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_09_isaac_is_born/page_02/middleGround.svg" alt=""></div><figcaption><b>Middle ground</b><br><a href="../Abraham/assets/svg/act_09_isaac_is_born/page_02/middleGround.svg">middleGround.svg</a></figcaption></figure><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_09_isaac_is_born/page_02/foreground.svg" alt=""></div><figcaption><b>Foreground</b><br><a href="../Abraham/assets/svg/act_09_isaac_is_born/page_02/foreground.svg">foreground.svg</a></figcaption></figure><figure><div class="panel composite"><img loading="lazy" src="../Abraham/assets/svg/act_09_isaac_is_born/page_02/background.svg" alt=""><img loading="lazy" src="../Abraham/assets/svg/act_09_isaac_is_born/page_02/middleGround.svg" alt=""><img loading="lazy" src="../Abraham/assets/svg/act_09_isaac_is_born/page_02/foreground.svg" alt=""></div><figcaption><b>Overlaid scene</b> · motion preview optional</figcaption></figure></div><h4>Sound effects</h4><div class="audio"><div><a href="../shared/audio/transitions/bell_chime_02.webm">../shared/audio/transitions/bell_chime_02.webm</a><audio controls preload="none" src="../shared/audio/transitions/bell_chime_02.webm"></audio></div></div><details><summary>All page data / extras (choices, interaction, timings)</summary><pre>{
+  &quot;id&quot;: &quot;act9_isaac_is_born_1&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;act9_isaac_is_born_1_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;God has given me laughter! Everyone who hears my good news will laugh with me.&quot;,
+      &quot;speaker&quot;: &quot;sarah&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;delay&quot;: 500,
+      &quot;entryFx&quot;: &quot;wave&quot;
+    }
+  ],
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_09_isaac_is_born/page_02/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_09_isaac_is_born/page_02/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_09_isaac_is_born/page_02/foreground.svg&quot;
+  },
+  &quot;cite&quot;: &quot;Genesis 21:6–8&quot;,
+  &quot;readAloud&quot;: true,
+  &quot;audioSfx&quot;: &quot;../shared/audio/transitions/bell_chime_02.webm&quot;
+}</pre></details><div class="review"><label>Review status</label><select data-review="act9_isaac_is_born:act9_isaac_is_born_1:status"><option value="">Not reviewed</option><option>Approved</option><option>Needs copy changes</option><option>Needs artwork changes</option><option>Needs audio changes</option><option>Needs several changes</option></select><label>Review notes</label><textarea data-review="act9_isaac_is_born:act9_isaac_is_born_1:notes" placeholder="Record exact changes needed…"></textarea></div></article><article class="page" data-gap="no"><h3>Page 3 <span class="muted">act9_isaac_is_born_2</span></h3><p class="chips"></p><h4>Story text &amp; effects</h4><p class="muted">Bible reference: Genesis 21:9–19</p><div class="entry"><div class="muted">narrator</div><p class="text">Later, Hagar and Ishmael were sent away. When their water ran out, God heard the boy crying and showed Hagar a well.</p><div class="chips"><span class="chip">style: comic</span><span class="chip">entryFx: fade</span><span class="chip">position: middle-left</span><span class="chip">delay: 500</span></div></div><h4>Artwork · page-level mapping</h4><div class="art"><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_09_isaac_is_born/page_03/background.svg" alt=""></div><figcaption><b>Background</b><br><a href="../Abraham/assets/svg/act_09_isaac_is_born/page_03/background.svg">background.svg</a></figcaption></figure><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_09_isaac_is_born/page_03/middleGround.svg" alt=""></div><figcaption><b>Middle ground</b><br><a href="../Abraham/assets/svg/act_09_isaac_is_born/page_03/middleGround.svg">middleGround.svg</a></figcaption></figure><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_09_isaac_is_born/page_03/foreground.svg" alt=""></div><figcaption><b>Foreground</b><br><a href="../Abraham/assets/svg/act_09_isaac_is_born/page_03/foreground.svg">foreground.svg</a></figcaption></figure><figure><div class="panel composite"><img loading="lazy" src="../Abraham/assets/svg/act_09_isaac_is_born/page_03/background.svg" alt=""><img loading="lazy" src="../Abraham/assets/svg/act_09_isaac_is_born/page_03/middleGround.svg" alt=""><img loading="lazy" src="../Abraham/assets/svg/act_09_isaac_is_born/page_03/foreground.svg" alt=""></div><figcaption><b>Overlaid scene</b> · motion preview optional</figcaption></figure></div><h4>Sound effects</h4><div class="audio"><div><a href="../shared/audio/jonah/sfx/sea_waves.mp3">../shared/audio/jonah/sfx/sea_waves.mp3</a><audio controls preload="none" src="../shared/audio/jonah/sfx/sea_waves.mp3"></audio></div></div><details><summary>All page data / extras (choices, interaction, timings)</summary><pre>{
+  &quot;id&quot;: &quot;act9_isaac_is_born_2&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;act9_isaac_is_born_2_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Later, Hagar and Ishmael were sent away. When their water ran out, God heard the boy crying and showed Hagar a well.&quot;,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;delay&quot;: 500,
+      &quot;entryFx&quot;: &quot;fade&quot;
+    }
+  ],
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_09_isaac_is_born/page_03/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_09_isaac_is_born/page_03/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_09_isaac_is_born/page_03/foreground.svg&quot;
+  },
+  &quot;cite&quot;: &quot;Genesis 21:9–19&quot;,
+  &quot;readAloud&quot;: true,
+  &quot;audioSfx&quot;: &quot;../shared/audio/jonah/sfx/sea_waves.mp3&quot;
+}</pre></details><div class="review"><label>Review status</label><select data-review="act9_isaac_is_born:act9_isaac_is_born_2:status"><option value="">Not reviewed</option><option>Approved</option><option>Needs copy changes</option><option>Needs artwork changes</option><option>Needs audio changes</option><option>Needs several changes</option></select><label>Review notes</label><textarea data-review="act9_isaac_is_born:act9_isaac_is_born_2:notes" placeholder="Record exact changes needed…"></textarea></div></article><article class="page" data-gap="no"><h3>Page 4 <span class="muted">act9_isaac_is_born_3</span></h3><p class="chips"></p><h4>Story text &amp; effects</h4><p class="muted">Bible reference: Genesis 21:8,20–21</p><div class="entry"><div class="muted">narrator</div><p class="text">God was with Ishmael as he grew up in the wilderness. Isaac also grew, and Abraham’s family continued its journey.</p><div class="chips"><span class="chip">style: comic</span><span class="chip">entryFx: fade</span><span class="chip">position: middle-left</span><span class="chip">delay: 500</span></div></div><h4>Artwork · page-level mapping</h4><div class="art"><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_09_isaac_is_born/page_04/background.svg" alt=""></div><figcaption><b>Background</b><br><a href="../Abraham/assets/svg/act_09_isaac_is_born/page_04/background.svg">background.svg</a></figcaption></figure><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_09_isaac_is_born/page_04/middleGround.svg" alt=""></div><figcaption><b>Middle ground</b><br><a href="../Abraham/assets/svg/act_09_isaac_is_born/page_04/middleGround.svg">middleGround.svg</a></figcaption></figure><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_09_isaac_is_born/page_04/foreground.svg" alt=""></div><figcaption><b>Foreground</b><br><a href="../Abraham/assets/svg/act_09_isaac_is_born/page_04/foreground.svg">foreground.svg</a></figcaption></figure><figure><div class="panel composite"><img loading="lazy" src="../Abraham/assets/svg/act_09_isaac_is_born/page_04/background.svg" alt=""><img loading="lazy" src="../Abraham/assets/svg/act_09_isaac_is_born/page_04/middleGround.svg" alt=""><img loading="lazy" src="../Abraham/assets/svg/act_09_isaac_is_born/page_04/foreground.svg" alt=""></div><figcaption><b>Overlaid scene</b> · motion preview optional</figcaption></figure></div><h4>Sound effects</h4><div class="audio"><div><a href="../shared/audio/noah/sfx/animal_march.mp3">../shared/audio/noah/sfx/animal_march.mp3</a><audio controls preload="none" src="../shared/audio/noah/sfx/animal_march.mp3"></audio></div></div><details><summary>All page data / extras (choices, interaction, timings)</summary><pre>{
+  &quot;id&quot;: &quot;act9_isaac_is_born_3&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;act9_isaac_is_born_3_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;God was with Ishmael as he grew up in the wilderness. Isaac also grew, and Abraham’s family continued its journey.&quot;,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;delay&quot;: 500,
+      &quot;entryFx&quot;: &quot;fade&quot;
+    }
+  ],
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_09_isaac_is_born/page_04/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_09_isaac_is_born/page_04/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_09_isaac_is_born/page_04/foreground.svg&quot;
+  },
+  &quot;cite&quot;: &quot;Genesis 21:8,20–21&quot;,
+  &quot;readAloud&quot;: true,
+  &quot;audioSfx&quot;: &quot;../shared/audio/noah/sfx/animal_march.mp3&quot;
+}</pre></details><div class="review"><label>Review status</label><select data-review="act9_isaac_is_born:act9_isaac_is_born_3:status"><option value="">Not reviewed</option><option>Approved</option><option>Needs copy changes</option><option>Needs artwork changes</option><option>Needs audio changes</option><option>Needs several changes</option></select><label>Review notes</label><textarea data-review="act9_isaac_is_born:act9_isaac_is_born_3:notes" placeholder="Record exact changes needed…"></textarea></div></article></section><section class="chapter" id="chapter-10"><h2>Chapter 10 · Ch.10 · Moriah</h2><p class="muted"><a href="../Abraham/data/act10_moriah.json">act10_moriah.json</a> · 4 pages</p><details><summary>Chapter audio and game</summary><h4>Music / ambience references</h4><div class="audio"></div><p class="warning">No chapter audio listed.</p><h4>Configured game</h4><pre>{
+  &quot;module&quot;: &quot;abraham&quot;,
+  &quot;chapter&quot;: 10
+}</pre><h4>Matching design / existing game</h4><p>Climb, gather wood, and respond to the provided ram. · find-path · <a href="../__games/examples/find_path_9x9.html">find_path_9x9.html</a> · <a href="../Abraham/__docs/examples/abraham_act10.html">chapter example</a></p><p>Moriah — Sliding Puzzle adaptation · Slide illustrated tiles into the story order; allow an easy reset and step hint.</p><h4>Current-games export record</h4><pre>{
+  &quot;chapter&quot;: 10,
+  &quot;id&quot;: &quot;act10_moriah&quot;,
+  &quot;title&quot;: &quot;Ch.10 · Moriah&quot;,
+  &quot;status&quot;: &quot;live-copy&quot;,
+  &quot;kind&quot;: &quot;abraham&quot;,
+  &quot;source&quot;: &quot;Abraham/data/act10_moriah.json&quot;,
+  &quot;file&quot;: &quot;chapter-10.html&quot;,
+  &quot;line&quot;: null
+}</pre><details><summary>Chapter metadata and extras</summary><pre>{
+  &quot;manifest&quot;: {
+    &quot;id&quot;: &quot;act10_moriah&quot;,
+    &quot;name&quot;: &quot;Ch.10 · Moriah&quot;,
+    &quot;file&quot;: &quot;act10_moriah.json&quot;,
+    &quot;game&quot;: {
+      &quot;module&quot;: &quot;abraham&quot;,
+      &quot;chapter&quot;: 10
+    }
+  },
+  &quot;chapter&quot;: {
+    &quot;id&quot;: &quot;act10_moriah&quot;,
+    &quot;name&quot;: &quot;Ch.10 · Moriah&quot;,
+    &quot;bg&quot;: &quot;radial-gradient(circle at 40% 20%, #375568, #151729 75%)&quot;,
+    &quot;particle&quot;: &quot;dawn&quot;,
+    &quot;sceneLayers&quot;: {
+      &quot;a_establish&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_10_moriah/a_establish/abraham_act10_a_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_10_moriah/a_establish/abraham_act10_a_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_10_moriah/a_establish/abraham_act10_a_foreground.svg&quot;
+      },
+      &quot;b_core_action&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_10_moriah/b_core_action/abraham_act10_b_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_10_moriah/b_core_action/abraham_act10_b_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_10_moriah/b_core_action/abraham_act10_b_foreground.svg&quot;
+      },
+      &quot;c_resolve&quot;: {
+        &quot;background&quot;: &quot;assets/svg/act_10_moriah/c_resolve/abraham_act10_c_background.svg&quot;,
+        &quot;middleGround&quot;: &quot;assets/svg/act_10_moriah/c_resolve/abraham_act10_c_middle_ground.svg&quot;,
+        &quot;foreground&quot;: &quot;assets/svg/act_10_moriah/c_resolve/abraham_act10_c_foreground.svg&quot;
+      }
+    },
+    &quot;assetFolder&quot;: &quot;act_10_moriah&quot;,
+    &quot;assetStem&quot;: &quot;abraham_act10&quot;
+  }
+}</pre></details></details><article class="page" data-gap="no"><h3>Page 1 <span class="muted">act10_moriah_0</span></h3><p class="chips"></p><h4>Story text &amp; effects</h4><p class="muted">Bible reference: Genesis 22:1–5</p><div class="entry"><div class="muted">narrator</div><p class="text">God tested Abraham by asking him to offer Isaac, the son he loved, on a mountain. Abraham and Isaac travelled to Moriah.</p><div class="chips"><span class="chip">style: comic</span><span class="chip">entryFx: fade</span><span class="chip">position: middle-left</span><span class="chip">delay: 500</span></div></div><h4>Artwork · page-level mapping</h4><div class="art"><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_10_moriah/page_01/background.svg" alt=""></div><figcaption><b>Background</b><br><a href="../Abraham/assets/svg/act_10_moriah/page_01/background.svg">background.svg</a></figcaption></figure><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_10_moriah/page_01/middleGround.svg" alt=""></div><figcaption><b>Middle ground</b><br><a href="../Abraham/assets/svg/act_10_moriah/page_01/middleGround.svg">middleGround.svg</a></figcaption></figure><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_10_moriah/page_01/foreground.svg" alt=""></div><figcaption><b>Foreground</b><br><a href="../Abraham/assets/svg/act_10_moriah/page_01/foreground.svg">foreground.svg</a></figcaption></figure><figure><div class="panel composite"><img loading="lazy" src="../Abraham/assets/svg/act_10_moriah/page_01/background.svg" alt=""><img loading="lazy" src="../Abraham/assets/svg/act_10_moriah/page_01/middleGround.svg" alt=""><img loading="lazy" src="../Abraham/assets/svg/act_10_moriah/page_01/foreground.svg" alt=""></div><figcaption><b>Overlaid scene</b> · motion preview optional</figcaption></figure></div><h4>Sound effects</h4><div class="audio"><div><a href="../shared/audio/david/sfx/shepherd_footsteps.mp3">../shared/audio/david/sfx/shepherd_footsteps.mp3</a><audio controls preload="none" src="../shared/audio/david/sfx/shepherd_footsteps.mp3"></audio></div></div><details><summary>All page data / extras (choices, interaction, timings)</summary><pre>{
+  &quot;id&quot;: &quot;act10_moriah_0&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;act10_moriah_0_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;God tested Abraham by asking him to offer Isaac, the son he loved, on a mountain. Abraham and Isaac travelled to Moriah.&quot;,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;delay&quot;: 500,
+      &quot;entryFx&quot;: &quot;fade&quot;
+    }
+  ],
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_10_moriah/page_01/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_10_moriah/page_01/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_10_moriah/page_01/foreground.svg&quot;
+  },
+  &quot;cite&quot;: &quot;Genesis 22:1–5&quot;,
+  &quot;readAloud&quot;: true,
+  &quot;audioSfx&quot;: &quot;../shared/audio/david/sfx/shepherd_footsteps.mp3&quot;
+}</pre></details><div class="review"><label>Review status</label><select data-review="act10_moriah:act10_moriah_0:status"><option value="">Not reviewed</option><option>Approved</option><option>Needs copy changes</option><option>Needs artwork changes</option><option>Needs audio changes</option><option>Needs several changes</option></select><label>Review notes</label><textarea data-review="act10_moriah:act10_moriah_0:notes" placeholder="Record exact changes needed…"></textarea></div></article><article class="page" data-gap="no"><h3>Page 2 <span class="muted">act10_moriah_1</span></h3><p class="chips"></p><h4>Story text &amp; effects</h4><p class="muted">Bible reference: Genesis 22:6–8</p><div class="entry"><div class="muted">narrator</div><p class="text">Isaac carried wood and asked where the lamb for the offering was. Abraham told him that God would provide the animal.</p><div class="chips"><span class="chip">style: comic</span><span class="chip">entryFx: fade</span><span class="chip">position: middle-left</span><span class="chip">delay: 500</span></div></div><h4>Artwork · page-level mapping</h4><div class="art"><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_10_moriah/page_02/background.svg" alt=""></div><figcaption><b>Background</b><br><a href="../Abraham/assets/svg/act_10_moriah/page_02/background.svg">background.svg</a></figcaption></figure><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_10_moriah/page_02/middleGround.svg" alt=""></div><figcaption><b>Middle ground</b><br><a href="../Abraham/assets/svg/act_10_moriah/page_02/middleGround.svg">middleGround.svg</a></figcaption></figure><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_10_moriah/page_02/foreground.svg" alt=""></div><figcaption><b>Foreground</b><br><a href="../Abraham/assets/svg/act_10_moriah/page_02/foreground.svg">foreground.svg</a></figcaption></figure><figure><div class="panel composite"><img loading="lazy" src="../Abraham/assets/svg/act_10_moriah/page_02/background.svg" alt=""><img loading="lazy" src="../Abraham/assets/svg/act_10_moriah/page_02/middleGround.svg" alt=""><img loading="lazy" src="../Abraham/assets/svg/act_10_moriah/page_02/foreground.svg" alt=""></div><figcaption><b>Overlaid scene</b> · motion preview optional</figcaption></figure></div><h4>Sound effects</h4><div class="audio"><div><a href="../shared/audio/moses/sfx/wilderness_wind.mp3">../shared/audio/moses/sfx/wilderness_wind.mp3</a><audio controls preload="none" src="../shared/audio/moses/sfx/wilderness_wind.mp3"></audio></div></div><details><summary>All page data / extras (choices, interaction, timings)</summary><pre>{
+  &quot;id&quot;: &quot;act10_moriah_1&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;act10_moriah_1_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Isaac carried wood and asked where the lamb for the offering was. Abraham told him that God would provide the animal.&quot;,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;delay&quot;: 500,
+      &quot;entryFx&quot;: &quot;fade&quot;
+    }
+  ],
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_10_moriah/page_02/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_10_moriah/page_02/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_10_moriah/page_02/foreground.svg&quot;
+  },
+  &quot;cite&quot;: &quot;Genesis 22:6–8&quot;,
+  &quot;readAloud&quot;: true,
+  &quot;audioSfx&quot;: &quot;../shared/audio/moses/sfx/wilderness_wind.mp3&quot;
+}</pre></details><div class="review"><label>Review status</label><select data-review="act10_moriah:act10_moriah_1:status"><option value="">Not reviewed</option><option>Approved</option><option>Needs copy changes</option><option>Needs artwork changes</option><option>Needs audio changes</option><option>Needs several changes</option></select><label>Review notes</label><textarea data-review="act10_moriah:act10_moriah_1:notes" placeholder="Record exact changes needed…"></textarea></div></article><article class="page" data-gap="no"><h3>Page 3 <span class="muted">act10_moriah_2</span></h3><p class="chips"></p><h4>Story text &amp; effects</h4><p class="muted">Bible reference: Genesis 22:9–13</p><div class="entry"><div class="muted">narrator</div><p class="text">Just as Abraham was about to offer Isaac, God’s angel called out and stopped him. Abraham saw a ram caught in a bush and offered it instead. Isaac was safe.</p><div class="chips"><span class="chip">style: comic</span><span class="chip">entryFx: fade</span><span class="chip">position: middle-left</span><span class="chip">delay: 500</span></div></div><h4>Artwork · page-level mapping</h4><div class="art"><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_10_moriah/page_03/background.svg" alt=""></div><figcaption><b>Background</b><br><a href="../Abraham/assets/svg/act_10_moriah/page_03/background.svg">background.svg</a></figcaption></figure><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_10_moriah/page_03/middleGround.svg" alt=""></div><figcaption><b>Middle ground</b><br><a href="../Abraham/assets/svg/act_10_moriah/page_03/middleGround.svg">middleGround.svg</a></figcaption></figure><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_10_moriah/page_03/foreground.svg" alt=""></div><figcaption><b>Foreground</b><br><a href="../Abraham/assets/svg/act_10_moriah/page_03/foreground.svg">foreground.svg</a></figcaption></figure><figure><div class="panel composite"><img loading="lazy" src="../Abraham/assets/svg/act_10_moriah/page_03/background.svg" alt=""><img loading="lazy" src="../Abraham/assets/svg/act_10_moriah/page_03/middleGround.svg" alt=""><img loading="lazy" src="../Abraham/assets/svg/act_10_moriah/page_03/foreground.svg" alt=""></div><figcaption><b>Overlaid scene</b> · motion preview optional</figcaption></figure></div><h4>Sound effects</h4><div class="audio"><div><a href="../shared/audio/transitions/bell_chime_02.webm">../shared/audio/transitions/bell_chime_02.webm</a><audio controls preload="none" src="../shared/audio/transitions/bell_chime_02.webm"></audio></div></div><details><summary>All page data / extras (choices, interaction, timings)</summary><pre>{
+  &quot;id&quot;: &quot;act10_moriah_2&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;act10_moriah_2_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Just as Abraham was about to offer Isaac, God’s angel called out and stopped him. Abraham saw a ram caught in a bush and offered it instead. Isaac was safe.&quot;,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;delay&quot;: 500,
+      &quot;entryFx&quot;: &quot;fade&quot;
+    }
+  ],
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_10_moriah/page_03/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_10_moriah/page_03/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_10_moriah/page_03/foreground.svg&quot;
+  },
+  &quot;cite&quot;: &quot;Genesis 22:9–13&quot;,
+  &quot;readAloud&quot;: true,
+  &quot;audioSfx&quot;: &quot;../shared/audio/transitions/bell_chime_02.webm&quot;
+}</pre></details><div class="review"><label>Review status</label><select data-review="act10_moriah:act10_moriah_2:status"><option value="">Not reviewed</option><option>Approved</option><option>Needs copy changes</option><option>Needs artwork changes</option><option>Needs audio changes</option><option>Needs several changes</option></select><label>Review notes</label><textarea data-review="act10_moriah:act10_moriah_2:notes" placeholder="Record exact changes needed…"></textarea></div></article><article class="page" data-gap="no"><h3>Page 4 <span class="muted">act10_moriah_3</span></h3><p class="chips"></p><h4>Story text &amp; effects</h4><p class="muted">Bible reference: Genesis 22:14–19</p><div class="entry"><div class="muted">narrator</div><p class="text">Abraham named the place to remember that God provides. God renewed his promise to bless Abraham’s family and all nations through it.</p><div class="chips"><span class="chip">style: comic</span><span class="chip">entryFx: fade</span><span class="chip">position: middle-left</span><span class="chip">delay: 500</span></div></div><h4>Artwork · page-level mapping</h4><div class="art"><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_10_moriah/page_04/background.svg" alt=""></div><figcaption><b>Background</b><br><a href="../Abraham/assets/svg/act_10_moriah/page_04/background.svg">background.svg</a></figcaption></figure><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_10_moriah/page_04/middleGround.svg" alt=""></div><figcaption><b>Middle ground</b><br><a href="../Abraham/assets/svg/act_10_moriah/page_04/middleGround.svg">middleGround.svg</a></figcaption></figure><figure><div class="panel"><img loading="lazy" src="../Abraham/assets/svg/act_10_moriah/page_04/foreground.svg" alt=""></div><figcaption><b>Foreground</b><br><a href="../Abraham/assets/svg/act_10_moriah/page_04/foreground.svg">foreground.svg</a></figcaption></figure><figure><div class="panel composite"><img loading="lazy" src="../Abraham/assets/svg/act_10_moriah/page_04/background.svg" alt=""><img loading="lazy" src="../Abraham/assets/svg/act_10_moriah/page_04/middleGround.svg" alt=""><img loading="lazy" src="../Abraham/assets/svg/act_10_moriah/page_04/foreground.svg" alt=""></div><figcaption><b>Overlaid scene</b> · motion preview optional</figcaption></figure></div><h4>Sound effects</h4><div class="audio"><div><a href="../shared/audio/transitions/bell_chime_02.webm">../shared/audio/transitions/bell_chime_02.webm</a><audio controls preload="none" src="../shared/audio/transitions/bell_chime_02.webm"></audio></div></div><details><summary>All page data / extras (choices, interaction, timings)</summary><pre>{
+  &quot;id&quot;: &quot;act10_moriah_3&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;id&quot;: &quot;act10_moriah_3_text&quot;,
+      &quot;type&quot;: &quot;text&quot;,
+      &quot;sfx&quot;: false,
+      &quot;text&quot;: &quot;Abraham named the place to remember that God provides. God renewed his promise to bless Abraham’s family and all nations through it.&quot;,
+      &quot;speaker&quot;: &quot;narrator&quot;,
+      &quot;position&quot;: &quot;middle-left&quot;,
+      &quot;align&quot;: &quot;left&quot;,
+      &quot;width&quot;: &quot;1/2&quot;,
+      &quot;style&quot;: &quot;comic&quot;,
+      &quot;delay&quot;: 500,
+      &quot;entryFx&quot;: &quot;fade&quot;
+    }
+  ],
+  &quot;sceneLayers&quot;: {
+    &quot;background&quot;: &quot;assets/svg/act_10_moriah/page_04/background.svg&quot;,
+    &quot;middleGround&quot;: &quot;assets/svg/act_10_moriah/page_04/middleGround.svg&quot;,
+    &quot;foreground&quot;: &quot;assets/svg/act_10_moriah/page_04/foreground.svg&quot;
+  },
+  &quot;cite&quot;: &quot;Genesis 22:14–19&quot;,
+  &quot;readAloud&quot;: true,
+  &quot;audioSfx&quot;: &quot;../shared/audio/transitions/bell_chime_02.webm&quot;
+}</pre></details><div class="review"><label>Review status</label><select data-review="act10_moriah:act10_moriah_3:status"><option value="">Not reviewed</option><option>Approved</option><option>Needs copy changes</option><option>Needs artwork changes</option><option>Needs audio changes</option><option>Needs several changes</option></select><label>Review notes</label><textarea data-review="act10_moriah:act10_moriah_3:notes" placeholder="Record exact changes needed…"></textarea></div></article></section><script>
+const prefix='bible-story-qa:'+document.body.dataset.story+':';
+for(const el of document.querySelectorAll('[data-review]')){try{el.value=localStorage.getItem(prefix+el.dataset.review)||el.value}catch{}el.addEventListener('input',()=>{try{localStorage.setItem(prefix+el.dataset.review,el.value)}catch{}})}
+document.getElementById('motion')?.addEventListener('change',e=>document.querySelectorAll('.composite').forEach(el=>el.classList.toggle('animate',e.target.checked)));
+document.getElementById('export')?.addEventListener('click',()=>{const data={story:document.body.dataset.story,reviews:{}};for(const el of document.querySelectorAll('[data-review]'))if(el.value)data.reviews[el.dataset.review]=el.value;const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));a.download=document.body.dataset.story+'-review.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)});
+document.getElementById('filter')?.addEventListener('change',e=>{for(const p of document.querySelectorAll('.page'))p.hidden=e.target.value==='gaps'&&p.dataset.gap!=='yes'});
+</script></body></html>

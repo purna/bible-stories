@@ -13,7 +13,7 @@
           "id": "the_storm_0_text",
           "type": "text",
           "sfx": false,
-          "text": "Sisera brought his nine hundred iron chariots to the Kishon River, certain that strength would decide the day.",
+          "text": "Sisera brought nine hundred iron chariots to the Kishon River.",
           "position": "center",
           "margin": "M",
           "delay": 800,
@@ -31,7 +31,15 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "cite": "Judges 4:13",
+      "audioSfx": "../shared/audio/jonah/sfx/storm_wind.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_04_the_storm/page_01/background.svg",
+        "middleGround": "assets/svg/act_04_the_storm/page_01/middleGround.svg",
+        "foreground": "assets/svg/act_04_the_storm/page_01/foreground.svg"
+      }
     },
     {
       "id": "the_storm_1",
@@ -58,7 +66,15 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "cite": "Judges 4:14",
+      "audioSfx": "../shared/audio/transitions/bell_chime_02.webm",
+      "sceneLayers": {
+        "background": "assets/svg/act_04_the_storm/page_02/background.svg",
+        "middleGround": "assets/svg/act_04_the_storm/page_02/middleGround.svg",
+        "foreground": "assets/svg/act_04_the_storm/page_02/foreground.svg"
+      }
     },
     {
       "id": "the_storm_2",
@@ -67,7 +83,7 @@
           "id": "the_storm_2_text",
           "type": "text",
           "sfx": false,
-          "text": "Barak swept down from Tabor. The storm broke, the river rose, and the heavy chariots foundered in mud.",
+          "text": "Barak came down from Mount Tabor. The Lord threw Sisera’s army into confusion. Deborah’s song later described the river sweeping the enemy away.",
           "position": "center",
           "margin": "M",
           "delay": 800,
@@ -85,7 +101,15 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "cite": "Judges 4:15–16; 5:20–21",
+      "audioSfx": "../shared/audio/elijah/sfx/rain_thunder.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_04_the_storm/page_03/background.svg",
+        "middleGround": "assets/svg/act_04_the_storm/page_03/middleGround.svg",
+        "foreground": "assets/svg/act_04_the_storm/page_03/foreground.svg"
+      }
     },
     {
       "id": "the_storm_3",
@@ -113,7 +137,14 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "audioSfx": "../shared/audio/elijah/sfx/rain_thunder.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_04_the_storm/page_04/background.svg",
+        "middleGround": "assets/svg/act_04_the_storm/page_04/middleGround.svg",
+        "foreground": "assets/svg/act_04_the_storm/page_04/foreground.svg"
+      }
     }
   ],
   "gameSuccess": "The chariots are caught in the flooded ground—the advantage is broken.",

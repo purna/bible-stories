@@ -7,13 +7,13 @@
   "lines": [
     {
       "id": "thunder_on_sinai_0",
-      "cite": "Exodus; Numbers; Deuteronomy 31–34",
+      "cite": "Exodus 19:1–8",
       "items": [
         {
           "id": "thunder_on_sinai_0_text",
           "type": "text",
           "sfx": false,
-          "text": "Arrange the camp and carry the covenant words.",
+          "text": "The Israelites camped at Mount Sinai. God invited them to be his special people and to keep his covenant. They agreed.",
           "position": "middle-left",
           "margin": "M",
           "delay": 800,
@@ -31,7 +31,14 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "sceneLayers": {
+        "background": "assets/svg/act09_thunder_on_sinai/page_01/background.svg",
+        "middleGround": "assets/svg/act09_thunder_on_sinai/page_01/middleGround.svg",
+        "foreground": "assets/svg/act09_thunder_on_sinai/page_01/foreground.svg"
+      },
+      "readAloud": true,
+      "audioSfx": "../shared/audio/moses/sfx/wilderness_wind.mp3"
     },
     {
       "id": "thunder_on_sinai_1",
@@ -40,8 +47,8 @@
           "id": "thunder_on_sinai_1_text",
           "type": "text",
           "sfx": false,
-          "text": "Will a rescued people learn to trust the God who leads them through uncertainty? — Thunder on Sinai is the next step in that question.",
-          "position": "center",
+          "text": "The people prepared to meet God. Thunder, lightning, a cloud and the sound of a trumpet filled them with awe.",
+          "position": "middle-left",
           "margin": "M",
           "delay": 800,
           "visibleDuration": 0,
@@ -54,11 +61,19 @@
           "font": "default",
           "fontSize": 0,
           "speaker": "narrator",
-          "align": "center",
+          "align": "left",
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "cite": "Exodus 19:10–19",
+      "sceneLayers": {
+        "background": "assets/svg/act09_thunder_on_sinai/page_02/background.svg",
+        "middleGround": "assets/svg/act09_thunder_on_sinai/page_02/middleGround.svg",
+        "foreground": "assets/svg/act09_thunder_on_sinai/page_02/foreground.svg"
+      },
+      "readAloud": true,
+      "audioSfx": "../shared/audio/moses/sfx/wilderness_wind.mp3"
     },
     {
       "id": "thunder_on_sinai_2",
@@ -67,67 +82,8 @@
           "id": "thunder_on_sinai_2_text",
           "type": "text",
           "sfx": false,
-          "text": "The story does not turn on a hero's strength. It turns on the choice made in the ordinary moment.",
-          "position": "center",
-          "margin": "M",
-          "delay": 800,
-          "visibleDuration": 0,
-          "entryFx": "bounce",
-          "exitFx": "fade",
-          "style": "comic",
-          "bold": false,
-          "italic": false,
-          "rotation": 0,
-          "font": "default",
-          "fontSize": 0,
-          "speaker": "god",
-          "align": "center",
-          "width": "1/2",
-          "zIndex": 1
-        },
-        {
-          "id": "thunder_on_sinai_2_sfx",
-          "type": "sfx",
-          "sfx": true,
-          "text": "THE WORD STANDS",
-          "position": "top-middle",
-          "margin": "M",
-          "delay": 800,
-          "visibleDuration": 0,
-          "entryFx": "bounce",
-          "exitFx": "fade",
-          "style": "sfx-impact",
-          "bold": false,
-          "italic": false,
-          "rotation": 0,
-          "font": "default",
-          "fontSize": 0,
-          "speaker": "god",
-          "align": "center",
-          "width": "1/2",
-          "zIndex": 2
-        }
-      ]
-    },
-    {
-      "id": "thunder_on_sinai_3",
-      "choices": [
-        {
-          "label": "Walk on with the lesson",
-          "note": "The story keeps its shape and the player carries the reflection forward."
-        },
-        {
-          "label": "Rest here a moment",
-          "note": "A pause does not change the outcome. It only lets the player breathe."
-        }
-      ],
-      "items": [
-        {
-          "id": "thunder_on_sinai_3_text",
-          "type": "text",
-          "sfx": false,
-          "text": "The chapter settles. The player has walked the path and seen the outcome. What remains is a reflection, not a rewrite.",
-          "position": "center",
+          "text": "God gave the Ten Commandments. They taught the people to worship God, honour their parents, and respect other people and their families.",
+          "position": "middle-left",
           "margin": "M",
           "delay": 800,
           "visibleDuration": 0,
@@ -140,11 +96,54 @@
           "font": "default",
           "fontSize": 0,
           "speaker": "narrator",
-          "align": "center",
+          "align": "left",
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "cite": "Exodus 20:1–17",
+      "sceneLayers": {
+        "background": "assets/svg/act09_thunder_on_sinai/page_03/background.svg",
+        "middleGround": "assets/svg/act09_thunder_on_sinai/page_03/middleGround.svg",
+        "foreground": "assets/svg/act09_thunder_on_sinai/page_03/foreground.svg"
+      },
+      "readAloud": true,
+      "audioSfx": "../shared/audio/transitions/bell_chime_02.webm"
+    },
+    {
+      "id": "thunder_on_sinai_3",
+      "items": [
+        {
+          "id": "thunder_on_sinai_3_text",
+          "type": "text",
+          "sfx": false,
+          "text": "Moses went up the mountain to receive God’s instructions. He stayed there forty days and nights and received two stone tablets.",
+          "position": "middle-left",
+          "margin": "M",
+          "delay": 800,
+          "visibleDuration": 0,
+          "entryFx": "fade",
+          "exitFx": "fade",
+          "style": "comic",
+          "bold": false,
+          "italic": false,
+          "rotation": 0,
+          "font": "default",
+          "fontSize": 0,
+          "speaker": "narrator",
+          "align": "left",
+          "width": "1/2",
+          "zIndex": 1
+        }
+      ],
+      "cite": "Exodus 24:12–18; 31:18",
+      "sceneLayers": {
+        "background": "assets/svg/act09_thunder_on_sinai/page_04/background.svg",
+        "middleGround": "assets/svg/act09_thunder_on_sinai/page_04/middleGround.svg",
+        "foreground": "assets/svg/act09_thunder_on_sinai/page_04/foreground.svg"
+      },
+      "readAloud": true,
+      "audioSfx": "../shared/audio/moses/sfx/wilderness_wind.mp3"
     }
   ],
   "scene": "thunder_on_sinai",
@@ -173,5 +172,37 @@
   "materials": [
     "assets/materials/desert_sand-dunes.svg",
     "assets/materials/stone_tablets-hewn.svg"
-  ]
+  ],
+  "completionGame": {
+    "version": 1,
+    "mode": "picture",
+    "chapterTitle": "Ch.9 · Thunder on Sinai",
+    "plannedMechanic": "picture",
+    "scenes": [
+      {
+        "art": [
+          "assets/svg/act09_thunder_on_sinai/page_01/background.svg",
+          "assets/svg/act09_thunder_on_sinai/page_01/middleGround.svg",
+          "assets/svg/act09_thunder_on_sinai/page_01/foreground.svg"
+        ],
+        "caption": "The Israelites camped at Mount Sinai. God invited them to be his special people and to keep his covenant. They agreed."
+      },
+      {
+        "art": [
+          "assets/svg/act09_thunder_on_sinai/page_02/background.svg",
+          "assets/svg/act09_thunder_on_sinai/page_02/middleGround.svg",
+          "assets/svg/act09_thunder_on_sinai/page_02/foreground.svg"
+        ],
+        "caption": "The people prepared to meet God. Thunder, lightning, a cloud and the sound of a trumpet filled them with awe."
+      },
+      {
+        "art": [
+          "assets/svg/act09_thunder_on_sinai/page_04/background.svg",
+          "assets/svg/act09_thunder_on_sinai/page_04/middleGround.svg",
+          "assets/svg/act09_thunder_on_sinai/page_04/foreground.svg"
+        ],
+        "caption": "Moses went up the mountain to receive God’s instructions. He stayed there forty days and nights and received two stone tablets."
+      }
+    ]
+  }
 }

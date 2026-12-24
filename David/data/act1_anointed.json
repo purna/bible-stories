@@ -7,13 +7,13 @@
   "lines": [
     {
       "id": "anointed_0",
-      "cite": "1 Samuel 16:1",
+      "cite": "1 Samuel 16:1–6",
       "items": [
         {
           "id": "anointed_0_text",
           "type": "text",
           "sfx": false,
-          "text": "In the hill country of Judah, a man named Jesse had eight sons. The eldest were tall and broad-shouldered — the kind of men the people expected a king to be.",
+          "text": "In Bethlehem lived a man named Jesse. God sent Samuel to Jesse’s family to choose a new king.",
           "position": "middle-left",
           "margin": "M",
           "delay": 800,
@@ -31,7 +31,14 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_01_anointed/page_01/background.svg",
+        "middleGround": "assets/svg/act_01_anointed/page_01/middleGround.svg",
+        "foreground": "assets/svg/act_01_anointed/page_01/foreground.svg"
+      }
     },
     {
       "id": "anointed_1",
@@ -40,7 +47,7 @@
           "id": "anointed_1_text",
           "type": "text",
           "sfx": false,
-          "text": "Jesse, bring your sons. The LORD has chosen one of them to be the next king.",
+          "text": "Jesse, bring your sons to the sacrifice.",
           "position": "middle-right",
           "margin": "M",
           "delay": 800,
@@ -58,7 +65,15 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "cite": "1 Samuel 16:5–6",
+      "readAloud": true,
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_01_anointed/page_02/background.svg",
+        "middleGround": "assets/svg/act_01_anointed/page_02/middleGround.svg",
+        "foreground": "assets/svg/act_01_anointed/page_02/foreground.svg"
+      }
     },
     {
       "id": "anointed_2",
@@ -67,7 +82,7 @@
           "id": "anointed_2_text",
           "type": "text",
           "sfx": false,
-          "text": "Samuel anointed each eldest son in turn. The LORD said nothing. Seven passed before the prophet's eyes.",
+          "text": "Seven of Jesse’s sons passed before Samuel. At first Samuel thought the eldest was God’s choice, but God had chosen none of them.",
           "position": "center",
           "margin": "M",
           "delay": 800,
@@ -85,7 +100,15 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "cite": "1 Samuel 16:6–10",
+      "readAloud": true,
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_01_anointed/page_03/background.svg",
+        "middleGround": "assets/svg/act_01_anointed/page_03/middleGround.svg",
+        "foreground": "assets/svg/act_01_anointed/page_03/foreground.svg"
+      }
     },
     {
       "id": "anointed_3",
@@ -94,7 +117,7 @@
           "id": "anointed_3_text",
           "type": "text",
           "sfx": false,
-          "text": "Is this all of them? The LORD has not spoken through any of these.",
+          "text": "Are these all your sons? God has not chosen any of these.",
           "position": "middle-right",
           "margin": "M",
           "delay": 800,
@@ -112,17 +135,25 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "cite": "1 Samuel 16:10–11",
+      "readAloud": true,
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_01_anointed/page_04/background.svg",
+        "middleGround": "assets/svg/act_01_anointed/page_04/middleGround.svg",
+        "foreground": "assets/svg/act_01_anointed/page_04/foreground.svg"
+      }
     },
     {
       "id": "anointed_4",
-      "cite": "1 Samuel 16:12",
+      "cite": "1 Samuel 16:11",
       "items": [
         {
           "id": "anointed_4_text",
           "type": "text",
           "sfx": false,
-          "text": "Jesse turned to a shepherd boy keeping the flock. The youngest, ruddy and quiet, sent from the fields.",
+          "text": "Jesse explained that the youngest son was still out tending the sheep.",
           "position": "center",
           "margin": "M",
           "delay": 800,
@@ -140,7 +171,14 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_01_anointed/page_05/background.svg",
+        "middleGround": "assets/svg/act_01_anointed/page_05/middleGround.svg",
+        "foreground": "assets/svg/act_01_anointed/page_05/foreground.svg"
+      }
     },
     {
       "id": "anointed_5",
@@ -149,7 +187,7 @@
           "id": "anointed_5_text",
           "type": "text",
           "sfx": false,
-          "text": "Do not look on his appearance or on his height, because I have rejected him. The LORD looks on the heart.",
+          "text": "God had told Samuel not to judge by appearance. People see what is on the outside, but God sees the heart.",
           "position": "center",
           "margin": "M",
           "delay": 800,
@@ -162,7 +200,7 @@
           "rotation": 0,
           "font": "default",
           "fontSize": 0,
-          "speaker": "god",
+          "speaker": "narrator",
           "align": "center",
           "width": "1/2",
           "zIndex": 1
@@ -190,7 +228,15 @@
           "zIndex": 2
         }
       ],
-      "sfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3"
+      "sfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "cite": "1 Samuel 16:7",
+      "readAloud": true,
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_01_anointed/page_06/background.svg",
+        "middleGround": "assets/svg/act_01_anointed/page_06/middleGround.svg",
+        "foreground": "assets/svg/act_01_anointed/page_06/foreground.svg"
+      }
     },
     {
       "id": "anointed_6",
@@ -199,7 +245,7 @@
           "id": "anointed_6_text",
           "type": "text",
           "sfx": false,
-          "text": "Send for him. We will not sit down until he comes.",
+          "text": "Send for him. We will not sit down until he arrives.",
           "position": "middle-right",
           "margin": "M",
           "delay": 800,
@@ -217,11 +263,19 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "cite": "1 Samuel 16:11",
+      "readAloud": true,
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_01_anointed/page_07/background.svg",
+        "middleGround": "assets/svg/act_01_anointed/page_07/middleGround.svg",
+        "foreground": "assets/svg/act_01_anointed/page_07/foreground.svg"
+      }
     },
     {
       "id": "anointed_7",
-      "cite": "1 Samuel 16:13",
+      "cite": "1 Samuel 16:12–13",
       "items": [
         {
           "id": "anointed_7_text",
@@ -245,7 +299,14 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "readAloud": true,
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_01_anointed/page_08/background.svg",
+        "middleGround": "assets/svg/act_01_anointed/page_08/middleGround.svg",
+        "foreground": "assets/svg/act_01_anointed/page_08/foreground.svg"
+      }
     },
     {
       "id": "anointed_8",
@@ -264,7 +325,7 @@
           "id": "anointed_8_text",
           "type": "text",
           "sfx": false,
-          "text": "From that day forward, the Spirit of the LORD came upon David. The quiet shepherd carried a calling he could not yet see the shape of.",
+          "text": "From that day God’s Spirit came upon David. Samuel returned home.",
           "position": "center",
           "margin": "M",
           "delay": 800,
@@ -282,7 +343,15 @@
           "width": "1/2",
           "zIndex": 1
         }
-      ]
+      ],
+      "cite": "1 Samuel 16:13",
+      "readAloud": true,
+      "audioSfx": "../shared/audio/david/sfx/shepherd_footsteps.mp3",
+      "sceneLayers": {
+        "background": "assets/svg/act_01_anointed/page_09/background.svg",
+        "middleGround": "assets/svg/act_01_anointed/page_09/middleGround.svg",
+        "foreground": "assets/svg/act_01_anointed/page_09/foreground.svg"
+      }
     }
   ],
   "scene": "anointed",
@@ -310,5 +379,37 @@
   },
   "materials": [
     "assets/materials/grass-tufts.svg"
-  ]
+  ],
+  "completionGame": {
+    "version": 1,
+    "mode": "memory",
+    "chapterTitle": "Ch.1 · Anointed",
+    "plannedMechanic": "memory",
+    "scenes": [
+      {
+        "art": [
+          "assets/svg/act_01_anointed/page_01/background.svg",
+          "assets/svg/act_01_anointed/page_01/middleGround.svg",
+          "assets/svg/act_01_anointed/page_01/foreground.svg"
+        ],
+        "caption": "In Bethlehem lived a man named Jesse. God sent Samuel to Jesse’s family to choose a new king."
+      },
+      {
+        "art": [
+          "assets/svg/act_01_anointed/page_05/background.svg",
+          "assets/svg/act_01_anointed/page_05/middleGround.svg",
+          "assets/svg/act_01_anointed/page_05/foreground.svg"
+        ],
+        "caption": "Jesse explained that the youngest son was still out tending the sheep."
+      },
+      {
+        "art": [
+          "assets/svg/act_01_anointed/page_09/background.svg",
+          "assets/svg/act_01_anointed/page_09/middleGround.svg",
+          "assets/svg/act_01_anointed/page_09/foreground.svg"
+        ],
+        "caption": "From that day God’s Spirit came upon David. Samuel returned home."
+      }
+    ]
+  }
 }
