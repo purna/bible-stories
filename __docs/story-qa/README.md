@@ -75,3 +75,9 @@ Remaining priorities:
 - Add 297 missing Scripture references and review all 1,078 panels for accuracy, attribution, age suitability and narrative cohesion. Automated flags are not a theological review. Check intended canon scope against the live chapter count.
 - Add actual recorded narration where desired, refine dialogue and contextual audio, and approve each foreground/middle/background composite visually.
 - Expand remaining specialised planned games, especially crafting, packing, stacking, crossing and catching. Verify desktop, mobile, touch controls, audio, offline and save/skip behaviour in a real browser.
+
+## Live audit refresh — 24 December 2026
+
+The imported `qa/index.html` now links to the canonical live audit. Run `node scripts/story-qa.mjs .` (compatibility entry point) or `node scripts/story-completion-audit.mjs` to refresh. The original imported dashboard is retained at `qa/baseline.html` with the original story pages so existing browser review notes can still be exported.
+
+The refreshed data contains 24 stories, 209 chapters and 1,078 panels: all have three resolved SVG paths, an existing SFX reference, a read-aloud request, text effects and a page-level Bible reference. 771 distinct chapter-local layer sets remain (307 reused); 576 panels have detected SVG motion hints. Game mappings remain 26 native exports plus 183 shared adaptations. These are structural checks, not proof of biblical accuracy, audio quality, speech availability, art quality or gameplay.
