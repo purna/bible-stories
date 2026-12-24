@@ -3,7 +3,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {art} from './complete-patriarchs.mjs';
 import * as scenes from './completion/legacy-scenes.mjs';
-import {revisions} from './completion/legacy-editorial.mjs';
+import {revisions,choiceRevisions} from './completion/legacy-editorial.mjs';
 const read=p=>JSON.parse(fs.readFileSync(p,'utf8')),write=(p,v)=>fs.writeFileSync(p,JSON.stringify(v,null,2)+'\n');
 let generated=0,edited=0;
 for(const [si,story] of ['David','Noah','Elijah','Gideon','Daniel','Adam','Jonah','Ruth','Deborah'].entries()){
@@ -19,6 +19,16 @@ for(const [si,story] of ['David','Noah','Elijah','Gideon','Daniel','Adam','Jonah
     if(l.items){const item=l.items.find(it=>!it.sfx&&it.type!=='sfx'); if(!item)throw Error(l.id); Object.assign(item,{text,speaker});}
     else Object.assign(l,{text,speaker});
     edited++;
+   }
+   const choice=choiceRevisions[story]?.[l.id];
+   if(choice)l.choices.forEach((c,j)=>{[c.label,c.note]=choice[j]});
+   // Choices can record reflection/progress, but cannot change the biblical outcome.
+   if(story==='Daniel'&&l.consequence){
+    const canonical=(l.items||[l]).find(it=>!it.sfx&&it.type!=='sfx').text;
+    for(const k of Object.keys(l.consequence))l.consequence[k]=canonical;
+   }
+   if(story==='Adam'&&l.id==='creation_1'&&!l.items.some(it=>!it.sfx)){
+    const first=l.items[0];l.items.unshift({...first,id:'creation_1_text',type:'text',sfx:false,text:'God spoke, and light appeared.',speaker:'narrator',entryFx:'fade',style:'comic',position:'middle-left',align:'left',zIndex:1});
    }
    if(story==='Adam'&&a.id==='west')continue; // Already authored individually.
    const [setting,objects]=rows[ai][i],folder='assets/svg/'+(d.assetFolder||a.assetFolder)+'/page_'+String(i+1).padStart(2,'0');

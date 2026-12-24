@@ -35,3 +35,39 @@ Jonah:{trapped:{2:['Jonah 1:6','The captain found Jonah asleep and urged him to 
 Ruth:{your_people:{3:['Ruth 1:20–21','When the people of Bethlehem welcomed Naomi, she told them how bitter her life had become.'],4:['Ruth 1:19','Naomi and Ruth continued their journey until they reached Bethlehem.']},gleaning:{1:['Ruth 1:22; 2:2','When they arrived in Bethlehem, the barley harvest was beginning. Ruth asked Naomi if she could gather leftover grain.']},at_the_gate:{4:['Ruth 4:5','Boaz explained that buying the family land also involved marrying Ruth, to preserve the family’s name.']},redeemed:{3:['Ruth 4:9–10','Boaz told the witnesses he had bought the family property and would marry Ruth, preserving her late husband’s family name.']},obed:{2:['Ruth 4:14–15','The women blessed Naomi. They said the child would bring her new hope and praised Ruth for her love and loyalty.'],3:['Ruth 4:16','Naomi took the baby into her arms and cared for him.']}},
 Deborah:{gather_at_tabor:{2:['Judges 4:10','Barak gathered the tribes of Zebulun and Naphtali at Kedesh.'],3:['Judges 4:10','Ten thousand men went with Barak, and Deborah went with him.']},the_storm:{1:['Judges 4:13','Sisera brought nine hundred iron chariots to the Kishon River.'],3:['Judges 4:15–16; 5:20–21','Barak came down from Mount Tabor. The Lord threw Sisera’s army into confusion. Deborah’s song later described the river sweeping the enemy away.']}}
 };
+
+// Reflective choice feedback describes the recorded account, not an alternate history.
+export const choiceRevisions={
+Gideon:{
+ the_winepress_7:[['What did Gideon fear?','Gideon felt his clan and family were too weak. God promised to be with him.'],['What did God promise?','God promised Gideon his presence, not that Gideon would win by his own strength.']],
+ the_sign_9:[['Remember the fire','The angel touched the offering; Gideon did not set it alight.'],['Remember the altar','Gideon called the altar The Lord Is Peace after God reassured him.']],
+ the_fleece_6:[['Recall the first sign','The fleece was wet and the ground dry.'],['Recall the second sign','The fleece was dry and the ground wet.']],
+ the_army_reduced_7:[['Why was the army smaller?','God wanted Israel to recognise that the victory was his gift.'],['How many remained?','Three hundred men remained with Gideon.']],
+ the_dream_7:[['Who dreamed of the barley loaf?','A Midianite soldier told the dream; Gideon overheard it.'],['What did Gideon do afterwards?','He worshipped God and returned to encourage his men.']],
+ the_battle_6:[['Remember the jars','The jars hid the torches until the signal.'],['Remember the trumpets','The soldiers sounded their trumpets together.']],
+ the_victory_9:[['Recall Gideon’s refusal','Gideon refused to become king and said the Lord would rule.'],['Recall the warning','The ephod later became an idol and a trap for Gideon’s family.']]
+},
+Noah:{
+ warning_8:[['Listen to God’s instructions','Genesis says Noah obeyed God’s instructions.'],['Wonder about the task','The Bible does not describe Noah asking for a sign or his neighbours mocking him.']],
+ blueprint_4:[['Recall the measurements','The dimensions were 300 by 50 by 30 cubits.'],['Recall the materials','God told Noah to build from wood and coat the ark with pitch.']],
+ build_3:[['Remember the coating','Genesis says to coat the ark inside and outside.'],['Remember the rooms','Noah was to make rooms within the ark.']],
+ gathering_4:[['Remember the food','God told Noah to collect food for the family and animals.'],['Remember the animals','The animals came to Noah as God had commanded.']],
+ flood_4:[['Remember the people','Noah and his family survived inside the ark.'],['Remember the animals','God remembered Noah and the creatures with him.']],
+ waiting_6:[['Watch for dry ground','Noah removed the covering and saw the drying ground.'],['Wait for God’s word','Noah left the ark when God told him to come out.']],
+ vineyard_4:[['Protect another person’s dignity','Shem and Japheth covered their father without looking.'],['Think about family choices','Ham told his brothers what he had seen. Genesis records Noah’s response; it is not a rule about any people today.']]
+},
+Adam:{
+ temptation_5:[['Think about saying no','This is a reflection choice. Genesis records that Eve ate the fruit and shared it with Adam.'],['Remember the choice in Genesis','Adam and Eve both ate the forbidden fruit.']],
+ exile_9:[['Think about anger','God later warned Cain that he must not let sin rule him.'],['Think about kindness','Genesis tells what Cain did; our own choices can be different.']]
+},
+Daniel:{
+ statue_6:[['Could Daniel soften the message?','That would be an invented alternative. Daniel told the king what God revealed.'],['Tell the meaning honestly','Daniel explained the dream as God had revealed it.']],
+ writing_5:[['Could Daniel accept the reward?','Daniel initially said the king could keep his gifts; the king later rewarded him anyway.'],['Explain the writing','Daniel explained the message before the reward was given.']],
+ den_3:[['Could Daniel hide his prayer?','The record says Daniel prayed as he had before, by windows facing Jerusalem.'],['Pray as usual','Daniel continued praying three times a day.']]
+},
+Jonah:{
+ escaping_4:[['Remember Joppa','Jonah found a ship going to Tarshish and paid his fare.'],['Remember Nineveh','God had sent Jonah to Nineveh, but Jonah chose to sail away.']],
+ trapped_2:[['Remember the sailors','The sailors were afraid and threw cargo overboard.'],['Remember Jonah','Jonah was sleeping below deck when the captain found him.']],
+ reflection_1:[['Remember the shelter','Jonah went east of the city and made a shelter.'],['Remember God’s mercy','Jonah was angry that God had spared Nineveh.']]
+}
+};

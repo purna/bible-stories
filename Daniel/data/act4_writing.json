@@ -218,8 +218,8 @@
       "vision": true,
       "choices": [
         {
-          "label": "Daniel asks for the reward",
-          "note": "He doesn't. When there's nothing left to gain, the truth still costs something to tell.",
+          "label": "Could Daniel accept the reward?",
+          "note": "Daniel initially said the king could keep his gifts; the king later rewarded him anyway.",
           "decisionId": "writing_reward",
           "tags": [
             "loyalty:diplomatic",
@@ -227,8 +227,8 @@
           ]
         },
         {
-          "label": "Daniel refuses the reward",
-          "note": "Integrity in a moment with no long game left to protect. That's the point.",
+          "label": "Explain the writing",
+          "note": "Daniel explained the message before the reward was given.",
           "decisionId": "writing_refuse",
           "tags": [
             "loyalty:god",
@@ -310,9 +310,9 @@
     {
       "id": "writing_7",
       "consequence": {
-        "god_only": "That very night, Belshazzar was killed. Babylon fell — and the court recalled how Daniel's words had always cut true, never softened for safety.",
-        "mixed": "That very night, Belshazzar was killed. Babylon fell — and those who remembered Daniel's earlier compromises wondered if this last, unflinching reading had been worth the risk.",
-        "compromised": "That very night, Belshazzar was killed. Babylon fell — and for a moment Daniel wondered if a different path might have spared more than he could save."
+        "god_only": "That very night, Belshazzar was killed. And Babylon fell to the Persians.",
+        "mixed": "That very night, Belshazzar was killed. And Babylon fell to the Persians.",
+        "compromised": "That very night, Belshazzar was killed. And Babylon fell to the Persians."
       },
       "items": [
         {
